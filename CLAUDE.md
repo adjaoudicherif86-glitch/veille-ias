@@ -71,6 +71,18 @@ cd docs && python -m http.server 8000                  # site sur http://localho
 
 **Git** : les robots poussent sur `main` plusieurs fois par heure. Toujours `git pull --rebase origin main` juste avant `git push`. Messages de commit au format `Partie : ce qui change` (ex. `Pièce Unique : …`, `Flair FM : …`, `Regroupement : …`).
 
+## Hooks (`.claude/settings.json`, scripts dans `.claude/hooks/`)
+
+Garde-fous automatiques, exécutés par Claude Code (pas des consignes : ils s'appliquent toujours) :
+- `demarrage.py` (SessionStart) : état du dépôt et 3 derniers échecs GitHub Actions dans le contexte.
+- `garde_commandes.py` (avant Bash/PowerShell) : bloque suppressions en masse, push forcé, `reset --hard`, rebase, `--amend`, écriture shell dans un fichier généré. `git pull --rebase` reste permis.
+- `garde_secrets.py` (avant `git commit`) : refuse le commit si une clé ou un jeton apparaît dans les lignes ajoutées.
+- `garde_donnees.py` (avant Edit/Write) : refuse la modification d'un fichier généré (liste dans `commun.py`, à tenir à jour avec la section Données).
+- `verif_python.py` (après Edit/Write d'un `.py`) : compilation (+ ruff s'il est installé) ; l'erreur revient à Claude.
+- `tests_avant_fin.py` (Stop) : si du Python a changé, `python -m unittest discover -s tests` doit passer ; au plus 2 refus d'affilée.
+
+Un message bloqué n'est pas un bug à contourner : expliquer à l'utilisateur et le laisser décider. Le hook de commandes lit tout le texte de la commande, message de commit compris : écrire le message dans un fichier et utiliser `git commit -F`.
+
 ## Ne jamais faire
 
 - Mettre une clé ou un jeton dans le dépôt, ou l'afficher dans un `print`.
