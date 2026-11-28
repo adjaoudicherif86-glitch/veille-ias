@@ -9,6 +9,9 @@
 
 **Histoires (histoires.py)**
 - Sans consignes strictes, l'IA faisait d'une entreprise ou d'un thème une « histoire ». Chaque rattachement doit citer un fil concret et ressembler (≥ 0,72) à un épisode récent, sinon actu isolée.
+- Le seuil 0,72 seul ne protège pas : deux articles d'une même société ressemblent déjà à 0,67–0,76 (le fil « introduction en Bourse d'Anthropic » a absorbé 240 épisodes). Le tri se fait par : veto sur les noms de modèles/versions (`modeles.py` : Haiku ≠ Fable, Argon ≠ Carbon, v2.1.328 ≠ v2.1.329), rejet des fils vagues (« même gamme / famille / écosystème »), ancrage au centre du fil (0,75), puis audit IA plafonné des longs fils (`reparer`, `HISTOIRES_AUDITS_MAX`).
+- Fantômes de regroupement : un article absorbé ensuite par un chef de groupe (`anciens_ids`) reste dans le fil sous son ancien id ; `reparer` le remplace par le chef (ou le supprime s'il y est déjà). Sinon le site affiche « Épisode 0 » pour un article dont `histoire` ne le contient plus.
+- Sans empreinte (quota), une actu n'est pas rattachée : elle attend le passage suivant (le garde-fou de sens ne peut pas la juger).
 
 **Quotas Gemini**
 - Empreintes : lots de 20, puis attente 20/40/60 s sur 429 ; le reste au passage suivant.

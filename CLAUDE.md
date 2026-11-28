@@ -6,7 +6,7 @@ Un seul dépôt, trois produits gratuits qui tournent sur GitHub Actions et sont
 - **Flair FM** : podcast quotidien lu par « Rocco », construit à partir des données de Flair, onglet du même site.
 - **Pièce Unique** : promos mode homme et relais de bons plans (dont X), site `docs/mode/index.html`.
 
-Tout est en Python 3.12, sans framework ni tests automatisés. Code, commentaires, commits et textes du site sont **en français**.
+Tout est en Python 3.12, sans framework ; quelques tests unitaires dans `tests/` (unittest, sans dépendance). Code, commentaires, commits et textes du site sont **en français**.
 
 ## Comment les parties s'enchaînent
 
@@ -37,6 +37,7 @@ Syntaxe bash (Git Bash) ; sous PowerShell, les jokers `mode/*.py` ne sont pas d�
 pip install -r requirements.txt                        # Flair (feedparser, requests, trafilatura)
 pip install requests numpy scipy lameenc               # Flair FM ; Pièce Unique n'a besoin que de requests
 python -m py_compile veille.py histoires.py semantique.py primaires.py mode/*.py podcast/*.py   # vérification minimale, à lancer après toute modif
+python -X utf8 -m unittest discover -s tests           # tests (modeles.py, réparation des fils d'histoire)
 python veille.py                                       # sans LLM_API_KEY : collecte + regroupement par titres, sans IA
 python mode/collecte.py                                # promos (FORCE_IA=1 pour forcer la notation IA)
 python podcast/episode.py                              # épisode dans podcast/sortie/ (ignoré par Git), clé obligatoire
@@ -53,7 +54,7 @@ cd docs && python -m http.server 8000                  # site sur http://localho
 - Appels via l'endpoint compatible OpenAI `generativelanguage.googleapis.com/v1beta/openai/chat/completions`, clé `LLM_API_KEY`. `LLM_API_URL` et `LLM_MODEL` permettent de changer de fournisseur ou de modèle.
 - Toujours une **liste de modèles de repli** (ex. `gemini-flash-latest` → `gemini-flash-lite-latest` → `gemini-2.5-flash-lite`) : sur 429/503, modèle suivant ou nouvel essai avec pause ; jamais un seul nom de modèle codé en dur.
 - Un script doit **finir proprement sans clé ou quota épuisé** (sauter l'étape IA, garder les données précédentes), jamais planter le workflow.
-- Respecter les pauses entre appels (`PAUSE_LLM`, lots de 20 pour les empreintes) et les plafonds (`MAX_ANALYSES`, `MAX_ARBITRAGES`, `HISTOIRES_LOTS_MAX`).
+- Respecter les pauses entre appels (`PAUSE_LLM`, lots de 20 pour les empreintes) et les plafonds (`MAX_ANALYSES`, `MAX_ARBITRAGES`, `HISTOIRES_LOTS_MAX`, `HISTOIRES_AUDITS_MAX`).
 - Les noms de modèles Gemini changent souvent : préférer la détection automatique (`/models`) ou les alias `-latest`.
 
 **Secrets** : uniquement dans les secrets GitHub (`LLM_API_KEY`, `X_BEARER_TOKEN`) ou des variables d'environnement locales. Jamais dans le code, un JSON, un commit ou un log.
@@ -70,6 +71,10 @@ cd docs && python -m http.server 8000                  # site sur http://localho
 - Réutiliser les variables existantes, garder le mobile d'abord, textes en français simple.
 
 **Git** : les robots poussent sur `main` plusieurs fois par heure. Toujours `git pull --rebase origin main` juste avant `git push`. Messages de commit au format `Partie : ce qui change` (ex. `Pièce Unique : …`, `Flair FM : …`, `Regroupement : …`).
+
+## Équipe de sous-agents (`.claude/agents/`)
+
+Pour un changement non trivial : **architecte** (Opus, lecture seule : cause et plan) → accord de l'utilisateur → **developpeur** (Sonnet : applique le plan, rien de plus) → **testeur** (Sonnet : mesure sur copies des vraies données, sans Gemini, tests dans `tests/`) et **relecteur** (Opus, lecture seule : remarques classées par gravité) → corrections jusqu'à « OK pour commit ». **expert-actions** (Haiku) diagnostique les workflows GitHub Actions avec `gh`. Une petite modification se fait directement, sans l'équipe.
 
 ## Hooks (`.claude/settings.json`, scripts dans `.claude/hooks/`)
 

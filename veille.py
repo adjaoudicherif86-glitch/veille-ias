@@ -31,6 +31,7 @@ import requests
 import primaires
 import semantique
 import histoires
+from modeles import VARIANTES, modeles_differents
 
 RACINE = Path(__file__).parent
 DATA = RACINE / "docs" / "data"
@@ -202,19 +203,29 @@ MOTS_VIDES = set("the a an and or of to in on for with by from at is are its new
 def jetons(titre):
     return {m for m in titre_normalise(titre).split() if len(m) > 2 and m not in MOTS_VIDES}
 
-RE_MODELE = re.compile(r"\b([a-z][a-z]{2,}[- ]?v?\d+(?:\.\d+)*)(?![\d%x.])", re.I)
+RE_MODELE = re.compile(r"\b([a-z][a-z]{2,}[- ]?v?\d+(?:\.\d+)*)(?![\d%x.])(?:[- ](" + "|".join(sorted(VARIANTES)) + r")(?![a-z]))?", re.I)
 PAS_MODELE = MOTS_VIDES | set("top cuts than over under about only page step part phase level since until".split())
 
 def ids_modeles(titre, debut=False):
     t = titre[:45] if debut else titre
-    return {re.sub(r"[- ]", "", m.lower()) for m in RE_MODELE.findall(t)
-            if re.split(r"[- ]?v?\d", m.lower())[0] not in PAS_MODELE and not re.search(r"(19|20)\d\d$", m)}
+    # la variante qui suit le numéro (« Gemini 4 Argon » / « Gemini 4 Carbon ») fait partie de l'identifiant
+    ids = set()
+    for m, var in RE_MODELE.findall(t):
+        if re.split(r"[- ]?v?\d", m.lower())[0] in PAS_MODELE or re.search(r"(19|20)\d\d$", m):
+            continue
+        base = re.sub(r"[- ]", "", m.lower())
+        ids.add(base)                       # « gpt6 » : sert à rapprocher deux titres ; le veto sépare Argon et Carbon
+        if var:
+            ids.add(base + var.lower())     # « gpt6cyber »
+    return ids
 
 def meme_sujet(a, b, vecteurs=None, arbitrages=None):
     """Même événement précis ? Doublon évident par le sens, sinon décision de l'IA (arbitrage).
     Sans empreintes, on se rabat sur la ressemblance des titres."""
     if a["_tn"] == b["_tn"]:
         raison = "même titre"
+    elif modeles_differents(a["titre"], b["titre"]):
+        return False  # deux modèles ou deux versions différents : jamais le même événement
     elif a.get("primaire") and b.get("primaire"):
         return False  # deux annonces officielles distinctes (ou deux versions) ne se fusionnent jamais
     elif vecteurs and a["id"] in vecteurs and b["id"] in vecteurs:
@@ -265,6 +276,8 @@ def arbitrer(items, vecteurs):
         for b in vus[i + 1:]:
             if not comparables(a, b) or (a.get("primaire") and b.get("primaire")) or a["_tn"] == b["_tn"]:
                 continue
+            if modeles_differents(a["titre"], b["titre"]):
+                continue
             if a["_soc"] and b["_soc"] and a["_soc"] != b["_soc"]:
                 continue
             c = semantique.cosinus(vecteurs[a["id"]], vecteurs[b["id"]])
@@ -280,6 +293,8 @@ def arbitrer(items, vecteurs):
         consigne = ("Tu es secrétaire de rédaction. Pour chaque paire, dis si A et B rapportent le MÊME événement précis "
                     "(même annonce, même fait, même étude), éventuellement dans deux langues. Deux actus différentes sur la même "
                     "entreprise, le même modèle ou le même thème ne sont PAS le même événement. "
+                    "Deux modèles ou deux versions différents (Haiku/Sonnet, Argon/Carbon, v2.1.328/v2.1.329), "
+                    "ou une rumeur puis l'annonce officielle = NON. "
                     "Réponds UNIQUEMENT en JSON : {\"reponses\": [{\"n\": 1, \"meme\": true}, ...]}")
         try:
             rep = extraire_json(appeler_llm(session, modele, consigne, liste, 0))
@@ -641,11 +656,17 @@ def main():
         c = connexion_llm()
         if not c:
             return None
+        time.sleep(PAUSE_LLM)  # quotas gratuits
         try:
-            return extraire_json(appeler_llm(c[0], c[1], consigne, message, 0.2))
+            texte = appeler_llm(c[0], c[1], consigne, message, 0.2)
         except Exception as e:
             print(f"  (fils d'histoire : requête impossible, {e})", file=sys.stderr)
-            return None
+            return None   # réseau ou quota
+        try:
+            return extraire_json(texte)
+        except (ValueError, TypeError):  # TypeError : contenu vide (réponse coupée ou filtrée)
+            print("  (fils d'histoire : réponse illisible)", file=sys.stderr)
+            return {}     # la requête a réussi mais le JSON est inutilisable
     try:
         histoires.suivre(items, vecteurs, demander if LLM_API_KEY else None)
     except Exception as e:
