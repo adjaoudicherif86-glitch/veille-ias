@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T01:15:09.486166+00:00",
+ "maj": "2026-11-29T13:23:58.001228+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,7 +29,6 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
-  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -59,49 +58,53 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
+   "nom": "Hacker News (IA, 100+ pts)",
+   "erreur": "502 Server Error: Bad Gateway for url: https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100"
+  },
+  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2026,
- "analyses": 1145,
+ "total": 2027,
+ "analyses": 1152,
  "brief": {
-  "titre": "L'ère des agents autonomes s'accélère malgré les tensions sécuritaires",
-  "texte": "L'actualité de l'IA est marquée par la mutation des PC en machines autonomes grâce à Copilot et l'offensive d'OpenAI sur les postes de travail, tandis qu'Anthropic automatise la gestion des PR avec Claude Ship. Du côté des infrastructures, Grok déploie ses flux d'agents et Gemini 3.8 Flash brille en chimie, mais la prudence reste de mise. De graves failles de sécurité ont touché des milliers d'utilisateurs via des modèles GGUF vérolés sur Hugging Face, et des questions se posent sur la confidentialité des données avec Google Gemini. Enfin, la bataille fait rage entre géants avec l'attaque en justice d'OpenAI contre Apple, alors que le secteur subit des restructurations comme chez SAP.",
+  "titre": "Anthropic s'associe à SpaceX pendant que la sécurité vacille",
+  "texte": "L'actualité est marquée par les ambitions colossales d'Anthropic, qui signe un accord de calcul historique avec SpaceX estimé à 120,5 milliards de dollars tout en lançant Claude Ship pour automatiser les pull requests. Côté sécurité, la vigilance est de mise après la découverte de modèles GGUF vérolés sur Hugging Face ayant touché 2400 victimes. Pendant ce temps, l'écosystème évolue rapidement avec l'intégration d'Adobe dans Microsoft Copilot et la percée notable de Grok sur le marché des agents IA. Enfin, les pratiques de développement évoluent, les illustrations pilotées par code surpassant désormais les images traditionnelles selon Simon Willison.",
   "a_tester": [
    "Tester Claude Ship pour automatiser la gestion de vos pull requests cette semaine",
-   "Vérifier la provenance de vos modèles GGUF sur Hugging Face pour éviter les versions vérolées",
-   "Explorer les nouvelles capacités de Gemini 3.8 Flash sur vos cas d'usage en chimie"
+   "Vérifier la provenance et l'intégrité de vos modèles GGUF sur Hugging Face",
+   "Explorer la création d'illustrations par IA pilotées par code"
   ]
  },
  "top5": {
-  "maj": "2026-11-29T01:15:09.486166+00:00",
+  "maj": "2026-11-29T13:23:58.001228+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "2f8fed0626df10",
-    "pourquoi": "Claude Ship automatise directement le cycle de vie du code (review, correction, PR), impactant immédiatement les pratiques des équipes de développement.",
-    "a_faire": "Surveiller les retours d'expérience sur Claude Ship et évaluer son intégration potentielle dans vos workflows de développement."
-   },
-   {
-    "id": "6756fa08646cc4",
-    "pourquoi": "Une campagne malveillante majeure a touché 2,400 victimes via des modèles GGUF vérolés sur Hugging Face, posant un risque critique de sécurité pour la supply chain IA.",
-    "a_faire": "Auditer et renforcer la sécurité de vos processus de téléchargement et d'utilisation de modèles open-source sur Hugging Face."
-   },
-   {
-    "id": "dc4c1ddf681bef",
-    "pourquoi": "Microsoft transforme les PC IA en ordinateurs autonomes pilotés par des agents, redéfinissant l'ergonomie et les capacités des postes de travail professionnels.",
-    "a_faire": "Tester les nouvelles fonctionnalités d'agents sur PC IA pour anticiper les gains de productivité de vos équipes."
-   },
-   {
     "id": "3c6728c1bfd198",
-    "pourquoi": "GPT-6 franchit un cap concret en biologie avec des capacités natives de conception de protéines validées en laboratoire, ouvrant la voie à des applications biotech majeures.",
-    "a_faire": "Lire les détails techniques de l'approche d'OpenAI pour identifier des opportunités d'application dans les secteurs de la santé ou de la chimie."
+    "pourquoi": "GPT-6 intègre des capacités natives de conception de protéines validées en laboratoire, marquant une avancée majeure de l'IA dans les sciences du vivant.",
+    "a_faire": "Surveiller les publications scientifiques et les retours d'application sur cette nouvelle version."
    },
    {
     "id": "fc6eacda44e2af",
-    "pourquoi": "La dépréciation de Claude Opus 4.5 au profit de la version 5.5 impose un calendrier de migration strict pour les équipes utilisant l'API d'Anthropic.",
-    "a_faire": "Planifier dès maintenant la mise à jour de vos intégrations API pour migrer vers Claude Opus 5.5 avant le 22 janvier 2027."
+    "pourquoi": "La dépréciation annoncée de Claude Opus 4.5 impose aux équipes techniques de planifier rapidement leur migration vers la version 5.5.",
+    "a_faire": "Auditer vos intégrations API actuelles et planifier la migration vers Claude Opus 5.5."
+   },
+   {
+    "id": "6756fa08646cc4",
+    "pourquoi": "Une campagne malveillante a compromis des modèles GGUF sur Hugging Face, touchant 2400 victimes et soulignant les risques de sécurité de la supply chain IA.",
+    "a_faire": "Vérifier la provenance et l'intégrité de vos modèles open-source téléchargés récemment."
+   },
+   {
+    "id": "1d0c151fefed0d",
+    "pourquoi": "OpenAI et Cisco lancent Shirudo, un runtime open-source pour sécuriser activement les systèmes Linux lors des déploiements.",
+    "a_faire": "Tester Shirudo sur vos environnements de test pour sécuriser les déploiements d'infrastructures."
+   },
+   {
+    "id": "c5903c8754bbbf",
+    "pourquoi": "Google Search intègre la 'Personal Intelligence', connectant la recherche aux données personnelles (Gmail, Drive, Photos, etc.).",
+    "a_faire": "Tester ces nouvelles fonctionnalités et évaluer les implications sur la confidentialité des données."
    }
   ]
  }
