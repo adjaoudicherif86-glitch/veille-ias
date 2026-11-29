@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T16:53:11.135377+00:00",
+ "maj": "2026-11-29T01:15:09.486166+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,8 +63,8 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2029,
- "analyses": 1137,
+ "total": 2026,
+ "analyses": 1145,
  "brief": {
   "titre": "L'ère des agents autonomes s'accélère malgré les tensions sécuritaires",
   "texte": "L'actualité de l'IA est marquée par la mutation des PC en machines autonomes grâce à Copilot et l'offensive d'OpenAI sur les postes de travail, tandis qu'Anthropic automatise la gestion des PR avec Claude Ship. Du côté des infrastructures, Grok déploie ses flux d'agents et Gemini 3.8 Flash brille en chimie, mais la prudence reste de mise. De graves failles de sécurité ont touché des milliers d'utilisateurs via des modèles GGUF vérolés sur Hugging Face, et des questions se posent sur la confidentialité des données avec Google Gemini. Enfin, la bataille fait rage entre géants avec l'attaque en justice d'OpenAI contre Apple, alors que le secteur subit des restructurations comme chez SAP.",
@@ -75,33 +75,33 @@
   ]
  },
  "top5": {
-  "maj": "2026-11-28T07:48:10.695323+00:00",
+  "maj": "2026-11-29T01:15:09.486166+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "3c6728c1bfd198",
-    "pourquoi": "GPT-6 intègre des capacités natives de conception de protéines validées en laboratoire, marquant un tournant concret entre IA et biologie moléculaire.",
-    "a_faire": "Surveiller les publications scientifiques et les retours d'application sur ces nouvelles capacités bio-informatiques."
+    "id": "2f8fed0626df10",
+    "pourquoi": "Claude Ship automatise directement le cycle de vie du code (review, correction, PR), impactant immédiatement les pratiques des équipes de développement.",
+    "a_faire": "Surveiller les retours d'expérience sur Claude Ship et évaluer son intégration potentielle dans vos workflows de développement."
+   },
+   {
+    "id": "6756fa08646cc4",
+    "pourquoi": "Une campagne malveillante majeure a touché 2,400 victimes via des modèles GGUF vérolés sur Hugging Face, posant un risque critique de sécurité pour la supply chain IA.",
+    "a_faire": "Auditer et renforcer la sécurité de vos processus de téléchargement et d'utilisation de modèles open-source sur Hugging Face."
    },
    {
     "id": "dc4c1ddf681bef",
-    "pourquoi": "Microsoft transforme les PC IA en ordinateurs autonomes pilotés par des agents via Copilot, modifiant l'interaction utilisateur et les standards OS.",
-    "a_faire": "Tester les nouvelles fonctionnalités d'agents sur les PC compatibles pour anticiper les impacts sur les flux de travail."
+    "pourquoi": "Microsoft transforme les PC IA en ordinateurs autonomes pilotés par des agents, redéfinissant l'ergonomie et les capacités des postes de travail professionnels.",
+    "a_faire": "Tester les nouvelles fonctionnalités d'agents sur PC IA pour anticiper les gains de productivité de vos équipes."
    },
    {
-    "id": "9ac21f192a97e4",
-    "pourquoi": "Anthropic lance Claude Ship pour automatiser la revue, la correction et l'approbation du code, accélérant significativement le cycle de développement.",
-    "a_faire": "Évaluer l'outil pour intégrer l'automatisation de la validation du code dans vos pipelines CI/CD."
+    "id": "3c6728c1bfd198",
+    "pourquoi": "GPT-6 franchit un cap concret en biologie avec des capacités natives de conception de protéines validées en laboratoire, ouvrant la voie à des applications biotech majeures.",
+    "a_faire": "Lire les détails techniques de l'approche d'OpenAI pour identifier des opportunités d'application dans les secteurs de la santé ou de la chimie."
    },
    {
     "id": "fc6eacda44e2af",
-    "pourquoi": "Anthropic annonce la dépréciation de Claude Opus 4.5 au profit de la version 5.5, nécessitant une mise à jour rapide des intégrations API existantes.",
-    "a_faire": "Planifier la migration des applications utilisant Claude Opus 4.5 vers la nouvelle version avant la date limite de janvier 2027."
-   },
-   {
-    "id": "1d0c151fefed0d",
-    "pourquoi": "OpenAI et Cisco lancent Shirudo, un runtime open source pour sécuriser activement les systèmes Linux en cours d'exécution.",
-    "a_faire": "Examiner le dépôt open-source pour tester la sécurisation des environnements de déploiement Linux."
+    "pourquoi": "La dépréciation de Claude Opus 4.5 au profit de la version 5.5 impose un calendrier de migration strict pour les équipes utilisant l'API d'Anthropic.",
+    "a_faire": "Planifier dès maintenant la mise à jour de vos intégrations API pour migrer vers Claude Opus 5.5 avant le 22 janvier 2027."
    }
   ]
  }
