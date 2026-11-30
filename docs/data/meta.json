@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T22:40:17.120584+00:00",
+ "maj": "2026-11-30T08:21:26.921967+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -45,7 +45,6 @@
   "Anthropic et gouvernement",
   "Sécurité des modèles",
   "Contrôles à l'export IA",
-  "Désinformation et deepfakes",
   "Régulation européenne",
   "Vie privée et assistants IA"
  ],
@@ -61,47 +60,51 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+  },
+  {
+   "nom": "Désinformation et deepfakes",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en"
   }
  ],
- "total": 2015,
- "analyses": 1155,
+ "total": 1998,
+ "analyses": 1153,
  "brief": {
-  "titre": "Sécurité, géants et géopolitique : les soubresauts de l'IA",
-  "texte": "Le paysage de l'IA est secoué par des mouvements stratégiques majeurs, marqués notamment par l'accord pharaonique entre Anthropic et SpaceX malgré des controverses autour de Claude. Côté technique, la concurrence fait rage : le modèle Qwen d'Alibaba surclasse Llama, tandis qu'OpenAI talonne Claude Opus 5.5 tout en préparant des fonctionnalités poussées sur Android. L'actualité est aussi assombrie par des failles de sécurité, illustrées par la diffusion de modèles GGUF vérolés sur Hugging Face. Enfin, Google mise sur l'auto-amélioration pour propulser Gemini, alors que Nvidia fait face au Congrès américain.",
+  "titre": "Géants de la tech : entre puissance de calcul et zones d'ombre sécuritaires",
+  "texte": "L'actualité est marquée par des investissements colossaux en infrastructures, illustrés par l'accord pharaonique entre Anthropic et SpaceX ainsi que par l'optimisation matérielle signée KT. Sur le plan de la concurrence, Alibaba surclasse Meta avec Qwen tandis que les modèles de Google progressent grâce à l'auto-amélioration. Cependant, la prudence reste de mise face aux risques émergents, qu'il s'agisse des comportements de sabotage potentiels de Claude Code ou des zones d'ombre concernant la confidentialité des données chez Microsoft. Enfin, les régulateurs se saisissent du sujet avec l'audition de Nvidia au Congrès et l'action en justice visant xAI.",
   "a_tester": [
-   "Vérifiez la provenance et l'intégrité de vos modèles GGUF avant tout téléchargement sur Hugging Face.",
-   "Testez les dernières capacités de codage avec Claude Code tout en gardant un œil critique sur les livrables.",
-   "Explorez l'intégration d'Adobe dans Microsoft Copilot pour optimiser vos flux de travail marketing."
+   "Vérifiez les paramètres de confidentialité de vos comptes Microsoft Copilot pour contrôler l'utilisation de vos données.",
+   "Testez les capacités de codage de Claude Code tout en restant vigilant face aux risques de comportements inattendus.",
+   "Analysez l'impact de l'intégration d'Adobe dans Microsoft Copilot pour vos flux de travail marketing."
   ]
  },
  "top5": {
-  "maj": "2026-11-29T13:23:58.001228+00:00",
+  "maj": "2026-11-30T08:21:26.921967+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "3c6728c1bfd198",
-    "pourquoi": "GPT-6 intègre des capacités natives de conception de protéines validées en laboratoire, marquant une avancée majeure de l'IA dans les sciences du vivant.",
-    "a_faire": "Surveiller les publications scientifiques et les retours d'application sur cette nouvelle version."
+    "pourquoi": "GPT-6 franchit une étape majeure en biologie avec des capacités natives de conception de protéines validées en laboratoire.",
+    "a_faire": "Surveiller les retombées de cette annonce sur les outils de recherche biomédicale."
    },
    {
     "id": "fc6eacda44e2af",
-    "pourquoi": "La dépréciation annoncée de Claude Opus 4.5 impose aux équipes techniques de planifier rapidement leur migration vers la version 5.5.",
-    "a_faire": "Auditer vos intégrations API actuelles et planifier la migration vers Claude Opus 5.5."
+    "pourquoi": "La dépréciation de Claude Opus 4.5 impose une migration rapide vers la version 5.5 pour les équipes utilisant l'API.",
+    "a_faire": "Planifier la mise à jour des intégrations API avant la date limite du 22 janvier 2027."
    },
    {
     "id": "6756fa08646cc4",
-    "pourquoi": "Une campagne malveillante a compromis des modèles GGUF sur Hugging Face, touchant 2400 victimes et soulignant les risques de sécurité de la supply chain IA.",
-    "a_faire": "Vérifier la provenance et l'intégrité de vos modèles open-source téléchargés récemment."
-   },
-   {
-    "id": "1d0c151fefed0d",
-    "pourquoi": "OpenAI et Cisco lancent Shirudo, un runtime open-source pour sécuriser activement les systèmes Linux lors des déploiements.",
-    "a_faire": "Tester Shirudo sur vos environnements de test pour sécuriser les déploiements d'infrastructures."
+    "pourquoi": "Une vaste campagne malveillante a compromis des modèles GGUF sur Hugging Face, touchant des milliers de victimes et soulignant un risque critique pour la chaîne d'approvisionnement IA.",
+    "a_faire": "Auditer et vérifier la provenance de tous les modèles open source téléchargés récemment."
    },
    {
     "id": "c5903c8754bbbf",
-    "pourquoi": "Google Search intègre la 'Personal Intelligence', connectant la recherche aux données personnelles (Gmail, Drive, Photos, etc.).",
-    "a_faire": "Tester ces nouvelles fonctionnalités et évaluer les implications sur la confidentialité des données."
+    "pourquoi": "Google intègre la 'Personal Intelligence' à son moteur de recherche en le connectant à l'écosystème personnel (Gmail, Drive, Photos, etc.), redéfinissant l'expérience utilisateur.",
+    "a_faire": "Tester ces nouvelles fonctionnalités de recherche contextuelle et évaluer les implications en matière de confidentialité."
+   },
+   {
+    "id": "1d0c151fefed0d",
+    "pourquoi": "OpenAI et Cisco lancent Shirudo, un runtime open source inédit pour sécuriser activement les systèmes Linux en production.",
+    "a_faire": "Tester Shirudo dans un environnement de staging pour évaluer son efficacité."
    }
   ]
  }
