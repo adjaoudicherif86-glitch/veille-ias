@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T02:02:31.713731+00:00",
+ "maj": "2026-12-01T22:38:15.643500+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1992,
- "analyses": 1125,
+ "total": 1984,
+ "analyses": 1094,
  "brief": {
-  "titre": "Entre valorisation record et appels à la prudence, l'IA accélère",
-  "texte": "Anthropic marque les esprits avec une introduction en bourse record de 107,3 milliards de dollars, tout en reportant la sortie de son nouveau modèle pour des raisons de sécurité. Face à cette course effrénée, Amazon intensifie la concurrence en lançant des applications bureautiques face à Microsoft et Google. Côté open source, l'écosystème bouge avec le bilan d'automne de Hugging Face, l'arrivée de Clipstral par Mistral AI et le lancement de Granite Docling V2 par IBM. Enfin, Google DeepMind explore l'auto-amélioration récursive de Gemini, tandis qu'Unsloth déploie d'importantes optimisations de performance.",
+  "titre": "Entre open-weights, régulation et nouveaux écosystèmes, l'IA évolue rapidement.",
+  "texte": "Le paysage de l'intelligence artificielle est marqué aujourd'hui par d'importants mouvements stratégiques et techniques. Amazon se positionne fortement sur le marché professionnel en lançant Ergo, son premier modèle open-weight rapide et économique, ainsi que de nouvelles applications bureautiques et des agents gérés sur Bedrock. Pendant ce temps, Anthropic joue la carte de la prudence en reportant son prochain modèle et en appelant à ralentir le rythme, malgré les nouveautés de son API et le lancement de Claude Managed Agents. Côté infrastructures et écosystèmes, Hugging Face dresse son bilan automnal, NVIDIA déploie des systèmes locaux sécurisés pour l'open source tout en lançant Aerial Sense, tandis qu'OpenAI retire ses anciens modèles DALL-E de l'API et que la bibliothèque Transformers passe en version 5.25.0.",
   "a_tester": [
-   "Tester les nouvelles fonctionnalités d'analyse de photos et vidéos avec Clipstral de Mistral AI",
-   "Explorer les optimisations de performance et de mémoire déployées par Unsloth",
-   "Tester Granite Docling V2 d'IBM pour vos besoins de conversion de documents"
+   "Tester les performances du nouveau modèle open-weight Ergo d'Amazon pour vos cas d'usage d'entreprise",
+   "Mettre à jour vos intégrations API suite à la suppression de DALL-E 2 et 3 par OpenAI",
+   "Explorer les nouveautés Analytics et Compliance de l'API Claude et la version 5.25.0 de Transformers"
   ]
  },
  "top5": {
-  "maj": "2026-12-01T02:02:31.713731+00:00",
+  "maj": "2026-12-01T22:38:15.643500+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "3c6728c1bfd198",
-    "pourquoi": "GPT-6 intègre des capacités natives de conception de protéines validées en laboratoire, marquant une avancée majeure de l'IA dans les sciences du vivant.",
-    "a_faire": "Surveiller les retombées de cette annonce sur les outils de recherche biomédicale."
+    "id": "574d73863e278e",
+    "pourquoi": "L'extension du partenariat entre OpenAI et AWS impacte directement les infrastructures cloud et les stratégies de déploiement en entreprise.",
+    "a_faire": "Surveiller les nouvelles options d'intégration proposées sur AWS pour vos architectures."
    },
    {
-    "id": "7e28fc88b7b209",
-    "pourquoi": "Mistral AI lance Clipstral, un modèle ouvert dédié à l'analyse de photos et vidéos, renforçant l'offre européenne sur la vision.",
-    "a_faire": "Tester Clipstral sur vos cas d'usage d'analyse multimédia."
+    "id": "40afedb1f900ef",
+    "pourquoi": "La suppression définitive des modèles DALL-E 2 et DALL-E 3 de l'API OpenAI nécessite une mise à jour immédiate des intégrations existantes.",
+    "a_faire": "Vérifier le code de vos applications pour basculer vers les guides et modèles de génération actuels."
    },
    {
-    "id": "7d9b2122caf561",
-    "pourquoi": "IBM propose Granite Docling V2 sur Hugging Face pour automatiser la conversion de documents complexes grâce à des modèles compacts.",
-    "a_faire": "Évaluer Granite Docling V2 pour vos pipelines d'ingestion documentaire."
+    "id": "123ce637586857",
+    "pourquoi": "L'arrivée d'Ergo, le nouveau modèle open-weights d'Amazon, offre une alternative économique et rapide pour les projets d'IA.",
+    "a_faire": "Tester les performances d'Ergo sur vos cas d'usage par rapport à vos modèles actuels."
    },
    {
-    "id": "0a99fcfe854d80",
-    "pourquoi": "La mise à jour d'Unsloth apporte d'importantes optimisations de performance et une gestion accrue de la mémoire pour les modèles locaux.",
-    "a_faire": "Mettre à jour Unsloth et tester les gains de performance sur vos modèles."
+    "id": "562a23b32bad32",
+    "pourquoi": "Les notes de version de l'API Claude introduisent de nouveaux outils d'Analytics et de Compliance indispensables pour la gestion des projets en production.",
+    "a_faire": "Lire les nouveautés pour configurer le suivi de l'usage quotidien sur vos nouveaux projets."
    },
    {
-    "id": "b497ed89e6c3d6",
-    "pourquoi": "AWS lance Quick Docs, Quick Sheets et Quick Slides pour concurrencer directement Microsoft et Google sur la bureautique IA.",
-    "a_faire": "Tester ces nouveaux outils d'AWS pour comparer leur intégration bureautique."
+    "id": "a43dae392e811e",
+    "pourquoi": "L'introduction de publicités dans l'assistant Gemini modifie l'expérience utilisateur et les stratégies d'interaction avec les assistants IA.",
+    "a_faire": "Surveiller l'impact de ce déploiement sur les réponses et l'ergonomie de l'outil."
    }
   ]
  }
