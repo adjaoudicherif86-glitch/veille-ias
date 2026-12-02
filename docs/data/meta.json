@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T22:38:15.643500+00:00",
+ "maj": "2026-12-02T21:37:58.119828+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1984,
- "analyses": 1094,
+ "total": 1986,
+ "analyses": 1075,
  "brief": {
-  "titre": "Entre open-weights, régulation et nouveaux écosystèmes, l'IA évolue rapidement.",
-  "texte": "Le paysage de l'intelligence artificielle est marqué aujourd'hui par d'importants mouvements stratégiques et techniques. Amazon se positionne fortement sur le marché professionnel en lançant Ergo, son premier modèle open-weight rapide et économique, ainsi que de nouvelles applications bureautiques et des agents gérés sur Bedrock. Pendant ce temps, Anthropic joue la carte de la prudence en reportant son prochain modèle et en appelant à ralentir le rythme, malgré les nouveautés de son API et le lancement de Claude Managed Agents. Côté infrastructures et écosystèmes, Hugging Face dresse son bilan automnal, NVIDIA déploie des systèmes locaux sécurisés pour l'open source tout en lançant Aerial Sense, tandis qu'OpenAI retire ses anciens modèles DALL-E de l'API et que la bibliothèque Transformers passe en version 5.25.0.",
+  "titre": "Amazon entre dans l'open-weight et l'IA accélère partout",
+  "texte": "L'écosystème open-weight s'enrichit avec le lancement par Amazon de son modèle Ergo, accompagné d'une nouvelle puce dédiée. Côté géants, Google déploie Gemini 4 Live et OpenAI fait du ménage dans ses API en retirant DALL-E 2 et 3. Parallèlement, Salesforce et OpenAI s'allient avec ChatGPTforce pour lier CRM et IA. Enfin, les régulations se durcissent avec Instagram qui bannit les contenus IA non étiquetés de ses recommandations.",
   "a_tester": [
-   "Tester les performances du nouveau modèle open-weight Ergo d'Amazon pour vos cas d'usage d'entreprise",
-   "Mettre à jour vos intégrations API suite à la suppression de DALL-E 2 et 3 par OpenAI",
-   "Explorer les nouveautés Analytics et Compliance de l'API Claude et la version 5.25.0 de Transformers"
+   "Tester le nouveau modèle open-weight Ergo d'Amazon pour vos cas d'usage d'entreprise",
+   "Vérifier la compatibilité de vos applications suite au retrait de DALL-E de l'API OpenAI",
+   "Auditer vos publications visuelles sur Instagram pour respecter le marquage des contenus IA"
   ]
  },
  "top5": {
-  "maj": "2026-12-01T22:38:15.643500+00:00",
+  "maj": "2026-12-02T21:37:58.119828+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "574d73863e278e",
-    "pourquoi": "L'extension du partenariat entre OpenAI et AWS impacte directement les infrastructures cloud et les stratégies de déploiement en entreprise.",
-    "a_faire": "Surveiller les nouvelles options d'intégration proposées sur AWS pour vos architectures."
+    "id": "7da491cde3f654",
+    "pourquoi": "Permet pour la première fois d'exécuter les modèles Claude d'Anthropic directement sur site via AWS, répondant aux exigences strictes de souveraineté et de sécurité des données.",
+    "a_faire": "Vérifier l'éligibilité de cette offre sur site avec votre architecte cloud AWS."
    },
    {
-    "id": "40afedb1f900ef",
-    "pourquoi": "La suppression définitive des modèles DALL-E 2 et DALL-E 3 de l'API OpenAI nécessite une mise à jour immédiate des intégrations existantes.",
-    "a_faire": "Vérifier le code de vos applications pour basculer vers les guides et modèles de génération actuels."
+    "id": "f8f756b2a0bfcb",
+    "pourquoi": "Google annonce Gemini 4 Live et Gemini 4 Live Translate, marquant une avancée majeure dans la fluidité des interactions vocales et de la traduction en temps réel.",
+    "a_faire": "Tester les nouvelles capacités de traduction et d'interaction vocale en temps réel."
    },
    {
     "id": "123ce637586857",
-    "pourquoi": "L'arrivée d'Ergo, le nouveau modèle open-weights d'Amazon, offre une alternative économique et rapide pour les projets d'IA.",
-    "a_faire": "Tester les performances d'Ergo sur vos cas d'usage par rapport à vos modèles actuels."
+    "pourquoi": "Amazon lance Ergo, un nouveau modèle open-weights rapide et économique, renforçant les alternatives open source performantes pour le déploiement d'applications.",
+    "a_faire": "Évaluer les performances d'Ergo via la mise à jour Transformers v5.25.0 pour vos cas d'usage."
    },
    {
-    "id": "562a23b32bad32",
-    "pourquoi": "Les notes de version de l'API Claude introduisent de nouveaux outils d'Analytics et de Compliance indispensables pour la gestion des projets en production.",
-    "a_faire": "Lire les nouveautés pour configurer le suivi de l'usage quotidien sur vos nouveaux projets."
+    "id": "00044d29ae2428",
+    "pourquoi": "Salesforce et OpenAI lancent ChatGPTforce, combinant les données CRM aux capacités conversationnelles de ChatGPT pour optimiser la productivité des équipes.",
+    "a_faire": "Examiner l'intégration de ChatGPTforce avec vos environnements Salesforce existants."
    },
    {
-    "id": "a43dae392e811e",
-    "pourquoi": "L'introduction de publicités dans l'assistant Gemini modifie l'expérience utilisateur et les stratégies d'interaction avec les assistants IA.",
-    "a_faire": "Surveiller l'impact de ce déploiement sur les réponses et l'ergonomie de l'outil."
+    "id": "d34106b09ab5a0",
+    "pourquoi": "Meta durcit ses règles sur Instagram et Facebook en pénalisant les contenus IA réalistes non étiquetés, impactant la conformité des stratégies de communication visuelle.",
+    "a_faire": "Mettre à jour les processus de validation des visuels générés par IA pour vos publications Meta."
    }
   ]
  }
