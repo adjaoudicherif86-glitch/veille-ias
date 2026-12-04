@@ -1,8 +1,10 @@
 {
  "url": "https://developers.openai.com/api/docs/changelog",
- "maj": "2026-12-02T21:37:58.113306+00:00",
+ "maj": "2026-12-04T01:04:57.232898+00:00",
  "lignes": [
   "Changelog",
+  "December, 2026",
+  "Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.",
   "November, 2026",
   "Updated the chat-latest snapshot, which points to the latest model available in ChatGPT for Plus, Pro, Business and Enterprise users. We recommend leveraging the GPT-6.2 model family for production API usage, but feel free to use this model to test the latest improvements for chat use cases. The underlying model snapshot will be regularly updated. Read more here.",
   "Released Healthcare model configurations for the Responses API, pairing select OpenAI models with a harness tailored to clinical questions. When the model uses web search, it searches a dedicated index of medical sources.",

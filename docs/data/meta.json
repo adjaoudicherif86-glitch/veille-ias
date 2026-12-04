@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T21:37:58.119828+00:00",
+ "maj": "2026-12-04T01:04:57.243219+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -34,7 +34,6 @@
   "arXiv cs.CL",
   "ActuIA",
   "IA en français (actus)",
-  "Microsoft Copilot (actus)",
   "Google Gemini (actus)",
   "OpenAI (actus)",
   "Grok et SpaceXAI (actus)",
@@ -46,8 +45,7 @@
   "Sécurité des modèles",
   "Contrôles à l'export IA",
   "Désinformation et deepfakes",
-  "Régulation européenne",
-  "Vie privée et assistants IA"
+  "Régulation européenne"
  ],
  "sources_ko": [
   {
@@ -61,47 +59,55 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+  },
+  {
+   "nom": "Microsoft Copilot (actus)",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Microsoft+Copilot+OR+%22Microsoft+AI%22&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "nom": "Vie privée et assistants IA",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+assistant+privacy+data&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 1986,
- "analyses": 1075,
+ "total": 1980,
+ "analyses": 1012,
  "brief": {
-  "titre": "Amazon entre dans l'open-weight et l'IA accélère partout",
-  "texte": "L'écosystème open-weight s'enrichit avec le lancement par Amazon de son modèle Ergo, accompagné d'une nouvelle puce dédiée. Côté géants, Google déploie Gemini 4 Live et OpenAI fait du ménage dans ses API en retirant DALL-E 2 et 3. Parallèlement, Salesforce et OpenAI s'allient avec ChatGPTforce pour lier CRM et IA. Enfin, les régulations se durcissent avec Instagram qui bannit les contenus IA non étiquetés de ses recommandations.",
+  "titre": "Entre automatisation agentique et déploiements hybrides, l'IA accélère",
+  "texte": "L'actualité de l'IA est marquée par une double dynamique d'infrastructure et d'agents autonomes. Anthropic propose désormais Claude sur site via AWS et un fournisseur Terraform, tandis qu'OpenAI déploie son agent Dots et s'intègre avec Salesforce via ChatGPTforce. Côté multimodal et vision, Google lance Gemini 4 Live et de nouvelles instructions dynamiques, secondé par Hugging Face avec Molmo 3 et sa compréhension 3D. Enfin, la modération se durcit, avec Instagram qui bannit les contenus IA non étiquetés de ses recommandations.",
   "a_tester": [
-   "Tester le nouveau modèle open-weight Ergo d'Amazon pour vos cas d'usage d'entreprise",
-   "Vérifier la compatibilité de vos applications suite au retrait de DALL-E de l'API OpenAI",
-   "Auditer vos publications visuelles sur Instagram pour respecter le marquage des contenus IA"
+   "Tester le nouveau fournisseur Terraform d'Anthropic pour provisionner vos environnements Claude.",
+   "Configurer les alertes de santé sur l'API OpenAI pour surveiller vos métriques critiques.",
+   "Intégrer les nouvelles instructions en cours de conversation dans vos flux de l'API Gemini."
   ]
  },
  "top5": {
-  "maj": "2026-12-02T21:37:58.119828+00:00",
+  "maj": "2026-12-04T01:04:57.243219+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "7da491cde3f654",
-    "pourquoi": "Permet pour la première fois d'exécuter les modèles Claude d'Anthropic directement sur site via AWS, répondant aux exigences strictes de souveraineté et de sécurité des données.",
-    "a_faire": "Vérifier l'éligibilité de cette offre sur site avec votre architecte cloud AWS."
+    "id": "f8f756b2a0bfcb",
+    "pourquoi": "L'annonce de Gemini 4 Live et Live Translate marque une évolution majeure vers des interactions vocales et des traductions en temps réel encore plus fluides.",
+    "a_faire": "Tester les nouvelles capacités de traduction et d'interaction vocale en temps réel de Gemini 4."
    },
    {
-    "id": "f8f756b2a0bfcb",
-    "pourquoi": "Google annonce Gemini 4 Live et Gemini 4 Live Translate, marquant une avancée majeure dans la fluidité des interactions vocales et de la traduction en temps réel.",
-    "a_faire": "Tester les nouvelles capacités de traduction et d'interaction vocale en temps réel."
+    "id": "f7a2ace1060708",
+    "pourquoi": "Le lancement du fournisseur Terraform officiel par Anthropic simplifie l'automatisation et la gestion des ressources et agents Claude dans les environnements cloud.",
+    "a_faire": "Intégrer le nouveau fournisseur Terraform dans vos scripts de déploiement pour automatiser la gestion des ressources Claude."
+   },
+   {
+    "id": "c794660dc50f35",
+    "pourquoi": "Molmo 3 introduit une dimension spatiale 3D essentielle pour les modèles de vision ouverts, élargissant le champ d'application de la robotique et de la perception.",
+    "a_faire": "Examiner la documentation technique de Molmo 3 pour évaluer son utilité dans vos projets de vision 3D."
    },
    {
     "id": "123ce637586857",
-    "pourquoi": "Amazon lance Ergo, un nouveau modèle open-weights rapide et économique, renforçant les alternatives open source performantes pour le déploiement d'applications.",
-    "a_faire": "Évaluer les performances d'Ergo via la mise à jour Transformers v5.25.0 pour vos cas d'usage."
-   },
-   {
-    "id": "00044d29ae2428",
-    "pourquoi": "Salesforce et OpenAI lancent ChatGPTforce, combinant les données CRM aux capacités conversationnelles de ChatGPT pour optimiser la productivité des équipes.",
-    "a_faire": "Examiner l'intégration de ChatGPTforce avec vos environnements Salesforce existants."
+    "pourquoi": "Le modèle open-weights Ergo d'Amazon offre une alternative rapide et économique intéressante pour le déploiement local ou cloud.",
+    "a_faire": "Benchmarker le modèle Ergo face à vos solutions actuelles pour évaluer ses gains de performance et de coût."
    },
    {
     "id": "d34106b09ab5a0",
-    "pourquoi": "Meta durcit ses règles sur Instagram et Facebook en pénalisant les contenus IA réalistes non étiquetés, impactant la conformité des stratégies de communication visuelle.",
-    "a_faire": "Mettre à jour les processus de validation des visuels générés par IA pour vos publications Meta."
+    "pourquoi": "Le durcissement des règles de Meta sur Instagram concernant l'étiquetage des contenus IA impacte directement la conformité des stratégies social media.",
+    "a_faire": "Vérifier vos processus de production de contenu visuel pour garantir un étiquetage conforme aux exigences de Meta."
    }
   ]
  }
