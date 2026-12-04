@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T01:04:57.243219+00:00",
+ "maj": "2026-12-04T13:53:27.324358+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -34,6 +34,7 @@
   "arXiv cs.CL",
   "ActuIA",
   "IA en français (actus)",
+  "Microsoft Copilot (actus)",
   "Google Gemini (actus)",
   "OpenAI (actus)",
   "Grok et SpaceXAI (actus)",
@@ -45,7 +46,8 @@
   "Sécurité des modèles",
   "Contrôles à l'export IA",
   "Désinformation et deepfakes",
-  "Régulation européenne"
+  "Régulation européenne",
+  "Vie privée et assistants IA"
  ],
  "sources_ko": [
   {
@@ -59,55 +61,47 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  },
-  {
-   "nom": "Microsoft Copilot (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Microsoft+Copilot+OR+%22Microsoft+AI%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Vie privée et assistants IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+assistant+privacy+data&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 1980,
- "analyses": 1012,
+ "total": 1985,
+ "analyses": 999,
  "brief": {
-  "titre": "Entre automatisation agentique et déploiements hybrides, l'IA accélère",
-  "texte": "L'actualité de l'IA est marquée par une double dynamique d'infrastructure et d'agents autonomes. Anthropic propose désormais Claude sur site via AWS et un fournisseur Terraform, tandis qu'OpenAI déploie son agent Dots et s'intègre avec Salesforce via ChatGPTforce. Côté multimodal et vision, Google lance Gemini 4 Live et de nouvelles instructions dynamiques, secondé par Hugging Face avec Molmo 3 et sa compréhension 3D. Enfin, la modération se durcit, avec Instagram qui bannit les contenus IA non étiquetés de ses recommandations.",
+  "titre": "Qwen 4, Gemini 4 Live et l'essor de l'open source",
+  "texte": "L'écosystème de l'intelligence artificielle franchit une nouvelle étape avec l'arrivée conjointe de Qwen 4 par Alibaba et de Gemini 4 Live par Google DeepMind. Alibaba frappe fort en proposant des modèles de pointe optimisés pour l'inférence locale, notamment grâce aux versions GGUF d'Unsloth. Parallèlement, l'Europe et Moonshot AI enrichissent le paysage open source avec des architectures multilingues et des performances comparables aux standards américains. Enfin, les mises à jour des API d'Anthropic, d'OpenAI et de Google facilitent le déploiement et la gestion des infrastructures pour les développeurs.",
   "a_tester": [
-   "Tester le nouveau fournisseur Terraform d'Anthropic pour provisionner vos environnements Claude.",
-   "Configurer les alertes de santé sur l'API OpenAI pour surveiller vos métriques critiques.",
-   "Intégrer les nouvelles instructions en cours de conversation dans vos flux de l'API Gemini."
+   "Tester la version locale de Qwen 4 pour vos tâches d'inférence",
+   "Explorer les nouvelles capacités vocales et de traduction de Gemini 4 Live",
+   "Configurer le nouveau fournisseur Terraform d'Anthropic pour vos projets"
   ]
  },
  "top5": {
-  "maj": "2026-12-04T01:04:57.243219+00:00",
-  "par_ia": true,
+  "maj": "2026-12-04T13:53:27.324358+00:00",
+  "par_ia": false,
   "items": [
    {
-    "id": "f8f756b2a0bfcb",
-    "pourquoi": "L'annonce de Gemini 4 Live et Live Translate marque une évolution majeure vers des interactions vocales et des traductions en temps réel encore plus fluides.",
-    "a_faire": "Tester les nouvelles capacités de traduction et d'interaction vocale en temps réel de Gemini 4."
+    "id": "879fb446fa374d",
+    "pourquoi": "Ces ajouts permettent aux développeurs d'utiliser immédiatement ces architectures de pointe directement dans leurs projets via la bibliothèque standard de Hugging Face.",
+    "a_faire": ""
+   },
+   {
+    "id": "dbb2285f26a416",
+    "pourquoi": "L'arrivée de Qwen 4 marque une évolution majeure dans la capacité à exécuter des modèles de pointe localement sur du matériel grand public, réduisant la dépendance au cloud.",
+    "a_faire": ""
+   },
+   {
+    "id": "906917c2395fe7",
+    "pourquoi": "Ces annonces montrent la volonté d'Amazon de concurrencer les acteurs majeurs sur le terrain des modèles ouverts et de l'infrastructure matérielle dédiée à l'IA.",
+    "a_faire": ""
+   },
+   {
+    "id": "002278fb546a3d",
+    "pourquoi": "Ces nouvelles versions renforcent les capacités conversationnelles et multilingues en temps réel des outils phares de Google.",
+    "a_faire": ""
    },
    {
     "id": "f7a2ace1060708",
-    "pourquoi": "Le lancement du fournisseur Terraform officiel par Anthropic simplifie l'automatisation et la gestion des ressources et agents Claude dans les environnements cloud.",
-    "a_faire": "Intégrer le nouveau fournisseur Terraform dans vos scripts de déploiement pour automatiser la gestion des ressources Claude."
-   },
-   {
-    "id": "c794660dc50f35",
-    "pourquoi": "Molmo 3 introduit une dimension spatiale 3D essentielle pour les modèles de vision ouverts, élargissant le champ d'application de la robotique et de la perception.",
-    "a_faire": "Examiner la documentation technique de Molmo 3 pour évaluer son utilité dans vos projets de vision 3D."
-   },
-   {
-    "id": "123ce637586857",
-    "pourquoi": "Le modèle open-weights Ergo d'Amazon offre une alternative rapide et économique intéressante pour le déploiement local ou cloud.",
-    "a_faire": "Benchmarker le modèle Ergo face à vos solutions actuelles pour évaluer ses gains de performance et de coût."
-   },
-   {
-    "id": "d34106b09ab5a0",
-    "pourquoi": "Le durcissement des règles de Meta sur Instagram concernant l'étiquetage des contenus IA impacte directement la conformité des stratégies social media.",
-    "a_faire": "Vérifier vos processus de production de contenu visuel pour garantir un étiquetage conforme aux exigences de Meta."
+    "pourquoi": "Cela facilite l'automatisation, le déploiement et la gouvernance des infrastructures et des environnements d'IA pour les équipes techniques et DevOps.",
+    "a_faire": ""
    }
   ]
  }
