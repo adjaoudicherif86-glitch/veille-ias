@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T13:53:27.324358+00:00",
+ "maj": "2026-12-04T23:14:44.662400+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,8 +63,8 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1985,
- "analyses": 999,
+ "total": 1982,
+ "analyses": 988,
  "brief": {
   "titre": "Qwen 4, Gemini 4 Live et l'essor de l'open source",
   "texte": "L'écosystème de l'intelligence artificielle franchit une nouvelle étape avec l'arrivée conjointe de Qwen 4 par Alibaba et de Gemini 4 Live par Google DeepMind. Alibaba frappe fort en proposant des modèles de pointe optimisés pour l'inférence locale, notamment grâce aux versions GGUF d'Unsloth. Parallèlement, l'Europe et Moonshot AI enrichissent le paysage open source avec des architectures multilingues et des performances comparables aux standards américains. Enfin, les mises à jour des API d'Anthropic, d'OpenAI et de Google facilitent le déploiement et la gestion des infrastructures pour les développeurs.",
@@ -75,33 +75,33 @@
   ]
  },
  "top5": {
-  "maj": "2026-12-04T13:53:27.324358+00:00",
-  "par_ia": false,
+  "maj": "2026-12-04T23:14:44.662400+00:00",
+  "par_ia": true,
   "items": [
    {
-    "id": "879fb446fa374d",
-    "pourquoi": "Ces ajouts permettent aux développeurs d'utiliser immédiatement ces architectures de pointe directement dans leurs projets via la bibliothèque standard de Hugging Face.",
-    "a_faire": ""
+    "id": "002278fb546a3d",
+    "pourquoi": "Google lance Gemini 4 Live et Live Translate avec un temps de réponse record de 0,39 seconde, marquant une avancée majeure pour les assistants vocaux et l'interaction en temps réel.",
+    "a_faire": "Tester les nouvelles capacités de réponse en direct et de traduction instantanée de Gemini 4 Live."
    },
    {
     "id": "dbb2285f26a416",
-    "pourquoi": "L'arrivée de Qwen 4 marque une évolution majeure dans la capacité à exécuter des modèles de pointe localement sur du matériel grand public, réduisant la dépendance au cloud.",
-    "a_faire": ""
+    "pourquoi": "Alibaba officialise Qwen 4, une intelligence de pointe conçue spécifiquement pour une exécution locale sur appareil (on-device).",
+    "a_faire": "Surveiller les benchmarks de performance de Qwen 4 pour les déploiements sur edge devices."
    },
    {
-    "id": "906917c2395fe7",
-    "pourquoi": "Ces annonces montrent la volonté d'Amazon de concurrencer les acteurs majeurs sur le terrain des modèles ouverts et de l'infrastructure matérielle dédiée à l'IA.",
-    "a_faire": ""
-   },
-   {
-    "id": "002278fb546a3d",
-    "pourquoi": "Ces nouvelles versions renforcent les capacités conversationnelles et multilingues en temps réel des outils phares de Google.",
-    "a_faire": ""
+    "id": "0497202c14d617",
+    "pourquoi": "OpenAI démocratise l'accès à ses agents Dots en les intégrant directement dans l'abonnement ChatGPT Plus à 20$/mois.",
+    "a_faire": "Explorer les agents Dots pour automatiser des workflows via l'abonnement Plus."
    },
    {
     "id": "f7a2ace1060708",
-    "pourquoi": "Cela facilite l'automatisation, le déploiement et la gouvernance des infrastructures et des environnements d'IA pour les équipes techniques et DevOps.",
-    "a_faire": ""
+    "pourquoi": "Anthropic simplifie le déploiement de ses solutions en lançant son fournisseur Terraform officiel en bêta pour la gestion des ressources et des agents Claude.",
+    "a_faire": "Examiner l'intégration du nouveau fournisseur Terraform pour automatiser la gestion des environnements Claude."
+   },
+   {
+    "id": "c794660dc50f35",
+    "pourquoi": "L'Allen Institute for AI sort Molmo 3, un modèle de vision ouvert innovant qui intègre une compréhension spatiale 3D.",
+    "a_faire": "Lire la documentation technique de Molmo 3 pour évaluer ses capacités en vision 3D."
    }
   ]
  }
