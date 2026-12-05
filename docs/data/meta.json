@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T07:45:23.281909+00:00",
+ "maj": "2026-12-05T17:13:13.499689+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1985,
- "analyses": 1005,
+ "total": 1974,
+ "analyses": 1009,
  "brief": {
-  "titre": "Déferlante Qwen4 et accélération des intégrations edge",
-  "texte": "L'écosystème open source est dominé aujourd'hui par le lancement majeur de Qwen 4 par Alibaba, immédiatement intégré dans Hugging Face, Unsloth et Transformers v5.26.0, permettant une intelligence de pointe directement sur appareil. Côté modèles, Black Forest Labs innove avec FLUNG 8B et Moonshot AI rivalise avec les standards américains grâce à Kimi K3.1 Pro. En parallèle, l'adoption industrielle s'accélère, comme le prouve Sierra réduisant des mois de travail à quelques jours avec Codex. Enfin, les fournisseurs structurant leurs offres, à l'image d'Anthropic avec son fournisseur Terraform et d'OpenAI avec ses alertes de santé API, renforcent la maturité des déploiements.",
+  "titre": "Déferlante Qwen4, modèles physiques et virage publicitaire d'OpenAI",
+  "texte": "L'écosystème open source est bousculé aujourd'hui par l'arrivée massive de la gamme Qwen4, notamment le modèle 35B-A3B et ses variantes exécutables localement ou non censurées, désormais intégrées dans Unsloth. Du côté des laboratoires, Mistral AI innove avec Crashtral, un modèle de fondation physique, tandis que Black Forest Labs lance FLUNG 8B. Pendant ce temps, OpenAI fait face à un ralentissement de sa croissance malgré des revenus publicitaires massifs sur ChatGPT, et déploie de nouveaux contrôles pour les entreprises. Enfin, l'Europe renforce sa position avec un nouveau modèle multilingue open source.",
   "a_tester": [
-   "Tester les performances du nouveau modèle Qwen4 35B-A3B avec Unsloth",
-   "Déployer l'infrastructure via le nouveau fournisseur Terraform d'Anthropic",
-   "Explorer les capacités multimodales du modèle Molmo3 intégré dans Transformers"
+   "Tester l'exécution locale de Qwen4 35B-A3B-Strata pour vos tâches complexes",
+   "Explorer l'intégration de Qwen4 dans Unsloth pour vos flux de fine-tuning",
+   "Découvrir Crashtral de Mistral AI pour vos cas d'usage en physique"
   ]
  },
  "top5": {
-  "maj": "2026-12-04T23:14:44.662400+00:00",
+  "maj": "2026-12-05T17:13:13.499689+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "002278fb546a3d",
-    "pourquoi": "Google lance Gemini 4 Live et Live Translate avec un temps de réponse record de 0,39 seconde, marquant une avancée majeure pour les assistants vocaux et l'interaction en temps réel.",
-    "a_faire": "Tester les nouvelles capacités de réponse en direct et de traduction instantanée de Gemini 4 Live."
+    "id": "4a672aaee82fa9",
+    "pourquoi": "Google lance Gemini 4 Live avec un temps de réponse record de 0,39 seconde, redéfinissant les standards des interactions vocales et en temps réel.",
+    "a_faire": "Tester les nouvelles capacités de latence de Gemini 4 Live sur vos cas d'usage vocaux."
    },
    {
     "id": "dbb2285f26a416",
-    "pourquoi": "Alibaba officialise Qwen 4, une intelligence de pointe conçue spécifiquement pour une exécution locale sur appareil (on-device).",
-    "a_faire": "Surveiller les benchmarks de performance de Qwen 4 pour les déploiements sur edge devices."
+    "pourquoi": "Alibaba officialise Qwen 4, marquant une avancée majeure pour l'intelligence artificielle performante intégrée directement sur les appareils (on-device).",
+    "a_faire": "Surveiller les performances des variantes Qwen4 pour le déploiement sur terminaux légers."
    },
    {
-    "id": "0497202c14d617",
-    "pourquoi": "OpenAI démocratise l'accès à ses agents Dots en les intégrant directement dans l'abonnement ChatGPT Plus à 20$/mois.",
-    "a_faire": "Explorer les agents Dots pour automatiser des workflows via l'abonnement Plus."
+    "id": "44e81b0e4ec904",
+    "pourquoi": "Moonshot AI démontre une accélération inédite du marché avec Kimi K3.1 Pro, qui égale les performances d'un grand modèle américain en un temps record de 93 jours.",
+    "a_faire": "Analyser l'impact de cette parité technologique sur les stratégies d'adoption des modèles open et propriétaires."
    },
    {
     "id": "f7a2ace1060708",
-    "pourquoi": "Anthropic simplifie le déploiement de ses solutions en lançant son fournisseur Terraform officiel en bêta pour la gestion des ressources et des agents Claude.",
-    "a_faire": "Examiner l'intégration du nouveau fournisseur Terraform pour automatiser la gestion des environnements Claude."
+    "pourquoi": "Anthropic simplifie et industrialise la gestion de sa plateforme avec un fournisseur Terraform officiel en bêta pour automatiser les ressources Claude et ses agents.",
+    "a_faire": "Tester le fournisseur Terraform d'Anthropic pour intégrer la gestion des agents Claude dans vos pipelines IaC."
    },
    {
     "id": "c794660dc50f35",
-    "pourquoi": "L'Allen Institute for AI sort Molmo 3, un modèle de vision ouvert innovant qui intègre une compréhension spatiale 3D.",
-    "a_faire": "Lire la documentation technique de Molmo 3 pour évaluer ses capacités en vision 3D."
+    "pourquoi": "L'Allen Institute for AI introduit Molmo 3, un modèle de vision ouvert intégrant une compréhension spatiale 3D inédite pour l'analyse visuelle.",
+    "a_faire": "Explorer les cas d'usage de la vision 3D avec Molmo 3 pour des projets de robotique ou d'analyse spatiale."
    }
   ]
  }
