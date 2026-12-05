@@ -1,7 +1,475 @@
 {
- "maj": "2026-12-04T23:14:44.662129+00:00",
+ "maj": "2026-12-05T07:45:23.281699+00:00",
  "regles": 2,
  "histoires": [
+  {
+   "id": "h_7364c62ef1",
+   "titre": "Mises à jour du SDK OpenAI",
+   "resume": "Le SDK OpenAI poursuit son évolution rapide avec la sortie de la version v3.65.0, introduisant de nouvelles fonctionnalités granulaires de suivi des coûts par fenêtre de complétion.",
+   "creee": "2026-11-17T23:30:11.822089+00:00",
+   "maj": "2026-12-05T04:19:10+00:00",
+   "episodes": [
+    {
+     "id": "3eb5940aa6de39",
+     "date": "2026-11-17T22:42:56+00:00",
+     "titre": "SDK OpenAI v3.54.0",
+     "neuf": "Publication de la version 3.54.0 du SDK OpenAI intégrant les événements de budget pour Managed Agents.",
+     "fil": "Notes de version du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.54.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "203a00f51b6711",
+     "date": "2026-11-18T05:21:54+00:00",
+     "titre": "Mise à jour du SDK OpenAI v3.55.0 avec support MCP",
+     "neuf": "Le SDK OpenAI est mis à jour en version v3.55.0 avec l'ajout de la configuration de serveurs Live MCP.",
+     "fil": "même SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a856e30c624783",
+     "date": "2026-11-19T20:56:27+00:00",
+     "titre": "SDK OpenAI v3.56.0",
+     "neuf": "Publication du SDK OpenAI v3.56.0 intégrant gpt-live-1.1 parmi les choix de modèles Live.",
+     "fil": "Mise à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "d0d254836794d2",
+     "date": "2026-11-20T01:27:57+00:00",
+     "titre": "Mise à jour du SDK OpenAI avec le support de Live WebRTC",
+     "neuf": "La version 3.57.0 du SDK OpenAI intègre le support du mode Live WebRTC standby.",
+     "fil": "même SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "f72cfee8c62d97",
+     "date": "2026-11-23T19:00:21+00:00",
+     "titre": "SDK OpenAI v3.58.0",
+     "neuf": "Publication de la version v3.58.0 du SDK OpenAI avec la gestion des limites de dépenses des sessions d'agents.",
+     "fil": "Mise à jour du SDK OpenAI v3.58.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "6a649a7b920d38",
+     "date": "2026-11-24T19:18:59+00:00",
+     "titre": "Sortie du SDK OpenAI v3.59.0 avec support de modèles santé",
+     "neuf": "Le SDK OpenAI passe en version 3.59.0 en introduisant des identifiants pour des modèles de santé et des renforcements de sécurité.",
+     "fil": "mises à jour successives du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "677adf806e7711",
+     "date": "2026-11-26T07:09:55+00:00",
+     "titre": "Sortie du SDK OpenAI v3.60.0 avec alertes de dépenses",
+     "neuf": "Sortie de la version 3.60.0 du SDK OpenAI intégrant des alertes de dépenses et la compaction des réponses.",
+     "fil": "même version du SDK OpenAI avec l'arrivée de la mise à jour v3.60.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "09055831d39ae8",
+     "date": "2026-11-30T21:21:41+00:00",
+     "titre": "Sortie de la version 3.61.0 du SDK OpenAI",
+     "neuf": "Sortie du SDK OpenAI v3.61.0 qui déprécie Evals et les références de prompts tout en corrigeant des bugs.",
+     "fil": "nouvelle version du SDK OpenAI v3.61.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "e2f557dbb8265c",
+     "date": "2026-12-01T22:57:00+00:00",
+     "titre": "SDK OpenAI v3.62.0",
+     "neuf": "Le SDK OpenAI passe à la version 3.62.0 en introduisant des alertes de santé et la récupération de notifications.",
+     "fil": "Mise à jour suivante du SDK OpenAI avec la version 3.62.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "e969c32fe92ecc",
+     "date": "2026-12-03T05:40:40+00:00",
+     "titre": "SDK OpenAI v3.63.0",
+     "neuf": "Sortie de la version v3.63.0 du SDK OpenAI introduisant des limites de dépenses mensuelles par clé de projet.",
+     "fil": "Même suite des versions du SDK OpenAI avec la sortie de la v3.63.0.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "eaf2b11d7b24a7",
+     "date": "2026-12-05T04:19:10+00:00",
+     "titre": "Sortie du SDK OpenAI v3.65.0 avec suivi des coûts par fenêtre",
+     "neuf": "Sortie du SDK OpenAI v3.65.0 introduisant le suivi et le regroupement des coûts par fenêtre de complétion.",
+     "fil": "Même évolution du SDK OpenAI.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 9
+   }
+  },
+  {
+   "id": "h_e5873f2e04",
+   "titre": "Mises à jour de ComfyUI",
+   "resume": "ComfyUI poursuit ses mises à jour mineures et correctives successives, passant rapidement à la version v0.47.3.",
+   "creee": "2026-11-17T23:30:11.822089+00:00",
+   "maj": "2026-12-05T01:53:05+00:00",
+   "episodes": [
+    {
+     "id": "6a40f7c6d282d9",
+     "date": "2026-11-17T22:47:35+00:00",
+     "titre": "ComfyUI v0.45.6",
+     "neuf": "Sortie de ComfyUI v0.45.6.",
+     "fil": "Notes de version de ComfyUI",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.6",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "7b384b126b90d1",
+     "date": "2026-11-19T21:33:50+00:00",
+     "titre": "ComfyUI v0.46.1",
+     "neuf": "Publication de la version ComfyUI v0.46.1.",
+     "fil": "Mises à jour de ComfyUI",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "abf283b78e77d8",
+     "date": "2026-12-01T02:36:11+00:00",
+     "titre": "ComfyUI v0.47.0",
+     "neuf": "ComfyUI passe à la version v0.47.0.",
+     "fil": "Même projet ComfyUI et ses versions successives",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "ae1f44666fc477",
+     "date": "2026-12-02T00:58:11+00:00",
+     "titre": "ComfyUI v0.47.1",
+     "neuf": "ComfyUI passe à la version mineure corrective v0.47.1.",
+     "fil": "Mise à jour suivante de ComfyUI en version v0.47.1",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "e110bd80eb91a1",
+     "date": "2026-12-04T01:28:51+00:00",
+     "titre": "ComfyUI v0.47.2",
+     "neuf": "ComfyUI déploie la version corrective v0.47.2.",
+     "fil": "mise à jour ComfyUI v0.47.2",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a1d2772731f343",
+     "date": "2026-12-05T01:53:05+00:00",
+     "titre": "ComfyUI v0.47.3",
+     "neuf": "Sortie de la version corrective ComfyUI v0.47.3.",
+     "fil": "Mêmes mises à jour logicielles de ComfyUI.",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "h_3fef5c5516",
+   "titre": "Partenariat élargi entre AWS et Anthropic",
+   "resume": "AWS et Anthropic renforcent leur partenariat stratégique. Les clients peuvent désormais déployer les modèles Claude directement sur site au sein de leurs propres centres de données via AWS.",
+   "creee": "2026-12-02T21:37:58.119678+00:00",
+   "maj": "2026-12-05T00:15:30+00:00",
+   "episodes": [
+    {
+     "id": "7da491cde3f654",
+     "date": "2026-12-02T14:00:00+00:00",
+     "titre": "Anthropic Claude disponible sur site pour la première fois via AWS",
+     "neuf": "AWS propose pour la première fois les modèles Claude d'Anthropic en déploiement physique direct sur site (on-premises).",
+     "fil": "Premier déploiement on-premises des modèles Claude d'Anthropic via AWS",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c75c706e144dad",
+     "date": "2026-12-02T14:00:05+00:00",
+     "titre": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
+     "neuf": "AWS et Anthropic renforcent leur alliance pour étendre l'utilisation de l'IA à un plus grand nombre d'organisations.",
+     "fil": "Extension du partenariat global entre AWS et Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a7e8ff877254fb",
+     "date": "2026-12-02T15:08:25+00:00",
+     "titre": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha",
+     "neuf": "AWS introduit les agents Claude d'Anthropic sur Bedrock en préversion publique.",
+     "fil": "Disponibilité des agents Claude sur AWS Bedrock en public preview",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDV3TE83c1JVSFJIT2kwUW9iYTNIU2hPZl8tRlU3cU9TV2RrdHBmcEZhMzhBVFpQU05kbDVYMWo0MXdyeTMtQkppNFRfSTYwcTFid0RYYThHNDhXdDhLZnFOeEFBUkQ4UWVuOW1sZmFkRE1vZTRTTGtFMnpaSV9seUZYOTN6VkttQWlrREpjMzRlRjRhdU9GZmd2T1dBVGpqTlMwbg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5c949410cf3cb8",
+     "date": "2026-12-05T00:15:30+00:00",
+     "titre": "AWS intègre l'IA Claude d'Anthropic dans les centres de données clients",
+     "neuf": "Confirmation officielle qu'AWS permet l'utilisation directe du modèle Claude d'Anthropic au sein des centres de données des clients.",
+     "fil": "Même partenariat AWS et déploiement des modèles Claude.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWI3MnYzWjQxaEYyZE53aEVRZjIxWXp5dXhzODNVcE90VTBCckdRejhObGdXX1ZjM01WQlM4R3N0VUxqcHBDMUVUbmh3Rm4wQWM1ZERSb3RlNy1lS2NHZUJ6aDczdDNHRG50cVAzemhBZmJkdDNBN2Rwem9yQXRrMnY5NW0waGJOQ2M3TUlNVnVBYWRX?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "h_da06066ad1",
+   "titre": "Meta dévoile son nouveau modèle Muse Wonder",
+   "resume": "L'agent Meta Muse poursuit son expansion commerciale dans la messagerie et les services, tout en suscitant des mises en garde sur la protection de la vie privée pour les achats en ligne.",
+   "creee": "2026-10-21T08:48:34.440401+00:00",
+   "maj": "2026-12-04T22:04:00+00:00",
+   "episodes": [
+    {
+     "id": "6fc6a6f5cb21f3",
+     "date": "2026-10-12T07:00:00+00:00",
+     "titre": "Meta dévoile Muse Wonder pour concurrencer ChatGPT",
+     "neuf": "Lancement de l'assistant Muse Wonder pour concurrencer ChatGPT.",
+     "fil": "même modèle Muse Wonder de Meta",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUNBUWdzWkxHQ0RRdG5PRjJXbFJnMnNyQlZmd0pKelJXVHlZc1BvUVdQbE9jcDBsX0VfdTlPRnNSVEloeERsX053MlRUVVBVR0RWRmNqWERLVlVIancxYklVTjhhQWNXR0stNHlheHNWVmUxMzJuaTE5YzEyOXNkdFNHQXhJMWJpUzc0VlFod0U5TThBMXlZX055Y0JzOTd3eUlxamJqNkU1TFB6dkxHMmk1R2RuN01DanItSUdHTkU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "206dc2c9af9716",
+     "date": "2026-10-12T07:00:00+00:00",
+     "titre": "Meta releases its first frontier model, Muse Wonder - TechCrunch",
+     "neuf": "Meta officialise le lancement de son tout premier modèle de pointe, Muse Wonder.",
+     "fil": "Meta lance Muse Wonder",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkdnR0wyZkdNUGRYU2hGTDdfWTRncjBxeThHRUVhWXRndW5OYU1Ya3FJWEtCdWwwY2d0c1FEd29KWExNN2N1VkRCU01hVW9NYjE5UWFFV3MzNDRpREQ3ZWJVaEhZbXJkN2JEdlV0QXpYcWtETVNXYXFfU1NrWXN6RzI2VjhpcjNtdmhpdnBB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7f9781199dee27",
+     "date": "2026-10-12T17:00:25+00:00",
+     "titre": "Meta dévoile Muse Wonder, son nouveau modèle d'intelligence artificielle",
+     "neuf": "",
+     "fil": "l'introduction du nouveau modèle Muse Wonder de Meta",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11QldFTGNiMGg4N0FwZHE0OGl5ZTBoZkZGdnBjZ1ZyOURmb1lxUHZScVViOXQzMzNmZnJBdlNPbE1xdkVTWEpLSXVPR1R1ajRmTElvSi1JNG5YbHk0SnlnUUhVZzR5SG16YXZyMWFQQWQ2YzRUUmpZ0gF8QVVfeXFMUFVKWjBUSUhEcDFKSk1lQ2M0dVNWMHYtZVVlbkRfS0ZTVnZIQ0E2elc1UEdSbkFKcXRncjhOVjAteDJ0Y0R2YzVhRGlOY0tOWnpuUjN0dmxHSy0zUVk3bW5RWFBlUTJ5LWd0WWMxaEpqVkoxY05pdzY4a3JzSA?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "3ea3de408bbe32",
+     "date": "2026-10-13T03:55:09+00:00",
+     "titre": "Meta lance un nouveau modèle ouvert puissant aux États-Unis",
+     "neuf": "Meta annonce un nouveau modèle d'intelligence artificielle ouvert présenté comme le plus puissant des États-Unis.",
+     "fil": "même lancement de modèle ouvert de Meta",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSGNacDBzQ0tMM21scXpVRF9JRDkwcVpZNDBwb0Uzb2JYVkFhZnhYbm9rLVhkNFRDaVl1QkdHTHp1eXdCMU5rcGtPZTlHTEw3dWtRRkdsa0NwM0JoS2VCWnYwaDRmSXk1dGRIUkVLX3FnTzVfOEs1TmhzdXNKTEhmY1RXWlIwMGVxc0QyeWpUTDVGVWF2S2RKVWw1WW9yekVWTXB1dVIyUjRhR3dtbWJ0eE1zNmkzNllXdG1aOUFrbzBxSkpmZ0hJTk9GUFVxOEg2VDVZTlJvUHRMQS1XblBjTmNoNXFhdGw1ZFdBSk9mU0VSRE05YmRKVU9NOWM?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "de4b7835271034",
+     "date": "2026-10-15T07:00:00+00:00",
+     "titre": "Meta lance un nouveau modèle d'intelligence artificielle ouvert",
+     "neuf": "Meta positionne son nouveau modèle ouvert comme l'un des plus puissants des États-Unis.",
+     "fil": "même modèle Meta Muse Wonder",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkZDVUh1dExYWmFNYTBrakk4UmxwOTkzYm5NNXA3REdSSmRrWmlGSkpZaWxPdENSQXhHS1VyeWN0ZldzRVFsbVFMMVRFblJYRXVUMWtSNmtvWTJpclRFa0dMaldxWWVaUWpabXp3ZEVueWE5UUJnRy15dEt5S0NhUzVkcGJMQ29VdDV3Mkt0Sk1Va1Ftdi1JR2ZOZEJqRnF5T3FsWjNhWjh3Smt1NTFYUXZMd0l6MUEyRUF1VkQ2V29pYXlLTE8wQk5NNHRJaFlxZFE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "41a18fe1bc4c8c",
+     "date": "2026-10-15T07:00:00+00:00",
+     "titre": "Meta lance un modèle à poids ouverts optimisé pour les Mac d'Apple",
+     "neuf": "Meta sort un nouveau modèle à poids ouverts optimisé pour fonctionner nativement sur les ordinateurs Mac.",
+     "fil": "Meta lance un nouveau modèle open weights",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXFoMUYtNWZXUTBqSnNMQzlzQ2s4c3dDNkY4MnlOMFFoQUpTRW9XTmVjTm9fRDlVRmw3d0k2dFBhdHFfcWdwdjdrMzdBN1JoYzUtQWRGejNXdG1maGhUeThPVjJncmg3RFUwWVRSNE5lLWhBakRBRDdJeU9nMGNwaFl3N2M4OFIzWjJnQ2pSakxVZkVTOVhtVUNtYS1VZE5QN1lWclA3ZlBqd3dlb0RMdGMtdzdKSXNtb3JvNUF6aWM1SERTakYtSFdZaHk1TW1NWUpzdlhNYkY1a0REeVFvcWlpcGhxWWZ6QTVRSw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c6134d61030c25",
+     "date": "2026-11-05T19:03:04+00:00",
+     "titre": "Muse has a voice mode now",
+     "neuf": "Meta ajoute un mode vocal en temps réel pour l'agent IA Muse sur iOS.",
+     "fil": "même assistant Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9d6202c03434e4",
+     "date": "2026-11-05T19:48:28+00:00",
+     "titre": "Meta says US users can now video chat with their Muse AI avatar",
+     "neuf": "L'avatar animé de l'agent Muse de Meta peut désormais passer des appels vidéo.",
+     "fil": "même assistant Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "52e0623fab799a",
+     "date": "2026-11-06T18:10:10+00:00",
+     "titre": "Meta intègre des \"espaces\" personnalisables dans son assistant Muse",
+     "neuf": "Meta enrichit son écosystème Muse en permettant aux utilisateurs de concevoir des interfaces et des mini-applications personnalisées au sein de l'assistant.",
+     "fil": "Intégration de nouvelles fonctions dans l'assistant Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "46e88a02e03424",
+     "date": "2026-11-06T18:44:20+00:00",
+     "titre": "Meta lance Spaces pour collaborer avec ses agents Muse",
+     "neuf": "Meta introduit officiellement Spaces pour structurer la collaboration des utilisateurs avec ses agents IA Muse.",
+     "fil": "Déploiement de la fonctionnalité Spaces pour les agents Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "05045298619b51",
+     "date": "2026-11-10T15:29:30+00:00",
+     "titre": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
+     "neuf": "L'agent IA Muse de Meta est désormais déployé sur Apple Watch et Android Wear OS.",
+     "fil": "Extension des plateformes pour les agents Meta Muse",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1a628d755dc37d",
+     "date": "2026-11-12T22:22:28+00:00",
+     "titre": "Muse can now place calls to US businesses — if you pay",
+     "neuf": "L'agent Muse de Meta peut désormais passer des appels vers des entreprises américaines moyennant paiement.",
+     "fil": "nouvelles fonctionnalités d'appels payants pour l'agent Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b0341a0ae37508",
+     "date": "2026-11-19T20:22:17+00:00",
+     "titre": "Le gadget IA Muse Charm de Meta serait vendu à 300 dollars",
+     "neuf": "Annonce de la commercialisation du boîtier Muse Charm à l'écran pour 300 dollars pour les fêtes.",
+     "fil": "Développement et commercialisation des produits liés à l'agent Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "106e5d1cffec64",
+     "date": "2026-11-23T11:00:00+00:00",
+     "titre": "Meta Muse intègre Walmart pour faire vos achats de Black Friday",
+     "neuf": "L'agent Meta Muse s'intègre à Walmart pour les achats de Black Friday.",
+     "fil": "même agent Meta Muse",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "eaadf2423721fd",
+     "date": "2026-11-24T17:00:00+00:00",
+     "titre": "Meta intègre son assistant IA Muse directement dans les messages privés d'Instagram",
+     "neuf": "Meta déploie son assistant Muse directement dans les messages privés d'Instagram.",
+     "fil": "expansion et intégration de l'agent Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "418747f37420e4",
+     "date": "2026-12-04T22:04:00+00:00",
+     "titre": "Méfiance envers l'agent IA Muse de Meta pour les achats",
+     "neuf": "Des avertissements publics recommandent la prudence quant à l'utilisation de l'agent Muse pour les achats de fin d'année.",
+     "fil": "Même agent IA Muse de Meta et ses usages grand public.",
+     "source": "Vie privée et assistants IA",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "meta",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-11-30",
+    "n": 15
+   }
+  },
   {
    "id": "h_faedbaa708",
    "titre": "Grok et xAI : lancement de Grok Bot 1.0 et sécurité",
@@ -124,9 +592,9 @@
   {
    "id": "h_d7bf294641",
    "titre": "Enquête sur Jensen Huang et relations avec la Chine",
-   "resume": "Jensen Huang et NVIDIA font face à une pression politique accrue au Congrès concernant les contrôles à l'exportation et les plans de succession de l'entreprise.",
+   "resume": "Jensen Huang et NVIDIA font face à une pression politique accrue aux États-Unis, marquée par une audition au Sénat concernant les contrôles à l'exportation.",
    "creee": "2026-11-09T18:48:52.645091+00:00",
-   "maj": "2026-12-04T18:52:15+00:00",
+   "maj": "2026-12-04T18:45:03+00:00",
    "episodes": [
     {
      "id": "67abd93f196f85",
@@ -554,7 +1022,7 @@
      "fil": "Auditions de Jensen Huang et enquêtes sur les relations avec la Chine",
      "source": "TechCrunch IA",
      "lien": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -576,7 +1044,7 @@
      "fil": "Audition de Jensen Huang au Congrès sur la Chine et la direction de Nvidia",
      "source": "TechCrunch IA",
      "lien": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -598,6 +1066,17 @@
      "fil": "Auditions de Jensen Huang sur la chaîne d'approvisionnement NVIDIA",
      "source": "TechCrunch IA",
      "lien": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "286737d5131ec4",
+     "date": "2026-12-03T20:06:03+00:00",
+     "titre": "Audition du PDG de NVIDIA par le Sénat américain sur les contrôles à l'exportation",
+     "neuf": "Le PDG de NVIDIA a été auditionné par la commission bancaire du Sénat américain menée par le sénateur Jim Banks.",
+     "fil": "Mêmes relations politiques et auditions de Jensen Huang concernant les contrôles à l'exportation.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeHdlRE5qM2E1QlFBOVhFaGpWaVJzRTZVaDVtckRXZmRYUUVNTFJ4SEk5ZWpIWWoteThFLV9CQXh4RjNDeW85anphVS03SVUyUnRsZkp1OFUtdzNnSVcwTms2M1dORlJsNWYyU25NS0RrZFd0MzNLX0RzT0tLVWZBcC12YVZoU1R4OHRBM0cxTWdhanJyZ3l3dERNdjU3dmliM0hScXRXTzdoSHVicTNCLXZCbGtfLUZrWkI2NGZMUjJMR1llMW1jaVZ4Snp2YXlVVXJxVGJIajFWOWh1LUg0QmNIcw?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -646,17 +1125,6 @@
      "primaire": false
     },
     {
-     "id": "8b6fa013cae634",
-     "date": "2026-12-04T00:35:52+00:00",
-     "titre": "Le PDG de Nvidia Jensen Huang interpellé au Sénat américain",
-     "neuf": "Jensen Huang est confronté à des sénateurs américains sceptiques lors d'une audition.",
-     "fil": "Auditions du PDG de NVIDIA Jensen Huang au Congrès",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
      "id": "4e02ed2490cfa8",
      "date": "2026-12-04T18:45:03+00:00",
      "titre": "Trump soutient temporairement le PDG de Nvidia Jensen Huang",
@@ -664,17 +1132,6 @@
      "fil": "Même affaire concernant les relations et l'audition de Jensen Huang",
      "source": "The Verge IA",
      "lien": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b8ef15878878f6",
-     "date": "2026-12-04T18:52:15+00:00",
-     "titre": "L'audition de Jensen Huang complique la situation de Nvidia au Congrès",
-     "neuf": "L'intervention de Jensen Huang devant le Capitole a empiré l'affaire de contrebande de puces au lieu de la résoudre.",
-     "fil": "Même affaire sur les retombées de l'audition de Jensen Huang au Congrès",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
      "nb_sources": 1,
      "primaire": false
     }
@@ -693,321 +1150,11 @@
    }
   },
   {
-   "id": "h_a616bbaec5",
-   "titre": "Développement et monétisation de la régie publicitaire de ChatGPT",
-   "resume": "OpenAI structure la régie publicitaire de ChatGPT en clarifiant ses formats et son reporting, tandis que les revenus publicitaires atteignent un taux annualisé de 3 milliards de dollars. L'entreprise négocie en parallèle des intégrations avec des acteurs majeurs du commerce.",
-   "creee": "2026-10-21T16:44:31.523944+00:00",
-   "maj": "2026-12-04T16:33:05+00:00",
-   "episodes": [
-    {
-     "id": "56b45b8f476ca7",
-     "date": "2026-10-16T14:45:26+00:00",
-     "titre": "Comment ChatGPT cible les utilisateurs avec de la publicité",
-     "neuf": "Précisions concrètes sur la mise en œuvre technique du ciblage publicitaire au sein de l'interface de ChatGPT.",
-     "fil": "intégration de publicité ciblée dans ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLRWZoV2lRa0NuMHc1WHhqcjlZcWlIR0NYeUZxejZSQ0Noc3gyQ25iUkdSVzJXZWUtOFkxYVlXa2NOb0ZrNS1TMjdWT2NjQTBwSll3Q0xaUUN6VGRfeUVYcm9DSTdVTk5IQndGXzJNZEpKQ3RLR3FZUDJhRTBGRFk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "edef63b51aedc0",
-     "date": "2026-10-21T07:00:00+00:00",
-     "titre": "Comment OpenAI a conçu sa régie publicitaire pour ChatGPT",
-     "neuf": "OpenAI détaille l'architecture technique de sa régie publicitaire basée sur l'intention conversationnelle des LLM.",
-     "fil": "conception de la régie publicitaire de ChatGPT par OpenAI",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/building-chatgpt-ad-stack",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ffc50094f35451",
-     "date": "2026-10-21T12:29:37+00:00",
-     "titre": "Les annonceurs affluent sur ChatGPT mais les revenus déçoivent",
-     "neuf": "Malgré un afflux d'annonceurs, ChatGPT peine à monétiser efficacement sa nouvelle régie.",
-     "fil": "revenus et performances de la régie publicitaire de ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9GQVIxS2lfWEFGSEZpVTdoVGo5SlYxU1ZUWTZJdjh1ck05TkJnNXotdVVoVlo4WXhNcUZLUHY4Mmlnd0lfOXl1Tm1fN0FZX1hHWkV4WGhjVERtQ09rb3JUZnlSV05SOG9OaUljV01SdnpQYXB6VTdPNVNOcFhZdA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7f45f35a7b685f",
-     "date": "2026-11-02T15:00:00+00:00",
-     "titre": "OpenAI signe avec Magnite et PubMatic pour monétiser l'espace publicitaire de ChatGPT",
-     "neuf": "OpenAI signe avec Magnite et PubMatic pour monétiser les espaces publicitaires non utilisés de ChatGPT.",
-     "fil": "même régie publicitaire de ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0ZvSjRPOGlMVXlPei14Wjk5RkJlYUE4dWh6V29abUk4RXZ1SWR5ajhOaDJ5TGJXMmRmcXNaM1FLOGZUVllGTENabkg4bzk4anZRRWNfQnpyZExwVi1pZE9ndXgxaTE2NU9kVGlUR1F1TEJiLVBPc2drRFdaZFJzeHJyOHBMZkhUUG1SUmYtQnMzdVo3a3NqaEZKSEh6M00yWlZCVmxIU3BqVU1ILWhYQzdWb2M?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b331215b5ef5c1",
-     "date": "2026-11-09T05:01:52+00:00",
-     "titre": "ChatGPT s'apprête à afficher le nombre de mentions des marques",
-     "neuf": "ChatGPT s'apprête à afficher aux marques le nombre exact de leurs mentions dans les réponses.",
-     "fil": "nouvelle fonctionnalité publicitaire/marketing pour les marques dans ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUdDX2hJM3FxaFZHcW9ZWnFyekxQaWVmRUJBWGE2T2llWlB5VXpXT2czaHpZQ2tDeVB3bndUZVhUXzBSVmx4R1lnWGtkbXpMNlNXU01oRjk2RkJJbFVwYXNLUUlvMjNPQktpeDYtLXkyRHJ6dTFubGZfdks1ajJJdzdSa3VYa3dtNEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "eb9a7a0a63ffd7",
-     "date": "2026-11-10T10:45:00+00:00",
-     "titre": "OpenAI ChatGPT Ads: Here's An Ad While We Create Your Image - Search Engine Roundtable",
-     "neuf": "Illustration concrète du fonctionnement de la publicité dans ChatGPT lors de la génération d'images.",
-     "fil": "même déploiement de la régie publicitaire et des annonces au sein de ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RZW5QdGcyclBkREo4ZnRZMnNySzBSWWxWdnNxSlBrdnBZUUhwLXB4ZUNld29MUUJ2ZjdjQTZiam80MTVhTHlsaV8wem14NGFLeE1hb25WT1pTNEtHandtZlRwUFpRVjY0amVfZy1SY3M0UU95LUVxOA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e5110f56a68963",
-     "date": "2026-11-10T18:45:00+00:00",
-     "titre": "Businesses in ChatGPT Business Hub Live With Click Data - Search Engine Roundtable",
-     "neuf": "Le Business Hub de ChatGPT passe en direct avec l'affichage des données de clics pour les entreprises.",
-     "fil": "même hub professionnel de ChatGPT intégrant les données de clic et la publicité",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43UzlBME1xcXA2UVRBX0stek9uS3ZlNnU1U2txLURWekZCbHZrbVlLMHNDcHZmLUJsUDh2Q09QZkxGc0o1cnJxMUhpRHRBaEg3V2JWUVgwYk00bFVPTEFQNjcxMzY3c0ZvZXFYdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "033b67162eecde",
-     "date": "2026-11-11T12:39:00+00:00",
-     "titre": "OpenAI's next advertising test: keeping brands hooked - Business Insider",
-     "neuf": "Nouvel test publicitaire d'OpenAI axé sur la fidélisation des marques.",
-     "fil": "même régie publicitaire de ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclc4UkxZaVUxV1NpX3JvLUlQZ2JGWXJPc0xrdEpJVDhWTnBrQ3V3QVdsSlg4MzZuQU1YeGpaSkZNQXlIdk9pUzZFdmhFWkZGVGZmSTJnZG9LdzcwZFdHQkVhVkFSeUJOLXQ4bzFqaV9HUkRQVnVZWVl1MGx4VkFnR3oyMFVwWXRDbG5F?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ccdbab89d164bd",
-     "date": "2026-11-23T11:00:00+00:00",
-     "titre": "ChatGPT's Agent Writes Its Own Queries to Serve Ads. Advertisers Don’t Get to See Them - ADWEEK",
-     "neuf": "ChatGPT déploie des requêtes générées par agent pour diffuser des annonces publicitaires invisibles pour les annonceurs.",
-     "fil": "même régie publicitaire et ciblage dans ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHNoTzZNZlBFNGR3LTl5dDloZFNRUFNva2p5OWNSS1hnWFN3MXYwSkJta1ZVWFMtVy1YektBN1dZOUNfZHBFOE9SbmVRVWEyUjZmeHJLcTBTd0lJeGdzQm5YSkEwclJDckx6d2doRlNfWmRqT2kxYXdEb0hGbnhKV0w3dDFVLVExazNEWENSZElvR2xYQklGd05tU1JHZzg1NTlFNm1CNGxIRnlrc2ZDVVJjcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "91201c398e636d",
-     "date": "2026-11-24T05:09:26+00:00",
-     "titre": "Amazon is buying ChatGPT ads while blocking OpenAI crawlers - Digiday",
-     "neuf": "Révélation sur l'achat d'espaces publicitaires par Amazon sur ChatGPT en parallèle du blocage des robots d'OpenAI.",
-     "fil": "Même régie publicitaire et interactions de ChatGPT avec Amazon",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjJiQ3hKcXJtUjcxU255Y3BVMUNPYzlXOXhVb3JDWGVlcHJZc2JJX0JmSzNXaTlvTEstYnZ2bXRBWHdiUEs2a2dxX3h1U3FqdjFoenBISkZ3aUNMN2JPYXNWQVE3ampPWXNheVNPbFZyQ0I2emNNbWRHcUZidDdDN1l4Z0hWZmVHeDZOU0trNnFNY2cx?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6d24ff15bb8741",
-     "date": "2026-11-26T04:15:54+00:00",
-     "titre": "OpenAI Isn’t Planning Prompt-Level Reports For ChatGPT Ads - Search Engine Journal",
-     "neuf": "OpenAI indique ne pas prévoir de rapports au niveau des prompts pour les publicités ChatGPT.",
-     "fil": "mêmes évolutions de la régie publicitaire et des rapports de ChatGPT Ads",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXhHRl9zenRjWXdfd0JLbWo1NTd6ZEVEcEE2dUhhR1dTOVJXamxDLU41a1dqWWNhNlc5bmlCWV9RSnlFSXpYVERtVC14ZlVBNDlRRDU5cFBIUDhOSi0zOGl3YjNZZ1VsZjFLOWMyVVdhN2RWMEl6bXNKMXNyMXFDMkVfWWRpN014SmhTYlQ0M0IwTWZ4VFNtSkdudGdqZWVhZHBF?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5e063a560df665",
-     "date": "2026-11-30T07:00:01+00:00",
-     "titre": "How OpenAI Decides Which ChatGPT Ads To Show You - AdExchanger",
-     "neuf": "De nouvelles précisions émergent sur la manière dont OpenAI sélectionne et diffuse les publicités sur ChatGPT.",
-     "fil": "modalités de ciblage et de diffusion des publicités sur ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXk5UVpvVjBwcjR3ZU9uQkNjRmVvTEVQMnlaaFpsMTJ5UWFTUVBMTXEtaElScXM2RE1TUWppUEJhb2xmT0I5Z3JsamxuUDJXckNCVHBQc19XMUw5N3RjMGVFYWVHcjZ3dmgwTlM4UlVWc25xLW9jTjhSLVJ6WGpRS01EX3dFR2s?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bb0bcc8cbf477d",
-     "date": "2026-12-04T16:33:05+00:00",
-     "titre": "Les publicités sur ChatGPT atteignent un taux annualisé de 3 milliards de dollars",
-     "neuf": "Les publicités sur ChatGPT atteignent un taux annualisé de 3 milliards de dollars dans un contexte de ralentissement de la croissance.",
-     "fil": "Même développement et monétisation de la régie publicitaire de ChatGPT",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPak1XdHFkenZWZ2RTRTJSd2Y1bGFkYmhWbzhCN2xaYlA2SEdMQlRLUk9yNEdEampBWnFwcFJWRDhHdXZRZUs5eW8tTzRBUllyWldvM1dWTmJ5dVNvWWQ0QWZqck13MEpNSHl1bW0ySEhGQl9RRjZjWkNaQXFjU2lkaHl4UUF0TWFfRFpvMA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-02",
-    "n": 12
-   }
-  },
-  {
-   "id": "h_1f30cbf0ee",
-   "titre": "Restructuration et coupes budgétaires dans l'équipe Grok de SpaceXAI",
-   "resume": "SpaceXAI poursuit le développement de son écosystème avec Cursor, tandis qu'une chronologie détaille la transformation de l'outil en Grok Build et le retournement d'OpenAI sur son accès. OpenAI était revenu sur sa décision initiale de couper l'accès à ses modèles pour le projet suite à un nouvel accord.",
-   "creee": "2026-11-13T19:42:43.585169+00:00",
-   "maj": "2026-12-04T15:05:18+00:00",
-   "episodes": [
-    {
-     "id": "896568efc1ae69",
-     "date": "2026-11-13T14:24:00+00:00",
-     "titre": "SpaceXSI said to fire nearly entire Grok Imagine team - Breakingthenews.net",
-     "neuf": "Des rumeurs font état du licenciement de presque toute l'équipe de l'unité vidéo Grok Imagine.",
-     "fil": "Licenciements dans l'équipe Grok Imagine de SpaceXAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUFId1hVT0d6cUNzNUUtdTBiQi1FYU1iNU9VVXphVmNVRFV2QnVxbWR3R0d0bzl0SEhPN0JkcWxWSzZKdUJ3bk1QTEl5MkcycWVrenRVSW9Fbm00Q3FoWkVVcDJ0UXpVWjdYNVo2d2tTZGNTb3k5UU1aTUpJdVprdEdlc2JnWHhJX0ZJWHE3ODJwMmI2eG9WdWphX3J4SXM?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "e6706fda52b897",
-     "date": "2026-11-13T15:05:52+00:00",
-     "titre": "SpaceX Cuts Grok Video Team: So Where Does Its $7.6B AI Business Get Its Money? - Yahoo Finance",
-     "neuf": "Les coupes dans l'équipe vidéo Grok interrogent sur le modèle économique de l'activité IA de SpaceX.",
-     "fil": "Impact financier des coupes dans l'équipe vidéo Grok de SpaceX",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFd6WlM1TjNOb1JLekszSV9xS2x1ZXF4QTJVOGp2VE9COGRnZ2paMVBHSm00bHF6d3RkdUxsMGMzT2UzT1NtOHZMb0tvbEhFN3R6cDZCTE0wTW9RS0wyaWNUd3hoZDUySy1iVk9TRHhjTnA0YmVQbjhQUlpBc0p3MDNOMjBWVWdoX0I3LU9ZT0Y0UWlaUEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "91e12b10cfff74",
-     "date": "2026-11-14T12:47:27+00:00",
-     "titre": "SpaceXAI cuts about 60 Grok Imagine staff to push coding tools and agents - Startup Fortune",
-     "neuf": "SpaceXAI supprime environ 60 postes dans l'équipe Grok Imagine pour réorienter ses efforts vers les outils et agents de codage.",
-     "fil": "même équipe Grok de SpaceXAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjA3LWd0RjhIRWo5R29iVW1oMmRkeHRQRmlMVkF2UlNMY0oyaUxyV2ZQYXk5eHY2NF96cWN6c1lvTEtnc2IwSkZ1M1VnM0ZfbnJ0bl96bzhlTlM3RmFqUjNnMTl6TVFuS0pfLUhDS2x1ck1UQ1Bkb2xhSUxjY0dmZG4yYU5GSXJxUnpUQVVuTXk3VkxoVU9tMWtWR3BYb1FVbVBr?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "392f634fb82e49",
-     "date": "2026-11-30T15:44:36+00:00",
-     "titre": "Elon Musk's companies are one big AI bet, but is Grok falling behind? - Yahoo Finance",
-     "neuf": "De nouvelles analyses questionnent le retard pris par Grok dans l'écosystème d'intelligence artificielle d'Elon Musk.",
-     "fil": "Interrogations sur le positionnement de Grok face à la stratégie globale de xAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0NFOVFMSjdZRE9rYm9US0o4Z2ZTMzJRdGZpbGhkOU1YQzJ2cmw2NW5DcmNNZ2ZVUldSYWIyV2hNbzJONXFUV1dSZFlDLXNUUnYwRDg5b2U2UUdfaHFmTF9zOVlocVFFdGZZZWxUeThoWEJtTFN3UzFsUU9WaGczU3F4eXFZU1lDZ09HMUxtaDctSWlxNjJ1UmI5WWIwbENRSldfaGxiM2FtNWg0d0o5MTJPdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "66c8ca0eb843ec",
-     "date": "2026-11-30T20:00:35+00:00",
-     "titre": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August - The Decoder",
-     "neuf": "SpaceXAI absorbe Cursor pour l'intégrer à Grok Build et retire la marque rachetée en août.",
-     "fil": "Intégration de Cursor dans Grok Build par SpaceXAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNG5KeFE1cFhkLS1iQV9NT29JWms1TDBhZ2kxdl9PRkFFakFadXRtSkhyakl6SE80MmI1aWxlNGJCMGtXQmpSdEtiLU1vLThLaU1DaWF2M3AxZWhZTVdKdWFRSjRCelg2R1p0LS1sb0l6TE83Y200ZGtMWlNxVnFaN2JlV3hGWFJaRGx1R09pdDJSZ0d3RUpQLWZyVkE2b3dKckY3Z1R2UmdpQ2NkTGctY1UteXIwNDg3OWc?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "5c6b225d0907d8",
-     "date": "2026-11-30T20:14:03+00:00",
-     "titre": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window - Unite.AI",
-     "neuf": "SpaceXAI unifie les environnements Cursor et Grok Build autour d'une interface commune pour les agents.",
-     "fil": "Unification de Cursor et Grok Build autour d'une nouvelle fenêtre d'agents",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRExONjZNQ1VkVmZid0haLTlvLXU0MU9CREdXbDlycE9HS2d1S2hsY01OekRaWFR5SHppRV9ncjhpRF9mWkJGNG9xaDA3WWhDaTM3ZEVrcWxzVUFtYXhmbnhPLTlscEowcW50YjVUWW55dU81VUlEUWVid052YzdPYXl1Y3hsUXItYmNDUDh1aks?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "b2edbe326bda00",
-     "date": "2026-11-30T21:53:34+00:00",
-     "titre": "Cursor Is Now Grok Build as SpaceX Folds Its Coding App Into Grok - Startup Fortune",
-     "neuf": "La transition s'officialise avec la disparition définitive de la marque Cursor au profit de Grok Build.",
-     "fil": "Suppression définitive du nom Cursor au profit de Grok Build par SpaceX",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTBTTVBOTndsVjF1aVZfckNuVlpfWUE1cy1WM1UzYlRNN2pDM0F4aXFIRkpDTEk5aUhndU81RWhpQzlKNkx0TmpEeFk2WUt4ZG1WWUp0TXl6REJMR0VKMHExeWh1Sm8xUWxHaUhYS1ZQTkRKSzZfOVQtNWJYa2RkRFR5RE1IUVRIOHpxdmhDVVFCelRMUXdWYQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "84c55c0383d437",
-     "date": "2026-12-01T16:10:18+00:00",
-     "titre": "Quoting Josh Dunsterville",
-     "neuf": "L'outil Cursor est officiellement renommé Grok Build par SpaceXSI.",
-     "fil": "Renommage et évolution de Cursor en Grok Build par SpaceXSI",
-     "source": "Simon Willison",
-     "lien": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8e36ed666b38df",
-     "date": "2026-12-02T08:43:12+00:00",
-     "titre": "SpaceX Renames Cursor Grok Build, and Agents Did the Heavy Lifting - DevOps.com",
-     "neuf": "SpaceX formalise le renommage de Cursor en Grok Build en soulignant le rôle central des agents dans cette transition.",
-     "fil": "Même changement de nom de Cursor en Grok Build par SpaceX",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTk4Z1Q1NzFLcDdzaEEzYVRrM0hFTEtaYWhtQU9vZkNRZjVZVTNfY2xPb0ZtWFRsMXlpZ19HTGlhR3VFbnlPeUZQdVNfTVZCOG1KSlFQbVFkYVJsckduZkZhUFdvNGp6RmlVSXFrWXJlS1ItSHdaRzhNaURpZWJJMUJ6RU9QVm1sYm5RSg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a18d67b126e029",
-     "date": "2026-12-03T00:04:00+00:00",
-     "titre": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
-     "neuf": "OpenAI revient finalement sur sa décision et maintient l'accès de Cursor Grok Build à ses modèles suite à un nouvel accord.",
-     "fil": "Retour sur la décision d'OpenAI concernant l'accès de Cursor Grok Build à ses modèles",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c3f4a4d6dd26ad",
-     "date": "2026-12-03T02:10:36+00:00",
-     "titre": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-     "neuf": "OpenAI annule sa coupure d'accès pour Cursor après un accord renouvelé avec SpaceX.",
-     "fil": "Nouvel accord entre OpenAI et SpaceX concernant Cursor",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f0879506e0ffd9",
-     "date": "2026-12-04T15:05:18+00:00",
-     "titre": "How Cursor became Grok Build at SpaceX and OpenAI reversed its cutoff, in a timeline - qz.com",
-     "neuf": "Une chronologie détaillée revient sur la transformation de Cursor en Grok Build chez SpaceX et sur la réversion de la coupure d'OpenAI.",
-     "fil": "Même chronologie sur Cursor devenu Grok Build chez SpaceX et le retournement d'OpenAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2dqT216cVVRdjViTzRtTlh2X21teDJSc2QyOXhvNUUxbnUxTExiS0s1S3k4ZnktY2dPQ1AzQUEyX0F0VFIxaV9qaTlpS0JlSnk5RlZqVUJkNzZtT3AxRkotNndiVExKTDYyT2JoMjI3R29nb1JTMElLRnNFN2o2V2VpeWwwQjktRFN3TjhYZGxSbndCRmlEZWw0RTM2a1E?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "spacexai",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-01",
-    "n": 6
-   }
-  },
-  {
    "id": "h_5febc86840",
    "titre": "L'introduction en Bourse d'Anthropic",
-   "resume": "Anthropic consolide sa position financière et boursière en intégrant l'indice Nasdaq 100, tandis que ses actions continuent de progresser dans un contexte d'attention accrue portée à la cybersécurité.",
+   "resume": "Anthropic consolide sa position boursière avec son intégration au Nasdaq 100, tout en faisant l'objet de débats d'analystes sur sa surévaluation financière et l'attention portée à la sécurité.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-04T13:10:21+00:00",
+   "maj": "2026-12-04T18:20:00+00:00",
    "episodes": [
     {
      "id": "6702d1aaf0afce",
@@ -2856,6 +3003,17 @@
      "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlVlQURkZXpPaTFsRTI2VzNYYWNQRURxQW9IYW5ITF9qc3ZfZDZ4aHp4VDl4US1QaUpldjFLcnZ2Umk1dks2a3p3djAxTVZDSnZCNFR5a3IzODdIU2hLei1taDU3QTI3eXphclZGVmpzQ2pMdmNDNkg4NU92MF96bTQzTHEtc0UwRktRbnJnOXIxOGdodXhKT242SER1Zw?oc=5",
      "nb_sources": 1,
      "primaire": false
+    },
+    {
+     "id": "7b9a41d212cf3b",
+     "date": "2026-12-04T18:20:00+00:00",
+     "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - Nasdaq",
+     "neuf": "Une analyse financière de la valeur boursière d'Anthropic conclut que l'entreprise est surévaluée.",
+     "fil": "Même valorisation boursière et analyse financière de l'action Anthropic.",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdElsbm1Ea09PTVBfbjg1cTdXbTEzQW9BU09BWmZkaFljbHpqRVlGbkg1SThkQjRwcnhEYVctMmJtaXBxVUhVX1M2NVhKVFByRko5ME1hcGM0Q21GajRtVC04OExYZWxxZTZ3WU5fM3l0ZW9RSkVoNV9IX0MxdS0zc28xLV9BcHVMQnJ4aHQ0c3l0YW9QSVN4aEVrMWZKUmNIVWswZTVPSjJKbmRDLVZQZnZKb21lV2M?oc=5",
+     "nb_sources": 1,
+     "primaire": false
     }
    ],
    "statut": "active",
@@ -2866,6 +3024,316 @@
    "audit": {
     "le": "2026-11-29",
     "n": 156
+   }
+  },
+  {
+   "id": "h_a616bbaec5",
+   "titre": "Développement et monétisation de la régie publicitaire de ChatGPT",
+   "resume": "OpenAI structure la régie publicitaire de ChatGPT en clarifiant ses formats et son reporting, tandis que les revenus publicitaires atteignent un taux annualisé de 3 milliards de dollars. L'entreprise négocie en parallèle des intégrations avec des acteurs majeurs du commerce.",
+   "creee": "2026-10-21T16:44:31.523944+00:00",
+   "maj": "2026-12-04T16:33:05+00:00",
+   "episodes": [
+    {
+     "id": "56b45b8f476ca7",
+     "date": "2026-10-16T14:45:26+00:00",
+     "titre": "Comment ChatGPT cible les utilisateurs avec de la publicité",
+     "neuf": "Précisions concrètes sur la mise en œuvre technique du ciblage publicitaire au sein de l'interface de ChatGPT.",
+     "fil": "intégration de publicité ciblée dans ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLRWZoV2lRa0NuMHc1WHhqcjlZcWlIR0NYeUZxejZSQ0Noc3gyQ25iUkdSVzJXZWUtOFkxYVlXa2NOb0ZrNS1TMjdWT2NjQTBwSll3Q0xaUUN6VGRfeUVYcm9DSTdVTk5IQndGXzJNZEpKQ3RLR3FZUDJhRTBGRFk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "edef63b51aedc0",
+     "date": "2026-10-21T07:00:00+00:00",
+     "titre": "Comment OpenAI a conçu sa régie publicitaire pour ChatGPT",
+     "neuf": "OpenAI détaille l'architecture technique de sa régie publicitaire basée sur l'intention conversationnelle des LLM.",
+     "fil": "conception de la régie publicitaire de ChatGPT par OpenAI",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/building-chatgpt-ad-stack",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ffc50094f35451",
+     "date": "2026-10-21T12:29:37+00:00",
+     "titre": "Les annonceurs affluent sur ChatGPT mais les revenus déçoivent",
+     "neuf": "Malgré un afflux d'annonceurs, ChatGPT peine à monétiser efficacement sa nouvelle régie.",
+     "fil": "revenus et performances de la régie publicitaire de ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9GQVIxS2lfWEFGSEZpVTdoVGo5SlYxU1ZUWTZJdjh1ck05TkJnNXotdVVoVlo4WXhNcUZLUHY4Mmlnd0lfOXl1Tm1fN0FZX1hHWkV4WGhjVERtQ09rb3JUZnlSV05SOG9OaUljV01SdnpQYXB6VTdPNVNOcFhZdA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7f45f35a7b685f",
+     "date": "2026-11-02T15:00:00+00:00",
+     "titre": "OpenAI signe avec Magnite et PubMatic pour monétiser l'espace publicitaire de ChatGPT",
+     "neuf": "OpenAI signe avec Magnite et PubMatic pour monétiser les espaces publicitaires non utilisés de ChatGPT.",
+     "fil": "même régie publicitaire de ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0ZvSjRPOGlMVXlPei14Wjk5RkJlYUE4dWh6V29abUk4RXZ1SWR5ajhOaDJ5TGJXMmRmcXNaM1FLOGZUVllGTENabkg4bzk4anZRRWNfQnpyZExwVi1pZE9ndXgxaTE2NU9kVGlUR1F1TEJiLVBPc2drRFdaZFJzeHJyOHBMZkhUUG1SUmYtQnMzdVo3a3NqaEZKSEh6M00yWlZCVmxIU3BqVU1ILWhYQzdWb2M?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b331215b5ef5c1",
+     "date": "2026-11-09T05:01:52+00:00",
+     "titre": "ChatGPT s'apprête à afficher le nombre de mentions des marques",
+     "neuf": "ChatGPT s'apprête à afficher aux marques le nombre exact de leurs mentions dans les réponses.",
+     "fil": "nouvelle fonctionnalité publicitaire/marketing pour les marques dans ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUdDX2hJM3FxaFZHcW9ZWnFyekxQaWVmRUJBWGE2T2llWlB5VXpXT2czaHpZQ2tDeVB3bndUZVhUXzBSVmx4R1lnWGtkbXpMNlNXU01oRjk2RkJJbFVwYXNLUUlvMjNPQktpeDYtLXkyRHJ6dTFubGZfdks1ajJJdzdSa3VYa3dtNEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "eb9a7a0a63ffd7",
+     "date": "2026-11-10T10:45:00+00:00",
+     "titre": "OpenAI ChatGPT Ads: Here's An Ad While We Create Your Image - Search Engine Roundtable",
+     "neuf": "Illustration concrète du fonctionnement de la publicité dans ChatGPT lors de la génération d'images.",
+     "fil": "même déploiement de la régie publicitaire et des annonces au sein de ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RZW5QdGcyclBkREo4ZnRZMnNySzBSWWxWdnNxSlBrdnBZUUhwLXB4ZUNld29MUUJ2ZjdjQTZiam80MTVhTHlsaV8wem14NGFLeE1hb25WT1pTNEtHandtZlRwUFpRVjY0amVfZy1SY3M0UU95LUVxOA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e5110f56a68963",
+     "date": "2026-11-10T18:45:00+00:00",
+     "titre": "Businesses in ChatGPT Business Hub Live With Click Data - Search Engine Roundtable",
+     "neuf": "Le Business Hub de ChatGPT passe en direct avec l'affichage des données de clics pour les entreprises.",
+     "fil": "même hub professionnel de ChatGPT intégrant les données de clic et la publicité",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43UzlBME1xcXA2UVRBX0stek9uS3ZlNnU1U2txLURWekZCbHZrbVlLMHNDcHZmLUJsUDh2Q09QZkxGc0o1cnJxMUhpRHRBaEg3V2JWUVgwYk00bFVPTEFQNjcxMzY3c0ZvZXFYdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "033b67162eecde",
+     "date": "2026-11-11T12:39:00+00:00",
+     "titre": "OpenAI's next advertising test: keeping brands hooked - Business Insider",
+     "neuf": "Nouvel test publicitaire d'OpenAI axé sur la fidélisation des marques.",
+     "fil": "même régie publicitaire de ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclc4UkxZaVUxV1NpX3JvLUlQZ2JGWXJPc0xrdEpJVDhWTnBrQ3V3QVdsSlg4MzZuQU1YeGpaSkZNQXlIdk9pUzZFdmhFWkZGVGZmSTJnZG9LdzcwZFdHQkVhVkFSeUJOLXQ4bzFqaV9HUkRQVnVZWVl1MGx4VkFnR3oyMFVwWXRDbG5F?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ccdbab89d164bd",
+     "date": "2026-11-23T11:00:00+00:00",
+     "titre": "ChatGPT's Agent Writes Its Own Queries to Serve Ads. Advertisers Don’t Get to See Them - ADWEEK",
+     "neuf": "ChatGPT déploie des requêtes générées par agent pour diffuser des annonces publicitaires invisibles pour les annonceurs.",
+     "fil": "même régie publicitaire et ciblage dans ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHNoTzZNZlBFNGR3LTl5dDloZFNRUFNva2p5OWNSS1hnWFN3MXYwSkJta1ZVWFMtVy1YektBN1dZOUNfZHBFOE9SbmVRVWEyUjZmeHJLcTBTd0lJeGdzQm5YSkEwclJDckx6d2doRlNfWmRqT2kxYXdEb0hGbnhKV0w3dDFVLVExazNEWENSZElvR2xYQklGd05tU1JHZzg1NTlFNm1CNGxIRnlrc2ZDVVJjcw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "91201c398e636d",
+     "date": "2026-11-24T05:09:26+00:00",
+     "titre": "Amazon is buying ChatGPT ads while blocking OpenAI crawlers - Digiday",
+     "neuf": "Révélation sur l'achat d'espaces publicitaires par Amazon sur ChatGPT en parallèle du blocage des robots d'OpenAI.",
+     "fil": "Même régie publicitaire et interactions de ChatGPT avec Amazon",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjJiQ3hKcXJtUjcxU255Y3BVMUNPYzlXOXhVb3JDWGVlcHJZc2JJX0JmSzNXaTlvTEstYnZ2bXRBWHdiUEs2a2dxX3h1U3FqdjFoenBISkZ3aUNMN2JPYXNWQVE3ampPWXNheVNPbFZyQ0I2emNNbWRHcUZidDdDN1l4Z0hWZmVHeDZOU0trNnFNY2cx?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6d24ff15bb8741",
+     "date": "2026-11-26T04:15:54+00:00",
+     "titre": "OpenAI Isn’t Planning Prompt-Level Reports For ChatGPT Ads - Search Engine Journal",
+     "neuf": "OpenAI indique ne pas prévoir de rapports au niveau des prompts pour les publicités ChatGPT.",
+     "fil": "mêmes évolutions de la régie publicitaire et des rapports de ChatGPT Ads",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXhHRl9zenRjWXdfd0JLbWo1NTd6ZEVEcEE2dUhhR1dTOVJXamxDLU41a1dqWWNhNlc5bmlCWV9RSnlFSXpYVERtVC14ZlVBNDlRRDU5cFBIUDhOSi0zOGl3YjNZZ1VsZjFLOWMyVVdhN2RWMEl6bXNKMXNyMXFDMkVfWWRpN014SmhTYlQ0M0IwTWZ4VFNtSkdudGdqZWVhZHBF?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5e063a560df665",
+     "date": "2026-11-30T07:00:01+00:00",
+     "titre": "How OpenAI Decides Which ChatGPT Ads To Show You - AdExchanger",
+     "neuf": "De nouvelles précisions émergent sur la manière dont OpenAI sélectionne et diffuse les publicités sur ChatGPT.",
+     "fil": "modalités de ciblage et de diffusion des publicités sur ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXk5UVpvVjBwcjR3ZU9uQkNjRmVvTEVQMnlaaFpsMTJ5UWFTUVBMTXEtaElScXM2RE1TUWppUEJhb2xmT0I5Z3JsamxuUDJXckNCVHBQc19XMUw5N3RjMGVFYWVHcjZ3dmgwTlM4UlVWc25xLW9jTjhSLVJ6WGpRS01EX3dFR2s?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bb0bcc8cbf477d",
+     "date": "2026-12-04T16:33:05+00:00",
+     "titre": "Les publicités sur ChatGPT atteignent un taux annualisé de 3 milliards de dollars",
+     "neuf": "Les publicités sur ChatGPT atteignent un taux annualisé de 3 milliards de dollars dans un contexte de ralentissement de la croissance.",
+     "fil": "Même développement et monétisation de la régie publicitaire de ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPak1XdHFkenZWZ2RTRTJSd2Y1bGFkYmhWbzhCN2xaYlA2SEdMQlRLUk9yNEdEampBWnFwcFJWRDhHdXZRZUs5eW8tTzRBUllyWldvM1dWTmJ5dVNvWWQ0QWZqck13MEpNSHl1bW0ySEhGQl9RRjZjWkNaQXFjU2lkaHl4UUF0TWFfRFpvMA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-02",
+    "n": 12
+   }
+  },
+  {
+   "id": "h_1f30cbf0ee",
+   "titre": "Restructuration et coupes budgétaires dans l'équipe Grok de SpaceXAI",
+   "resume": "SpaceXAI poursuit le développement de son écosystème avec Cursor, tandis qu'une chronologie détaille la transformation de l'outil en Grok Build et le retournement d'OpenAI sur son accès. OpenAI était revenu sur sa décision initiale de couper l'accès à ses modèles pour le projet suite à un nouvel accord.",
+   "creee": "2026-11-13T19:42:43.585169+00:00",
+   "maj": "2026-12-04T15:05:18+00:00",
+   "episodes": [
+    {
+     "id": "896568efc1ae69",
+     "date": "2026-11-13T14:24:00+00:00",
+     "titre": "SpaceXSI said to fire nearly entire Grok Imagine team - Breakingthenews.net",
+     "neuf": "Des rumeurs font état du licenciement de presque toute l'équipe de l'unité vidéo Grok Imagine.",
+     "fil": "Licenciements dans l'équipe Grok Imagine de SpaceXAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUFId1hVT0d6cUNzNUUtdTBiQi1FYU1iNU9VVXphVmNVRFV2QnVxbWR3R0d0bzl0SEhPN0JkcWxWSzZKdUJ3bk1QTEl5MkcycWVrenRVSW9Fbm00Q3FoWkVVcDJ0UXpVWjdYNVo2d2tTZGNTb3k5UU1aTUpJdVprdEdlc2JnWHhJX0ZJWHE3ODJwMmI2eG9WdWphX3J4SXM?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "e6706fda52b897",
+     "date": "2026-11-13T15:05:52+00:00",
+     "titre": "SpaceX Cuts Grok Video Team: So Where Does Its $7.6B AI Business Get Its Money? - Yahoo Finance",
+     "neuf": "Les coupes dans l'équipe vidéo Grok interrogent sur le modèle économique de l'activité IA de SpaceX.",
+     "fil": "Impact financier des coupes dans l'équipe vidéo Grok de SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFd6WlM1TjNOb1JLekszSV9xS2x1ZXF4QTJVOGp2VE9COGRnZ2paMVBHSm00bHF6d3RkdUxsMGMzT2UzT1NtOHZMb0tvbEhFN3R6cDZCTE0wTW9RS0wyaWNUd3hoZDUySy1iVk9TRHhjTnA0YmVQbjhQUlpBc0p3MDNOMjBWVWdoX0I3LU9ZT0Y0UWlaUEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "91e12b10cfff74",
+     "date": "2026-11-14T12:47:27+00:00",
+     "titre": "SpaceXAI cuts about 60 Grok Imagine staff to push coding tools and agents - Startup Fortune",
+     "neuf": "SpaceXAI supprime environ 60 postes dans l'équipe Grok Imagine pour réorienter ses efforts vers les outils et agents de codage.",
+     "fil": "même équipe Grok de SpaceXAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjA3LWd0RjhIRWo5R29iVW1oMmRkeHRQRmlMVkF2UlNMY0oyaUxyV2ZQYXk5eHY2NF96cWN6c1lvTEtnc2IwSkZ1M1VnM0ZfbnJ0bl96bzhlTlM3RmFqUjNnMTl6TVFuS0pfLUhDS2x1ck1UQ1Bkb2xhSUxjY0dmZG4yYU5GSXJxUnpUQVVuTXk3VkxoVU9tMWtWR3BYb1FVbVBr?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "392f634fb82e49",
+     "date": "2026-11-30T15:44:36+00:00",
+     "titre": "Elon Musk's companies are one big AI bet, but is Grok falling behind? - Yahoo Finance",
+     "neuf": "De nouvelles analyses questionnent le retard pris par Grok dans l'écosystème d'intelligence artificielle d'Elon Musk.",
+     "fil": "Interrogations sur le positionnement de Grok face à la stratégie globale de xAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0NFOVFMSjdZRE9rYm9US0o4Z2ZTMzJRdGZpbGhkOU1YQzJ2cmw2NW5DcmNNZ2ZVUldSYWIyV2hNbzJONXFUV1dSZFlDLXNUUnYwRDg5b2U2UUdfaHFmTF9zOVlocVFFdGZZZWxUeThoWEJtTFN3UzFsUU9WaGczU3F4eXFZU1lDZ09HMUxtaDctSWlxNjJ1UmI5WWIwbENRSldfaGxiM2FtNWg0d0o5MTJPdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "66c8ca0eb843ec",
+     "date": "2026-11-30T20:00:35+00:00",
+     "titre": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August - The Decoder",
+     "neuf": "SpaceXAI absorbe Cursor pour l'intégrer à Grok Build et retire la marque rachetée en août.",
+     "fil": "Intégration de Cursor dans Grok Build par SpaceXAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNG5KeFE1cFhkLS1iQV9NT29JWms1TDBhZ2kxdl9PRkFFakFadXRtSkhyakl6SE80MmI1aWxlNGJCMGtXQmpSdEtiLU1vLThLaU1DaWF2M3AxZWhZTVdKdWFRSjRCelg2R1p0LS1sb0l6TE83Y200ZGtMWlNxVnFaN2JlV3hGWFJaRGx1R09pdDJSZ0d3RUpQLWZyVkE2b3dKckY3Z1R2UmdpQ2NkTGctY1UteXIwNDg3OWc?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "5c6b225d0907d8",
+     "date": "2026-11-30T20:14:03+00:00",
+     "titre": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window - Unite.AI",
+     "neuf": "SpaceXAI unifie les environnements Cursor et Grok Build autour d'une interface commune pour les agents.",
+     "fil": "Unification de Cursor et Grok Build autour d'une nouvelle fenêtre d'agents",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRExONjZNQ1VkVmZid0haLTlvLXU0MU9CREdXbDlycE9HS2d1S2hsY01OekRaWFR5SHppRV9ncjhpRF9mWkJGNG9xaDA3WWhDaTM3ZEVrcWxzVUFtYXhmbnhPLTlscEowcW50YjVUWW55dU81VUlEUWVid052YzdPYXl1Y3hsUXItYmNDUDh1aks?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "b2edbe326bda00",
+     "date": "2026-11-30T21:53:34+00:00",
+     "titre": "Cursor Is Now Grok Build as SpaceX Folds Its Coding App Into Grok - Startup Fortune",
+     "neuf": "La transition s'officialise avec la disparition définitive de la marque Cursor au profit de Grok Build.",
+     "fil": "Suppression définitive du nom Cursor au profit de Grok Build par SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTBTTVBOTndsVjF1aVZfckNuVlpfWUE1cy1WM1UzYlRNN2pDM0F4aXFIRkpDTEk5aUhndU81RWhpQzlKNkx0TmpEeFk2WUt4ZG1WWUp0TXl6REJMR0VKMHExeWh1Sm8xUWxHaUhYS1ZQTkRKSzZfOVQtNWJYa2RkRFR5RE1IUVRIOHpxdmhDVVFCelRMUXdWYQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "84c55c0383d437",
+     "date": "2026-12-01T16:10:18+00:00",
+     "titre": "Quoting Josh Dunsterville",
+     "neuf": "L'outil Cursor est officiellement renommé Grok Build par SpaceXSI.",
+     "fil": "Renommage et évolution de Cursor en Grok Build par SpaceXSI",
+     "source": "Simon Willison",
+     "lien": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8e36ed666b38df",
+     "date": "2026-12-02T08:43:12+00:00",
+     "titre": "SpaceX Renames Cursor Grok Build, and Agents Did the Heavy Lifting - DevOps.com",
+     "neuf": "SpaceX formalise le renommage de Cursor en Grok Build en soulignant le rôle central des agents dans cette transition.",
+     "fil": "Même changement de nom de Cursor en Grok Build par SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTk4Z1Q1NzFLcDdzaEEzYVRrM0hFTEtaYWhtQU9vZkNRZjVZVTNfY2xPb0ZtWFRsMXlpZ19HTGlhR3VFbnlPeUZQdVNfTVZCOG1KSlFQbVFkYVJsckduZkZhUFdvNGp6RmlVSXFrWXJlS1ItSHdaRzhNaURpZWJJMUJ6RU9QVm1sYm5RSg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a18d67b126e029",
+     "date": "2026-12-03T00:04:00+00:00",
+     "titre": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
+     "neuf": "OpenAI revient finalement sur sa décision et maintient l'accès de Cursor Grok Build à ses modèles suite à un nouvel accord.",
+     "fil": "Retour sur la décision d'OpenAI concernant l'accès de Cursor Grok Build à ses modèles",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c3f4a4d6dd26ad",
+     "date": "2026-12-03T02:10:36+00:00",
+     "titre": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "neuf": "OpenAI annule sa coupure d'accès pour Cursor après un accord renouvelé avec SpaceX.",
+     "fil": "Nouvel accord entre OpenAI et SpaceX concernant Cursor",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f0879506e0ffd9",
+     "date": "2026-12-04T15:05:18+00:00",
+     "titre": "How Cursor became Grok Build at SpaceX and OpenAI reversed its cutoff, in a timeline - qz.com",
+     "neuf": "Une chronologie détaillée revient sur la transformation de Cursor en Grok Build chez SpaceX et sur la réversion de la coupure d'OpenAI.",
+     "fil": "Même chronologie sur Cursor devenu Grok Build chez SpaceX et le retournement d'OpenAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2dqT216cVVRdjViTzRtTlh2X21teDJSc2QyOXhvNUUxbnUxTExiS0s1S3k4ZnktY2dPQ1AzQUEyX0F0VFIxaV9qaTlpS0JlSnk5RlZqVUJkNzZtT3AxRkotNndiVExKTDYyT2JoMjI3R29nb1JTMElLRnNFN2o2V2VpeWwwQjktRFN3TjhYZGxSbndCRmlEZWw0RTM2a1E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-01",
+    "n": 6
    }
   },
   {
@@ -3154,18 +3622,7 @@
      "fil": "Engagement de géants industriels européens pour l'IA avec Mistral",
      "source": "Mistral AI (actus)",
      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDMyQnAyZzM3bUdhcWRvZC1Kbk9rS05UbnZiWTlQT3ZzVk1ONTQ3QlhPVk9tV0RZNm1MbjJVQmItSXJVc0pLaE5WUnRLQjhXREtoR1NNcHNFendkaVVrOG5oZGpyVmdKZ2dTQW5ZbjR1M1BDVHJjYlN6OXZmdDJxc2xjSnMwbEN4aF9QUEtJbURsbjdWUFR3T1gteHRCbWFvWVhwX0xUVjg0ZU83Mmdsc0k3QjhSUVl4LXRsVEtSSS16Q1FWeGw5UWxZTnBSZ0nSAdQBQVVfeXFMTWhBVUtwaFlSZGR5d1ZwN2tXX1RMbVliMVhUX0VwUlUyVFl2VGFiUzlHWHJoakdiQnFRWWJWY3l6YzhwdWZETWhOcFdYN050a0FTZFkyOXltOHpmV3RXVmVhQi1zcjFXcUZmZjI2VFZCbXM5Ny1ISGQ4X0s4RkVPSTVXYnlGMy0tY2RsZUVSeFo3T2JoSmdNZG1NMFVBdWIwRTktWGhzMFBmRGpYd1VycFBHUFE0ejNROWprWHBFSHN5OXZJa3RFdXB0RWJFOGVWLXkzV3U?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "af940cc1700fc7",
-     "date": "2026-12-03T09:51:06+00:00",
-     "titre": "Sommet des Tech Creators à Paris : huit groupes européens unissent leurs forces pour \"gagner la course à l'IA\" - Yahoo Actualités",
-     "neuf": "Huit groupes européens s'unissent à Paris pour gagner la course à l'IA.",
-     "fil": "Même dynamique de regroupement d'acteurs européens menée par Mistral AI.",
-     "source": "Mistral AI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjRzZzLUxKajdwMFFkVHhaX1htRE1QWFV2T3NiNXdOdUE2a1lKVkMzX3JNVS1oYldSLVlxeXI3TmE4TEFHSWNtSkxuRnBNQVlCV2NTNGQ3MG5JNEFaaXFYMnBtTGczaHMyV0hqTDdOMnRScHplaW41N29uRmdvM1U?oc=5",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -3187,7 +3644,7 @@
      "fil": "Nouveau modèle de Mistral AI pour le secteur automobile",
      "source": "Grandes annonces IA",
      "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkVpYWdiZmhXX2kzZDIxdkFpRkg1eVowLUVlam9PUnRmZjFWYms1dWNpLXkyRC14Z1hOTExJUnBDb09NX25UMkt6clF6QzdPSGZQVTh0Ri04WnUyeTMtR3YtMTZZcmhHSkk5NEI2dVE5NFlDRVRNZHZ3V2tIWUdETHZ5VloxbUltRkpCWW90QjVZMDdlMTBUamgwTFpDMzBGeDJwbnlSTHE?oc=5",
-     "nb_sources": 2,
+     "nb_sources": 3,
      "primaire": false
     },
     {
@@ -3198,17 +3655,6 @@
      "fil": "Adoption de Mistral AI dans l'administration française",
      "source": "Mistral AI (actus)",
      "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUNxSV9aOWpVcFJRSzdvMmtMWE9ZMXg2UGMyYXFJZUZxa25FWC1CUFdwNmpQYTlOTkY1MW5ka2JLa1pzWHhkaW43OUNhNl8zX0RTdmh5eHoxVmhmdHBPZzVRaFlfQ1c4eC1EZms4YU1MMGYyd3FqU29taWFFbXFkVGJPWVNJMmJYYXRyeFYtVnY3clJfNFQzRUFDTU1iOGx4b0xtR0dWQ18?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "670a29f6439722",
-     "date": "2026-12-04T09:43:00+00:00",
-     "titre": "Le dernier modèle d’IA de Mistral est conçu pour simuler des accidents de voiture - Clubic.com",
-     "neuf": "Mistral AI présente un nouveau modèle conçu spécifiquement pour la simulation d'accidents de voiture.",
-     "fil": "Nouveau modèle de Mistral AI pour la simulation de crash automobile",
-     "source": "Mistral AI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTE5ic2I5WXg2bHZNeDBvZnFXdkZQYnBHTWtIZGUxenhHaXJpOURYcW52eWtjN1UwN2JFalFMSWxqZ3VEX1RwMXctWWZjelV3TzlXRmp0Y3Q4bFJCbjdScE1UM2kxZEhMQWRQNG9zdlNZZDNFSXNBM3Bld3FDOHZVOTJkbmZISkJVMEk1ekNEX09vWTl6d2lSVUdWZmNHNEotNXlLUlQzYTYtY2NmSXF6cU1CMWVKamU2Sm9iTTBmUkJkc1p6?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -3668,7 +4114,7 @@
      "fil": "Entrée en vigueur des obligations de marquage de l'AI Act en UE",
      "source": "Régulation européenne",
      "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTltZUM2MV9LaTFWN2pTYVZPN2ZhZ2wxTHAxeExhLWhkX0YzTFJSWU1kZktJREd1Q2dhaWwzWlJTTzJjcldCd1M5Q3J2aGtiZHkzNmpudFhVMG9rS3Y4cXpBYU1USzlhSVh5dERYcEJmNktIWkhSQ0EtemxtZ3NMeXhNbzBtWUU5WkY3T211X1p3UjhJS3o4?oc=5",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -3690,17 +4136,6 @@
      "fil": "Application de l'AI Act européen aux outils d'IA",
      "source": "Régulation européenne",
      "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGZqaW9CTWRSTlg4M0sxUUlLcWx0b0ZsU1JYcDU1aDdIZnRDOGkxREd1bG1IeHNVMXNXZGk3VElfUUtocHZRM3pwcmdUazA4T2VuZmRXMm9LYnY2Z3lZOUxTaUFjeTFEZnJJc0l2UW9FcDI4RjBMNmdrYlBxN21vdkZSRXBjVGRPSk5WWm4ydmc4WHdxNlE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a8fa8acf970b95",
-     "date": "2026-12-02T05:00:00+00:00",
-     "titre": "Les contenus générés par IA et destinés aux clients de l’UE doivent désormais être marqués d’un filigrane - Le Monde.fr",
-     "neuf": "L'Europe impose officiellement un filigrane invisible sur les contenus générés par l'IA.",
-     "fil": "Application du filigrane invisible de l'AI Act en Europe",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOUM0b2ZzZ1FoUWRvLTc3OG5ERVlncFRqWFR4SjZVcTRQbE9wQjFVdUtuVEV3NEEwaGw3eE5nckxrUWFVSHdJcWhyenMwOVNONGRsbHhseW1NRzZMaGdnWkFQZEs1Ui1Nbm53b2Qtb1NFdnQweHozZXF3RjhoZVF4bEQ0LXlnMmNVczhSUUdtNlF5aWFlUlp2UGRwQnM1VXNzMzFQTDFpcUI1VGFKbnBiMUZ4MlRreHhDdk15UDJoXzc3YWt0Vk5qLUFJY1lDODZhbTRZZzFOckdnZkJRWkNMVm9YcTVWVms2ME4zdGlnRzBBVUdMeDBzOUFPNA?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -3926,6 +4361,17 @@
    "maj": "2026-12-04T04:24:24+00:00",
    "episodes": [
     {
+     "id": "97eeb16efc6f3b",
+     "date": "2026-12-02T08:00:00+00:00",
+     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
+     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
+     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
      "id": "235f6f0c27caf8",
      "date": "2026-12-03T04:07:00+00:00",
      "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
@@ -3945,17 +4391,6 @@
      "source": "Simon Willison",
      "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
      "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "312df7791324f9",
-     "date": "2026-12-03T07:48:00+00:00",
-     "titre": "Amazon, Apple, OpenAI, Anthropic, and other top AI, tech companies urge move to stronger encryption - Fortune",
-     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
-     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5",
-     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -4068,74 +4503,6 @@
    "statut": "active",
    "societes": [
     "openai"
-   ]
-  },
-  {
-   "id": "h_e5873f2e04",
-   "titre": "Mises à jour de ComfyUI",
-   "resume": "ComfyUI poursuit ses mises à jour mineures et correctives successives, passant de la version v0.47.1 à v0.47.2.",
-   "creee": "2026-11-17T23:30:11.822089+00:00",
-   "maj": "2026-12-04T01:28:51+00:00",
-   "episodes": [
-    {
-     "id": "6a40f7c6d282d9",
-     "date": "2026-11-17T22:47:35+00:00",
-     "titre": "ComfyUI v0.45.6",
-     "neuf": "Sortie de ComfyUI v0.45.6.",
-     "fil": "Notes de version de ComfyUI",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.6",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "7b384b126b90d1",
-     "date": "2026-11-19T21:33:50+00:00",
-     "titre": "ComfyUI v0.46.1",
-     "neuf": "Publication de la version ComfyUI v0.46.1.",
-     "fil": "Mises à jour de ComfyUI",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.1",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "abf283b78e77d8",
-     "date": "2026-12-01T02:36:11+00:00",
-     "titre": "ComfyUI v0.47.0",
-     "neuf": "ComfyUI passe à la version v0.47.0.",
-     "fil": "Même projet ComfyUI et ses versions successives",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "ae1f44666fc477",
-     "date": "2026-12-02T00:58:11+00:00",
-     "titre": "ComfyUI v0.47.1",
-     "neuf": "ComfyUI passe à la version mineure corrective v0.47.1.",
-     "fil": "Mise à jour suivante de ComfyUI en version v0.47.1",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "e110bd80eb91a1",
-     "date": "2026-12-04T01:28:51+00:00",
-     "titre": "ComfyUI v0.47.2",
-     "neuf": "ComfyUI déploie la version corrective v0.47.2.",
-     "fil": "mise à jour ComfyUI v0.47.2",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic"
    ]
   },
   {
@@ -4954,131 +5321,745 @@
    ]
   },
   {
-   "id": "h_7364c62ef1",
-   "titre": "Mises à jour du SDK OpenAI",
-   "resume": "Le SDK OpenAI poursuit son évolution rapide avec la sortie de la version v3.63.0, introduisant la prise en charge des limites de dépenses mensuelles par clé de projet. Cette mise à jour s'inscrit dans l'effort continu d'optimisation de la gestion des API et de la sécurité des environnements de développement.",
-   "creee": "2026-11-17T23:30:11.822089+00:00",
-   "maj": "2026-12-03T05:40:40+00:00",
+   "id": "h_c4961b9682",
+   "titre": "Contrôles de la Chine sur l'export d'IA",
+   "resume": "Les restrictions et contrôles à l'exportation des puces vers la Chine persistent, alimentant un marché gris de contrebande et de location pour contourner les interdictions américaines.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-02T22:52:00+00:00",
    "episodes": [
     {
-     "id": "3eb5940aa6de39",
-     "date": "2026-11-17T22:42:56+00:00",
-     "titre": "SDK OpenAI v3.54.0",
-     "neuf": "Publication de la version 3.54.0 du SDK OpenAI intégrant les événements de budget pour Managed Agents.",
-     "fil": "Notes de version du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.54.0",
+     "id": "751a7e7d96a765",
+     "date": "2026-10-16T07:00:00+00:00",
+     "titre": "La Chine dévoile un projet de contrôle des exportations d'IA et de puces",
+     "neuf": "La Chine publie un projet de réglementation spécifique visant à encadrer l'exportation de technologies d'IA et de puces.",
+     "fil": "Projet de contrôle des exportations d'IA de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFJrS1d0QjRNNDFCeDlGc2x2cHJhTWN6SEJtWjFucjRFWnc2LWlUMFFMbjFuX3BOWGpJcVhLdnVRRnFjaUVpRXh0UHNQcWl6UkF3clZ3VExPc1dVX1hvc2o4Tnl3Mm15VE03Y1h6NHJzU3hnUmlFWlpha0hkeElUaUg1SFY?oc=5",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "203a00f51b6711",
-     "date": "2026-11-18T05:21:54+00:00",
-     "titre": "Mise à jour du SDK OpenAI v3.55.0 avec support MCP",
-     "neuf": "Le SDK OpenAI est mis à jour en version v3.55.0 avec l'ajout de la configuration de serveurs Live MCP.",
-     "fil": "même SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
+     "id": "312d9d2bf59580",
+     "date": "2026-10-16T18:18:10+00:00",
+     "titre": "La Chine prévoit de durcir ses contrôles sur l'exportation d'IA",
+     "neuf": "La Chine planifie un renforcement de ses restrictions visant les modèles open-weight et des technologies clés.",
+     "fil": "Contrôles à l'export de l'IA par la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU1Eb2ZqTHBnQlJISXdubUVnNHZLTXJOLXlpdDI3cFlRWjZLOUpWRGpCTTgwTmZZZk1ydlRSQnVnV29sZTJwSF9LOWxnbktBejZYeGhpN1lINUxEVlRDb2xON2JJekdvdXo1dzB2VzBjOV9TR3NzSF85Z0dYc0N1NzVhWU5OU3kyZTNHSEE2ZFljX1RJdFFyWXBHdmExekZ2X0tPTUI5U1AzRUxWWkl6MENR?oc=5",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "a856e30c624783",
-     "date": "2026-11-19T20:56:27+00:00",
-     "titre": "SDK OpenAI v3.56.0",
-     "neuf": "Publication du SDK OpenAI v3.56.0 intégrant gpt-live-1.1 parmi les choix de modèles Live.",
-     "fil": "Mise à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
+     "id": "4c1e5451ed96c6",
+     "date": "2026-10-17T12:00:11+00:00",
+     "titre": "Impact des interdictions d'exportation d'IA chinoises sur les technologies à poids ouverts",
+     "neuf": "L'examen s'élargit à l'impact potentiel de ces interdictions sur l'avenir des modèles à poids ouverts.",
+     "fil": "mêmes projets de contrôles à l'exportation de l'IA en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXBIUWJVblVDTjRuV2xFYlJPd3E1bE5jdlVENVd1ek9CQjBleGJCTkItcERIT296NDNkcjQzMmJneU9RbDB3WWZrM3FBSHJvV0FjTmRWVUhHaXBQdHB6UDJuUTV1LXNwSnlqeW1hODZaclliY2pkN2FNcVA1R0RVNlNBMjRxWEQ4N3ZKNVhETGhpNHE2NUxVcnlicUtnNmpEVFdTMFNwbENtYUZkMThLX1h0czNNSDRoYlVyLVNXa2xoVVNDZFZOT1FuWTFhQmpuSVBEWjBn0gHWAUFVX3lxTE9kTHd4Z0laNEp1endfeXl3Tnlad1N4TGpDWWRCVHBRVGU5SWp6RS1EaWtOSHZxczdzeE5nSzhJNmhtbjVCWW9pOHBINHQzR2R6STBOTG1DalFtcWktSjEtbG9yTmFFY1liZnR6Y1FGZTFvcURSY1lKeFdJdk9OUmRldENHeUhBZXN4S2Vra0VPdG50VUg0cmtxTm51R1BJUlQtWXZaemtnWndzY19EWk9WczU2b2RiME1UNWFIdDZKeWtnSmlnSWJONkEwbUx0dVNzdUI2OGc?oc=5",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "d0d254836794d2",
-     "date": "2026-11-20T01:27:57+00:00",
-     "titre": "Mise à jour du SDK OpenAI avec le support de Live WebRTC",
-     "neuf": "La version 3.57.0 du SDK OpenAI intègre le support du mode Live WebRTC standby.",
-     "fil": "même SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
+     "id": "f16f6a62981a38",
+     "date": "2026-10-20T10:30:00+00:00",
+     "titre": "Pékin restreint l'export de technologies d'IA sans toucher aux API de DeepSeek",
+     "neuf": "Pékin officialise ses restrictions sur l'exportation de technologies d'IA tout en préservant l'accès international aux API et modèles open source de DeepSeek.",
+     "fil": "mêmes restrictions de l'exportation de technologies d'IA par la Chine",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/pekin-veut-restreindre-lexport-de-23-technologies-dia-sans-toucher-a-lapi-de-deepseek-et-qwen/",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "f72cfee8c62d97",
-     "date": "2026-11-23T19:00:21+00:00",
-     "titre": "SDK OpenAI v3.58.0",
-     "neuf": "Publication de la version v3.58.0 du SDK OpenAI avec la gestion des limites de dépenses des sessions d'agents.",
-     "fil": "Mise à jour du SDK OpenAI v3.58.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+     "id": "5bd5883a528400",
+     "date": "2026-10-21T13:43:39+00:00",
+     "titre": "MOFCOM's New Rules and the Future of Chinese AI - ChinaTalk",
+     "neuf": "Nouvelles analyses sur l'impact à long terme des règles du MOFCOM concernant les contrôles à l'exportation d'IA en Chine.",
+     "fil": "MOFCOM's New Rules and the Future of Chinese AI",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOREZsUnBob1FqbWpTTW1EMUE3TkN2Zmg4VUJrbE9KbDN5MUdWWFltczkwQWVpT3JlTlFtY1RqRFNtQkR2SDR4RkhiaHFmUVpabnJURS1kVVVxSUhpNll3?oc=5",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "6a649a7b920d38",
-     "date": "2026-11-24T19:18:59+00:00",
-     "titre": "Sortie du SDK OpenAI v3.59.0 avec support de modèles santé",
-     "neuf": "Le SDK OpenAI passe en version 3.59.0 en introduisant des identifiants pour des modèles de santé et des renforcements de sécurité.",
-     "fil": "mises à jour successives du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
+     "id": "4be15d91491dd9",
+     "date": "2026-10-22T14:27:36+00:00",
+     "titre": "La Chine s'oppose à l'interdiction de DeepSeek par les États-Unis",
+     "neuf": "La Chine s'oppose publiquement à l'interdiction de DeepSeek par les États-Unis tout en préparant ses propres mesures réglementaires.",
+     "fil": "contrôles à l'exportation et position de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXRNeUp2UzVnTlhiZXJNZENRTmREWWMxVFYyLS1IdndIX2pqU19PSW1SdDgtLXEtb2hVZ05BS1NlV3gxdlNZc1J3enBiY1ktZEZidmFsTVJfVXBpcU9kYTR1VUQxYVpWSm8xTHZCd09pMzRpWHdIcElkNHpBR2ZreWZldmZGNVpSd2FCTms5bGhtX0FDNURiWVRn?oc=5",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "677adf806e7711",
-     "date": "2026-11-26T07:09:55+00:00",
-     "titre": "Sortie du SDK OpenAI v3.60.0 avec alertes de dépenses",
-     "neuf": "Sortie de la version 3.60.0 du SDK OpenAI intégrant des alertes de dépenses et la compaction des réponses.",
-     "fil": "même version du SDK OpenAI avec l'arrivée de la mise à jour v3.60.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+     "id": "75f0d8b919659a",
+     "date": "2026-10-22T17:07:31+00:00",
+     "titre": "DeepSeek et MiniMax valident les règles chinoises d'exportation d'IA",
+     "neuf": "DeepSeek et MiniMax obtiennent l'autorisation officielle pour exporter leurs modèles.",
+     "fil": "même application des contrôles chinois sur l'exportation d'IA",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xcoelw/deepseek_and_minimax_clear_chinas_ai_export_rules/",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "09055831d39ae8",
-     "date": "2026-11-30T21:21:41+00:00",
-     "titre": "Sortie de la version 3.61.0 du SDK OpenAI",
-     "neuf": "Sortie du SDK OpenAI v3.61.0 qui déprécie Evals et les références de prompts tout en corrigeant des bugs.",
-     "fil": "nouvelle version du SDK OpenAI v3.61.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+     "id": "8d092d29f2024b",
+     "date": "2026-10-23T07:10:34+00:00",
+     "titre": "DeepSeek et MiniMax obtiennent l'approbation pour un usage mondial",
+     "neuf": "DeepSeek et MiniMax reçoivent officiellement l'approbation pour l'utilisation mondiale de leur intelligence artificielle dans le cadre des contrôles à l'exportation.",
+     "fil": "même approbation pour l'utilisation mondiale et export des modèles DeepSeek et MiniMax",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxoTk9BS0J1SUxMSzJCSGpQMl91ZTlfTzk0OE5EdFp4REZRV0EwRUk0ZlU2MVBzcmVuN0VlOWNpaXQxOFd4RWxVc0pKajdYUHNDT2JSRXlERmxDLUZucEtmNTVKNEo3Z09vdVN0U3VhLTNZck5uelFGOXVkZnd2bHFLN1VhaFZ1MFNxVGZFeXpCdV9SZk5Sa0N2NVlPWmsxSzlLTHF3U3I5TDhNcTRLWER4dmRkRjVXQXc?oc=5",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "e2f557dbb8265c",
-     "date": "2026-12-01T22:57:00+00:00",
-     "titre": "SDK OpenAI v3.62.0",
-     "neuf": "Le SDK OpenAI passe à la version 3.62.0 en introduisant des alertes de santé et la récupération de notifications.",
-     "fil": "Mise à jour suivante du SDK OpenAI avec la version 3.62.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+     "id": "f3d45600f3b941",
+     "date": "2026-10-23T10:22:30+00:00",
+     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
+     "neuf": "La Chine envisage d'instaurer de nouveaux contrôles formels ciblant l'intelligence artificielle, les sciences de la vie et les technologies photovoltaïques.",
+     "fil": "même politique de contrôles à l'exportation de la Chine sur l'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVWtCTld5UTJnajEycGpGcEF6NWFBNGhmNlowYkJNVXZEZDF0WG5zdG5FNVBXdXZ1NmppTnI5Vi0zSmVuTHFRSEN0Vk5kU2RnZFVjbFVnaWltZzFUb1hCQ0pLY1lBYnl2eDlJYlFkOU1QX3dmV1ZJMGwtcUtWeGNkVHRjU1dkLUFGVDB5RVc0OFktUnVOZlBudV8zOTJNNFRXYXpFMnhoTGNKSTFlQTRhWUVnbG1BX1I5Mm9Wcg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b410f5938b6955",
+     "date": "2026-10-23T19:18:13+00:00",
+     "titre": "Nouveaux contrôles à l'exportation de la Chine sur les drones, l'IA et les terres rares",
+     "neuf": "La Chine officialise et élargit ses restrictions à l'exportation en y incluant l'IA aux côtés des drones et des terres rares.",
+     "fil": "nouveaux contrôles à l'exportation de la Chine sur l'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmk4QjFka2xrVXpDR3RpbkdSOXhZX0kwQXJEclNndGlxa29RVVNQOS1oQl9WcFdVWkdwd1VDd3ZPOXZKRXpXZ0NjRmRTZjdGYjJaZjc5TGhNQ2VIX2NJTGJlX2NjQVVFUFBLSzhWZGdhelFXT1U2c2stVnhfVnRhWjVTeTA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6c0cc7da9615ae",
+     "date": "2026-10-26T12:00:00+00:00",
+     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
+     "neuf": "La Chine propose de nouveaux contrôles à l'exportation ciblant l'intelligence artificielle et les technologies biopharmaceutiques.",
+     "fil": "Contrôles de la Chine sur l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQUluM3JRMHRybHBfX0VRX2dPMTRaVEpldTJSMVo5RURBQkYyMzVZOFhTaDU2NmE2dEdEZmNsSzdLWmhQTHd0VnE3c1NEa3pfMTIyRnRCY0xIMk0zaVhNT3hzVkF0SWxqNzg0eklBTEFVZDE2NmhhVzhpemxndC1vN3V5Y1V2blFLM0t6c2h1bXRobUhPM1VDMWlxb0VTT0dBUnJrVWg3eTFGUTNRTlJRM0M4eWdrY2EtOVF3VWU3YkdrdUU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1c6375f91964e",
+     "date": "2026-10-28T07:22:16+00:00",
+     "titre": "La Chine instaure de nouveaux contrôles sur ses technologies d'intelligence artificielle",
+     "neuf": "La Chine officialise de nouvelles restrictions concrètes sur l'exportation de ses technologies clés en intelligence artificielle.",
+     "fil": "Mêmes contrôles à l'exportation et restrictions technologiques de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2xfamMxTE1YUUxMbmJpWG1teVNZRWFpRGktWngtOE1VMFJ3UmNYLW9jdHBSMUZ4c0FuMF9ZX3ZSa3NNU0lJMEZBbjgwR0ZPb004MmNiMUFfYV9FOEJWNlc1OWtXMGdMb1I0VGsyOXFNRHhYUE1WNUI0X085d0Jvbm40cTNLSWRkQWcyNzJ2Vy0zWHF3VU10QmxIN3Uydw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e2cd2186d6edbf",
+     "date": "2026-10-29T04:51:43+00:00",
+     "titre": "La Chine liste 40 technologies liées à l'IA pour ses contrôles à l'export",
+     "neuf": "La Chine formalise précisément une liste de 40 technologies liées à l'IA soumises à ses contrôles à l'export.",
+     "fil": "Contrôles de la Chine sur l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMmwtT0hEdmRudnBqV3Y3RTB2ZjcyZXVuWlFXTk1KUTBhc3htd0EzQXdObW01NE9iTGNBUnY5QWlmQjhzQlREWlh3SkdteDJ4WkVZbnVBbmJwY0ZKdkRnR2FmS2p2N1pmRl9RWmdGOVdxNk40Q2dNZWUweGJvd3JSNzRtOEN0RTQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "108d0302d46bee",
+     "date": "2026-10-29T15:38:41+00:00",
+     "titre": "Les discussions UE-Chine sur l'IA menacées par les sanctions et le contrôle des exportations",
+     "neuf": "Les discussions entre l'UE et la Chine sur l'IA sont menacées par les contrôles à l'export et les interdictions visant Huawei.",
+     "fil": "même politique de contrôles à l'export de l'IA par la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmdiNkZjcnFIOE5OUDN1SXBPSk1TY3JxQVNfZWpxdUh6WUJURHlPOXdSUldDUXRZYjU5VVFHNzdBOUFkVl9TcEQ2SUkwTmVCSDQ1b0N6cDNGZFhZdzhxeDBKOVQ0ckJaZG9welpMdU55OU1QM3J6WWlOOV9XSnhWXzNKMXNNYkpzakRCVWtUd3ZjY2stYUxodjJYd2VsdFk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0a373e5a677d47",
+     "date": "2026-10-29T19:24:00+00:00",
+     "titre": "Contrôles chinois à l'exportation sur la biopharmacie et l'IA",
+     "neuf": "La Chine étend ses restrictions à l'exportation à la biopharmacie et formalise de nouvelles obligations d'enregistrement.",
+     "fil": "Renforcement des contrôles chinois à l'exportation sur l'IA et la haute technologie",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUo4UFR4b0ZicWJVclJDRkJERElfaUw3aGlJdkpzZUNKLW8yal9lYzBCRzVZQWlJbzZKVHB0ZnRZekU5dFVlbXNIazl4UWFzSjc4LTF5V1R3NVJUaTY4V1IxUmFFSWdtdDJTX3hDMDBqYWhYOEt3aXlDWVhQeWlzOVo5aFFTRjJHSVZ2WF9IM2pHa2hMeGdCaVVRMVpjT0ZoX003Sk1WM0lya2F3NGNYSzB1VGROYW_SAbwBQVVfeXFMT1ZocURFS1JoTlJTZjlVS2lUZnA1S2F0LTBId2NYc0Q2RGVDMzNmb0p4ZGlBUk0zU0wwajBONzkwYlB2ZFpKY0VBQmNGME1JZVhvcDl1RkIyeHdKbjhGY3Q0UW01c1M1aFZsNDYyQVNRVVhmRTlxcllMbm1wVnVHZVZNQjJGVGQ1S3dEakdnYzFqZmtPMTZEeGFpdHFFU3BMZVp6ZTlVcmtMM09QQTFfcVEyOWJKWkNDTmoxbGc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "26057c2cdf5d5b",
+     "date": "2026-10-30T13:00:30+00:00",
+     "titre": "Les contrôles à l'exportation de l'IA vers la Chine se retournent contre les États-Unis",
+     "neuf": "Un article de Forbes analyse comment les restrictions à l'exportation de technologies d'intelligence artificielle vers la Chine finissent par se retourner contre les États-Unis.",
+     "fil": "mêmes contrôles américains et chinois sur l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmJXb3A1dC1LQ3hxU3FjdFR6SldXcDNhV240bVU0OGdIdC1YZGU1R3Z4YllXOHhSUG1zNW84T3lhYTZNYjBPTGYxM1JKSDhpbXBtazZqT25KWnZRbXdDenRiN1MwdWE0M1liUVRUelJSanBBVmt5aDB4QTJ3TE15cVpvR1J1Qmp1QTFnS3R2T0s3SW9zcmIzNk5uYnRFYU5qbUpRZ2xuSFlaQUlfOGlJamxhc2M0WlU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "93944751f16433",
+     "date": "2026-11-01T22:22:50+00:00",
+     "titre": "Les contrôles américains à l'exportation favorisent les centres de données en Asie",
+     "neuf": "Mise en lumière de la manière dont les restrictions américaines stimulent paradoxalement le développement de centres de données en Asie soutenant l'IA chinoise.",
+     "fil": "effets des contrôles américains et restrictions à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTBYdUoxSTFKcTdFdDNMVnJiZ0ZKd3IyLTllNDFNWnN0SnA0OUVaTnpKVmpCNkNPRmh4bC1rVU5xTGNKRXBJMzI1eE1HRm5XSEhvbXVSbVhHa2QxdmNkU3RheENjc1A0QS1BOThKRHV3YVUzeFNhdHE0Q0lIQi1NcEdmZlF5V0Mtd2s2X0IybWZBUDZ0Qy1ReHh2NTdnYWVvR3I4T21yR0RNRXVXenp2djdSZGpZQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4e84ca416d4f3c",
+     "date": "2026-11-02T07:27:28+00:00",
+     "titre": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
+     "neuf": "Publication formelle de l'annonce officielle n°48 du MOFCOM sur les premiers contrôles à l'exportation d'IA de pointe.",
+     "fil": "même annonce sur les contrôles à l'exportation de la Chine",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "08d3275f208695",
+     "date": "2026-11-02T16:48:44+00:00",
+     "titre": "Mistral AI met en garde contre les contrôles américains et chinois à l'exportation",
+     "neuf": "Mistral AI met publiquement en garde contre l'impact des contrôles à l'exportation américains et chinois sur l'IA.",
+     "fil": "mêmes contrôles à l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR09RZnFJQ0hxcFNhSmRCYU1ha19rTTUyLUlVNjFHQVdYa2k0RDNLdjhiOXp2U1JkRWczYnVLRm5hU0xhXzRueVgxaE1tUUhtU0hlMTRiaHVQcTRGRzlfS09aa2NueWVVRVRtYkNoNHdRRloxeHZ3YUlnN0VkeWFPLVd6aW1xUEk3UUE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6d1ba7598ece9e",
+     "date": "2026-11-05T02:28:00+00:00",
+     "titre": "Les restrictions chinoises sur le tungstène pèsent sur la chaîne d'approvisionnement de l'IA",
+     "neuf": "La Chine impose de nouvelles restrictions sur le tungstène, pesant sur la chaîne d'approvisionnement de l'IA.",
+     "fil": "même dynamique de contrôles à l'exportation et restrictions",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnEyQk96aEtwdE9fVVhzYlJkWW1oU1VVbVdNRW5IWjY4YVdXRFFaR040dEh0ZjlqWWo3U2c0NTNyQ2RIRmhudkhUem1uVzRWT2Nqdk1WbmVNM05haGtjZk91UUhXclJiOVFLREJMWV9Tb2FfdUdHQU1MeG43NjdjTlAweENBOHN6SDg0T0NfTjJacnVFU1Rjcm1id0MxZW12RGtuS3ZYTHpoT0JmWHdsM0I2dTM1Zw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9ae99e0851b474",
+     "date": "2026-11-05T03:35:25+00:00",
+     "titre": "Commentary: AOI locks in China's InP substrates for AI optics, but export controls threaten supply - digitimes",
+     "neuf": "Les contrôles menacent la chaîne d'approvisionnement des substrats en InP pour l'optique IA.",
+     "fil": "même cadre de contrôles à l'export",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3NsRU4wYl9DaHJOMWpzTHRCVXJ6cmdBNUFqX0phbzFNTk9kQzRXN1Blc2t5aW5USjgxMW5VTG1LZzJ6a0lpTVhNREJtOTd1eUtUWVNZa2V3YlFET3ZWSVExTWFyZ2Q4TURpT2NDeWtFdTNYb09vYVFZcWprdngtTzZCY3Vka210WnJWTmZTUlBSNTJJOC1nWnBObHNwb00?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f631e812b043a3",
+     "date": "2026-11-09T00:39:39+00:00",
+     "titre": "Impact des sanctions américaines et du boom de l'IA sur les ventes de semi-conducteurs vers la Chine",
+     "neuf": "Un rapport analyse l'impact combiné des sanctions américaines et du boom de l'IA sur la baisse des ventes de semi-conducteurs vers la Chine.",
+     "fil": "même politique de contrôles à l'exportation et sanctions touchant la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZV9WQU1SQVNZNUJzRHVWNWZmT3pTY0Jfdy1PM0xKLTRWVkYtaVQ0SEkzN2FfaFJRZUpzM1lFd0RTZFp5TUl2U0pDRTR3TFpyNnMtOUpaZEFDczNoanRPSDU5dlEwdVROSFhzYjBZLXU2SmVvb0Y5cFFtRm9TaVRHMTBNcFNJSjRu?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bce6f7645abff8",
+     "date": "2026-11-09T16:25:00+00:00",
+     "titre": "Chute des revenus en Chine pour les fabricants de puces à cause des contrôles américains",
+     "neuf": "La part des revenus en Chine chute de manière marquée chez les quatre principaux fabricants d'équipements à cause des contrôles américains.",
+     "fil": "contrôles à l'exportation et impact sur les fabricants de semi-conducteurs",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pYjc5YnljSWI1aXlJM0EzMlo1UGdWRDdVS2dneU9VQlV5YnpLR2dXMXhKMFdPNGd0QVZSREtsM1k0ZWU3RGptQ3ZIZFRSaUJkRXhmM1Q2VzZDZmVFa3NUYTNEd3ZvenJaWWlaVHZhMDFQNzRsVkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6e9fe8d1be9102",
+     "date": "2026-11-11T05:10:25+00:00",
+     "titre": "Chainalysis Report: The On-Chain Shadow Market Behind China’s AI Large Model “Distillation Wave” Circumventing U.S. Exp… - 深潮TechFlow",
+     "neuf": "Un rapport de Chainalysis détaille le marché noir on-chain lié à la vague de distillation des grands modèles en Chine pour contourner les restrictions.",
+     "fil": "Impact et contournement des contrôles à l'exportation en Chine",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vT3l2UWttbkVPTzhSNXlCd1paaVkyQUZfV1AzME94dzR2aU8xZGRpamlRaWlLY2NydU5YMFNJWnNQQ1pBcUxfUzY2VEd4WlFCVnRDLXN3LXRkTFhS?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2406bb30d2d220",
+     "date": "2026-11-12T05:31:00+00:00",
+     "titre": "Ruée des entreprises chinoises sur les puces Nvidia par peur de nouvelles restrictions",
+     "neuf": "Les entreprises chinoises se précipitent pour acheter des puces face à la menace imminente de nouveaux contrôles américains.",
+     "fil": "mêmes contrôles à l'export de puces Nvidia",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1EtU18tWjZNZTZtOFBZNzdqZkRFMk1nbm9MTm9VWUQwUHlLc1dTdDNLWmNCcllESHVVYjFnXzlKcFJrSWpHUkY2S1lhcTFtWWdPVG9WdkcyTkFSaEpLanVzeWctM1hCTkdxUEJ6VnBrLXFYVnBsalpKUkJVUGQyUE5DOEJtaTctZlFEaV9VR1loQ1JrVlhyRmRxR25UMkI2MVgtZnBFU1pVaXhBcmw0ZV9jb0RPYlduY1ppbnpCTlc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "90675ed774cc7f",
+     "date": "2026-11-12T14:35:00+00:00",
+     "titre": "L'accès de la Chine aux puces Nvidia menacé au Congrès américain",
+     "neuf": "Les restrictions sur l'exportation vers la Chine gagnent du terrain au Congrès américain, menaçant l'accès futur du pays.",
+     "fil": "même politique de contrôle et de restrictions sur l'export des puces Nvidia vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFBGZG9jUFFjX0tFY2tXSEVILWxGWU1rMzBvT1pTcUpqa2tEdEV0QWRybENzel9tU3hIQVhmTngyY3VGRGZZeGtCWDhEWm1oRXBzVWlGRnhwRzJrd0Z5bGZhUi1STHFLdFdLVnhoRUxMOW42MkNSSjNZX3JQR0o3OVpBSE10bE1kekw3OVVXYXVub0NzekN5NE4zb1JpRzB6Zjl2V1pTWFEteUQ1Q0hxd2lhLV9JLXloLVJqbWhUQ1pmN21H?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b547cb56894482",
+     "date": "2026-11-12T16:40:00+00:00",
+     "titre": "Les failles de location contournent les contrôles à l'exportation des puces IA vers la Chine",
+     "neuf": "Mise en lumière d'une faille majeure liée à la location de matériel pour contourner les restrictions géographiques.",
+     "fil": "même problématique de contournement des contrôles à l'exportation de puces IA vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcVBHUjEzWXdGbmVIUHBpd3EtaWluWVVmTXZ6ZmRHY3FoUlBqWUllV3REM3g0VmJFMXVMVG1TLW5BZnVvcHowYWJxcHZwYzR1ck05UXJyXzEtcFBaT1N0UTNKdG5BeEo0VC0yZmlXOEtxWW01aFlqM1Jjb1hYaUc3X3hPa2M4NjRkTEdmMWJtcExzZmJITTREeWU5SWV3S2k0a05kRTNTb3ZKSmlSTEliaU9tTW51UGNHY3J3eVdrSlZiZUphcWN0aDBQdHpzc0ZRWUxzM0FpY2hJZ1J5QXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ea4835e9d24a36",
+     "date": "2026-11-12T19:18:00+00:00",
+     "titre": "OpenAI soutient des projets de loi sur le contrôle des exportations de puces",
+     "neuf": "OpenAI indique officiellement au Congrès américain son soutien aux projets de loi sur le contrôle des exportations de puces.",
+     "fil": "même soutien d'OpenAI aux contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzExQUE1b1ZBMWxtaWs4ejNQSi1qaDVEdjkzVU1rbkttbHMxNlp0UGdOZGpZQnhITmxkUlNxZk9fZXNoSk02UW1OSS1Ua3NQNmJRRnZvdW5udzBGUXVvQ1dUU215c0VJdVptNnBCMFZtdjN3b2lQQTg4bVRIVE1QbDEzR1dLUWdVUE5IbEN1UmpGQ25nTHdHTGNGLWNjSVl6RFlXdjFXdHJxMDVNdzk2c3V1V29wbEtBZkg4UHpUSFAzc29HcnR6RHU1ZzFwbGc5WkRTUXNhVHBTQmM?oc=5",
      "nb_sources": 2,
-     "primaire": true
+     "primaire": false
     },
     {
-     "id": "e969c32fe92ecc",
-     "date": "2026-12-03T05:40:40+00:00",
-     "titre": "SDK OpenAI v3.63.0",
-     "neuf": "Sortie de la version v3.63.0 du SDK OpenAI introduisant des limites de dépenses mensuelles par clé de projet.",
-     "fil": "Même suite des versions du SDK OpenAI avec la sortie de la v3.63.0.",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+     "id": "4bde4510419dbe",
+     "date": "2026-11-13T08:00:00+00:00",
+     "titre": "La Chine met en garde contre les contrôles américains sur les puces Nvidia",
+     "neuf": "La Chine émet un avertissement officiel face au renforcement des restrictions américaines sur les semi-conducteurs.",
+     "fil": "mêmes contrôles à l'export de puces Nvidia vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFnOVptNmRjNHNNRnJuNWg2RXFUOGlockk1THR3RnQwNlhfbTZiNnBWWXJERG1ZSURrcm9pcUd2TzlOdmNTZHM3RXRkUElLdkU1THJpX3hSR2dBVE1FUjZfUTdhLWJpTVRSTnRUWDFLdW5hNXMzMkExMXRrVGhucGp3WWhSM3Fk?oc=5",
      "nb_sources": 1,
-     "primaire": true
+     "primaire": false
+    },
+    {
+     "id": "7ea08bdfd8838e",
+     "date": "2026-11-13T09:29:27+00:00",
+     "titre": "Les contrôles américains à l'export menacent-ils des projets d'IA en Chine ?",
+     "neuf": "La presse s'interroge ouvertement sur la viabilité des grands projets d'IA en Chine menacés par les restrictions sur les puces Nvidia.",
+     "fil": "mêmes contrôles américains à l'export de puces en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcndpb1o5MzBqYVRTdWhRV1YwMlVxNjhBVjNudlBhYWlZUkx2SEFpcDdaRTZMOU5rZjZpQVBaVGplUDhNTEdHcUlaVmdkakxtRlVrelVXd2FNOHM0V25qOWRmQkV4LXBKR1lqd3h6OFJfVmtwY1VkcThSYnZMU2RQU29UZ19pU1JsTWJ4TFc1SzNuTkFqT2VmQUVFemhhZHVZTDFXNTFLQl9JaXY2aUZXUXpzMHdVQkhFaFJRUzhMcw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "842331a0ba5889",
+     "date": "2026-11-13T09:55:00+00:00",
+     "titre": "Les contrôles américains à l'exportation contournés par des projets chinois utilisant des puces Nvidia",
+     "neuf": "Une enquête de Reuters révèle que des projets informatiques chinois de grande ampleur continuent de s'appuyer sur des puces Nvidia, remettant en question l'efficacité des restrictions.",
+     "fil": "mêmes contrôles américains à l'exportation et contournements par la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcDZud0lrRml5RHJkNjA5TWtCWnNBTi13ZXBLZTJhVktYZFRzaU1QYjZwLU1qT1Rzcjl5QS01UmxNMkFoanZsYkk4Z2FxUnI0WGg1amVqZ2hnT1FJZFpnTXczbDVnd2JVWVgtdlZoazNaek1KdWc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "db79c2b19cc0d9",
+     "date": "2026-11-13T11:46:16+00:00",
+     "titre": "Les projets d'IA chinois menacés par le départ de Nvidia et les contrôles américains",
+     "neuf": "L'article souligne la double menace pesant sur les projets d'IA chinois, combinant le départ de Nvidia et des restrictions américaines renforcées.",
+     "fil": "mêmes contrôles américains à l'exportation et impact sur la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpiN1BZRjJOMmpqd0tTVmNtTUQwbjZOZHlUOXgxMkxIWW5BRUpoUTlFX19hdllycG9TWWJlTHJJRlJrTG0zZy1PZkc2NC1HT09Ra09YcktwREJDU2J2d1R2RmhTdmgtdXpxaHktR0R2VXRTVUFTSk9XTmRYN25mdzlRTjdHc045LUVjNW9HT3k0RTd3aERxOUltRFBlcFVMNmlr?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3c9f7d37b36f94",
+     "date": "2026-11-13T18:40:30+00:00",
+     "titre": "Des puces Nvidia interdites d'exportation alimentent les modèles d'IA chinois",
+     "neuf": "Des révélations confirment que des puces Nvidia restreintes alimentent directement l'entraînement de modèles avancés en Chine.",
+     "fil": "puces Nvidia soumises à des restrictions d'exportation utilisées en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2RjMXJ5cnYyUmVXT3FXVVVIeENJN0hQT3E0ZTg1YlpRSEItczBNaW1SZzlIM2hBNEZldVVzUjEwQzRDczhvVkQwMjZlLXh4U1pqd1NFcTFJOHh6MUMtQktSVmFmZUtzTUowb2hCdU1tVzY5NFFwWURpT3c5RW9zMUJOVHNvcG5aVG9lTUIzVUNqMW8yWkNzcXpidmtNRnlia3hySVpfbGRfQ3phbjJmbGZuYlhwS0E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "450231a9db8266",
+     "date": "2026-11-13T21:16:22+00:00",
+     "titre": "Des laboratoires chinois entraînaient des modèles sur des puces Nvidia Blackwell malgré les sanctions",
+     "neuf": "Des laboratoires chinois seraient parvenus à entraîner des modèles sur des puces Nvidia Blackwell malgré les interdictions.",
+     "fil": "mêmes contrôles à l'export sur les puces Nvidia en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2d0VmU0UHVrQlVvWElsNFVGTlhKcDc2YVR0SGxqM2dBUXlvSGpLZTNrbUhDTVhiLU0yU1lUamJ2MFpNc3V0SUxlY2xkc3dKemkxel9zbEVXaTVoVHhMdUliUERkZUNKQ2pvSnNKeUh3WDBXdkw1dVBQM09pMjBlSXdoc3JUOVpxZTZYZkphSVFzeDV5MkN5SGpLN0E3bmZVcnJtRThzNDJYSGNzSi1qUEdXUDZWYzRrbHY1RkVqeTA5WWxadzdTcE9USjMxVkZLU3p2cGZMODJpU1V5SDlBTDFyWUNnWXZpbGF1aEotVlFsMkU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e5fcd238ecb1eb",
+     "date": "2026-11-15T04:47:03+00:00",
+     "titre": "Règles strictes contre l'accès distant aux GPU Nvidia pour les entreprises chinoises",
+     "neuf": "Les États-Unis renforcent leurs barrières en ciblant la location de puces Nvidia via le cloud à l'étranger par des entreprises chinoises.",
+     "fil": "nouvelles règles américaines contre le contournement des sanctions par les entreprises chinoises",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwmnkw/rasa_will_cause_total_chaos_to_open_llms_and/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9ca72ff23970aa",
+     "date": "2026-11-15T11:00:04+00:00",
+     "titre": "Le Congrès américain envisage de durcir les règles d'exportation des puces IA après un scandale Nvidia",
+     "neuf": "Le Congrès américain envisage de durcir officiellement les règles d'exportation après un scandale.",
+     "fil": "mêmes contrôles à l'exportation et puces Nvidia",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxvZmxUQ0JxLVJuWmRILTBpbUwwbEMxbDV1bEhkYVdjdnl3WVYzWFBGZFhqckFER1JyYWptWEI3XzAzeEZ1dnZuSUdYVkFCdFZXTjVmMUxtVjJSc0dPZHR2R05TbE1mQzA0OU84TEdXd1I0UkFrS2Z0dDRIUXoxV2Y3b2o?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "d8d0fd0a55d0cb",
+     "date": "2026-11-16T08:00:00+00:00",
+     "titre": "Nouvelles règles américaines pour restreindre l'accès à distance aux serveurs IA par la Chine",
+     "neuf": "De nouvelles règles américaines ciblent l'accès à distance des entreprises chinoises aux serveurs d'IA pour contrer le contournement des sanctions.",
+     "fil": "mêmes contrôles à l'exportation et restrictions américaines",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcUk3QWgyeElRSjVVWmIwZDR4YURwWFl0am5NM1FtTjVrWlFUeEdOb2MxZzNhd1lIX3ctLVBibWRaWnpMQi13YU5HdWdha1RrcGtBUGgzeGZPYi13MFhzWWxlSlhiSDY5cHctWndFOWhfLUFiNmxKZ2tlRFczaGU2LWJWWTlTTUhYMlBKeEQwRnV2NGpGSHFLOHBBYVhRSXBkbERKanE5Z29RTU02N216OWJFd29MS202OXl3VFB1aXJxcEF0T205VmFVNTVmRklwSGVzWXRrQ0Y3SGw5UlY4dTFOaGZsLS1EZjZ6Y1g2el9PcmNlRHNFVjZaVzljOFpXWG9lT01XMFF4SVJMRDNmLVZ2TzUzMnczSVdLRUdmZnd6MHFiazVCN3dEdXFrcTA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "97fed349b59627",
+     "date": "2026-11-16T08:00:00+00:00",
+     "titre": "Les États-Unis renforcent leurs contrôles sur les puces IA",
+     "neuf": "Les États-Unis cherchent à bloquer l'accès à distance de la Chine aux puces d'intelligence artificielle, renforçant les contrôles à l'export.",
+     "fil": "Même politique de restrictions américaines sur l'accès de la Chine aux puces et technologies IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU3diZGZDaW14MTdtajJNSTFnMXF3MWtpODZRZDN3UVVRZXBwQllnQXFRRUFYbTAzQmJkLW1qTDAzZDhyYW54UjdBVjFrZVRzV3JiTVRTdmlybkVtRnZVSWlMTnFvYVp3dkFGeWhUVFdrUE1Na3E0WTVuekRuSm5jN1A2aDBnb1NjYXRhYmJfdjlBQWY1X093Q1hHTDM4ZzNhdlYwNVRn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bfe41222a5c1eb",
+     "date": "2026-11-16T09:57:00+00:00",
+     "titre": "Chute des actions IA chinoises face aux craintes de contrôles américains",
+     "neuf": "Les actions des entreprises d'IA chinoises chutent en raison des craintes persistantes de durcissement des contrôles américains.",
+     "fil": "mêmes contrôles à l'export de l'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnZNMl9tMHgzREZPWk5GVExiSFR1MkZ1bkx0d2pORzB4ejR0NlZ5ZzFuZFh0bFd5dnVUZjRhRE9zR3JROUhmaUY5VlF1azFYUGN4b2JGZHJ0MEdIWVBDREFyR1dfb2Q5VkFkVmYzMkhldl9kTFVTc2k1NllNWnUwdk5jS1oydkFwSm90RktlNnJUOGZ3bXV1Ui04YkpuTXlu?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "016e14b5029abe",
+     "date": "2026-11-16T18:51:20+00:00",
+     "titre": "L'administration Trump veut bloquer l'accès indirect de la Chine à l'IA américaine",
+     "neuf": "L'administration Trump formalise de nouvelles barrières pour bloquer l'accès indirect de la Chine à l'IA américaine.",
+     "fil": "mesures de l'administration américaine contre l'accès indirect de la Chine aux technologies IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFFpN3hkMjdrVkkxalhuQ1pVNHAwUDZBVXN6SWdpWWVhV2FwT3ZVcHBYMEhjeFdpNnJOWWVVYzlZbkJjeW1ZUVNGX21PNURhTm5WRWZtOV9QNjlWWEJIVDNnR0hIdG9BU0dOaXNSS1BBRkc2Zm93RnBFRjBaa3FXSzNJcHp3RGNJMUJZM3lSaTA5QmRDQXZVZ09oUzNwT25OdWZKQVJCSnROUmJfenBkZm9LbjM5ZS1NWldJ0gHAAUFVX3lxTE10UEozWGFqZ0ZQU1NjMVdxdDF6MVdnWUliaXlTZFRqYXFwcEhnaTZZTUdTTFowUHBUUDlZaVN5VmFhRzlVVlNVMVRZTzVXQlJLQ1EyUHpTOEw4T1owZ2NCdWtncWNISWFTSVFMMlAxNG9kbVFocEtGXzZrTlExazNPT2J6OVZvVTlBOERsMndxeXNRMEhXa084UXZkTy1FSHFKWFJTMFBZRE0yTkQwX09WWV94MFFrWUVqWDNLc0dsdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9167b5703e35a6",
+     "date": "2026-11-16T20:08:56+00:00",
+     "titre": "AI Remote Access Rule & RASA: Export Compliance Guide - Kharon",
+     "neuf": "Publication d'un guide de conformité sur la règle d'accès distant à l'IA (AI Remote Access Rule & RASA).",
+     "fil": "même cadre des règles d'accès distant et des contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY1VnSGtfQjcydUxYeFFzR2VrTW9ZSVFxc0VKMlNxbXdKakc5WkNIYUE3YW1TMW0tbmg5eDhpTzUySl9pU3FpT1NrWlJ3ejQ4X3ZHXzdtcV9SV2s5VmpvMDdkUmlLeTFWTXRwWWh1ZGpzQUV2cWZZY3lSaC1VNHBoTFQ3NnlaQy1ZcG40RXNQSm9LQVY5alR5Qmx2LUJRc2ZkeVJSQUVzUVBfZk9LSjJYR1FrZm16MVhDMHp0LW8wdzNaVW92ZGlVOWI4UTNXSWo1TlFuTGlvUnFEcXZQTDYzSTVPUDFaMW8?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "46bc37fc07c1cf",
+     "date": "2026-11-17T16:28:58+00:00",
+     "titre": "Nouvelles restrictions à l'exportation imposées sur les puces IA",
+     "neuf": "De nouvelles règles d'exportation strictes sur les semi-conducteurs d'IA sont entrées en vigueur.",
+     "fil": "Mêmes nouvelles restrictions d'exportation sur les puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSENWV1MwQ3lSVDNrY3Y5TWgyNHZDUWs3NXpKLWRlVE04a3VzNG5lTE9OS25IbEdNMF9XMTBna2hFdnFteEtDMFYyb3QwYjVpUHU2SUtBXzYycGxIQXlHSzhvNmNpSXFVTjNycE5lS1NlRndwQ191SkE0R3l0aERMTU45TEw4VWJxZjhGTHZrNlR1QjVIZFRmWHN6TW1fNzRueWJMektoR19wY3I2aVpOSEZhUDRFZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9d9d5a4c391f33",
+     "date": "2026-11-17T19:14:46+00:00",
+     "titre": "Alerte sur les contrôles laxistes des exportations de puces IA",
+     "neuf": "Un représentant américain alerte sur le manque de rigueur des contrôles d'exportation de puces.",
+     "fil": "Mêmes contrôles à l'exportation et puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNGdoZ2VEekpIdkFEX1BUdGxJVjR3SkdpeEJidUF5QUR6bEhHZU40QWxlS2UzV0VCOXpiRG91blpqckNyd215TG5KdGdvSmExa3BnelpsTmhVNzQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "18cb895feb7e68",
+     "date": "2026-11-18T00:22:23+00:00",
+     "titre": "Les États-Unis restreignent l'accès distant aux puces IA avancées",
+     "neuf": "Le gouvernement américain restreint l'accès distant aux puces et abroge la règle sur la diffusion de l'IA.",
+     "fil": "mêmes restrictions et règles sur l'exportation et l'accès aux puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTENidkgzNlk2VWxOSE5OUlVJdVJISkZNU2lTLVhjUFE0b3FaYThNUVlnSnA0Uk8yQy0xTXVxOEgyZ1NOVFd0M01oQWlHX2hNbzJMOG1JcW5HNUR0X09GN1ZCY2NyeGVGdDRobVB2d2IyUzljalp0MVFOYUROWHFuTk0waThtVkpJYXdjTTNBeERGczluVXpvbFlfRjRxVVBIZmdWMHU1bkJCY1NfOEFXSDI3OVVDQjdEUWRha3dYM3JXMk4wTWFKdFE3aU5MNHlQZWF6MEkxTVFvaE43ZDhRVUNYWUdPaU1UZzJlR1lyUmdqMEJhakRr?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e72f18fd0251cd",
+     "date": "2026-11-18T04:10:40+00:00",
+     "titre": "Extension des contrôles américains sur les puces IA en Asie du Sud-Est",
+     "neuf": "Les restrictions américaines sur les puces IA sont officiellement étendues à l'Asie du Sud-Est.",
+     "fil": "mêmes contrôles à l'exportation de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNW4zMmVpcWFHRzNfQm1xVnZlem1WTDJvVFlrbHFoM2RaZ1lZcW9QaGxwUXFQR0V5dVhGYTZpV05kbWlpM09KU3dfcFNfUS1ncEN4TGFCUDUtc0cyOFlHdk9lX0VRdEpweFZCQ0FR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8dd8752cc2803f",
+     "date": "2026-11-18T04:15:00+00:00",
+     "titre": "S’pore can facilitate US checks on AI chip use, won’t allow circumvention of export controls: PM Wong - The Straits Times",
+     "neuf": "Singapour s'engage à faciliter les vérifications américaines et à empêcher le contournement des contrôles à l'export.",
+     "fil": "mêmes contrôles à l'exportation de puces",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUVmSnNaLVByVmtUOGkwdXpTSThnd0NRRTBMMHdtZnVOSEJwMFRYcnczTzlvMzlXVkJIWkVGeFhvVHZCNlhGbkhCVDJMdkM0YTBHWG1jV2xzNVR1cldQczlQM1laekR1SGdkc2pDZEhCYlJta0RVMGV4OEdZS24yYU1ldVBRanBsemNtZ1pxVTVXWWNxcXdHWUNsd1JSNXpNS2E2eXREOVp5QlZZd1AybjFsUWxmcDNHcDE1QnVCLXVPT25yRlFaMXJQaw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "72210fa035baec",
+     "date": "2026-11-18T09:21:57+00:00",
+     "titre": "Nvidia stoppe ses livraisons de puces IA vers la Chine suite au durcissement américain",
+     "neuf": "Nvidia stoppe net ses livraisons de puces vers la Chine et Pékin menace de mesures de rétorsion.",
+     "fil": "Mêmes contrôles à l'exportation des puces IA de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04ZzRsQnpmR3FsSGZFT1dVNDdkN2F5dFdwbldPblhRNVgwVnZJMHVoamd3RE1lMy15NXhTWGkzYW9IUDBnRERraTN1MmVrdlptbWxTWEhYVVNXd1owWWdWSzVR?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "793a042f12c8a0",
+     "date": "2026-11-19T22:21:54+00:00",
+     "titre": "Autorisation de ventes de puces IA américaines à Alibaba et Tencent",
+     "neuf": "Les États-Unis approuvent officiellement la vente de puces IA à des entreprises chinoises comme Alibaba et Tencent.",
+     "fil": "mêmes contrôles et dérogations à l'exportation de puces IA vers la Chine",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHBwaTNEcUhVcC1PcUJxbFdYVVgwMl8ybHJCWExQOC1iSVBQQUt4dzRwVWRJQUFCQ3BheTFwVzlVS1VXWTF2RUFZd2JqbXlVcnh6VHEwX2l2NVpzdFBOLVdISDBwbm1LdzNMalQ1NkdYZWowYVhjQmQzcW4xcnBTRl9mUUJEUHFVTV92dEtielJjWW9fQnltZElRaEtKM1ZVcG0ySC1iWU9sVHc5ekhmdlF5TQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7197b3673b73c7",
+     "date": "2026-11-19T23:46:03+00:00",
+     "titre": "États-Unis : approbation de puces IA pour la Chine incluant des firmes liées au Pentagone",
+     "neuf": "L'administration américaine aurait approuvé l'exportation de 880 000 puces IA vers la Chine, incluant des firmes liées au Pentagone.",
+     "fil": "mêmes exportations massives de puces vers la Chine",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc21zakhJNUJka3BGVEhWX0J5OTdpdnljR1pQTER4REJOSFJjeDJZQWQ2VkFZNzJ5N2x0TURLZFkyUUNXSXVQRVY0Z2ZqXzZoZGR5SE1RcjBBTUw3UFI4RzI4SFFmcnRXT2FyazIySENIQkpkYjJQUXlRMzR2SkZDRG9iRmZ4Vk5kMXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a565b35a03f6ac",
+     "date": "2026-11-20T20:26:12+00:00",
+     "titre": "Tencent face aux investissements massifs en IA et aux contrôles à l'exportation",
+     "neuf": "Analyse de l'impact des restrictions à l'exportation sur les dépenses et le retour sur investissement en IA de Tencent en Chine.",
+     "fil": "Impact des contrôles à l'exportation sur les investissements et le cloud en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdnNwbW5walVXSjhITFBaWG1wUHRxTWJ3NXhJVEtiaVdlOTlYVlJPMTdDaE5admRqbW10UHI3WmdBYUZhb2lVSllsWnNnOG14VVYybDQ3d2ZRa3dYQzVNbVFnQmdFdmtWT3FFU0hId0Q5RUlPN3VCNlhzOHZIbkluVHFqWWJNbE9tU1hlbmdiVGNneGhFMXY0X0R0ZTAwYnhobDM1MVVFaEF5MzRmNzd1WUVJRmd6cjdqalFQN1czaWZaWU9BYnlv?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d991c02e332e25",
+     "date": "2026-11-22T07:33:02+00:00",
+     "titre": "Alibaba accélère sa monétisation malgré les contrôles à l'export",
+     "neuf": "Alibaba poursuit la monétisation de sa division IA malgré le maintien des contrôles à l'exportation.",
+     "fil": "mêmes contrôles à l'exportation sur l'IA en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3hwU1QwNktJZFFOMHZBUjBhbUF2S3VYT2M0WVo3alRNbFIxUTJzdC1PTjluNV9mbzc4azJfUEd0WE1KbXoxLVVGM1hBSlhTSTI1WXRFOXphVUlTNnhJRjNHUUZ1VUh0MncwbEEzY0h6bllOZU90X0MxbHZJOUN1WE14c0U5LTZSMDFGVkpOQ0VadGIyZnMtYjRocFNBZjRSZmFzckZ6M19wLXlIV1JsOXpKTXJ1SnJENjVmbmVB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7515f5121abc9a",
+     "date": "2026-11-25T20:15:00+00:00",
+     "titre": "China’s AI constrained by U.S. export controls - Washington Times",
+     "neuf": "Point sur l'impact persistant des contrôles à l'exportation des États-Unis sur le développement de l'IA en Chine.",
+     "fil": "mêmes contrôles à l'exportation et restrictions américaines sur l'IA en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0RkYUdxaEp2S3p1ZEc3dk9wZGRSb0RGeUFTdmxrRnZER2R1dWRtQmFfRWd6eWZtSVVRV1hTN19OUVN6MTZ0MTZnTzUtNlgyQWZVUm5xWTBEYktfY1hMcnR6WTZxTW1rSEFtZVRSaTA5M0p1OF92Zk13TVFrcDRDcUMxVGVVVUdFd0RLX0ZFOWRmaHZP?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "75529b48bd64e8",
+     "date": "2026-11-26T07:19:00+00:00",
+     "titre": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters",
+     "neuf": "Rapport exclusif indiquant que les restrictions américaines sur les puces et la distillation menacent le développement des modèles d'IA chinois.",
+     "fil": "mêmes restrictions américaines sur les puces et menaces pesant sur le développement des modèles chinois",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9dc00fc6cd3982",
+     "date": "2026-11-26T09:51:23+00:00",
+     "titre": "U.S. Chip Curbs Stall China AI Development - Businesskorea",
+     "neuf": "Un nouveau rapport confirme le ralentissement de l'IA chinoise sous l'effet des restrictions américaines sur les puces.",
+     "fil": "même impact des restrictions de puces américaines sur le développement de l'IA chinoise",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzE5amhRY0hVek9NMWNmRy1vRmQ5d0ZSbGtGazZlQS1PRnFhZjF0SlVYUUFlRkFNLXBHemlOY3p1VEZSbnRGSTdEaDNDVjJuaXd6WmduT2pkZjVkZ3ZCbWFETVUxN1JXWUFTZEltTzhvQTlv?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "a3d071a625b8bc",
+     "date": "2026-11-26T11:31:37+00:00",
+     "titre": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
+     "neuf": "Des acteurs chinois comme Z.AI et Moonshot alertent sur les retards pris sur leurs modèles face aux restrictions de puces.",
+     "fil": "même impact des contrôles sur les puces pour les acteurs chinois comme Moonshot et Z.AI",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVENaTUJjQ0trZ2NQMG1FdkQwT0ZkcXNHbGhHVmstbjRBbXFPQnhOUVZvNVlOWXo2UGxybkI0NXRjZ3JQbXg1azUzM1ZBQTFmZzVpVnQ1bzgxUHMyZHlqbW5LZW9hREptN05jLWhxOUxkQVpNUGtXalk0OTNVS09LWTBuSkpwelVxczJjQ29oNHVqT3owWk9sU2dNS1FQS0taaXpibkkwVEowZ282MzRCS0plakpiejUwcXQxVWJfeDBEOXdRUGRDMVctSzE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b973867f3da78a",
+     "date": "2026-11-27T15:00:00+00:00",
+     "titre": "Les ambitions de l'IA chinoise menacées par les contrôles à l'exportation",
+     "neuf": "Les ambitions de l'IA chinoise subissent de plein fouet les restrictions, accentuant un retard potentiel estimé à neuf mois.",
+     "fil": "Conséquences des contrôles à l'exportation sur l'IA chinoise",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMikANBVV95cUxPdVBURHZDUGJ6UlM4Wjh3M0VhLXpIMUoyaEsxeEs0SzlTcEE5MmljQjE3M3o2TDQ1QjFTRVl5MElYTEJaRHFYclZOQVZEZXBNOU1ha29rNHpuVlNpQUl5bWdDRWFKSjlFZExDQVlKWU9hc1g4NXdLWVJtaGE5d0ZsNnhjeXc2RzJMNEhvY1ZoamZLSmRqOTFZSlZfZDEzQ0k5NFRma0hrdVRSSWdyNkRVVDltN18wS25CWTZsLWZLVXJtOXYwRkpaMldESEVYZnpUMmpjUjNScVVfRmRXMzFpbmJDWkYtQVpzeHNud1RzS0pxLVRfdlpPRlhxYmZwNmhXM2d3Tk1wclA5Tk14WEtGemVGTlplZkxJYmhVTm1xQ05NS3JwejVDMlVtZ08wZ2xNU1k2SHM4M3lMczRub25WM0FTRDViU09Ra3dpbkRaengzN3RpMU00RmVFaHJMYlpjV1RXd21CV0l0T2t4UnNyb2FOSVNKc29TRkZuOEd2STRvSlhqSmd5TlIwNU9yNWVu?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4f1b9b3c755491",
+     "date": "2026-12-02T22:52:00+00:00",
+     "titre": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them - The Guardian",
+     "neuf": "Un rapport détaille les méthodes de contournement (contrebande, location et stockage) utilisées pour importer des puces d'IA malgré les interdictions.",
+     "fil": "Mêmes contrôles à l'exportation et sanctions sur les puces en Chine.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTk9rNjJNcTBGZDZkNXlfR3pGeVJ0UUNTSTctelhBLS1TU2VfaHVuSVRpRmxaQUxScEVnRl83c3FXaXFlcDY5REZjbUduM3NyU3RXSzhSUjVuWnBUcE1kMV9qaUJLaGJXdE9GLUE1UlktYm5SZm5HS2VDckhYMS1vYVFxTUJNTWVTNG5tSmFDR1c4ZUJHdWVMX1ZubnNmZkxiMzBVN0xXQkl6OUx4YkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "deepseek",
+    "ue",
+    "mistral",
+    "nvidia",
+    "openai",
+    "usgov",
+    "alibaba",
+    "moonshot"
+   ],
+   "audit": {
+    "le": "2026-11-29",
+    "n": 56
+   }
+  },
+  {
+   "id": "h_caeda961bb",
+   "titre": "Déploiement et démocratisation de l'agent OpenAI Dots",
+   "resume": "OpenAI poursuit l'expansion et l'intégration de son agent autonome Dots pour les abonnés ChatGPT Plus, tout en prévenant que les limites d'utilisation actuelles ne dureront pas.",
+   "creee": "2026-12-02T21:37:58.119678+00:00",
+   "maj": "2026-12-02T20:07:11+00:00",
+   "episodes": [
+    {
+     "id": "472e764eb88a46",
+     "date": "2026-12-02T00:00:00+00:00",
+     "titre": "OpenAI déploie son assistant proactif Dots pour les abonnés Plus",
+     "neuf": "L'assistant proactif Dots est désormais accessible à l'échelle mondiale pour tous les abonnés ChatGPT Plus.",
+     "fil": "Même déploiement mondial de l'assistant Dots pour les abonnés Plus",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "a7ba952ed867e5",
+     "date": "2026-12-02T01:05:00+00:00",
+     "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+     "neuf": "L'agent Dots et ChatGPT étendent leurs intégrations d'entreprise grâce à un partenariat avec Salesforce.",
+     "fil": "Intégration des workflows Salesforce dans l'agent Dots et ChatGPT",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/expanding-our-salesforce-partnership",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "0497202c14d617",
+     "date": "2026-12-02T14:30:00+00:00",
+     "titre": "OpenAI just dropped the cost of Dots by $80 a month",
+     "neuf": "OpenAI rend ses agents Dots accessibles dès le forfait ChatGPT Plus à 20 dollars par mois, baissant considérablement le coût initial.",
+     "fil": "Baisse de prix et élargissement de l'accès aux agents OpenAI Dots",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "fa9d6df69c2fbf",
+     "date": "2026-12-02T14:30:00+00:00",
+     "titre": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share - Business Insider",
+     "neuf": "ChatGPT atteint 100 millions d'utilisateurs payants tout en étendant l'accès à son agent Dots.",
+     "fil": "même expansion de l'agent Dots d'OpenAI et stratégie commerciale",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1hERXZfY0FJTFNaU2U4cTZDTWNqbzIzMHdwYmt6ZlVsc0RaZEI4QnB5Uk85V1p1c2tuUzdvWG82SWRfOGp0bk9LSjVYWnBzUWpTbzdwbk81VTFibUVfazhQXzFhMW5YM05oSnd0aG1FN09xZFlQV0Z4VHNsa2l6Yw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e4000a8892dca3",
+     "date": "2026-12-02T14:30:17+00:00",
+     "titre": "OpenAI étend le déploiement de son agent persistant Dots",
+     "neuf": "OpenAI élargit l'accès à son nouvel agent autonome et permanent baptisé Dots.",
+     "fil": "Élargissement du déploiement de l'agent persistant Dots",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8bb2a58043e378",
+     "date": "2026-12-02T16:48:29+00:00",
+     "titre": "ChatGPT Brings Redesigned App to iPhone Duo, Expands 'Dots' Access - MacRumors",
+     "neuf": "ChatGPT déploie une application redessinée sur iPhone tout en élargissant l'accès à l'agent Dots.",
+     "fil": "Mise à jour de l'application iOS ChatGPT et déploiement élargi de Dots",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXlEUG1LMllzNUZEaTItSzFuSm5MWEpjT0w0dFo4VjkzRlp3dUFSUFJQVjI5UWZ5YlljWHRSS0R0RXc2RGE3b0tkTmdnbWpyQnhRZk5MT3kxV0hXNkVJeks5VUpaT0xRZFVzMk50Y3NPdU50ZkVEeXRaR1RER3JPcVJrVzVTRTA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "27c806317960ba",
+     "date": "2026-12-02T20:07:11+00:00",
+     "titre": "ChatGPT Plus now gets Dots, but OpenAI says its generous limits won't last - MakeUseOf",
+     "neuf": "OpenAI prévient que les limites généreuses d'accès à l'agent Dots pour les abonnés ChatGPT Plus ne dureront pas.",
+     "fil": "Même déploiement et accès à l'agent Dots pour les abonnés ChatGPT Plus.",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BUWRKNXZSNEZQMy1tVWJ6Y0tSbUk2VXpXNVhESi0tWXJLSTE5MURfb3pYMHAzcC1BMlNxNzFBS1dpdDktTWZHTlBWWVlPY1Q4akZBY1BnMnhfS0lRaTNLWkFtNUNkVDRtYTNtQWx6XzhJMXdrbWc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
     }
    ],
    "statut": "active",
    "societes": [
     "openai"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 9
-   }
+   ]
   },
   {
    "id": "h_5e0762833f",
@@ -5263,131 +6244,6 @@
    "statut": "active",
    "societes": [
     "google"
-   ]
-  },
-  {
-   "id": "h_caeda961bb",
-   "titre": "Déploiement et démocratisation de l'agent OpenAI Dots",
-   "resume": "OpenAI franchit le cap des 100 millions d'utilisateurs payants tout en poursuivant l'expansion de son agent autonome Dots. Intégré à l'application mobile et enrichi de nouveaux workflows professionnels, l'agent s'impose durablement dans l'écosystème ChatGPT.",
-   "creee": "2026-12-02T21:37:58.119678+00:00",
-   "maj": "2026-12-02T16:48:29+00:00",
-   "episodes": [
-    {
-     "id": "472e764eb88a46",
-     "date": "2026-12-02T00:00:00+00:00",
-     "titre": "OpenAI déploie son assistant proactif Dots pour les abonnés Plus",
-     "neuf": "L'assistant proactif Dots est désormais accessible à l'échelle mondiale pour tous les abonnés ChatGPT Plus.",
-     "fil": "Même déploiement mondial de l'assistant Dots pour les abonnés Plus",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "a7ba952ed867e5",
-     "date": "2026-12-02T01:05:00+00:00",
-     "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-     "neuf": "L'agent Dots et ChatGPT étendent leurs intégrations d'entreprise grâce à un partenariat avec Salesforce.",
-     "fil": "Intégration des workflows Salesforce dans l'agent Dots et ChatGPT",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/expanding-our-salesforce-partnership",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "0497202c14d617",
-     "date": "2026-12-02T14:30:00+00:00",
-     "titre": "OpenAI just dropped the cost of Dots by $80 a month",
-     "neuf": "OpenAI rend ses agents Dots accessibles dès le forfait ChatGPT Plus à 20 dollars par mois, baissant considérablement le coût initial.",
-     "fil": "Baisse de prix et élargissement de l'accès aux agents OpenAI Dots",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "fa9d6df69c2fbf",
-     "date": "2026-12-02T14:30:00+00:00",
-     "titre": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share - Business Insider",
-     "neuf": "ChatGPT atteint 100 millions d'utilisateurs payants tout en étendant l'accès à son agent Dots.",
-     "fil": "même expansion de l'agent Dots d'OpenAI et stratégie commerciale",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1hERXZfY0FJTFNaU2U4cTZDTWNqbzIzMHdwYmt6ZlVsc0RaZEI4QnB5Uk85V1p1c2tuUzdvWG82SWRfOGp0bk9LSjVYWnBzUWpTbzdwbk81VTFibUVfazhQXzFhMW5YM05oSnd0aG1FN09xZFlQV0Z4VHNsa2l6Yw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e4000a8892dca3",
-     "date": "2026-12-02T14:30:17+00:00",
-     "titre": "OpenAI étend le déploiement de son agent persistant Dots",
-     "neuf": "OpenAI élargit l'accès à son nouvel agent autonome et permanent baptisé Dots.",
-     "fil": "Élargissement du déploiement de l'agent persistant Dots",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8bb2a58043e378",
-     "date": "2026-12-02T16:48:29+00:00",
-     "titre": "ChatGPT Brings Redesigned App to iPhone Duo, Expands 'Dots' Access - MacRumors",
-     "neuf": "ChatGPT déploie une application redessinée sur iPhone tout en élargissant l'accès à l'agent Dots.",
-     "fil": "Mise à jour de l'application iOS ChatGPT et déploiement élargi de Dots",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXlEUG1LMllzNUZEaTItSzFuSm5MWEpjT0w0dFo4VjkzRlp3dUFSUFJQVjI5UWZ5YlljWHRSS0R0RXc2RGE3b0tkTmdnbWpyQnhRZk5MT3kxV0hXNkVJeks5VUpaT0xRZFVzMk50Y3NPdU50ZkVEeXRaR1RER3JPcVJrVzVTRTA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "openai"
-   ]
-  },
-  {
-   "id": "h_3fef5c5516",
-   "titre": "Partenariat élargi entre AWS et Anthropic",
-   "resume": "AWS et Anthropic renforcent massivement leur partenariat stratégique. Les clients peuvent désormais déployer pour la première fois les modèles Claude directement sur site (on-premises) via AWS et accéder aux nouveaux agents sur Bedrock en préversion publique.",
-   "creee": "2026-12-02T21:37:58.119678+00:00",
-   "maj": "2026-12-02T15:08:25+00:00",
-   "episodes": [
-    {
-     "id": "7da491cde3f654",
-     "date": "2026-12-02T14:00:00+00:00",
-     "titre": "Anthropic Claude disponible sur site pour la première fois via AWS",
-     "neuf": "AWS propose pour la première fois les modèles Claude d'Anthropic en déploiement physique direct sur site (on-premises).",
-     "fil": "Premier déploiement on-premises des modèles Claude d'Anthropic via AWS",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c75c706e144dad",
-     "date": "2026-12-02T14:00:05+00:00",
-     "titre": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
-     "neuf": "AWS et Anthropic renforcent leur alliance pour étendre l'utilisation de l'IA à un plus grand nombre d'organisations.",
-     "fil": "Extension du partenariat global entre AWS et Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a7e8ff877254fb",
-     "date": "2026-12-02T15:08:25+00:00",
-     "titre": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha",
-     "neuf": "AWS introduit les agents Claude d'Anthropic sur Bedrock en préversion publique.",
-     "fil": "Disponibilité des agents Claude sur AWS Bedrock en public preview",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDV3TE83c1JVSFJIT2kwUW9iYTNIU2hPZl8tRlU3cU9TV2RrdHBmcEZhMzhBVFpQU05kbDVYMWo0MXdyeTMtQkppNFRfSTYwcTFid0RYYThHNDhXdDhLZnFOeEFBUkQ4UWVuOW1sZmFkRE1vZTRTTGtFMnpaSV9seUZYOTN6VkttQWlrREpjMzRlRjRhdU9GZmd2T1dBVGpqTlMwbg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic"
    ]
   },
   {
@@ -6785,646 +7641,6 @@
    }
   },
   {
-   "id": "h_c4961b9682",
-   "titre": "Contrôles de la Chine sur l'export d'IA",
-   "resume": "Les restrictions et contrôles à l'exportation se poursuivent, les mesures américaines sur les puces et les évolutions politiques introduisant de nouvelles incertitudes dans le développement des centres de données en Chine.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-11-27T15:00:00+00:00",
-   "episodes": [
-    {
-     "id": "751a7e7d96a765",
-     "date": "2026-10-16T07:00:00+00:00",
-     "titre": "La Chine dévoile un projet de contrôle des exportations d'IA et de puces",
-     "neuf": "La Chine publie un projet de réglementation spécifique visant à encadrer l'exportation de technologies d'IA et de puces.",
-     "fil": "Projet de contrôle des exportations d'IA de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFJrS1d0QjRNNDFCeDlGc2x2cHJhTWN6SEJtWjFucjRFWnc2LWlUMFFMbjFuX3BOWGpJcVhLdnVRRnFjaUVpRXh0UHNQcWl6UkF3clZ3VExPc1dVX1hvc2o4Tnl3Mm15VE03Y1h6NHJzU3hnUmlFWlpha0hkeElUaUg1SFY?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "312d9d2bf59580",
-     "date": "2026-10-16T18:18:10+00:00",
-     "titre": "La Chine prévoit de durcir ses contrôles sur l'exportation d'IA",
-     "neuf": "La Chine planifie un renforcement de ses restrictions visant les modèles open-weight et des technologies clés.",
-     "fil": "Contrôles à l'export de l'IA par la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU1Eb2ZqTHBnQlJISXdubUVnNHZLTXJOLXlpdDI3cFlRWjZLOUpWRGpCTTgwTmZZZk1ydlRSQnVnV29sZTJwSF9LOWxnbktBejZYeGhpN1lINUxEVlRDb2xON2JJekdvdXo1dzB2VzBjOV9TR3NzSF85Z0dYc0N1NzVhWU5OU3kyZTNHSEE2ZFljX1RJdFFyWXBHdmExekZ2X0tPTUI5U1AzRUxWWkl6MENR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4c1e5451ed96c6",
-     "date": "2026-10-17T12:00:11+00:00",
-     "titre": "Impact des interdictions d'exportation d'IA chinoises sur les technologies à poids ouverts",
-     "neuf": "L'examen s'élargit à l'impact potentiel de ces interdictions sur l'avenir des modèles à poids ouverts.",
-     "fil": "mêmes projets de contrôles à l'exportation de l'IA en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXBIUWJVblVDTjRuV2xFYlJPd3E1bE5jdlVENVd1ek9CQjBleGJCTkItcERIT296NDNkcjQzMmJneU9RbDB3WWZrM3FBSHJvV0FjTmRWVUhHaXBQdHB6UDJuUTV1LXNwSnlqeW1hODZaclliY2pkN2FNcVA1R0RVNlNBMjRxWEQ4N3ZKNVhETGhpNHE2NUxVcnlicUtnNmpEVFdTMFNwbENtYUZkMThLX1h0czNNSDRoYlVyLVNXa2xoVVNDZFZOT1FuWTFhQmpuSVBEWjBn0gHWAUFVX3lxTE9kTHd4Z0laNEp1endfeXl3Tnlad1N4TGpDWWRCVHBRVGU5SWp6RS1EaWtOSHZxczdzeE5nSzhJNmhtbjVCWW9pOHBINHQzR2R6STBOTG1DalFtcWktSjEtbG9yTmFFY1liZnR6Y1FGZTFvcURSY1lKeFdJdk9OUmRldENHeUhBZXN4S2Vra0VPdG50VUg0cmtxTm51R1BJUlQtWXZaemtnWndzY19EWk9WczU2b2RiME1UNWFIdDZKeWtnSmlnSWJONkEwbUx0dVNzdUI2OGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f16f6a62981a38",
-     "date": "2026-10-20T10:30:00+00:00",
-     "titre": "Pékin restreint l'export de technologies d'IA sans toucher aux API de DeepSeek",
-     "neuf": "Pékin officialise ses restrictions sur l'exportation de technologies d'IA tout en préservant l'accès international aux API et modèles open source de DeepSeek.",
-     "fil": "mêmes restrictions de l'exportation de technologies d'IA par la Chine",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/pekin-veut-restreindre-lexport-de-23-technologies-dia-sans-toucher-a-lapi-de-deepseek-et-qwen/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5bd5883a528400",
-     "date": "2026-10-21T13:43:39+00:00",
-     "titre": "MOFCOM's New Rules and the Future of Chinese AI - ChinaTalk",
-     "neuf": "Nouvelles analyses sur l'impact à long terme des règles du MOFCOM concernant les contrôles à l'exportation d'IA en Chine.",
-     "fil": "MOFCOM's New Rules and the Future of Chinese AI",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOREZsUnBob1FqbWpTTW1EMUE3TkN2Zmg4VUJrbE9KbDN5MUdWWFltczkwQWVpT3JlTlFtY1RqRFNtQkR2SDR4RkhiaHFmUVpabnJURS1kVVVxSUhpNll3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4be15d91491dd9",
-     "date": "2026-10-22T14:27:36+00:00",
-     "titre": "La Chine s'oppose à l'interdiction de DeepSeek par les États-Unis",
-     "neuf": "La Chine s'oppose publiquement à l'interdiction de DeepSeek par les États-Unis tout en préparant ses propres mesures réglementaires.",
-     "fil": "contrôles à l'exportation et position de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXRNeUp2UzVnTlhiZXJNZENRTmREWWMxVFYyLS1IdndIX2pqU19PSW1SdDgtLXEtb2hVZ05BS1NlV3gxdlNZc1J3enBiY1ktZEZidmFsTVJfVXBpcU9kYTR1VUQxYVpWSm8xTHZCd09pMzRpWHdIcElkNHpBR2ZreWZldmZGNVpSd2FCTms5bGhtX0FDNURiWVRn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "75f0d8b919659a",
-     "date": "2026-10-22T17:07:31+00:00",
-     "titre": "DeepSeek et MiniMax valident les règles chinoises d'exportation d'IA",
-     "neuf": "DeepSeek et MiniMax obtiennent l'autorisation officielle pour exporter leurs modèles.",
-     "fil": "même application des contrôles chinois sur l'exportation d'IA",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xcoelw/deepseek_and_minimax_clear_chinas_ai_export_rules/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8d092d29f2024b",
-     "date": "2026-10-23T07:10:34+00:00",
-     "titre": "DeepSeek et MiniMax obtiennent l'approbation pour un usage mondial",
-     "neuf": "DeepSeek et MiniMax reçoivent officiellement l'approbation pour l'utilisation mondiale de leur intelligence artificielle dans le cadre des contrôles à l'exportation.",
-     "fil": "même approbation pour l'utilisation mondiale et export des modèles DeepSeek et MiniMax",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxoTk9BS0J1SUxMSzJCSGpQMl91ZTlfTzk0OE5EdFp4REZRV0EwRUk0ZlU2MVBzcmVuN0VlOWNpaXQxOFd4RWxVc0pKajdYUHNDT2JSRXlERmxDLUZucEtmNTVKNEo3Z09vdVN0U3VhLTNZck5uelFGOXVkZnd2bHFLN1VhaFZ1MFNxVGZFeXpCdV9SZk5Sa0N2NVlPWmsxSzlLTHF3U3I5TDhNcTRLWER4dmRkRjVXQXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f3d45600f3b941",
-     "date": "2026-10-23T10:22:30+00:00",
-     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
-     "neuf": "La Chine envisage d'instaurer de nouveaux contrôles formels ciblant l'intelligence artificielle, les sciences de la vie et les technologies photovoltaïques.",
-     "fil": "même politique de contrôles à l'exportation de la Chine sur l'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVWtCTld5UTJnajEycGpGcEF6NWFBNGhmNlowYkJNVXZEZDF0WG5zdG5FNVBXdXZ1NmppTnI5Vi0zSmVuTHFRSEN0Vk5kU2RnZFVjbFVnaWltZzFUb1hCQ0pLY1lBYnl2eDlJYlFkOU1QX3dmV1ZJMGwtcUtWeGNkVHRjU1dkLUFGVDB5RVc0OFktUnVOZlBudV8zOTJNNFRXYXpFMnhoTGNKSTFlQTRhWUVnbG1BX1I5Mm9Wcg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b410f5938b6955",
-     "date": "2026-10-23T19:18:13+00:00",
-     "titre": "Nouveaux contrôles à l'exportation de la Chine sur les drones, l'IA et les terres rares",
-     "neuf": "La Chine officialise et élargit ses restrictions à l'exportation en y incluant l'IA aux côtés des drones et des terres rares.",
-     "fil": "nouveaux contrôles à l'exportation de la Chine sur l'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmk4QjFka2xrVXpDR3RpbkdSOXhZX0kwQXJEclNndGlxa29RVVNQOS1oQl9WcFdVWkdwd1VDd3ZPOXZKRXpXZ0NjRmRTZjdGYjJaZjc5TGhNQ2VIX2NJTGJlX2NjQVVFUFBLSzhWZGdhelFXT1U2c2stVnhfVnRhWjVTeTA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6c0cc7da9615ae",
-     "date": "2026-10-26T12:00:00+00:00",
-     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
-     "neuf": "La Chine propose de nouveaux contrôles à l'exportation ciblant l'intelligence artificielle et les technologies biopharmaceutiques.",
-     "fil": "Contrôles de la Chine sur l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQUluM3JRMHRybHBfX0VRX2dPMTRaVEpldTJSMVo5RURBQkYyMzVZOFhTaDU2NmE2dEdEZmNsSzdLWmhQTHd0VnE3c1NEa3pfMTIyRnRCY0xIMk0zaVhNT3hzVkF0SWxqNzg0eklBTEFVZDE2NmhhVzhpemxndC1vN3V5Y1V2blFLM0t6c2h1bXRobUhPM1VDMWlxb0VTT0dBUnJrVWg3eTFGUTNRTlJRM0M4eWdrY2EtOVF3VWU3YkdrdUU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1c6375f91964e",
-     "date": "2026-10-28T07:22:16+00:00",
-     "titre": "La Chine instaure de nouveaux contrôles sur ses technologies d'intelligence artificielle",
-     "neuf": "La Chine officialise de nouvelles restrictions concrètes sur l'exportation de ses technologies clés en intelligence artificielle.",
-     "fil": "Mêmes contrôles à l'exportation et restrictions technologiques de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2xfamMxTE1YUUxMbmJpWG1teVNZRWFpRGktWngtOE1VMFJ3UmNYLW9jdHBSMUZ4c0FuMF9ZX3ZSa3NNU0lJMEZBbjgwR0ZPb004MmNiMUFfYV9FOEJWNlc1OWtXMGdMb1I0VGsyOXFNRHhYUE1WNUI0X085d0Jvbm40cTNLSWRkQWcyNzJ2Vy0zWHF3VU10QmxIN3Uydw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e2cd2186d6edbf",
-     "date": "2026-10-29T04:51:43+00:00",
-     "titre": "La Chine liste 40 technologies liées à l'IA pour ses contrôles à l'export",
-     "neuf": "La Chine formalise précisément une liste de 40 technologies liées à l'IA soumises à ses contrôles à l'export.",
-     "fil": "Contrôles de la Chine sur l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMmwtT0hEdmRudnBqV3Y3RTB2ZjcyZXVuWlFXTk1KUTBhc3htd0EzQXdObW01NE9iTGNBUnY5QWlmQjhzQlREWlh3SkdteDJ4WkVZbnVBbmJwY0ZKdkRnR2FmS2p2N1pmRl9RWmdGOVdxNk40Q2dNZWUweGJvd3JSNzRtOEN0RTQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "108d0302d46bee",
-     "date": "2026-10-29T15:38:41+00:00",
-     "titre": "Les discussions UE-Chine sur l'IA menacées par les sanctions et le contrôle des exportations",
-     "neuf": "Les discussions entre l'UE et la Chine sur l'IA sont menacées par les contrôles à l'export et les interdictions visant Huawei.",
-     "fil": "même politique de contrôles à l'export de l'IA par la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmdiNkZjcnFIOE5OUDN1SXBPSk1TY3JxQVNfZWpxdUh6WUJURHlPOXdSUldDUXRZYjU5VVFHNzdBOUFkVl9TcEQ2SUkwTmVCSDQ1b0N6cDNGZFhZdzhxeDBKOVQ0ckJaZG9welpMdU55OU1QM3J6WWlOOV9XSnhWXzNKMXNNYkpzakRCVWtUd3ZjY2stYUxodjJYd2VsdFk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0a373e5a677d47",
-     "date": "2026-10-29T19:24:00+00:00",
-     "titre": "Contrôles chinois à l'exportation sur la biopharmacie et l'IA",
-     "neuf": "La Chine étend ses restrictions à l'exportation à la biopharmacie et formalise de nouvelles obligations d'enregistrement.",
-     "fil": "Renforcement des contrôles chinois à l'exportation sur l'IA et la haute technologie",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUo4UFR4b0ZicWJVclJDRkJERElfaUw3aGlJdkpzZUNKLW8yal9lYzBCRzVZQWlJbzZKVHB0ZnRZekU5dFVlbXNIazl4UWFzSjc4LTF5V1R3NVJUaTY4V1IxUmFFSWdtdDJTX3hDMDBqYWhYOEt3aXlDWVhQeWlzOVo5aFFTRjJHSVZ2WF9IM2pHa2hMeGdCaVVRMVpjT0ZoX003Sk1WM0lya2F3NGNYSzB1VGROYW_SAbwBQVVfeXFMT1ZocURFS1JoTlJTZjlVS2lUZnA1S2F0LTBId2NYc0Q2RGVDMzNmb0p4ZGlBUk0zU0wwajBONzkwYlB2ZFpKY0VBQmNGME1JZVhvcDl1RkIyeHdKbjhGY3Q0UW01c1M1aFZsNDYyQVNRVVhmRTlxcllMbm1wVnVHZVZNQjJGVGQ1S3dEakdnYzFqZmtPMTZEeGFpdHFFU3BMZVp6ZTlVcmtMM09QQTFfcVEyOWJKWkNDTmoxbGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "26057c2cdf5d5b",
-     "date": "2026-10-30T13:00:30+00:00",
-     "titre": "Les contrôles à l'exportation de l'IA vers la Chine se retournent contre les États-Unis",
-     "neuf": "Un article de Forbes analyse comment les restrictions à l'exportation de technologies d'intelligence artificielle vers la Chine finissent par se retourner contre les États-Unis.",
-     "fil": "mêmes contrôles américains et chinois sur l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmJXb3A1dC1LQ3hxU3FjdFR6SldXcDNhV240bVU0OGdIdC1YZGU1R3Z4YllXOHhSUG1zNW84T3lhYTZNYjBPTGYxM1JKSDhpbXBtazZqT25KWnZRbXdDenRiN1MwdWE0M1liUVRUelJSanBBVmt5aDB4QTJ3TE15cVpvR1J1Qmp1QTFnS3R2T0s3SW9zcmIzNk5uYnRFYU5qbUpRZ2xuSFlaQUlfOGlJamxhc2M0WlU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "93944751f16433",
-     "date": "2026-11-01T22:22:50+00:00",
-     "titre": "Les contrôles américains à l'exportation favorisent les centres de données en Asie",
-     "neuf": "Mise en lumière de la manière dont les restrictions américaines stimulent paradoxalement le développement de centres de données en Asie soutenant l'IA chinoise.",
-     "fil": "effets des contrôles américains et restrictions à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTBYdUoxSTFKcTdFdDNMVnJiZ0ZKd3IyLTllNDFNWnN0SnA0OUVaTnpKVmpCNkNPRmh4bC1rVU5xTGNKRXBJMzI1eE1HRm5XSEhvbXVSbVhHa2QxdmNkU3RheENjc1A0QS1BOThKRHV3YVUzeFNhdHE0Q0lIQi1NcEdmZlF5V0Mtd2s2X0IybWZBUDZ0Qy1ReHh2NTdnYWVvR3I4T21yR0RNRXVXenp2djdSZGpZQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4e84ca416d4f3c",
-     "date": "2026-11-02T07:27:28+00:00",
-     "titre": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
-     "neuf": "Publication formelle de l'annonce officielle n°48 du MOFCOM sur les premiers contrôles à l'exportation d'IA de pointe.",
-     "fil": "même annonce sur les contrôles à l'exportation de la Chine",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "08d3275f208695",
-     "date": "2026-11-02T16:48:44+00:00",
-     "titre": "Mistral AI met en garde contre les contrôles américains et chinois à l'exportation",
-     "neuf": "Mistral AI met publiquement en garde contre l'impact des contrôles à l'exportation américains et chinois sur l'IA.",
-     "fil": "mêmes contrôles à l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR09RZnFJQ0hxcFNhSmRCYU1ha19rTTUyLUlVNjFHQVdYa2k0RDNLdjhiOXp2U1JkRWczYnVLRm5hU0xhXzRueVgxaE1tUUhtU0hlMTRiaHVQcTRGRzlfS09aa2NueWVVRVRtYkNoNHdRRloxeHZ3YUlnN0VkeWFPLVd6aW1xUEk3UUE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6d1ba7598ece9e",
-     "date": "2026-11-05T02:28:00+00:00",
-     "titre": "Les restrictions chinoises sur le tungstène pèsent sur la chaîne d'approvisionnement de l'IA",
-     "neuf": "La Chine impose de nouvelles restrictions sur le tungstène, pesant sur la chaîne d'approvisionnement de l'IA.",
-     "fil": "même dynamique de contrôles à l'exportation et restrictions",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnEyQk96aEtwdE9fVVhzYlJkWW1oU1VVbVdNRW5IWjY4YVdXRFFaR040dEh0ZjlqWWo3U2c0NTNyQ2RIRmhudkhUem1uVzRWT2Nqdk1WbmVNM05haGtjZk91UUhXclJiOVFLREJMWV9Tb2FfdUdHQU1MeG43NjdjTlAweENBOHN6SDg0T0NfTjJacnVFU1Rjcm1id0MxZW12RGtuS3ZYTHpoT0JmWHdsM0I2dTM1Zw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9ae99e0851b474",
-     "date": "2026-11-05T03:35:25+00:00",
-     "titre": "Commentary: AOI locks in China's InP substrates for AI optics, but export controls threaten supply - digitimes",
-     "neuf": "Les contrôles menacent la chaîne d'approvisionnement des substrats en InP pour l'optique IA.",
-     "fil": "même cadre de contrôles à l'export",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3NsRU4wYl9DaHJOMWpzTHRCVXJ6cmdBNUFqX0phbzFNTk9kQzRXN1Blc2t5aW5USjgxMW5VTG1LZzJ6a0lpTVhNREJtOTd1eUtUWVNZa2V3YlFET3ZWSVExTWFyZ2Q4TURpT2NDeWtFdTNYb09vYVFZcWprdngtTzZCY3Vka210WnJWTmZTUlBSNTJJOC1nWnBObHNwb00?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f631e812b043a3",
-     "date": "2026-11-09T00:39:39+00:00",
-     "titre": "Impact des sanctions américaines et du boom de l'IA sur les ventes de semi-conducteurs vers la Chine",
-     "neuf": "Un rapport analyse l'impact combiné des sanctions américaines et du boom de l'IA sur la baisse des ventes de semi-conducteurs vers la Chine.",
-     "fil": "même politique de contrôles à l'exportation et sanctions touchant la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZV9WQU1SQVNZNUJzRHVWNWZmT3pTY0Jfdy1PM0xKLTRWVkYtaVQ0SEkzN2FfaFJRZUpzM1lFd0RTZFp5TUl2U0pDRTR3TFpyNnMtOUpaZEFDczNoanRPSDU5dlEwdVROSFhzYjBZLXU2SmVvb0Y5cFFtRm9TaVRHMTBNcFNJSjRu?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bce6f7645abff8",
-     "date": "2026-11-09T16:25:00+00:00",
-     "titre": "Chute des revenus en Chine pour les fabricants de puces à cause des contrôles américains",
-     "neuf": "La part des revenus en Chine chute de manière marquée chez les quatre principaux fabricants d'équipements à cause des contrôles américains.",
-     "fil": "contrôles à l'exportation et impact sur les fabricants de semi-conducteurs",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pYjc5YnljSWI1aXlJM0EzMlo1UGdWRDdVS2dneU9VQlV5YnpLR2dXMXhKMFdPNGd0QVZSREtsM1k0ZWU3RGptQ3ZIZFRSaUJkRXhmM1Q2VzZDZmVFa3NUYTNEd3ZvenJaWWlaVHZhMDFQNzRsVkE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6e9fe8d1be9102",
-     "date": "2026-11-11T05:10:25+00:00",
-     "titre": "Chainalysis Report: The On-Chain Shadow Market Behind China’s AI Large Model “Distillation Wave” Circumventing U.S. Exp… - 深潮TechFlow",
-     "neuf": "Un rapport de Chainalysis détaille le marché noir on-chain lié à la vague de distillation des grands modèles en Chine pour contourner les restrictions.",
-     "fil": "Impact et contournement des contrôles à l'exportation en Chine",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vT3l2UWttbkVPTzhSNXlCd1paaVkyQUZfV1AzME94dzR2aU8xZGRpamlRaWlLY2NydU5YMFNJWnNQQ1pBcUxfUzY2VEd4WlFCVnRDLXN3LXRkTFhS?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2406bb30d2d220",
-     "date": "2026-11-12T05:31:00+00:00",
-     "titre": "Ruée des entreprises chinoises sur les puces Nvidia par peur de nouvelles restrictions",
-     "neuf": "Les entreprises chinoises se précipitent pour acheter des puces face à la menace imminente de nouveaux contrôles américains.",
-     "fil": "mêmes contrôles à l'export de puces Nvidia",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1EtU18tWjZNZTZtOFBZNzdqZkRFMk1nbm9MTm9VWUQwUHlLc1dTdDNLWmNCcllESHVVYjFnXzlKcFJrSWpHUkY2S1lhcTFtWWdPVG9WdkcyTkFSaEpLanVzeWctM1hCTkdxUEJ6VnBrLXFYVnBsalpKUkJVUGQyUE5DOEJtaTctZlFEaV9VR1loQ1JrVlhyRmRxR25UMkI2MVgtZnBFU1pVaXhBcmw0ZV9jb0RPYlduY1ppbnpCTlc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "90675ed774cc7f",
-     "date": "2026-11-12T14:35:00+00:00",
-     "titre": "L'accès de la Chine aux puces Nvidia menacé au Congrès américain",
-     "neuf": "Les restrictions sur l'exportation vers la Chine gagnent du terrain au Congrès américain, menaçant l'accès futur du pays.",
-     "fil": "même politique de contrôle et de restrictions sur l'export des puces Nvidia vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFBGZG9jUFFjX0tFY2tXSEVILWxGWU1rMzBvT1pTcUpqa2tEdEV0QWRybENzel9tU3hIQVhmTngyY3VGRGZZeGtCWDhEWm1oRXBzVWlGRnhwRzJrd0Z5bGZhUi1STHFLdFdLVnhoRUxMOW42MkNSSjNZX3JQR0o3OVpBSE10bE1kekw3OVVXYXVub0NzekN5NE4zb1JpRzB6Zjl2V1pTWFEteUQ1Q0hxd2lhLV9JLXloLVJqbWhUQ1pmN21H?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b547cb56894482",
-     "date": "2026-11-12T16:40:00+00:00",
-     "titre": "Les failles de location contournent les contrôles à l'exportation des puces IA vers la Chine",
-     "neuf": "Mise en lumière d'une faille majeure liée à la location de matériel pour contourner les restrictions géographiques.",
-     "fil": "même problématique de contournement des contrôles à l'exportation de puces IA vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcVBHUjEzWXdGbmVIUHBpd3EtaWluWVVmTXZ6ZmRHY3FoUlBqWUllV3REM3g0VmJFMXVMVG1TLW5BZnVvcHowYWJxcHZwYzR1ck05UXJyXzEtcFBaT1N0UTNKdG5BeEo0VC0yZmlXOEtxWW01aFlqM1Jjb1hYaUc3X3hPa2M4NjRkTEdmMWJtcExzZmJITTREeWU5SWV3S2k0a05kRTNTb3ZKSmlSTEliaU9tTW51UGNHY3J3eVdrSlZiZUphcWN0aDBQdHpzc0ZRWUxzM0FpY2hJZ1J5QXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ea4835e9d24a36",
-     "date": "2026-11-12T19:18:00+00:00",
-     "titre": "OpenAI soutient des projets de loi sur le contrôle des exportations de puces",
-     "neuf": "OpenAI indique officiellement au Congrès américain son soutien aux projets de loi sur le contrôle des exportations de puces.",
-     "fil": "même soutien d'OpenAI aux contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzExQUE1b1ZBMWxtaWs4ejNQSi1qaDVEdjkzVU1rbkttbHMxNlp0UGdOZGpZQnhITmxkUlNxZk9fZXNoSk02UW1OSS1Ua3NQNmJRRnZvdW5udzBGUXVvQ1dUU215c0VJdVptNnBCMFZtdjN3b2lQQTg4bVRIVE1QbDEzR1dLUWdVUE5IbEN1UmpGQ25nTHdHTGNGLWNjSVl6RFlXdjFXdHJxMDVNdzk2c3V1V29wbEtBZkg4UHpUSFAzc29HcnR6RHU1ZzFwbGc5WkRTUXNhVHBTQmM?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "4bde4510419dbe",
-     "date": "2026-11-13T08:00:00+00:00",
-     "titre": "La Chine met en garde contre les contrôles américains sur les puces Nvidia",
-     "neuf": "La Chine émet un avertissement officiel face au renforcement des restrictions américaines sur les semi-conducteurs.",
-     "fil": "mêmes contrôles à l'export de puces Nvidia vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFnOVptNmRjNHNNRnJuNWg2RXFUOGlockk1THR3RnQwNlhfbTZiNnBWWXJERG1ZSURrcm9pcUd2TzlOdmNTZHM3RXRkUElLdkU1THJpX3hSR2dBVE1FUjZfUTdhLWJpTVRSTnRUWDFLdW5hNXMzMkExMXRrVGhucGp3WWhSM3Fk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7ea08bdfd8838e",
-     "date": "2026-11-13T09:29:27+00:00",
-     "titre": "Les contrôles américains à l'export menacent-ils des projets d'IA en Chine ?",
-     "neuf": "La presse s'interroge ouvertement sur la viabilité des grands projets d'IA en Chine menacés par les restrictions sur les puces Nvidia.",
-     "fil": "mêmes contrôles américains à l'export de puces en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcndpb1o5MzBqYVRTdWhRV1YwMlVxNjhBVjNudlBhYWlZUkx2SEFpcDdaRTZMOU5rZjZpQVBaVGplUDhNTEdHcUlaVmdkakxtRlVrelVXd2FNOHM0V25qOWRmQkV4LXBKR1lqd3h6OFJfVmtwY1VkcThSYnZMU2RQU29UZ19pU1JsTWJ4TFc1SzNuTkFqT2VmQUVFemhhZHVZTDFXNTFLQl9JaXY2aUZXUXpzMHdVQkhFaFJRUzhMcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "842331a0ba5889",
-     "date": "2026-11-13T09:55:00+00:00",
-     "titre": "Les contrôles américains à l'exportation contournés par des projets chinois utilisant des puces Nvidia",
-     "neuf": "Une enquête de Reuters révèle que des projets informatiques chinois de grande ampleur continuent de s'appuyer sur des puces Nvidia, remettant en question l'efficacité des restrictions.",
-     "fil": "mêmes contrôles américains à l'exportation et contournements par la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcDZud0lrRml5RHJkNjA5TWtCWnNBTi13ZXBLZTJhVktYZFRzaU1QYjZwLU1qT1Rzcjl5QS01UmxNMkFoanZsYkk4Z2FxUnI0WGg1amVqZ2hnT1FJZFpnTXczbDVnd2JVWVgtdlZoazNaek1KdWc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "db79c2b19cc0d9",
-     "date": "2026-11-13T11:46:16+00:00",
-     "titre": "Les projets d'IA chinois menacés par le départ de Nvidia et les contrôles américains",
-     "neuf": "L'article souligne la double menace pesant sur les projets d'IA chinois, combinant le départ de Nvidia et des restrictions américaines renforcées.",
-     "fil": "mêmes contrôles américains à l'exportation et impact sur la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpiN1BZRjJOMmpqd0tTVmNtTUQwbjZOZHlUOXgxMkxIWW5BRUpoUTlFX19hdllycG9TWWJlTHJJRlJrTG0zZy1PZkc2NC1HT09Ra09YcktwREJDU2J2d1R2RmhTdmgtdXpxaHktR0R2VXRTVUFTSk9XTmRYN25mdzlRTjdHc045LUVjNW9HT3k0RTd3aERxOUltRFBlcFVMNmlr?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3c9f7d37b36f94",
-     "date": "2026-11-13T18:40:30+00:00",
-     "titre": "Des puces Nvidia interdites d'exportation alimentent les modèles d'IA chinois",
-     "neuf": "Des révélations confirment que des puces Nvidia restreintes alimentent directement l'entraînement de modèles avancés en Chine.",
-     "fil": "puces Nvidia soumises à des restrictions d'exportation utilisées en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2RjMXJ5cnYyUmVXT3FXVVVIeENJN0hQT3E0ZTg1YlpRSEItczBNaW1SZzlIM2hBNEZldVVzUjEwQzRDczhvVkQwMjZlLXh4U1pqd1NFcTFJOHh6MUMtQktSVmFmZUtzTUowb2hCdU1tVzY5NFFwWURpT3c5RW9zMUJOVHNvcG5aVG9lTUIzVUNqMW8yWkNzcXpidmtNRnlia3hySVpfbGRfQ3phbjJmbGZuYlhwS0E?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "450231a9db8266",
-     "date": "2026-11-13T21:16:22+00:00",
-     "titre": "Des laboratoires chinois entraînaient des modèles sur des puces Nvidia Blackwell malgré les sanctions",
-     "neuf": "Des laboratoires chinois seraient parvenus à entraîner des modèles sur des puces Nvidia Blackwell malgré les interdictions.",
-     "fil": "mêmes contrôles à l'export sur les puces Nvidia en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2d0VmU0UHVrQlVvWElsNFVGTlhKcDc2YVR0SGxqM2dBUXlvSGpLZTNrbUhDTVhiLU0yU1lUamJ2MFpNc3V0SUxlY2xkc3dKemkxel9zbEVXaTVoVHhMdUliUERkZUNKQ2pvSnNKeUh3WDBXdkw1dVBQM09pMjBlSXdoc3JUOVpxZTZYZkphSVFzeDV5MkN5SGpLN0E3bmZVcnJtRThzNDJYSGNzSi1qUEdXUDZWYzRrbHY1RkVqeTA5WWxadzdTcE9USjMxVkZLU3p2cGZMODJpU1V5SDlBTDFyWUNnWXZpbGF1aEotVlFsMkU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e5fcd238ecb1eb",
-     "date": "2026-11-15T04:47:03+00:00",
-     "titre": "Règles strictes contre l'accès distant aux GPU Nvidia pour les entreprises chinoises",
-     "neuf": "Les États-Unis renforcent leurs barrières en ciblant la location de puces Nvidia via le cloud à l'étranger par des entreprises chinoises.",
-     "fil": "nouvelles règles américaines contre le contournement des sanctions par les entreprises chinoises",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwmnkw/rasa_will_cause_total_chaos_to_open_llms_and/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9ca72ff23970aa",
-     "date": "2026-11-15T11:00:04+00:00",
-     "titre": "Le Congrès américain envisage de durcir les règles d'exportation des puces IA après un scandale Nvidia",
-     "neuf": "Le Congrès américain envisage de durcir officiellement les règles d'exportation après un scandale.",
-     "fil": "mêmes contrôles à l'exportation et puces Nvidia",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxvZmxUQ0JxLVJuWmRILTBpbUwwbEMxbDV1bEhkYVdjdnl3WVYzWFBGZFhqckFER1JyYWptWEI3XzAzeEZ1dnZuSUdYVkFCdFZXTjVmMUxtVjJSc0dPZHR2R05TbE1mQzA0OU84TEdXd1I0UkFrS2Z0dDRIUXoxV2Y3b2o?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "d8d0fd0a55d0cb",
-     "date": "2026-11-16T08:00:00+00:00",
-     "titre": "Nouvelles règles américaines pour restreindre l'accès à distance aux serveurs IA par la Chine",
-     "neuf": "De nouvelles règles américaines ciblent l'accès à distance des entreprises chinoises aux serveurs d'IA pour contrer le contournement des sanctions.",
-     "fil": "mêmes contrôles à l'exportation et restrictions américaines",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcUk3QWgyeElRSjVVWmIwZDR4YURwWFl0am5NM1FtTjVrWlFUeEdOb2MxZzNhd1lIX3ctLVBibWRaWnpMQi13YU5HdWdha1RrcGtBUGgzeGZPYi13MFhzWWxlSlhiSDY5cHctWndFOWhfLUFiNmxKZ2tlRFczaGU2LWJWWTlTTUhYMlBKeEQwRnV2NGpGSHFLOHBBYVhRSXBkbERKanE5Z29RTU02N216OWJFd29MS202OXl3VFB1aXJxcEF0T205VmFVNTVmRklwSGVzWXRrQ0Y3SGw5UlY4dTFOaGZsLS1EZjZ6Y1g2el9PcmNlRHNFVjZaVzljOFpXWG9lT01XMFF4SVJMRDNmLVZ2TzUzMnczSVdLRUdmZnd6MHFiazVCN3dEdXFrcTA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "97fed349b59627",
-     "date": "2026-11-16T08:00:00+00:00",
-     "titre": "Les États-Unis renforcent leurs contrôles sur les puces IA",
-     "neuf": "Les États-Unis cherchent à bloquer l'accès à distance de la Chine aux puces d'intelligence artificielle, renforçant les contrôles à l'export.",
-     "fil": "Même politique de restrictions américaines sur l'accès de la Chine aux puces et technologies IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU3diZGZDaW14MTdtajJNSTFnMXF3MWtpODZRZDN3UVVRZXBwQllnQXFRRUFYbTAzQmJkLW1qTDAzZDhyYW54UjdBVjFrZVRzV3JiTVRTdmlybkVtRnZVSWlMTnFvYVp3dkFGeWhUVFdrUE1Na3E0WTVuekRuSm5jN1A2aDBnb1NjYXRhYmJfdjlBQWY1X093Q1hHTDM4ZzNhdlYwNVRn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bfe41222a5c1eb",
-     "date": "2026-11-16T09:57:00+00:00",
-     "titre": "Chute des actions IA chinoises face aux craintes de contrôles américains",
-     "neuf": "Les actions des entreprises d'IA chinoises chutent en raison des craintes persistantes de durcissement des contrôles américains.",
-     "fil": "mêmes contrôles à l'export de l'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnZNMl9tMHgzREZPWk5GVExiSFR1MkZ1bkx0d2pORzB4ejR0NlZ5ZzFuZFh0bFd5dnVUZjRhRE9zR3JROUhmaUY5VlF1azFYUGN4b2JGZHJ0MEdIWVBDREFyR1dfb2Q5VkFkVmYzMkhldl9kTFVTc2k1NllNWnUwdk5jS1oydkFwSm90RktlNnJUOGZ3bXV1Ui04YkpuTXlu?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "016e14b5029abe",
-     "date": "2026-11-16T18:51:20+00:00",
-     "titre": "L'administration Trump veut bloquer l'accès indirect de la Chine à l'IA américaine",
-     "neuf": "L'administration Trump formalise de nouvelles barrières pour bloquer l'accès indirect de la Chine à l'IA américaine.",
-     "fil": "mesures de l'administration américaine contre l'accès indirect de la Chine aux technologies IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFFpN3hkMjdrVkkxalhuQ1pVNHAwUDZBVXN6SWdpWWVhV2FwT3ZVcHBYMEhjeFdpNnJOWWVVYzlZbkJjeW1ZUVNGX21PNURhTm5WRWZtOV9QNjlWWEJIVDNnR0hIdG9BU0dOaXNSS1BBRkc2Zm93RnBFRjBaa3FXSzNJcHp3RGNJMUJZM3lSaTA5QmRDQXZVZ09oUzNwT25OdWZKQVJCSnROUmJfenBkZm9LbjM5ZS1NWldJ0gHAAUFVX3lxTE10UEozWGFqZ0ZQU1NjMVdxdDF6MVdnWUliaXlTZFRqYXFwcEhnaTZZTUdTTFowUHBUUDlZaVN5VmFhRzlVVlNVMVRZTzVXQlJLQ1EyUHpTOEw4T1owZ2NCdWtncWNISWFTSVFMMlAxNG9kbVFocEtGXzZrTlExazNPT2J6OVZvVTlBOERsMndxeXNRMEhXa084UXZkTy1FSHFKWFJTMFBZRE0yTkQwX09WWV94MFFrWUVqWDNLc0dsdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9167b5703e35a6",
-     "date": "2026-11-16T20:08:56+00:00",
-     "titre": "AI Remote Access Rule & RASA: Export Compliance Guide - Kharon",
-     "neuf": "Publication d'un guide de conformité sur la règle d'accès distant à l'IA (AI Remote Access Rule & RASA).",
-     "fil": "même cadre des règles d'accès distant et des contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY1VnSGtfQjcydUxYeFFzR2VrTW9ZSVFxc0VKMlNxbXdKakc5WkNIYUE3YW1TMW0tbmg5eDhpTzUySl9pU3FpT1NrWlJ3ejQ4X3ZHXzdtcV9SV2s5VmpvMDdkUmlLeTFWTXRwWWh1ZGpzQUV2cWZZY3lSaC1VNHBoTFQ3NnlaQy1ZcG40RXNQSm9LQVY5alR5Qmx2LUJRc2ZkeVJSQUVzUVBfZk9LSjJYR1FrZm16MVhDMHp0LW8wdzNaVW92ZGlVOWI4UTNXSWo1TlFuTGlvUnFEcXZQTDYzSTVPUDFaMW8?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "46bc37fc07c1cf",
-     "date": "2026-11-17T16:28:58+00:00",
-     "titre": "Nouvelles restrictions à l'exportation imposées sur les puces IA",
-     "neuf": "De nouvelles règles d'exportation strictes sur les semi-conducteurs d'IA sont entrées en vigueur.",
-     "fil": "Mêmes nouvelles restrictions d'exportation sur les puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSENWV1MwQ3lSVDNrY3Y5TWgyNHZDUWs3NXpKLWRlVE04a3VzNG5lTE9OS25IbEdNMF9XMTBna2hFdnFteEtDMFYyb3QwYjVpUHU2SUtBXzYycGxIQXlHSzhvNmNpSXFVTjNycE5lS1NlRndwQ191SkE0R3l0aERMTU45TEw4VWJxZjhGTHZrNlR1QjVIZFRmWHN6TW1fNzRueWJMektoR19wY3I2aVpOSEZhUDRFZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9d9d5a4c391f33",
-     "date": "2026-11-17T19:14:46+00:00",
-     "titre": "Alerte sur les contrôles laxistes des exportations de puces IA",
-     "neuf": "Un représentant américain alerte sur le manque de rigueur des contrôles d'exportation de puces.",
-     "fil": "Mêmes contrôles à l'exportation et puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNGdoZ2VEekpIdkFEX1BUdGxJVjR3SkdpeEJidUF5QUR6bEhHZU40QWxlS2UzV0VCOXpiRG91blpqckNyd215TG5KdGdvSmExa3BnelpsTmhVNzQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "18cb895feb7e68",
-     "date": "2026-11-18T00:22:23+00:00",
-     "titre": "Les États-Unis restreignent l'accès distant aux puces IA avancées",
-     "neuf": "Le gouvernement américain restreint l'accès distant aux puces et abroge la règle sur la diffusion de l'IA.",
-     "fil": "mêmes restrictions et règles sur l'exportation et l'accès aux puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTENidkgzNlk2VWxOSE5OUlVJdVJISkZNU2lTLVhjUFE0b3FaYThNUVlnSnA0Uk8yQy0xTXVxOEgyZ1NOVFd0M01oQWlHX2hNbzJMOG1JcW5HNUR0X09GN1ZCY2NyeGVGdDRobVB2d2IyUzljalp0MVFOYUROWHFuTk0waThtVkpJYXdjTTNBeERGczluVXpvbFlfRjRxVVBIZmdWMHU1bkJCY1NfOEFXSDI3OVVDQjdEUWRha3dYM3JXMk4wTWFKdFE3aU5MNHlQZWF6MEkxTVFvaE43ZDhRVUNYWUdPaU1UZzJlR1lyUmdqMEJhakRr?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e72f18fd0251cd",
-     "date": "2026-11-18T04:10:40+00:00",
-     "titre": "Extension des contrôles américains sur les puces IA en Asie du Sud-Est",
-     "neuf": "Les restrictions américaines sur les puces IA sont officiellement étendues à l'Asie du Sud-Est.",
-     "fil": "mêmes contrôles à l'exportation de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNW4zMmVpcWFHRzNfQm1xVnZlem1WTDJvVFlrbHFoM2RaZ1lZcW9QaGxwUXFQR0V5dVhGYTZpV05kbWlpM09KU3dfcFNfUS1ncEN4TGFCUDUtc0cyOFlHdk9lX0VRdEpweFZCQ0FR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8dd8752cc2803f",
-     "date": "2026-11-18T04:15:00+00:00",
-     "titre": "S’pore can facilitate US checks on AI chip use, won’t allow circumvention of export controls: PM Wong - The Straits Times",
-     "neuf": "Singapour s'engage à faciliter les vérifications américaines et à empêcher le contournement des contrôles à l'export.",
-     "fil": "mêmes contrôles à l'exportation de puces",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUVmSnNaLVByVmtUOGkwdXpTSThnd0NRRTBMMHdtZnVOSEJwMFRYcnczTzlvMzlXVkJIWkVGeFhvVHZCNlhGbkhCVDJMdkM0YTBHWG1jV2xzNVR1cldQczlQM1laekR1SGdkc2pDZEhCYlJta0RVMGV4OEdZS24yYU1ldVBRanBsemNtZ1pxVTVXWWNxcXdHWUNsd1JSNXpNS2E2eXREOVp5QlZZd1AybjFsUWxmcDNHcDE1QnVCLXVPT25yRlFaMXJQaw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "72210fa035baec",
-     "date": "2026-11-18T09:21:57+00:00",
-     "titre": "Nvidia stoppe ses livraisons de puces IA vers la Chine suite au durcissement américain",
-     "neuf": "Nvidia stoppe net ses livraisons de puces vers la Chine et Pékin menace de mesures de rétorsion.",
-     "fil": "Mêmes contrôles à l'exportation des puces IA de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04ZzRsQnpmR3FsSGZFT1dVNDdkN2F5dFdwbldPblhRNVgwVnZJMHVoamd3RE1lMy15NXhTWGkzYW9IUDBnRERraTN1MmVrdlptbWxTWEhYVVNXd1owWWdWSzVR?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "793a042f12c8a0",
-     "date": "2026-11-19T22:21:54+00:00",
-     "titre": "Autorisation de ventes de puces IA américaines à Alibaba et Tencent",
-     "neuf": "Les États-Unis approuvent officiellement la vente de puces IA à des entreprises chinoises comme Alibaba et Tencent.",
-     "fil": "mêmes contrôles et dérogations à l'exportation de puces IA vers la Chine",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHBwaTNEcUhVcC1PcUJxbFdYVVgwMl8ybHJCWExQOC1iSVBQQUt4dzRwVWRJQUFCQ3BheTFwVzlVS1VXWTF2RUFZd2JqbXlVcnh6VHEwX2l2NVpzdFBOLVdISDBwbm1LdzNMalQ1NkdYZWowYVhjQmQzcW4xcnBTRl9mUUJEUHFVTV92dEtielJjWW9fQnltZElRaEtKM1ZVcG0ySC1iWU9sVHc5ekhmdlF5TQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7197b3673b73c7",
-     "date": "2026-11-19T23:46:03+00:00",
-     "titre": "États-Unis : approbation de puces IA pour la Chine incluant des firmes liées au Pentagone",
-     "neuf": "L'administration américaine aurait approuvé l'exportation de 880 000 puces IA vers la Chine, incluant des firmes liées au Pentagone.",
-     "fil": "mêmes exportations massives de puces vers la Chine",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc21zakhJNUJka3BGVEhWX0J5OTdpdnljR1pQTER4REJOSFJjeDJZQWQ2VkFZNzJ5N2x0TURLZFkyUUNXSXVQRVY0Z2ZqXzZoZGR5SE1RcjBBTUw3UFI4RzI4SFFmcnRXT2FyazIySENIQkpkYjJQUXlRMzR2SkZDRG9iRmZ4Vk5kMXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a565b35a03f6ac",
-     "date": "2026-11-20T20:26:12+00:00",
-     "titre": "Tencent face aux investissements massifs en IA et aux contrôles à l'exportation",
-     "neuf": "Analyse de l'impact des restrictions à l'exportation sur les dépenses et le retour sur investissement en IA de Tencent en Chine.",
-     "fil": "Impact des contrôles à l'exportation sur les investissements et le cloud en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdnNwbW5walVXSjhITFBaWG1wUHRxTWJ3NXhJVEtiaVdlOTlYVlJPMTdDaE5admRqbW10UHI3WmdBYUZhb2lVSllsWnNnOG14VVYybDQ3d2ZRa3dYQzVNbVFnQmdFdmtWT3FFU0hId0Q5RUlPN3VCNlhzOHZIbkluVHFqWWJNbE9tU1hlbmdiVGNneGhFMXY0X0R0ZTAwYnhobDM1MVVFaEF5MzRmNzd1WUVJRmd6cjdqalFQN1czaWZaWU9BYnlv?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d991c02e332e25",
-     "date": "2026-11-22T07:33:02+00:00",
-     "titre": "Alibaba accélère sa monétisation malgré les contrôles à l'export",
-     "neuf": "Alibaba poursuit la monétisation de sa division IA malgré le maintien des contrôles à l'exportation.",
-     "fil": "mêmes contrôles à l'exportation sur l'IA en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3hwU1QwNktJZFFOMHZBUjBhbUF2S3VYT2M0WVo3alRNbFIxUTJzdC1PTjluNV9mbzc4azJfUEd0WE1KbXoxLVVGM1hBSlhTSTI1WXRFOXphVUlTNnhJRjNHUUZ1VUh0MncwbEEzY0h6bllOZU90X0MxbHZJOUN1WE14c0U5LTZSMDFGVkpOQ0VadGIyZnMtYjRocFNBZjRSZmFzckZ6M19wLXlIV1JsOXpKTXJ1SnJENjVmbmVB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7515f5121abc9a",
-     "date": "2026-11-25T20:15:00+00:00",
-     "titre": "China’s AI constrained by U.S. export controls - Washington Times",
-     "neuf": "Point sur l'impact persistant des contrôles à l'exportation des États-Unis sur le développement de l'IA en Chine.",
-     "fil": "mêmes contrôles à l'exportation et restrictions américaines sur l'IA en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0RkYUdxaEp2S3p1ZEc3dk9wZGRSb0RGeUFTdmxrRnZER2R1dWRtQmFfRWd6eWZtSVVRV1hTN19OUVN6MTZ0MTZnTzUtNlgyQWZVUm5xWTBEYktfY1hMcnR6WTZxTW1rSEFtZVRSaTA5M0p1OF92Zk13TVFrcDRDcUMxVGVVVUdFd0RLX0ZFOWRmaHZP?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "75529b48bd64e8",
-     "date": "2026-11-26T07:19:00+00:00",
-     "titre": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters",
-     "neuf": "Rapport exclusif indiquant que les restrictions américaines sur les puces et la distillation menacent le développement des modèles d'IA chinois.",
-     "fil": "mêmes restrictions américaines sur les puces et menaces pesant sur le développement des modèles chinois",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9dc00fc6cd3982",
-     "date": "2026-11-26T09:51:23+00:00",
-     "titre": "U.S. Chip Curbs Stall China AI Development - Businesskorea",
-     "neuf": "Un nouveau rapport confirme le ralentissement de l'IA chinoise sous l'effet des restrictions américaines sur les puces.",
-     "fil": "même impact des restrictions de puces américaines sur le développement de l'IA chinoise",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzE5amhRY0hVek9NMWNmRy1vRmQ5d0ZSbGtGazZlQS1PRnFhZjF0SlVYUUFlRkFNLXBHemlOY3p1VEZSbnRGSTdEaDNDVjJuaXd6WmduT2pkZjVkZ3ZCbWFETVUxN1JXWUFTZEltTzhvQTlv?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "a3d071a625b8bc",
-     "date": "2026-11-26T11:31:37+00:00",
-     "titre": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
-     "neuf": "Des acteurs chinois comme Z.AI et Moonshot alertent sur les retards pris sur leurs modèles face aux restrictions de puces.",
-     "fil": "même impact des contrôles sur les puces pour les acteurs chinois comme Moonshot et Z.AI",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVENaTUJjQ0trZ2NQMG1FdkQwT0ZkcXNHbGhHVmstbjRBbXFPQnhOUVZvNVlOWXo2UGxybkI0NXRjZ3JQbXg1azUzM1ZBQTFmZzVpVnQ1bzgxUHMyZHlqbW5LZW9hREptN05jLWhxOUxkQVpNUGtXalk0OTNVS09LWTBuSkpwelVxczJjQ29oNHVqT3owWk9sU2dNS1FQS0taaXpibkkwVEowZ282MzRCS0plakpiejUwcXQxVWJfeDBEOXdRUGRDMVctSzE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b973867f3da78a",
-     "date": "2026-11-27T15:00:00+00:00",
-     "titre": "Les ambitions de l'IA chinoise menacées par les contrôles à l'exportation",
-     "neuf": "Les ambitions de l'IA chinoise subissent de plein fouet les restrictions, accentuant un retard potentiel estimé à neuf mois.",
-     "fil": "Conséquences des contrôles à l'exportation sur l'IA chinoise",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMikANBVV95cUxPdVBURHZDUGJ6UlM4Wjh3M0VhLXpIMUoyaEsxeEs0SzlTcEE5MmljQjE3M3o2TDQ1QjFTRVl5MElYTEJaRHFYclZOQVZEZXBNOU1ha29rNHpuVlNpQUl5bWdDRWFKSjlFZExDQVlKWU9hc1g4NXdLWVJtaGE5d0ZsNnhjeXc2RzJMNEhvY1ZoamZLSmRqOTFZSlZfZDEzQ0k5NFRma0hrdVRSSWdyNkRVVDltN18wS25CWTZsLWZLVXJtOXYwRkpaMldESEVYZnpUMmpjUjNScVVfRmRXMzFpbmJDWkYtQVpzeHNud1RzS0pxLVRfdlpPRlhxYmZwNmhXM2d3Tk1wclA5Tk14WEtGemVGTlplZkxJYmhVTm1xQ05NS3JwejVDMlVtZ08wZ2xNU1k2SHM4M3lMczRub25WM0FTRDViU09Ra3dpbkRaengzN3RpMU00RmVFaHJMYlpjV1RXd21CV0l0T2t4UnNyb2FOSVNKc29TRkZuOEd2STRvSlhqSmd5TlIwNU9yNWVu?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "deepseek",
-    "ue",
-    "mistral",
-    "nvidia",
-    "openai",
-    "usgov",
-    "alibaba",
-    "moonshot"
-   ],
-   "audit": {
-    "le": "2026-11-29",
-    "n": 56
-   }
-  },
-  {
    "id": "h_e264c19056",
    "titre": "Microsoft Copilot : transformation des PC en agents et crédits d'adoption",
    "resume": "",
@@ -8176,189 +8392,6 @@
    }
   },
   {
-   "id": "h_da06066ad1",
-   "titre": "Meta dévoile son nouveau modèle Muse Wonder",
-   "resume": "L'agent Meta Muse continue son expansion commerciale en s'intégrant directement dans les messages privés d'Instagram, en s'associant avec Walmart et en inaugurant de nouveaux accessoires matériels comme le Muse Charm.",
-   "creee": "2026-10-21T08:48:34.440401+00:00",
-   "maj": "2026-11-24T17:00:00+00:00",
-   "episodes": [
-    {
-     "id": "6fc6a6f5cb21f3",
-     "date": "2026-10-12T07:00:00+00:00",
-     "titre": "Meta dévoile Muse Wonder pour concurrencer ChatGPT",
-     "neuf": "Lancement de l'assistant Muse Wonder pour concurrencer ChatGPT.",
-     "fil": "même modèle Muse Wonder de Meta",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUNBUWdzWkxHQ0RRdG5PRjJXbFJnMnNyQlZmd0pKelJXVHlZc1BvUVdQbE9jcDBsX0VfdTlPRnNSVEloeERsX053MlRUVVBVR0RWRmNqWERLVlVIancxYklVTjhhQWNXR0stNHlheHNWVmUxMzJuaTE5YzEyOXNkdFNHQXhJMWJpUzc0VlFod0U5TThBMXlZX055Y0JzOTd3eUlxamJqNkU1TFB6dkxHMmk1R2RuN01DanItSUdHTkU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "206dc2c9af9716",
-     "date": "2026-10-12T07:00:00+00:00",
-     "titre": "Meta releases its first frontier model, Muse Wonder - TechCrunch",
-     "neuf": "Meta officialise le lancement de son tout premier modèle de pointe, Muse Wonder.",
-     "fil": "Meta lance Muse Wonder",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkdnR0wyZkdNUGRYU2hGTDdfWTRncjBxeThHRUVhWXRndW5OYU1Ya3FJWEtCdWwwY2d0c1FEd29KWExNN2N1VkRCU01hVW9NYjE5UWFFV3MzNDRpREQ3ZWJVaEhZbXJkN2JEdlV0QXpYcWtETVNXYXFfU1NrWXN6RzI2VjhpcjNtdmhpdnBB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7f9781199dee27",
-     "date": "2026-10-12T17:00:25+00:00",
-     "titre": "Meta dévoile Muse Wonder, son nouveau modèle d'intelligence artificielle",
-     "neuf": "",
-     "fil": "l'introduction du nouveau modèle Muse Wonder de Meta",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11QldFTGNiMGg4N0FwZHE0OGl5ZTBoZkZGdnBjZ1ZyOURmb1lxUHZScVViOXQzMzNmZnJBdlNPbE1xdkVTWEpLSXVPR1R1ajRmTElvSi1JNG5YbHk0SnlnUUhVZzR5SG16YXZyMWFQQWQ2YzRUUmpZ0gF8QVVfeXFMUFVKWjBUSUhEcDFKSk1lQ2M0dVNWMHYtZVVlbkRfS0ZTVnZIQ0E2elc1UEdSbkFKcXRncjhOVjAteDJ0Y0R2YzVhRGlOY0tOWnpuUjN0dmxHSy0zUVk3bW5RWFBlUTJ5LWd0WWMxaEpqVkoxY05pdzY4a3JzSA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "3ea3de408bbe32",
-     "date": "2026-10-13T03:55:09+00:00",
-     "titre": "Meta lance un nouveau modèle ouvert puissant aux États-Unis",
-     "neuf": "Meta annonce un nouveau modèle d'intelligence artificielle ouvert présenté comme le plus puissant des États-Unis.",
-     "fil": "même lancement de modèle ouvert de Meta",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSGNacDBzQ0tMM21scXpVRF9JRDkwcVpZNDBwb0Uzb2JYVkFhZnhYbm9rLVhkNFRDaVl1QkdHTHp1eXdCMU5rcGtPZTlHTEw3dWtRRkdsa0NwM0JoS2VCWnYwaDRmSXk1dGRIUkVLX3FnTzVfOEs1TmhzdXNKTEhmY1RXWlIwMGVxc0QyeWpUTDVGVWF2S2RKVWw1WW9yekVWTXB1dVIyUjRhR3dtbWJ0eE1zNmkzNllXdG1aOUFrbzBxSkpmZ0hJTk9GUFVxOEg2VDVZTlJvUHRMQS1XblBjTmNoNXFhdGw1ZFdBSk9mU0VSRE05YmRKVU9NOWM?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "de4b7835271034",
-     "date": "2026-10-15T07:00:00+00:00",
-     "titre": "Meta lance un nouveau modèle d'intelligence artificielle ouvert",
-     "neuf": "Meta positionne son nouveau modèle ouvert comme l'un des plus puissants des États-Unis.",
-     "fil": "même modèle Meta Muse Wonder",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkZDVUh1dExYWmFNYTBrakk4UmxwOTkzYm5NNXA3REdSSmRrWmlGSkpZaWxPdENSQXhHS1VyeWN0ZldzRVFsbVFMMVRFblJYRXVUMWtSNmtvWTJpclRFa0dMaldxWWVaUWpabXp3ZEVueWE5UUJnRy15dEt5S0NhUzVkcGJMQ29VdDV3Mkt0Sk1Va1Ftdi1JR2ZOZEJqRnF5T3FsWjNhWjh3Smt1NTFYUXZMd0l6MUEyRUF1VkQ2V29pYXlLTE8wQk5NNHRJaFlxZFE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "41a18fe1bc4c8c",
-     "date": "2026-10-15T07:00:00+00:00",
-     "titre": "Meta lance un modèle à poids ouverts optimisé pour les Mac d'Apple",
-     "neuf": "Meta sort un nouveau modèle à poids ouverts optimisé pour fonctionner nativement sur les ordinateurs Mac.",
-     "fil": "Meta lance un nouveau modèle open weights",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXFoMUYtNWZXUTBqSnNMQzlzQ2s4c3dDNkY4MnlOMFFoQUpTRW9XTmVjTm9fRDlVRmw3d0k2dFBhdHFfcWdwdjdrMzdBN1JoYzUtQWRGejNXdG1maGhUeThPVjJncmg3RFUwWVRSNE5lLWhBakRBRDdJeU9nMGNwaFl3N2M4OFIzWjJnQ2pSakxVZkVTOVhtVUNtYS1VZE5QN1lWclA3ZlBqd3dlb0RMdGMtdzdKSXNtb3JvNUF6aWM1SERTakYtSFdZaHk1TW1NWUpzdlhNYkY1a0REeVFvcWlpcGhxWWZ6QTVRSw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c6134d61030c25",
-     "date": "2026-11-05T19:03:04+00:00",
-     "titre": "Muse has a voice mode now",
-     "neuf": "Meta ajoute un mode vocal en temps réel pour l'agent IA Muse sur iOS.",
-     "fil": "même assistant Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9d6202c03434e4",
-     "date": "2026-11-05T19:48:28+00:00",
-     "titre": "Meta says US users can now video chat with their Muse AI avatar",
-     "neuf": "L'avatar animé de l'agent Muse de Meta peut désormais passer des appels vidéo.",
-     "fil": "même assistant Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "52e0623fab799a",
-     "date": "2026-11-06T18:10:10+00:00",
-     "titre": "Meta intègre des \"espaces\" personnalisables dans son assistant Muse",
-     "neuf": "Meta enrichit son écosystème Muse en permettant aux utilisateurs de concevoir des interfaces et des mini-applications personnalisées au sein de l'assistant.",
-     "fil": "Intégration de nouvelles fonctions dans l'assistant Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "46e88a02e03424",
-     "date": "2026-11-06T18:44:20+00:00",
-     "titre": "Meta lance Spaces pour collaborer avec ses agents Muse",
-     "neuf": "Meta introduit officiellement Spaces pour structurer la collaboration des utilisateurs avec ses agents IA Muse.",
-     "fil": "Déploiement de la fonctionnalité Spaces pour les agents Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "05045298619b51",
-     "date": "2026-11-10T15:29:30+00:00",
-     "titre": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
-     "neuf": "L'agent IA Muse de Meta est désormais déployé sur Apple Watch et Android Wear OS.",
-     "fil": "Extension des plateformes pour les agents Meta Muse",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1a628d755dc37d",
-     "date": "2026-11-12T22:22:28+00:00",
-     "titre": "Muse can now place calls to US businesses — if you pay",
-     "neuf": "L'agent Muse de Meta peut désormais passer des appels vers des entreprises américaines moyennant paiement.",
-     "fil": "nouvelles fonctionnalités d'appels payants pour l'agent Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b0341a0ae37508",
-     "date": "2026-11-19T20:22:17+00:00",
-     "titre": "Le gadget IA Muse Charm de Meta serait vendu à 300 dollars",
-     "neuf": "Annonce de la commercialisation du boîtier Muse Charm à l'écran pour 300 dollars pour les fêtes.",
-     "fil": "Développement et commercialisation des produits liés à l'agent Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "106e5d1cffec64",
-     "date": "2026-11-23T11:00:00+00:00",
-     "titre": "Meta Muse intègre Walmart pour faire vos achats de Black Friday",
-     "neuf": "L'agent Meta Muse s'intègre à Walmart pour les achats de Black Friday.",
-     "fil": "même agent Meta Muse",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "eaadf2423721fd",
-     "date": "2026-11-24T17:00:00+00:00",
-     "titre": "Meta intègre son assistant IA Muse directement dans les messages privés d'Instagram",
-     "neuf": "Meta déploie son assistant Muse directement dans les messages privés d'Instagram.",
-     "fil": "expansion et intégration de l'agent Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "en sommeil",
-   "societes": [
-    "meta",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-11-30",
-    "n": 15
-   }
-  },
-  {
    "id": "h_555ff04a78",
    "titre": "Tidal bannit la musique générée par IA",
    "resume": "La plateforme de streaming Tidal prend des mesures radicales contre la saturation en interdisant formellement et en retirant de son catalogue les pistes musicales entièrement générées par intelligence artificielle.",
@@ -8910,7 +8943,7 @@
   {
    "id": "h_706c77ae76",
    "titre": "Le projet de loi d'Anthropic sur la sécurité de l'IA",
-   "resume": "Les dirigeants d'Anthropic, rejoints par d'autres acteurs majeurs comme OpenAI, accentuent leur plaidoyer auprès des régulateurs pour encadrer strictement l'IA de pointe. Ils proposent des limites concrètes et suggèrent des pauses potentielles dans le développement face aux risques identifiés.",
+   "resume": "Les dirigeants et investisseurs d'Anthropic accentuent leur plaidoyer auprès des régulateurs pour encadrer strictement l'IA de pointe et éviter des risques existentiels majeurs.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
    "maj": "2026-11-18T18:41:35+00:00",
    "episodes": [

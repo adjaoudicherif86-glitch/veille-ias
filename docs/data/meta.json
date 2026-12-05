@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T23:14:44.662400+00:00",
+ "maj": "2026-12-05T07:45:23.281909+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,15 +63,15 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1982,
- "analyses": 988,
+ "total": 1985,
+ "analyses": 1005,
  "brief": {
-  "titre": "Qwen 4, Gemini 4 Live et l'essor de l'open source",
-  "texte": "L'écosystème de l'intelligence artificielle franchit une nouvelle étape avec l'arrivée conjointe de Qwen 4 par Alibaba et de Gemini 4 Live par Google DeepMind. Alibaba frappe fort en proposant des modèles de pointe optimisés pour l'inférence locale, notamment grâce aux versions GGUF d'Unsloth. Parallèlement, l'Europe et Moonshot AI enrichissent le paysage open source avec des architectures multilingues et des performances comparables aux standards américains. Enfin, les mises à jour des API d'Anthropic, d'OpenAI et de Google facilitent le déploiement et la gestion des infrastructures pour les développeurs.",
+  "titre": "Déferlante Qwen4 et accélération des intégrations edge",
+  "texte": "L'écosystème open source est dominé aujourd'hui par le lancement majeur de Qwen 4 par Alibaba, immédiatement intégré dans Hugging Face, Unsloth et Transformers v5.26.0, permettant une intelligence de pointe directement sur appareil. Côté modèles, Black Forest Labs innove avec FLUNG 8B et Moonshot AI rivalise avec les standards américains grâce à Kimi K3.1 Pro. En parallèle, l'adoption industrielle s'accélère, comme le prouve Sierra réduisant des mois de travail à quelques jours avec Codex. Enfin, les fournisseurs structurant leurs offres, à l'image d'Anthropic avec son fournisseur Terraform et d'OpenAI avec ses alertes de santé API, renforcent la maturité des déploiements.",
   "a_tester": [
-   "Tester la version locale de Qwen 4 pour vos tâches d'inférence",
-   "Explorer les nouvelles capacités vocales et de traduction de Gemini 4 Live",
-   "Configurer le nouveau fournisseur Terraform d'Anthropic pour vos projets"
+   "Tester les performances du nouveau modèle Qwen4 35B-A3B avec Unsloth",
+   "Déployer l'infrastructure via le nouveau fournisseur Terraform d'Anthropic",
+   "Explorer les capacités multimodales du modèle Molmo3 intégré dans Transformers"
   ]
  },
  "top5": {
