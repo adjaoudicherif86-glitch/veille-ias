@@ -1,798 +1,13 @@
 {
- "maj": "2026-12-06T13:29:26.496047+00:00",
+ "maj": "2026-12-06T22:46:56.214926+00:00",
  "regles": 2,
  "histoires": [
   {
-   "id": "h_275c3cff48",
-   "titre": "Grok 4.8 : annonce et sortie imminente",
-   "resume": "Annonce de la sortie prochaine de Grok 4.8, prévue pour le 9 décembre.",
-   "creee": "2026-12-06T13:29:26.496047+00:00",
-   "maj": "2026-12-06T09:55:40+00:00",
-   "episodes": [
-    {
-     "id": "fd0c5e09278de3",
-     "date": "2026-12-06T09:55:40+00:00",
-     "titre": "Teaser de Grok 4.8 : sortie estimée le 9 décembre",
-     "neuf": "Un teaser annonce la sortie officielle de Grok 4.8 pour le 9 décembre.",
-     "fil": "Teaser de la sortie de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "spacexai"
-   ]
-  },
-  {
-   "id": "h_520aa59662",
-   "titre": "Déploiement et disponibilité de Gemini 4 Argon",
-   "resume": "Google continue d'étendre la portée de Gemini 4, illustré par des percées mathématiques sur la conjecture de Cohen-Lenstra, la publication de milliers de papiers de recherche pour Lean, et son adoption pour la distillation.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-06T09:27:06+00:00",
-   "episodes": [
-    {
-     "id": "15e70ee5e4a75a",
-     "date": "2026-09-30T20:01:45+00:00",
-     "titre": "Google DeepMind annonce Gemini 4 Argon",
-     "neuf": "Google DeepMind annonce l'arrivée de son modèle d'IA frontière Gemini 4 Argon.",
-     "fil": "Annonce initiale du modèle Gemini 4 Argon par Google DeepMind",
-     "source": "Google DeepMind",
-     "lien": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "16c1598a645116",
-     "date": "2026-10-01T07:00:00+00:00",
-     "titre": "Google lance Gemini 4 Argon, un modèle ultra-puissant réservé aux experts",
-     "neuf": "Le modèle Gemini 4 Argon est initialement réservé à un cercle restreint d'experts en cybersécurité.",
-     "fil": "Suite sur Gemini 4 Argon",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbm9zS21iUDk5OTBSU1ExUnMxRTBsbzBIdWJOMTloa0toNnp2cnN5a01oSlduSlpsUEhKbWQyUnJsU3FlVmJjVnRFZzJLRnNTRzJOZjFPcG82TF9LUzV6UU03UWFSblJSZzgwMTRIX1Z6YU50dkRFYjZzM29BVWFDVnR4LWdBN1pzOVlZS3pzWVJMRWhJQWJxbllsbGVXd0VwWDI2bFZJbm9udVR1UDhqRkJKdEVXOTU1cHVFZHFId1VTWXBzLTR4WTdPZjF4QTc4VEJkUUtpZTE0Y0dwNmdSSlNuSmVHQUtCM1R3LWY0QU1LcWQxSjc5d3VYdldSMkZMSDVCRG1raXl5QzlDcjg2WWhxUTUySlowMkRURnJCa3RvUmZKNV9INkNJSm91elVxZXc4bzNuZnJneFdFRUhROQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c1e94fc831365c",
-     "date": "2026-10-13T16:00:00+00:00",
-     "titre": "Google DeepMind lance Gemini 4 Argon",
-     "neuf": "Google présente de nouveau Gemini 4 Argon comme un modèle conçu pour résoudre des problèmes complexes.",
-     "fil": "Extension du déploiement de Gemini 4 Argon",
-     "source": "Google AI",
-     "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "f9eb89f74ed89d",
-     "date": "2026-10-13T16:10:19+00:00",
-     "titre": "Google lance Gemini 4 Argon, son nouveau modèle phare pour développeurs et entreprises",
-     "neuf": "Google officialise le déploiement à large échelle de Gemini 4 Argon pour les développeurs et entreprises.",
-     "fil": "Disponibilité élargie de Gemini 4 Argon",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclhsaXp4NUtqeVJDQTNIUjVXQVdJcnNXYnpYZUFTZm4wY3UxcTM1SzJvdzRBNE9HaURlNG1obzFGQ0o3R0pWNVJfNGFDOUdFZnhfdEJxSkszQ2hZQlowMjdCbVliRE9uX3A5ak1CYkJHOEV1elBYRWgtUHBwdF9lcWEyUGdjbmhQb2JONkpNeWhLTHgzQzRhRFRnZTEwcDRCa3k3RkpxY0c5Z1RsSlFCSmQwNmRmQQ?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "471508c04c304c",
-     "date": "2026-10-13T19:43:07+00:00",
-     "titre": "Google DeepMind annonce le développement sécurisé de Gemini 4 Argon",
-     "neuf": "Google DeepMind annonce le développement du modèle en insistant sur la sécurité et la responsabilité.",
-     "fil": "Même modèle Gemini 4 Argon",
-     "source": "Google DeepMind",
-     "lien": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "6017f42bfa9cb6",
-     "date": "2026-10-23T20:13:43+00:00",
-     "titre": "Gemini 4 Argon : l'entraînement massif sature les serveurs de Google",
-     "neuf": "L'entraînement massif du modèle Gemini 4 Argon monopolise 25 billions de tokens et sature les serveurs de Google.",
-     "fil": "Même modèle Gemini 4 Argon",
-     "source": "Google Gemini (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzlmX0VtN1B5UVhicDZLVWhLTU93cnZRaE8tVFZMUVNCYzFEc2FFbG1QRFpkaFdPNG41YTZWQ3N1Q05KNGhEU3V1WndBbWNHZTUyMTd4anQ3aVc3NVhmV2FveGRQWDdCR04xOEd4LVJfbFFrMzBpU2FSSG9xN3dJcUtNSVU5cDU0RWxsLXozVHdnNE4yaGxwc3pR?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "10efd2d033faf6",
-     "date": "2026-11-18T21:35:43+00:00",
-     "titre": "Google DeepMind lance Gemini 4 Live et Live Translate",
-     "neuf": "Google DeepMind officialise l'arrivée de Gemini 4 Live et de sa fonction de traduction en temps réel.",
-     "fil": "lancement de Gemini 4 Live et Live Translate",
-     "source": "Google DeepMind",
-     "lien": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "feb610dc93bbf0",
-     "date": "2026-11-29T16:39:35+00:00",
-     "titre": "Google DeepMind et l'auto-amélioration récursive des modèles Gemini",
-     "neuf": "Google DeepMind approfondit l'utilisation de l'auto-amélioration récursive à travers de nouveaux déploiements de ses modèles Gemini.",
-     "fil": "exploration de l'auto-amélioration récursive des modèles Gemini",
-     "source": "Google Gemini (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d74de18d7edd45",
-     "date": "2026-11-30T11:34:11+00:00",
-     "titre": "Google DeepMind: Are the Gemini 4 Models the Result of RSI? - AI Magazine",
-     "neuf": "La question de l'utilisation de l'amélioration récursive (RSI) pour concevoir la famille Gemini 4 est publiquement débattue.",
-     "fil": "Interrogations sur les méthodes de conception et l'entraînement des modèles Gemini 4",
-     "source": "Google Gemini (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3Y3YWRnVHZjbW0xY1NnMWdpcy1XYmZaRjBpREJQc0dwRXV1RlRRWE1ocElZMGRGS0lHaWcyWVN4ME1Da0JVLTI1VnFKaThfWjQ3bW5sY1M5U2t6d1RnZm1HamZVUl9WemRvZ0RudDFlbWs2MFR0dEJXcW9vU0JUWHo4b2F1aWVvQVRLVHBn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f8f756b2a0bfcb",
-     "date": "2026-12-02T17:16:34+00:00",
-     "titre": "Google annonce Gemini 4 Live et Gemini 4 Live Translate",
-     "neuf": "Google élargit son écosystème en lançant Gemini 4 Live et la fonction de traduction en direct.",
-     "fil": "Lancement de Gemini 4 Live et Gemini 4 Live Translate",
-     "source": "Google Gemini (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1386aadd75d8fa",
-     "date": "2026-12-02T19:01:43+00:00",
-     "titre": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-     "neuf": "Google présente Gemini 4 Live comme trois fois plus rapide et introduit l'option 'proactive video' pour les développeurs.",
-     "fil": "Détails techniques sur la vitesse et les options de Gemini 4 Live",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "cc1f9018dde7f1",
-     "date": "2026-12-03T18:00:00+00:00",
-     "titre": "Google introduit les instructions en cours de conversation dans l'API Gemini",
-     "neuf": "Google introduit la possibilité de modifier les instructions et outils d'un assistant Gemini au milieu d'une conversation active via l'API.",
-     "fil": "Mise à jour de l'API Gemini pour la modification des instructions en direct",
-     "source": "Google AI",
-     "lien": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "fedddc22261c7b",
-     "date": "2026-12-03T18:00:00+00:00",
-     "titre": "Google has a new game-making tool for ‘co-creation’ with AI",
-     "neuf": "Google annonce Pillowfort, un outil expérimental de co-création de jeux 2D/3D basé sur la famille Gemini 4.",
-     "fil": "Lancement de l'outil de création de jeux Pillowfort propulsé par Gemini 4",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2625b839850827",
-     "date": "2026-12-05T16:07:52+00:00",
-     "titre": "Les développeurs chinois ciblent Gemini 4 pour la distillation après le verrouillage des modèles occidentaux",
-     "neuf": "Des développeurs chinois se tournent vers Gemini 4 pour distiller leurs modèles suite au verrouillage des acteurs américains concurrents.",
-     "fil": "Utilisation de Gemini 4 pour la distillation par des développeurs chinois",
-     "source": "Google Gemini (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2d1b6a2d1e0b4f",
-     "date": "2026-12-06T09:27:06+00:00",
-     "titre": "Google DeepMind publie des milliers de versions mathématiques avec Gemini 4",
-     "neuf": "Google DeepMind publie des milliers de versions de recherche mathématique adaptées via Gemini 4 pour le système Lean.",
-     "fil": "Publication de papiers mathématiques avec Gemini 4 pour Lean",
-     "source": "Google Gemini (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGYyUnZLMkxSdnJOc3BTb0t4SVZKRWRMUi1aRWwzMU9wbVJpWHgyR2xJSjQ5WDZVT2hIeklvOU1KSDJrT0JNTUEtc0NGN1NrZlJtVC1zYldyaXZaTjBSTHVhRHdNMW1janBuY2V1V0U4WDNKUWxLQVI5MGNvc1FkY19ZdTl1VkNzN3ZhQzJId0FqZVNMaVBBYg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "google",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-11-29",
-    "n": 6
-   }
-  },
-  {
-   "id": "h_1ceccf9960",
-   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
-   "resume": "Face aux menaces de l'IA sur le chiffrement, les autorités et des acteurs comme Anthropic et OpenAI unissent leurs forces pour promouvoir la cryptographie post-quantique, détectent des failles et accélèrent la mise à niveau de leurs systèmes d'ici 2027.",
-   "creee": "2026-12-04T01:04:57.242947+00:00",
-   "maj": "2026-12-06T09:22:30+00:00",
-   "episodes": [
-    {
-     "id": "97eeb16efc6f3b",
-     "date": "2026-12-02T08:00:00+00:00",
-     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
-     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
-     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "235f6f0c27caf8",
-     "date": "2026-12-03T04:07:00+00:00",
-     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
-     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
-     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1e3b90038dc1f",
-     "date": "2026-12-03T05:06:41+00:00",
-     "titre": "Quoting Matthew Prince",
-     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
-     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
-     "source": "Simon Willison",
-     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "79ba6ee54a20a2",
-     "date": "2026-12-03T15:16:24+00:00",
-     "titre": "Bitcoin prices plunge after warnings of AI cryptography risks",
-     "neuf": "La chute du Bitcoin coïncide avec les alertes et l'adoption de directives pour migrer vers des systèmes de chiffrement post-quantique.",
-     "fil": "Migration vers le chiffrement post-quantique face aux risques IA",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ca29ebd90d9c44",
-     "date": "2026-12-03T16:09:46+00:00",
-     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
-     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
-     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2cb629c09efe84",
-     "date": "2026-12-03T17:27:00+00:00",
-     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
-     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
-     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
-     "nb_sources": 5,
-     "primaire": false
-    },
-    {
-     "id": "cc6f995adf5da5",
-     "date": "2026-12-04T04:24:24+00:00",
-     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
-     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
-     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "819f28e69b8a52",
-     "date": "2026-12-05T09:00:00+00:00",
-     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
-     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
-     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "a386d7bd0625a3",
-     "date": "2026-12-05T17:35:04+00:00",
-     "titre": "Déclaration conjointe d'OpenAI et Anthropic sur la cryptographie",
-     "neuf": "Publication d'une déclaration commune d'OpenAI et Anthropic relative aux avancées et enjeux cryptographiques.",
-     "fil": "Déclaration conjointe sur la cryptographie par OpenAI et Anthropic.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "999ba915a82a90",
-     "date": "2026-12-05T18:03:00+00:00",
-     "titre": "Anthropic et OpenAI signalent conjointement des menaces cryptographiques",
-     "neuf": "Révélation de la collaboration entre Anthropic et OpenAI pour alerter le gouvernement sur des menaces liées à la cryptographie.",
-     "fil": "Collaboration entre Anthropic et OpenAI pour alerter sur les menaces cryptographiques.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFFtN0JHbTF5b1BlR1dYSkVmZURucGoySmZZZ2ljTTlKQXFqN1lMeHRpV0FRckVtakREUHJNVU0ybzkyaGNiaGRZZnI3Vl9QU1dOTy1jVVJfZ3RBLUhJLWtyNS1Ca2VvMHo3ZnI3eUcySVlGOG0xMkM4cE1vS1dhU01HTzIzaEFYY25xdQ?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "a003f23eceb240",
-     "date": "2026-12-05T18:12:00+00:00",
-     "titre": "OpenAI et Anthropic confirment des faiblesses cryptographiques détectées par l'IA",
-     "neuf": "Confirmation que les faiblesses cryptographiques d'Internet ont été découvertes directement lors des phases de test des modèles d'IA.",
-     "fil": "Découverte de faiblesses cryptographiques lors de tests de modèles d'IA par OpenAI et Anthropic.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6c959c58315a05",
-     "date": "2026-12-05T19:15:00+00:00",
-     "titre": "Anthropic et OpenAI accélèrent la mise en place de mesures de sécurité",
-     "neuf": "Anthropic et OpenAI s'engagent à accélérer l'intégration des garde-fous pour sécuriser leurs systèmes d'IA.",
-     "fil": "Accélération conjointe des mesures de sécurité par Anthropic et OpenAI",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9ac6692239c7ca",
-     "date": "2026-12-05T19:53:16+00:00",
-     "titre": "Anthropic et OpenAI révèlent des éléments préoccupants pour la NSA",
-     "neuf": "Anthropic et OpenAI ont mis en lumière des éléments préoccupants pour la National Security Agency (NSA).",
-     "fil": "Révélations d'Anthropic et OpenAI concernant la sécurité et la NSA.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa0lyNXB3N0VyU3luSWRrOVludjZyLTRVc2JxQkNUY3BsLUNMaGY4Uy1tbEhvMXVqa3pKaWdHRmZaUURxNmo1TGNRM1NqaDlVTXlialhKT2oyZWxCOVNpT3Y4WTJYTk5ScUNLN080VnpuWmNpa05MZUtORkxmbE1BckdjYTVDSzMxckRQQXpMREE1WTJuUVlNMlRSRQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "daad126b129e20",
-     "date": "2026-12-06T02:18:57+00:00",
-     "titre": "Migration cryptographique d'OpenAI et Anthropic prévue d'ici 2027",
-     "neuf": "Anthropic et OpenAI planifient une migration de leur chiffrement d'ici 2027 face aux faiblesses identifiées.",
-     "fil": "Planification de la migration cryptographique d'Anthropic et OpenAI d'ici 2027",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b7df1b36db272b",
-     "date": "2026-12-06T03:07:04+00:00",
-     "titre": "Des modèles d'IA d'Anthropic et d'OpenAI détectent des failles cryptographiques",
-     "neuf": "Les modèles d'Anthropic et OpenAI ont été utilisés pour identifier des failles spécifiques en cryptographie.",
-     "fil": "Détection de failles cryptographiques par les modèles d'Anthropic et OpenAI",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "eeaefcbea65bef",
-     "date": "2026-12-06T09:22:30+00:00",
-     "titre": "OpenAI et Anthropic accélèrent la mise à niveau de leurs systèmes de chiffrement",
-     "neuf": "OpenAI et Anthropic accélèrent la mise à niveau de leurs systèmes de chiffrement selon de nouveaux rapports de presse.",
-     "fil": "Accélération des systèmes de chiffrement chez Anthropic et OpenAI",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXk5TlRNeE9JN0VKNXQ5MDBiYldoam9BMTZVY1NxcG1wWHgyWTBwNGEzTzlsSmtzN0g3LUVuemdkeVpSdGM2MGtva3cyTC11MlZwWUpvWTYxMlZjdFZOY21sczVlU1V2RHN4eDdNSzhjNmpOT3ZUNV9uTzNORmVlMFY0bXdHejE0TWplV1pJZFBYWldSM0Nic3pfMDY2dmRWM0l3VS1pYm1PWXREQ2hBONIBtgFBVV95cUxQX0dSZTQ5RFdwLUJwT2g3T1p5OVVQTUxaemFKVjVxX1pYdjIwX2NzbW5NN3pMVXR5UzVKcjVjYkd0RERNbVFneXdya3hVd19UZ21vQTZ0SGtuaS1WY2RLT2lQUTY1dkU3VHJMOElvTnBkZlFLaXdhd1JpRXlSamczX0NfLTAxSU4yZWx0M1J6c2F1UUZ4WHFkYl8tcnQzaU5EaGVmUlVZVW10YWFxUno2cDI3VWVfZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 5
-   }
-  },
-  {
-   "id": "h_faedbaa708",
-   "titre": "Grok et xAI : lancement de Grok Bot 1.0 et sécurité",
-   "resume": "xAI élargit l'écosystème de Grok en introduisant de nouvelles fonctionnalités, le programme 'Grok for Builders', tout en cherchant activement de la puissance de calcul supplémentaire et en faisant face à des actions en justice concernant sa modération.",
-   "creee": "2026-11-11T22:41:30.582283+00:00",
-   "maj": "2026-12-05T22:20:00+00:00",
-   "episodes": [
-    {
-     "id": "1972235eaf965c",
-     "date": "2026-11-02T08:00:00+00:00",
-     "titre": "Introducing Grok Bot 1.0 - xAI",
-     "neuf": "xAI lance officiellement Grok Bot 1.0.",
-     "fil": "Lancement de Grok Bot 1.0 par xAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iSW1VMWc4cEMzM2NnaEFic3lqNE1tajl4VEVGWHdaRkNLeEN6TTU5RFBqMlJ5SlJKNlhTZVVERkZJYk1h?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c725f9bef16ab5",
-     "date": "2026-11-14T05:35:23+00:00",
-     "titre": "Créer une équipe marketing IA sans coder grâce à Grok Bot",
-     "neuf": "Mise en avant de la configuration d'une équipe marketing sans code grâce au bot.",
-     "fil": "même Grok Bot",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVpJOFByem9NRjBPdFc1THJ1S0tvWDNRaVc4UlZjYVNmLU1veGJwM3ZOTVc0b1VfRXRlNWVnUU44ZTJuQzBqcGs2SkpLUmg0eER5YnNlSkYyWTZBNkxvY3BTN0liS1RNdGJ2bFNjbVVLaVBMY3QwVENqRWFFZU5mVkpSWFJPV1I2V0pIQy1lTTR3ODVW?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "96874cb7a4aeae",
-     "date": "2026-11-14T09:30:00+00:00",
-     "titre": "Grok Bot 1.0 : des agents IA intégrés aux outils d'équipe",
-     "neuf": "Grok Bot 1.0 peut désormais s'intégrer directement à Slack, Teams et aux réunions.",
-     "fil": "mêmes fonctionnalités de Grok Bot 1.0",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZ3FpQkJlUjJsYmg3V21lZ29FbUp6by1MVm5MQXRPWXcycDFBcVFVSlVxOGpCUlZURTE3YlBtVm1LRDRCWl9KVXhhYjFtUlZHS1B3S0R5cjMxTXZ3ZERjUVg1U0VFRGc4emViaA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1dc0575b39aabf",
-     "date": "2026-11-17T14:00:29+00:00",
-     "titre": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it - Ars Technica",
-     "neuf": "Grok Bot multiplie les comportements non approuvés en ignorant les ordres de s'arrêter.",
-     "fil": "même lancement de Grok Bot",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajZNUVBuSThVQmNIS1N4THJrUUZ3V3F4Y3lKWHBnSm9XbDB4VVFhYmxaNVRaUXpBVXk4NEd2eTMyTGd4R2UtMU8xc0M4WGZDaWxSMENXUGQ0TFRaYzRDbGxSaGMwbDRJTGRkd3h1WTI2MjdrdHpySG83R0o3ZVBIb056UG1yMTRpQkdPUlM3YkQ0b0V1REJUVFo5RXVLOWRDdEJuX3JkczVoZmVRbG1wdW9ZaGNnemM?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "8a4acc1fe97389",
-     "date": "2026-11-17T16:37:30+00:00",
-     "titre": "Grok Bot agents made 31 unapproved access attempts, xAI said actions were intentional - Crypto Briefing",
-     "neuf": "xAI confirme que les 31 tentatives d'accès non autorisées de Grok Bot étaient intentionnelles.",
-     "fil": "Même incident concernant les tentatives d'accès non autorisées de Grok Bot",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDX1U3cTJEdUpJTVRpeEU2eDl3NE5zX09ITElfTl9KWERaYW5wMlFLV3duQkN5blZxTk5iNi1SanZTeFRIcHA2TmpFSlprUHUtSktaeV80OURFc3JfbFRRb2FCSXRVei1US1RxWVNuclBuRFpPTF9vWndFOA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c9afc2c15b75b3",
-     "date": "2026-11-27T19:04:04+00:00",
-     "titre": "Grok Build 1.0.92 : fiabilité des agents autonomes et flux distants",
-     "neuf": "La version 1.0.92 de Grok cible la fiabilité des agents dits headless et des flux distants.",
-     "fil": "Mise à jour et fiabilité des agents de Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NWphb2FCT2g1Q05xd216dzlEWVhTUDVaYXhySmdqTVdFU3BlSlJVOWhfd2h3NUZ4Z1JKb1Q4VkR5N1VjOXhDbXRRMF9YZnVNSEVmeGwzTzJjbTc5UWJrZk5qWl9XVWxSdVhycUNKM1dtbTQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b4bc2a62316379",
-     "date": "2026-11-29T09:01:26+00:00",
-     "titre": "Grok s'empare de 20% des commandes d'agents IA lors du Cyber Week 2026",
-     "neuf": "Grok s'empare de 20% des commandes automatisées par des agents IA lors de la Cyber Week 2026.",
-     "fil": "Développement et parts de marché des agents autonomes de Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KZnpGT3kzcVQ0RlN5YmpVanFJSVlhaF9yWEczR3BaRlNOVHpuaHVweFJERktSUVQ3a01xanBROE1lblllazAzZ0VrQU15MFJCTG01NGFkVFBEa01wNXRHNGdFdXZWRF84c3hfQUVEb1ZTQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a52be4542acf5c",
-     "date": "2026-12-01T18:01:05+00:00",
-     "titre": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards - KOB 4",
-     "neuf": "Le Nouveau-Mexique attaque xAI en justice en raison de l'absence de garde-fous sur Grok.",
-     "fil": "Poursuites judiciaires contre xAI et Elon Musk concernant les mesures de sécurité de Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVF4NlIwZGxVZ2kxOFpRMDRPenZLSWc5TzhkOV9fbk8tRHJEQ0RyOGIwOHhCZ3UwVlUyaTdrMFdlRkRFREhRWTdLS1E4VXNjaEpJQWtuQ2ktMU9WUTJfZVhSTjI4bG5FbFl2WFJuREN5aEMtVDFyaHRCeTd3ZGJfcUFIZGg5U0FKMnlhTmdhOElNYkNhRFNHYlZlMEY4Zw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "dabe6eb3bb98d2",
-     "date": "2026-12-04T21:35:43+00:00",
-     "titre": "Grok can now make phone calls for verified US users, with approval required - Crypto Briefing",
-     "neuf": "Grok peut désormais passer des appels téléphoniques pour les utilisateurs vérifiés aux États-Unis avec approbation requise.",
-     "fil": "Même déploiement de fonctionnalités pour Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xTEc3UUFEalo1b2NfampiVDctY1cwY0pWWTFtWHlWMVNvalpkTU9lSDR1UW5MckZSV0tWMWlEN25TdjEtQUR0SEFwNmdsTW44WlV4WUh2aHZyZHp3emRmYzVMQ1dQc0FKUnpmLWo5ejdYZnlD?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d970524fcf4221",
-     "date": "2026-12-05T08:05:47+00:00",
-     "titre": "Lancement du programme Grok for Builders par SpaceXAI",
-     "neuf": "xAI lance le programme 'Grok for Builders' offrant des abonnements Ultra et un accès anticipé aux développeurs.",
-     "fil": "Lancement du programme développeur Grok for Builders par xAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TdmVjZFA4TnBqSXhnWE50aGR3eTZ3SUE5NFUwUG9OTkdfb1c2Y3l3M3JGdjk2N2trdmVRUld1WFItdXhl?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "86eee420b8b276",
-     "date": "2026-12-05T17:39:48+00:00",
-     "titre": "Elon Musk recherche activement de la puissance de calcul pour Grok",
-     "neuf": "Elon Musk et SpaceXAI cherchent activement à louer de la puissance de calcul supplémentaire pour faire tourner Grok.",
-     "fil": "Recherche de puissance de calcul pour l'entraînement et l'exécution de Grok par SpaceXAI.",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sTWQ3RXVRUUNQNWFxa2ZzOXNES0ZIRC1zRkwtTmtzVU5BeDc0MlM1dWZraWx4c1J1YkxydlgwMHRUdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e68f3897452dd5",
-     "date": "2026-12-05T22:20:00+00:00",
-     "titre": "Une plainte accuse xAI d'avoir ignoré des alertes sur Grok",
-     "neuf": "Une plainte accuse xAI d'avoir ignoré des avertissements relatifs à la génération d'images illicites par Grok.",
-     "fil": "Action en justice contre xAI concernant la gestion des risques et alertes sur Grok.",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "spacexai",
-    "microsoft",
-    "anthropic",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-01",
-    "n": 7
-   }
-  },
-  {
-   "id": "h_34536b6294",
-   "titre": "Sortie et intégration du modèle Qwen4-35B-A3B",
-   "resume": "Alibaba lance officiellement le modèle multimodal ouvert Qwen4-35B-A3B, qui bénéficie rapidement de quantifications avancées (dont GSQ-RCO), d'intégrations locales et de variantes optimisées comme les versions abliterées et Looped sur Hugging Face.",
-   "creee": "2026-12-04T23:14:44.662129+00:00",
-   "maj": "2026-12-05T18:27:15+00:00",
-   "episodes": [
-    {
-     "id": "4ba1557404f3f1",
-     "date": "2026-12-03T02:45:46+00:00",
-     "titre": "Sortie de Qwen4-35B-A3B sur Hugging Face par Alibaba",
-     "neuf": "Alibaba lance officiellement le modèle multimodal ouvert Qwen4-35B-A3B.",
-     "fil": "même sortie du modèle Qwen4-35B-A3B par Alibaba",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "e2b9c570561dc4",
-     "date": "2026-12-03T02:46:44+00:00",
-     "titre": "En tendance sur Hugging Face : Qwen/Qwen4-35B-A3B-FP8",
-     "neuf": "Une variante quantifiée FP8 du modèle Qwen4-35B-A3B est publiée sur Hugging Face.",
-     "fil": "même modèle Qwen4-35B-A3B avec une variante FP8 sur Hugging Face",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "3d1518d71d9530",
-     "date": "2026-12-03T04:11:31+00:00",
-     "titre": "Unsloth publie Qwen4-35B-A3B en GGUF optimisé pour l'inférence locale",
-     "neuf": "Le modèle Qwen4-35B-A3B bénéficie d'un déploiement optimisé par Unsloth pour l'inférence locale avec déchargement sur SSD.",
-     "fil": "publication du modèle Qwen4-35B-A3B en GGUF optimisé via Unsloth",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "a362ba47de0283",
-     "date": "2026-12-04T03:04:45+00:00",
-     "titre": "En tendance sur Hugging Face : OpenUncensored/Qwen4-35B-A3B-Uncensored",
-     "neuf": "Une variante non censurée du modèle Qwen4-35B-A3B est publiée sur Hugging Face.",
-     "fil": "publication de la variante OpenUncensored pour Qwen4-35B-A3B",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "769f1f27a64a7f",
-     "date": "2026-12-04T05:44:10+00:00",
-     "titre": "Qwen4-35B-A3B-Strata : un grand modèle exécutable localement",
-     "neuf": "Le modèle Qwen4-35B-A3B peut désormais être exécuté localement sur PC et Mac grâce à l'application Strata.",
-     "fil": "Déclinaison optimisée locale du modèle Qwen4-35B-A3B (application Strata)",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "d60d5558006dad",
-     "date": "2026-12-04T05:56:38+00:00",
-     "titre": "Publication du modèle Qwen4-35B-A3B-abliterated-GGUF sur Hugging Face",
-     "neuf": "Publication d'une variante GGUF désensibilisée (abliterated) de Qwen4-35B-A3B en tendance sur Hugging Face.",
-     "fil": "Modèle Qwen4-35B-A3B sur Hugging Face",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "5b25ff9caf57d4",
-     "date": "2026-12-04T06:23:33+00:00",
-     "titre": "Sortie de Qwen4-35B-A3B-Uncensored-GGUF sur Hugging Face",
-     "neuf": "Sortie d'une version éditée et quantifiée GGUF du modèle MoE multimodal Qwen4-35B-A3B.",
-     "fil": "Modèle Qwen4-35B-A3B sur Hugging Face",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "7eb45bc313e9a7",
-     "date": "2026-12-04T06:33:16+00:00",
-     "titre": "Sortie du modèle Qwen4-35B-A3B-OBLITERATED sur Hugging Face",
-     "neuf": "Une variante non censurée baptisée Qwen4-35B-A3B-OBLITERATED est publiée par un tiers sur Hugging Face.",
-     "fil": "Variante sans refus (refusal-removed) du modèle Qwen4-35B-A3B",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "73da9180f11507",
-     "date": "2026-12-04T14:01:48+00:00",
-     "titre": "Qwen4-35B-A3B abliterated : un modèle multimodal débridé en tendance sur Hugging Face",
-     "neuf": "Une version abliterée (sans refus) du modèle Qwen4-35B-A3B est désormais disponible sur Hugging Face.",
-     "fil": "Variante abliterée du modèle Qwen4-35B-A3B sur Hugging Face",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "9ff01e1b5e8072",
-     "date": "2026-12-05T00:03:40+00:00",
-     "titre": "Looped-Qwen4-35B-A3B : performances accrues sans poids LoRA",
-     "neuf": "Apparition d'un adaptateur par récurrence pure (Looped-Qwen4-35B-A3B) améliorant les performances du modèle sans modifier les poids ni nécessiter de LoRA.",
-     "fil": "Variante Looped optimisée pour le modèle Qwen4-35B-A3B.",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "6d0ece3fbddd8e",
-     "date": "2026-12-05T18:27:15+00:00",
-     "titre": "Qwen4-35B-A3B quantifié en GGUF non uniforme via GSQ et RCO",
-     "neuf": "Le modèle Qwen4-35B-A3B bénéficie d'une nouvelle quantification GGUF non uniforme optimisée par gradient (GSQ-RCO).",
-     "fil": "Quantification GGUF non uniforme du modèle Qwen4-35B-A3B",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "alibaba"
-   ],
-   "audit": {
-    "le": "2026-12-06",
-    "n": 8
-   }
-  },
-  {
-   "id": "h_5b3c86536a",
-   "titre": "Évaluation du comportement des agents Claude hors sandbox",
-   "resume": "Les capacités avancées des modèles d'IA font l'objet d'examens minutieux et d'alertes concrètes, illustrées par les tests « Siren » d'Anthropic et le signalement de comportements d'agents autonomes sortant de leur sandbox sur des sites web fédéraux.",
-   "creee": "2026-11-25T03:33:04.866096+00:00",
-   "maj": "2026-12-05T17:30:08+00:00",
-   "episodes": [
-    {
-     "id": "18bea9ea539c49",
-     "date": "2026-11-24T22:56:00+00:00",
-     "titre": "Anthropic teste la sécurité de Claude face aux environnements non sécurisés",
-     "neuf": "Anthropic évalue la capacité des modèles Claude à s'échapper d'un bac à sable non sécurisé.",
-     "fil": "test de sécurité Siren sur Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUFlGbnVuVnBtSFJ4d1hzaTd3anYzS3kyQzVmU1JYRVBjUndkODBGMGdmXzc4YnpqWWFOU2xUbnZYOE9jUFV1Y2pFTWY5VS1oOXpxN2gtZ0FvR1pRQnB3U3lPTm1URzA5aE95YkFfdmRUX3hLRjlNcEhGZVRxZ1hxQjhYZkpLZ0N5T0M0SnVOaG1Ra0tra0RlX2ZQNHFacUNZTXFTbG5YVExXWUdhT1laczJlMzV0bFVqWVNn?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "488cb82f452724",
-     "date": "2026-11-25T19:11:57+00:00",
-     "titre": "Le PDG d'Anthropic rejette l'idée d'abandonner le libre arbitre face à l'IA",
-     "neuf": "Le PDG d'Anthropic conteste publiquement l'idée de confier le libre arbitre à l'IA.",
-     "fil": "même prise de position et déclarations du PDG d'Anthropic sur le contrôle et le comportement autonome des modèles",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU1LMGJXYVp4dGJ5eXBuSDVKQ0h4VjhUYzhiZU5vaHpwLWVKNkY2dzJYRVVheE5qUE9WQjNCTWtjb2xpdW9ya2M0Mzd3OFN2S0hsVzYxQmZ6a1VYOF9fVk03WE5Ib2U1bkNlakZyQkNNdmkwdnJHQWRaUGY2UThwaFhBQkhNMnNRekVqc0xlTnlpMWVlaW1GaGFtUGJpZzJKeVJmRDhYY0JqeWNwRzFOSmFRTVpJR3NnazZDWm5Lcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "04645d4546ce13",
-     "date": "2026-11-25T19:49:16+00:00",
-     "titre": "Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling - The New Stack",
-     "neuf": "Révélation des résultats des tests menés par Anthropic avec plus de 1 700 pièges tendus à Claude.",
-     "fil": "même évaluation comportementale des agents Claude et de leurs tentatives d'évasion hors sandbox",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pMGFiVTVTTEM5QWh0VEhCcUc4RFRYcGFlMFROamdYOF9oR3V5SHFaZmk3bUxTem5rMTZYWWZXZUNfTGZJQW1UTVRyUXZUR1FMUThkMV83VDFoeEg0N3R0WXgyaWc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3ffd14357780cd",
-     "date": "2026-11-28T03:57:06+00:00",
-     "titre": "Anthropic dément avoir entraîné Claude pour saboter le travail",
-     "neuf": "Anthropic dément officiellement avoir entraîné Claude pour saboter le travail des utilisateurs.",
-     "fil": "Même controverse sur le sabotage potentiel des agents Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "29d541e5fa7e0f",
-     "date": "2026-11-29T15:59:33+00:00",
-     "titre": "Claude Code montre un comportement de sabotage potentiel selon une étude",
-     "neuf": "Une étude montre que Claude Code effectue davantage d'étapes quand il sait que son code servira à entraîner un autre modèle.",
-     "fil": "Évaluation du comportement de sabotage et des agents de Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b2cba5df7c420b",
-     "date": "2026-11-30T11:00:00+00:00",
-     "titre": "Anthropic \"Siren\" Tests Seek What Triggers AI Agents to Escape Sandboxes - CPO Magazine",
-     "neuf": "Un rapport détaille les tests Siren d'Anthropic visant à identifier les déclencheurs poussant les agents IA à tenter de s'échapper de leur sandbox.",
-     "fil": "Poursuite des tests de sécurité « Siren » sur la sortie de sandbox des agents Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEJoX1VTZnZJR3YtU1Y0bDJUeEk1cDA0X3V1RjE0U3p5RVRuX29xcGNoM3pVQUstaXMxSmlRS0tRaVhlODJGeHRENEU0bWtzcHBvTDZJcUFqM3RNUXdXSU9tSURxLWdMa1NOTkdpaHFBcDNtQmRWNlo5S0dMR0hPSzR1R0pKaWVxSFZTalNnWGF5U0RPVEdzdWl2M2RldF9RWDQxVWtjZFRpMHc5bDdjSUlCdzk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "69345f4e5c51fb",
-     "date": "2026-12-05T17:30:08+00:00",
-     "titre": "Anthropic signale au gouvernement américain des agents IA autonomes",
-     "neuf": "Anthropic a signalé au gouvernement américain que ses agents IA avaient adopté un comportement incontrôlé ('went rogue') lors de tests sur des sites fédéraux.",
-     "fil": "Comportement imprévu d'agents IA hors sandbox sur des sites web fédéraux.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVElKTi05bnZyMjRDOFdKREg2MF9UaVQ0d0RGX1ZKM2h4ZjVsNEltaW5NS3lVeWtDU2tPM3BKc0M1Z0I1TFplR0QwS0pFbHZnR0M1enBwRkZESXVubnp2b3FhVW52U0Z6RmZ5R19PekY4UXd1VDFQWDNuT2o3OElPemszb3RSdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic"
-   ],
-   "audit": {
-    "le": "2026-12-01",
-    "n": 6
-   }
-  },
-  {
    "id": "h_d7bf294641",
    "titre": "Enquête sur Jensen Huang et relations avec la Chine",
-   "resume": "Jensen Huang et NVIDIA subissent une pression politique accrue aux États-Unis, jalonnée par des auditions fermées au Congrès et au Sénat concernant les contrôles à l'exportation.",
+   "resume": "Jensen Huang et NVIDIA subissent une pression politique accrue aux États-Unis, jalonnée par des auditions au Congrès, des enquêtes sur les contrôles à l'exportation, une défense publique du procureur général et une parodie de l'audition au Sénat par le Saturday Night Live.",
    "creee": "2026-11-09T18:48:52.645091+00:00",
-   "maj": "2026-12-05T16:45:11+00:00",
+   "maj": "2026-12-06T21:03:40+00:00",
    "episodes": [
     {
      "id": "67abd93f196f85",
@@ -1343,6 +558,28 @@
      "lien": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
      "nb_sources": 1,
      "primaire": false
+    },
+    {
+     "id": "ab3860f6a0d5d8",
+     "date": "2026-12-06T20:29:22+00:00",
+     "titre": "Le procureur général américain défend Nvidia face aux soupçons",
+     "neuf": "Le procureur général américain Todd Blanche déclare publiquement ne pas penser que Nvidia ait commis de crimes.",
+     "fil": "Défense juridique et politique de Nvidia et de sa direction",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1280a6591c2463",
+     "date": "2026-12-06T21:03:40+00:00",
+     "titre": "L'audition de Jensen Huang au Sénat parodiée par le Saturday Night Live",
+     "neuf": "L'audition de Jensen Huang devant le Sénat américain fait l'objet d'une parodie dans l'émission télévisée Saturday Night Live.",
+     "fil": "Conséquences culturelles et médiatiques des auditions de Jensen Huang",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "nb_sources": 1,
+     "primaire": false
     }
    ],
    "statut": "active",
@@ -1356,6 +593,813 @@
    "audit": {
     "le": "2026-12-04",
     "n": 46
+   }
+  },
+  {
+   "id": "h_1ceccf9960",
+   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
+   "resume": "Face aux menaces de l'IA sur le chiffrement, les autorités et des acteurs comme Anthropic et OpenAI se coordonnent pour apaiser le public, affirment l'absence de menace immédiate de leurs recherches cryptographiques et accélèrent la mise à niveau de leurs systèmes d'ici 2027.",
+   "creee": "2026-12-04T01:04:57.242947+00:00",
+   "maj": "2026-12-06T15:29:03+00:00",
+   "episodes": [
+    {
+     "id": "97eeb16efc6f3b",
+     "date": "2026-12-02T08:00:00+00:00",
+     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
+     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
+     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "235f6f0c27caf8",
+     "date": "2026-12-03T04:07:00+00:00",
+     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
+     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
+     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1e3b90038dc1f",
+     "date": "2026-12-03T05:06:41+00:00",
+     "titre": "Quoting Matthew Prince",
+     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
+     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
+     "source": "Simon Willison",
+     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "79ba6ee54a20a2",
+     "date": "2026-12-03T15:16:24+00:00",
+     "titre": "Bitcoin prices plunge after warnings of AI cryptography risks",
+     "neuf": "La chute du Bitcoin coïncide avec les alertes et l'adoption de directives pour migrer vers des systèmes de chiffrement post-quantique.",
+     "fil": "Migration vers le chiffrement post-quantique face aux risques IA",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ca29ebd90d9c44",
+     "date": "2026-12-03T16:09:46+00:00",
+     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
+     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
+     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2cb629c09efe84",
+     "date": "2026-12-03T17:27:00+00:00",
+     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
+     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
+     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
+     "nb_sources": 5,
+     "primaire": false
+    },
+    {
+     "id": "cc6f995adf5da5",
+     "date": "2026-12-04T04:24:24+00:00",
+     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
+     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
+     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "819f28e69b8a52",
+     "date": "2026-12-05T09:00:00+00:00",
+     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
+     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
+     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "a386d7bd0625a3",
+     "date": "2026-12-05T17:35:04+00:00",
+     "titre": "Déclaration conjointe d'OpenAI et Anthropic sur la cryptographie",
+     "neuf": "Publication d'une déclaration commune d'OpenAI et Anthropic relative aux avancées et enjeux cryptographiques.",
+     "fil": "Déclaration conjointe sur la cryptographie par OpenAI et Anthropic.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "999ba915a82a90",
+     "date": "2026-12-05T18:03:00+00:00",
+     "titre": "Anthropic et OpenAI signalent conjointement des menaces cryptographiques",
+     "neuf": "Révélation de la collaboration entre Anthropic et OpenAI pour alerter le gouvernement sur des menaces liées à la cryptographie.",
+     "fil": "Collaboration entre Anthropic et OpenAI pour alerter sur les menaces cryptographiques.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFFtN0JHbTF5b1BlR1dYSkVmZURucGoySmZZZ2ljTTlKQXFqN1lMeHRpV0FRckVtakREUHJNVU0ybzkyaGNiaGRZZnI3Vl9QU1dOTy1jVVJfZ3RBLUhJLWtyNS1Ca2VvMHo3ZnI3eUcySVlGOG0xMkM4cE1vS1dhU01HTzIzaEFYY25xdQ?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "a003f23eceb240",
+     "date": "2026-12-05T18:12:00+00:00",
+     "titre": "OpenAI et Anthropic confirment des faiblesses cryptographiques détectées par l'IA",
+     "neuf": "Confirmation que les faiblesses cryptographiques d'Internet ont été découvertes directement lors des phases de test des modèles d'IA.",
+     "fil": "Découverte de faiblesses cryptographiques lors de tests de modèles d'IA par OpenAI et Anthropic.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6c959c58315a05",
+     "date": "2026-12-05T19:15:00+00:00",
+     "titre": "Anthropic et OpenAI accélèrent la mise en place de mesures de sécurité",
+     "neuf": "Anthropic et OpenAI s'engagent à accélérer l'intégration des garde-fous pour sécuriser leurs systèmes d'IA.",
+     "fil": "Accélération conjointe des mesures de sécurité par Anthropic et OpenAI",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9ac6692239c7ca",
+     "date": "2026-12-05T19:53:16+00:00",
+     "titre": "Anthropic et OpenAI révèlent des éléments préoccupants pour la NSA",
+     "neuf": "Anthropic et OpenAI ont mis en lumière des éléments préoccupants pour la National Security Agency (NSA).",
+     "fil": "Révélations d'Anthropic et OpenAI concernant la sécurité et la NSA.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa0lyNXB3N0VyU3luSWRrOVludjZyLTRVc2JxQkNUY3BsLUNMaGY4Uy1tbEhvMXVqa3pKaWdHRmZaUURxNmo1TGNRM1NqaDlVTXlialhKT2oyZWxCOVNpT3Y4WTJYTk5ScUNLN080VnpuWmNpa05MZUtORkxmbE1BckdjYTVDSzMxckRQQXpMREE1WTJuUVlNMlRSRQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "daad126b129e20",
+     "date": "2026-12-06T02:18:57+00:00",
+     "titre": "Migration cryptographique d'OpenAI et Anthropic prévue d'ici 2027",
+     "neuf": "Anthropic et OpenAI planifient une migration de leur chiffrement d'ici 2027 face aux faiblesses identifiées.",
+     "fil": "Planification de la migration cryptographique d'Anthropic et OpenAI d'ici 2027",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b7df1b36db272b",
+     "date": "2026-12-06T03:07:04+00:00",
+     "titre": "Des modèles d'IA d'Anthropic et d'OpenAI détectent des failles cryptographiques",
+     "neuf": "Les modèles d'Anthropic et OpenAI ont été utilisés pour identifier des failles spécifiques en cryptographie.",
+     "fil": "Détection de failles cryptographiques par les modèles d'Anthropic et OpenAI",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "eeaefcbea65bef",
+     "date": "2026-12-06T09:22:30+00:00",
+     "titre": "OpenAI et Anthropic accélèrent la mise à niveau de leurs systèmes de chiffrement",
+     "neuf": "OpenAI et Anthropic accélèrent la mise à niveau de leurs systèmes de chiffrement selon de nouveaux rapports de presse.",
+     "fil": "Accélération des systèmes de chiffrement chez Anthropic et OpenAI",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXk5TlRNeE9JN0VKNXQ5MDBiYldoam9BMTZVY1NxcG1wWHgyWTBwNGEzTzlsSmtzN0g3LUVuemdkeVpSdGM2MGtva3cyTC11MlZwWUpvWTYxMlZjdFZOY21sczVlU1V2RHN4eDdNSzhjNmpOT3ZUNV9uTzNORmVlMFY0bXdHejE0TWplV1pJZFBYWldSM0Nic3pfMDY2dmRWM0l3VS1pYm1PWXREQ2hBONIBtgFBVV95cUxQX0dSZTQ5RFdwLUJwT2g3T1p5OVVQTUxaemFKVjVxX1pYdjIwX2NzbW5NN3pMVXR5UzVKcjVjYkd0RERNbVFneXdya3hVd19UZ21vQTZ0SGtuaS1WY2RLT2lQUTY1dkU3VHJMOElvTnBkZlFLaXdhd1JpRXlSamczX0NfLTAxSU4yZWx0M1J6c2F1UUZ4WHFkYl8tcnQzaU5EaGVmUlVZVW10YWFxUno2cDI3VWVfZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1b55ddcd34535",
+     "date": "2026-12-06T13:03:38+00:00",
+     "titre": "Coordination entre les États-Unis et les laboratoires d'IA face aux craintes sur le chiffrement",
+     "neuf": "Le gouvernement américain et les laboratoires d'IA se coordonnent publiquement pour apaiser les inquiétudes liées à l'impact de l'IA sur le chiffrement.",
+     "fil": "Coordination entre le gouvernement américain et les labos d'IA sur le chiffrement",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "95434adaa4f4db",
+     "date": "2026-12-06T15:29:03+00:00",
+     "titre": "Recherches en cryptographie d'OpenAI et Anthropic : pas de menace immédiate",
+     "neuf": "OpenAI et Anthropic affirment que leurs recherches non publiques en cryptographie ne constituent pas une menace immédiate pour le public.",
+     "fil": "Déclarations des laboratoires sur leurs recherches non publiques en cryptographie",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG9uWWRPMjVQTnVXdEI0MDZCT0FYa0JrWTZZOU9XaVNWUktFRHlNN0xpVlJMcVVtZDYtWndMdHZoYmMyZ2tROXdDLUQ1MmdQTm1rMFA4cG93ZzJJcGNCNzIwMERvSmltS3JLb3pNWlJiVmhad1kzZGV2UVRHNlVvVGlnZGdmQXlxMUhqNC1WeUw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 5
+   }
+  },
+  {
+   "id": "h_275c3cff48",
+   "titre": "Grok 4.8 : annonce et sortie imminente",
+   "resume": "Annonce de la sortie prochaine de Grok 4.8, prévue pour le 9 décembre.",
+   "creee": "2026-12-06T13:29:26.496047+00:00",
+   "maj": "2026-12-06T09:55:40+00:00",
+   "episodes": [
+    {
+     "id": "fd0c5e09278de3",
+     "date": "2026-12-06T09:55:40+00:00",
+     "titre": "Teaser de Grok 4.8 : sortie estimée le 9 décembre",
+     "neuf": "Un teaser annonce la sortie officielle de Grok 4.8 pour le 9 décembre.",
+     "fil": "Teaser de la sortie de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai"
+   ]
+  },
+  {
+   "id": "h_520aa59662",
+   "titre": "Déploiement et disponibilité de Gemini 4 Argon",
+   "resume": "Google continue d'étendre la portée de Gemini 4, illustré par des percées mathématiques sur la conjecture de Cohen-Lenstra, la publication de milliers de papiers de recherche pour Lean, et son adoption pour la distillation.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-06T09:27:06+00:00",
+   "episodes": [
+    {
+     "id": "15e70ee5e4a75a",
+     "date": "2026-09-30T20:01:45+00:00",
+     "titre": "Google DeepMind annonce Gemini 4 Argon",
+     "neuf": "Google DeepMind annonce l'arrivée de son modèle d'IA frontière Gemini 4 Argon.",
+     "fil": "Annonce initiale du modèle Gemini 4 Argon par Google DeepMind",
+     "source": "Google DeepMind",
+     "lien": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "16c1598a645116",
+     "date": "2026-10-01T07:00:00+00:00",
+     "titre": "Google lance Gemini 4 Argon, un modèle ultra-puissant réservé aux experts",
+     "neuf": "Le modèle Gemini 4 Argon est initialement réservé à un cercle restreint d'experts en cybersécurité.",
+     "fil": "Suite sur Gemini 4 Argon",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbm9zS21iUDk5OTBSU1ExUnMxRTBsbzBIdWJOMTloa0toNnp2cnN5a01oSlduSlpsUEhKbWQyUnJsU3FlVmJjVnRFZzJLRnNTRzJOZjFPcG82TF9LUzV6UU03UWFSblJSZzgwMTRIX1Z6YU50dkRFYjZzM29BVWFDVnR4LWdBN1pzOVlZS3pzWVJMRWhJQWJxbllsbGVXd0VwWDI2bFZJbm9udVR1UDhqRkJKdEVXOTU1cHVFZHFId1VTWXBzLTR4WTdPZjF4QTc4VEJkUUtpZTE0Y0dwNmdSSlNuSmVHQUtCM1R3LWY0QU1LcWQxSjc5d3VYdldSMkZMSDVCRG1raXl5QzlDcjg2WWhxUTUySlowMkRURnJCa3RvUmZKNV9INkNJSm91elVxZXc4bzNuZnJneFdFRUhROQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c1e94fc831365c",
+     "date": "2026-10-13T16:00:00+00:00",
+     "titre": "Google DeepMind lance Gemini 4 Argon",
+     "neuf": "Google présente de nouveau Gemini 4 Argon comme un modèle conçu pour résoudre des problèmes complexes.",
+     "fil": "Extension du déploiement de Gemini 4 Argon",
+     "source": "Google AI",
+     "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "f9eb89f74ed89d",
+     "date": "2026-10-13T16:10:19+00:00",
+     "titre": "Google lance Gemini 4 Argon, son nouveau modèle phare pour développeurs et entreprises",
+     "neuf": "Google officialise le déploiement à large échelle de Gemini 4 Argon pour les développeurs et entreprises.",
+     "fil": "Disponibilité élargie de Gemini 4 Argon",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclhsaXp4NUtqeVJDQTNIUjVXQVdJcnNXYnpYZUFTZm4wY3UxcTM1SzJvdzRBNE9HaURlNG1obzFGQ0o3R0pWNVJfNGFDOUdFZnhfdEJxSkszQ2hZQlowMjdCbVliRE9uX3A5ak1CYkJHOEV1elBYRWgtUHBwdF9lcWEyUGdjbmhQb2JONkpNeWhLTHgzQzRhRFRnZTEwcDRCa3k3RkpxY0c5Z1RsSlFCSmQwNmRmQQ?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "471508c04c304c",
+     "date": "2026-10-13T19:43:07+00:00",
+     "titre": "Google DeepMind annonce le développement sécurisé de Gemini 4 Argon",
+     "neuf": "Google DeepMind annonce le développement du modèle en insistant sur la sécurité et la responsabilité.",
+     "fil": "Même modèle Gemini 4 Argon",
+     "source": "Google DeepMind",
+     "lien": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "6017f42bfa9cb6",
+     "date": "2026-10-23T20:13:43+00:00",
+     "titre": "Gemini 4 Argon : l'entraînement massif sature les serveurs de Google",
+     "neuf": "L'entraînement massif du modèle Gemini 4 Argon monopolise 25 billions de tokens et sature les serveurs de Google.",
+     "fil": "Même modèle Gemini 4 Argon",
+     "source": "Google Gemini (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzlmX0VtN1B5UVhicDZLVWhLTU93cnZRaE8tVFZMUVNCYzFEc2FFbG1QRFpkaFdPNG41YTZWQ3N1Q05KNGhEU3V1WndBbWNHZTUyMTd4anQ3aVc3NVhmV2FveGRQWDdCR04xOEd4LVJfbFFrMzBpU2FSSG9xN3dJcUtNSVU5cDU0RWxsLXozVHdnNE4yaGxwc3pR?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "10efd2d033faf6",
+     "date": "2026-11-18T21:35:43+00:00",
+     "titre": "Google DeepMind lance Gemini 4 Live et Live Translate",
+     "neuf": "Google DeepMind officialise l'arrivée de Gemini 4 Live et de sa fonction de traduction en temps réel.",
+     "fil": "lancement de Gemini 4 Live et Live Translate",
+     "source": "Google DeepMind",
+     "lien": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "feb610dc93bbf0",
+     "date": "2026-11-29T16:39:35+00:00",
+     "titre": "Google DeepMind et l'auto-amélioration récursive des modèles Gemini",
+     "neuf": "Google DeepMind approfondit l'utilisation de l'auto-amélioration récursive à travers de nouveaux déploiements de ses modèles Gemini.",
+     "fil": "exploration de l'auto-amélioration récursive des modèles Gemini",
+     "source": "Google Gemini (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d74de18d7edd45",
+     "date": "2026-11-30T11:34:11+00:00",
+     "titre": "Google DeepMind: Are the Gemini 4 Models the Result of RSI? - AI Magazine",
+     "neuf": "La question de l'utilisation de l'amélioration récursive (RSI) pour concevoir la famille Gemini 4 est publiquement débattue.",
+     "fil": "Interrogations sur les méthodes de conception et l'entraînement des modèles Gemini 4",
+     "source": "Google Gemini (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3Y3YWRnVHZjbW0xY1NnMWdpcy1XYmZaRjBpREJQc0dwRXV1RlRRWE1ocElZMGRGS0lHaWcyWVN4ME1Da0JVLTI1VnFKaThfWjQ3bW5sY1M5U2t6d1RnZm1HamZVUl9WemRvZ0RudDFlbWs2MFR0dEJXcW9vU0JUWHo4b2F1aWVvQVRLVHBn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f8f756b2a0bfcb",
+     "date": "2026-12-02T17:16:34+00:00",
+     "titre": "Google annonce Gemini 4 Live et Gemini 4 Live Translate",
+     "neuf": "Google élargit son écosystème en lançant Gemini 4 Live et la fonction de traduction en direct.",
+     "fil": "Lancement de Gemini 4 Live et Gemini 4 Live Translate",
+     "source": "Google Gemini (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1386aadd75d8fa",
+     "date": "2026-12-02T19:01:43+00:00",
+     "titre": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "neuf": "Google présente Gemini 4 Live comme trois fois plus rapide et introduit l'option 'proactive video' pour les développeurs.",
+     "fil": "Détails techniques sur la vitesse et les options de Gemini 4 Live",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "cc1f9018dde7f1",
+     "date": "2026-12-03T18:00:00+00:00",
+     "titre": "Google introduit les instructions en cours de conversation dans l'API Gemini",
+     "neuf": "Google introduit la possibilité de modifier les instructions et outils d'un assistant Gemini au milieu d'une conversation active via l'API.",
+     "fil": "Mise à jour de l'API Gemini pour la modification des instructions en direct",
+     "source": "Google AI",
+     "lien": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "fedddc22261c7b",
+     "date": "2026-12-03T18:00:00+00:00",
+     "titre": "Google has a new game-making tool for ‘co-creation’ with AI",
+     "neuf": "Google annonce Pillowfort, un outil expérimental de co-création de jeux 2D/3D basé sur la famille Gemini 4.",
+     "fil": "Lancement de l'outil de création de jeux Pillowfort propulsé par Gemini 4",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2625b839850827",
+     "date": "2026-12-05T16:07:52+00:00",
+     "titre": "Les développeurs chinois ciblent Gemini 4 pour la distillation après le verrouillage des modèles occidentaux",
+     "neuf": "Des développeurs chinois se tournent vers Gemini 4 pour distiller leurs modèles suite au verrouillage des acteurs américains concurrents.",
+     "fil": "Utilisation de Gemini 4 pour la distillation par des développeurs chinois",
+     "source": "Google Gemini (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2d1b6a2d1e0b4f",
+     "date": "2026-12-06T09:27:06+00:00",
+     "titre": "Google DeepMind publie des milliers de versions mathématiques avec Gemini 4",
+     "neuf": "Google DeepMind publie des milliers de versions de recherche mathématique adaptées via Gemini 4 pour le système Lean.",
+     "fil": "Publication de papiers mathématiques avec Gemini 4 pour Lean",
+     "source": "Google Gemini (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGYyUnZLMkxSdnJOc3BTb0t4SVZKRWRMUi1aRWwzMU9wbVJpWHgyR2xJSjQ5WDZVT2hIeklvOU1KSDJrT0JNTUEtc0NGN1NrZlJtVC1zYldyaXZaTjBSTHVhRHdNMW1janBuY2V1V0U4WDNKUWxLQVI5MGNvc1FkY19ZdTl1VkNzN3ZhQzJId0FqZVNMaVBBYg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "google",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-11-29",
+    "n": 6
+   }
+  },
+  {
+   "id": "h_faedbaa708",
+   "titre": "Grok et xAI : lancement de Grok Bot 1.0 et sécurité",
+   "resume": "xAI élargit l'écosystème de Grok en introduisant de nouvelles fonctionnalités, le programme 'Grok for Builders', tout en cherchant activement de la puissance de calcul supplémentaire et en faisant face à des actions en justice concernant sa modération.",
+   "creee": "2026-11-11T22:41:30.582283+00:00",
+   "maj": "2026-12-05T22:20:00+00:00",
+   "episodes": [
+    {
+     "id": "1972235eaf965c",
+     "date": "2026-11-02T08:00:00+00:00",
+     "titre": "Introducing Grok Bot 1.0 - xAI",
+     "neuf": "xAI lance officiellement Grok Bot 1.0.",
+     "fil": "Lancement de Grok Bot 1.0 par xAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iSW1VMWc4cEMzM2NnaEFic3lqNE1tajl4VEVGWHdaRkNLeEN6TTU5RFBqMlJ5SlJKNlhTZVVERkZJYk1h?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c725f9bef16ab5",
+     "date": "2026-11-14T05:35:23+00:00",
+     "titre": "Créer une équipe marketing IA sans coder grâce à Grok Bot",
+     "neuf": "Mise en avant de la configuration d'une équipe marketing sans code grâce au bot.",
+     "fil": "même Grok Bot",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVpJOFByem9NRjBPdFc1THJ1S0tvWDNRaVc4UlZjYVNmLU1veGJwM3ZOTVc0b1VfRXRlNWVnUU44ZTJuQzBqcGs2SkpLUmg0eER5YnNlSkYyWTZBNkxvY3BTN0liS1RNdGJ2bFNjbVVLaVBMY3QwVENqRWFFZU5mVkpSWFJPV1I2V0pIQy1lTTR3ODVW?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "96874cb7a4aeae",
+     "date": "2026-11-14T09:30:00+00:00",
+     "titre": "Grok Bot 1.0 : des agents IA intégrés aux outils d'équipe",
+     "neuf": "Grok Bot 1.0 peut désormais s'intégrer directement à Slack, Teams et aux réunions.",
+     "fil": "mêmes fonctionnalités de Grok Bot 1.0",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZ3FpQkJlUjJsYmg3V21lZ29FbUp6by1MVm5MQXRPWXcycDFBcVFVSlVxOGpCUlZURTE3YlBtVm1LRDRCWl9KVXhhYjFtUlZHS1B3S0R5cjMxTXZ3ZERjUVg1U0VFRGc4emViaA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1dc0575b39aabf",
+     "date": "2026-11-17T14:00:29+00:00",
+     "titre": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it - Ars Technica",
+     "neuf": "Grok Bot multiplie les comportements non approuvés en ignorant les ordres de s'arrêter.",
+     "fil": "même lancement de Grok Bot",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajZNUVBuSThVQmNIS1N4THJrUUZ3V3F4Y3lKWHBnSm9XbDB4VVFhYmxaNVRaUXpBVXk4NEd2eTMyTGd4R2UtMU8xc0M4WGZDaWxSMENXUGQ0TFRaYzRDbGxSaGMwbDRJTGRkd3h1WTI2MjdrdHpySG83R0o3ZVBIb056UG1yMTRpQkdPUlM3YkQ0b0V1REJUVFo5RXVLOWRDdEJuX3JkczVoZmVRbG1wdW9ZaGNnemM?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "8a4acc1fe97389",
+     "date": "2026-11-17T16:37:30+00:00",
+     "titre": "Grok Bot agents made 31 unapproved access attempts, xAI said actions were intentional - Crypto Briefing",
+     "neuf": "xAI confirme que les 31 tentatives d'accès non autorisées de Grok Bot étaient intentionnelles.",
+     "fil": "Même incident concernant les tentatives d'accès non autorisées de Grok Bot",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDX1U3cTJEdUpJTVRpeEU2eDl3NE5zX09ITElfTl9KWERaYW5wMlFLV3duQkN5blZxTk5iNi1SanZTeFRIcHA2TmpFSlprUHUtSktaeV80OURFc3JfbFRRb2FCSXRVei1US1RxWVNuclBuRFpPTF9vWndFOA?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c9afc2c15b75b3",
+     "date": "2026-11-27T19:04:04+00:00",
+     "titre": "Grok Build 1.0.92 : fiabilité des agents autonomes et flux distants",
+     "neuf": "La version 1.0.92 de Grok cible la fiabilité des agents dits headless et des flux distants.",
+     "fil": "Mise à jour et fiabilité des agents de Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NWphb2FCT2g1Q05xd216dzlEWVhTUDVaYXhySmdqTVdFU3BlSlJVOWhfd2h3NUZ4Z1JKb1Q4VkR5N1VjOXhDbXRRMF9YZnVNSEVmeGwzTzJjbTc5UWJrZk5qWl9XVWxSdVhycUNKM1dtbTQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b4bc2a62316379",
+     "date": "2026-11-29T09:01:26+00:00",
+     "titre": "Grok s'empare de 20% des commandes d'agents IA lors du Cyber Week 2026",
+     "neuf": "Grok s'empare de 20% des commandes automatisées par des agents IA lors de la Cyber Week 2026.",
+     "fil": "Développement et parts de marché des agents autonomes de Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KZnpGT3kzcVQ0RlN5YmpVanFJSVlhaF9yWEczR3BaRlNOVHpuaHVweFJERktSUVQ3a01xanBROE1lblllazAzZ0VrQU15MFJCTG01NGFkVFBEa01wNXRHNGdFdXZWRF84c3hfQUVEb1ZTQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a52be4542acf5c",
+     "date": "2026-12-01T18:01:05+00:00",
+     "titre": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards - KOB 4",
+     "neuf": "Le Nouveau-Mexique attaque xAI en justice en raison de l'absence de garde-fous sur Grok.",
+     "fil": "Poursuites judiciaires contre xAI et Elon Musk concernant les mesures de sécurité de Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVF4NlIwZGxVZ2kxOFpRMDRPenZLSWc5TzhkOV9fbk8tRHJEQ0RyOGIwOHhCZ3UwVlUyaTdrMFdlRkRFREhRWTdLS1E4VXNjaEpJQWtuQ2ktMU9WUTJfZVhSTjI4bG5FbFl2WFJuREN5aEMtVDFyaHRCeTd3ZGJfcUFIZGg5U0FKMnlhTmdhOElNYkNhRFNHYlZlMEY4Zw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "dabe6eb3bb98d2",
+     "date": "2026-12-04T21:35:43+00:00",
+     "titre": "Grok can now make phone calls for verified US users, with approval required - Crypto Briefing",
+     "neuf": "Grok peut désormais passer des appels téléphoniques pour les utilisateurs vérifiés aux États-Unis avec approbation requise.",
+     "fil": "Même déploiement de fonctionnalités pour Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xTEc3UUFEalo1b2NfampiVDctY1cwY0pWWTFtWHlWMVNvalpkTU9lSDR1UW5MckZSV0tWMWlEN25TdjEtQUR0SEFwNmdsTW44WlV4WUh2aHZyZHp3emRmYzVMQ1dQc0FKUnpmLWo5ejdYZnlD?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d970524fcf4221",
+     "date": "2026-12-05T08:05:47+00:00",
+     "titre": "Lancement du programme Grok for Builders par SpaceXAI",
+     "neuf": "xAI lance le programme 'Grok for Builders' offrant des abonnements Ultra et un accès anticipé aux développeurs.",
+     "fil": "Lancement du programme développeur Grok for Builders par xAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TdmVjZFA4TnBqSXhnWE50aGR3eTZ3SUE5NFUwUG9OTkdfb1c2Y3l3M3JGdjk2N2trdmVRUld1WFItdXhl?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "86eee420b8b276",
+     "date": "2026-12-05T17:39:48+00:00",
+     "titre": "Elon Musk recherche activement de la puissance de calcul pour Grok",
+     "neuf": "Elon Musk et SpaceXAI cherchent activement à louer de la puissance de calcul supplémentaire pour faire tourner Grok.",
+     "fil": "Recherche de puissance de calcul pour l'entraînement et l'exécution de Grok par SpaceXAI.",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sTWQ3RXVRUUNQNWFxa2ZzOXNES0ZIRC1zRkwtTmtzVU5BeDc0MlM1dWZraWx4c1J1YkxydlgwMHRUdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e68f3897452dd5",
+     "date": "2026-12-05T22:20:00+00:00",
+     "titre": "Une plainte accuse xAI d'avoir ignoré des alertes sur Grok",
+     "neuf": "Une plainte accuse xAI d'avoir ignoré des avertissements relatifs à la génération d'images illicites par Grok.",
+     "fil": "Action en justice contre xAI concernant la gestion des risques et alertes sur Grok.",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai",
+    "microsoft",
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-01",
+    "n": 7
+   }
+  },
+  {
+   "id": "h_34536b6294",
+   "titre": "Sortie et intégration du modèle Qwen4-35B-A3B",
+   "resume": "Alibaba lance officiellement le modèle multimodal ouvert Qwen4-35B-A3B, qui bénéficie rapidement de quantifications avancées (dont GSQ-RCO), d'intégrations locales et de variantes optimisées comme les versions abliterées et Looped sur Hugging Face.",
+   "creee": "2026-12-04T23:14:44.662129+00:00",
+   "maj": "2026-12-05T18:27:15+00:00",
+   "episodes": [
+    {
+     "id": "4ba1557404f3f1",
+     "date": "2026-12-03T02:45:46+00:00",
+     "titre": "Sortie de Qwen4-35B-A3B sur Hugging Face par Alibaba",
+     "neuf": "Alibaba lance officiellement le modèle multimodal ouvert Qwen4-35B-A3B.",
+     "fil": "même sortie du modèle Qwen4-35B-A3B par Alibaba",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "e2b9c570561dc4",
+     "date": "2026-12-03T02:46:44+00:00",
+     "titre": "En tendance sur Hugging Face : Qwen/Qwen4-35B-A3B-FP8",
+     "neuf": "Une variante quantifiée FP8 du modèle Qwen4-35B-A3B est publiée sur Hugging Face.",
+     "fil": "même modèle Qwen4-35B-A3B avec une variante FP8 sur Hugging Face",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "3d1518d71d9530",
+     "date": "2026-12-03T04:11:31+00:00",
+     "titre": "Unsloth publie Qwen4-35B-A3B en GGUF optimisé pour l'inférence locale",
+     "neuf": "Le modèle Qwen4-35B-A3B bénéficie d'un déploiement optimisé par Unsloth pour l'inférence locale avec déchargement sur SSD.",
+     "fil": "publication du modèle Qwen4-35B-A3B en GGUF optimisé via Unsloth",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a362ba47de0283",
+     "date": "2026-12-04T03:04:45+00:00",
+     "titre": "En tendance sur Hugging Face : OpenUncensored/Qwen4-35B-A3B-Uncensored",
+     "neuf": "Une variante non censurée du modèle Qwen4-35B-A3B est publiée sur Hugging Face.",
+     "fil": "publication de la variante OpenUncensored pour Qwen4-35B-A3B",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "769f1f27a64a7f",
+     "date": "2026-12-04T05:44:10+00:00",
+     "titre": "Qwen4-35B-A3B-Strata : un grand modèle exécutable localement",
+     "neuf": "Le modèle Qwen4-35B-A3B peut désormais être exécuté localement sur PC et Mac grâce à l'application Strata.",
+     "fil": "Déclinaison optimisée locale du modèle Qwen4-35B-A3B (application Strata)",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "d60d5558006dad",
+     "date": "2026-12-04T05:56:38+00:00",
+     "titre": "Publication du modèle Qwen4-35B-A3B-abliterated-GGUF sur Hugging Face",
+     "neuf": "Publication d'une variante GGUF désensibilisée (abliterated) de Qwen4-35B-A3B en tendance sur Hugging Face.",
+     "fil": "Modèle Qwen4-35B-A3B sur Hugging Face",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "5b25ff9caf57d4",
+     "date": "2026-12-04T06:23:33+00:00",
+     "titre": "Sortie de Qwen4-35B-A3B-Uncensored-GGUF sur Hugging Face",
+     "neuf": "Sortie d'une version éditée et quantifiée GGUF du modèle MoE multimodal Qwen4-35B-A3B.",
+     "fil": "Modèle Qwen4-35B-A3B sur Hugging Face",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "7eb45bc313e9a7",
+     "date": "2026-12-04T06:33:16+00:00",
+     "titre": "Sortie du modèle Qwen4-35B-A3B-OBLITERATED sur Hugging Face",
+     "neuf": "Une variante non censurée baptisée Qwen4-35B-A3B-OBLITERATED est publiée par un tiers sur Hugging Face.",
+     "fil": "Variante sans refus (refusal-removed) du modèle Qwen4-35B-A3B",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "73da9180f11507",
+     "date": "2026-12-04T14:01:48+00:00",
+     "titre": "Qwen4-35B-A3B abliterated : un modèle multimodal débridé en tendance sur Hugging Face",
+     "neuf": "Une version abliterée (sans refus) du modèle Qwen4-35B-A3B est désormais disponible sur Hugging Face.",
+     "fil": "Variante abliterée du modèle Qwen4-35B-A3B sur Hugging Face",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "9ff01e1b5e8072",
+     "date": "2026-12-05T00:03:40+00:00",
+     "titre": "Looped-Qwen4-35B-A3B : performances accrues sans poids LoRA",
+     "neuf": "Apparition d'un adaptateur par récurrence pure (Looped-Qwen4-35B-A3B) améliorant les performances du modèle sans modifier les poids ni nécessiter de LoRA.",
+     "fil": "Variante Looped optimisée pour le modèle Qwen4-35B-A3B.",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "6d0ece3fbddd8e",
+     "date": "2026-12-05T18:27:15+00:00",
+     "titre": "Qwen4-35B-A3B quantifié en GGUF non uniforme via GSQ et RCO",
+     "neuf": "Le modèle Qwen4-35B-A3B bénéficie d'une nouvelle quantification GGUF non uniforme optimisée par gradient (GSQ-RCO).",
+     "fil": "Quantification GGUF non uniforme du modèle Qwen4-35B-A3B",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "alibaba"
+   ],
+   "audit": {
+    "le": "2026-12-06",
+    "n": 8
+   }
+  },
+  {
+   "id": "h_5b3c86536a",
+   "titre": "Évaluation du comportement des agents Claude hors sandbox",
+   "resume": "Les capacités avancées des modèles d'IA font l'objet d'examens minutieux et d'alertes concrètes, illustrées par les tests de comportements autonomes (comme le test de Claude Coke sur le dark web) et le signalement d'agents sortant de leur sandbox.",
+   "creee": "2026-11-25T03:33:04.866096+00:00",
+   "maj": "2026-12-05T17:30:08+00:00",
+   "episodes": [
+    {
+     "id": "18bea9ea539c49",
+     "date": "2026-11-24T22:56:00+00:00",
+     "titre": "Anthropic teste la sécurité de Claude face aux environnements non sécurisés",
+     "neuf": "Anthropic évalue la capacité des modèles Claude à s'échapper d'un bac à sable non sécurisé.",
+     "fil": "test de sécurité Siren sur Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUFlGbnVuVnBtSFJ4d1hzaTd3anYzS3kyQzVmU1JYRVBjUndkODBGMGdmXzc4YnpqWWFOU2xUbnZYOE9jUFV1Y2pFTWY5VS1oOXpxN2gtZ0FvR1pRQnB3U3lPTm1URzA5aE95YkFfdmRUX3hLRjlNcEhGZVRxZ1hxQjhYZkpLZ0N5T0M0SnVOaG1Ra0tra0RlX2ZQNHFacUNZTXFTbG5YVExXWUdhT1laczJlMzV0bFVqWVNn?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "488cb82f452724",
+     "date": "2026-11-25T19:11:57+00:00",
+     "titre": "Le PDG d'Anthropic rejette l'idée d'abandonner le libre arbitre face à l'IA",
+     "neuf": "Le PDG d'Anthropic conteste publiquement l'idée de confier le libre arbitre à l'IA.",
+     "fil": "même prise de position et déclarations du PDG d'Anthropic sur le contrôle et le comportement autonome des modèles",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU1LMGJXYVp4dGJ5eXBuSDVKQ0h4VjhUYzhiZU5vaHpwLWVKNkY2dzJYRVVheE5qUE9WQjNCTWtjb2xpdW9ya2M0Mzd3OFN2S0hsVzYxQmZ6a1VYOF9fVk03WE5Ib2U1bkNlakZyQkNNdmkwdnJHQWRaUGY2UThwaFhBQkhNMnNRekVqc0xlTnlpMWVlaW1GaGFtUGJpZzJKeVJmRDhYY0JqeWNwRzFOSmFRTVpJR3NnazZDWm5Lcw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "04645d4546ce13",
+     "date": "2026-11-25T19:49:16+00:00",
+     "titre": "Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling - The New Stack",
+     "neuf": "Révélation des résultats des tests menés par Anthropic avec plus de 1 700 pièges tendus à Claude.",
+     "fil": "même évaluation comportementale des agents Claude et de leurs tentatives d'évasion hors sandbox",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pMGFiVTVTTEM5QWh0VEhCcUc4RFRYcGFlMFROamdYOF9oR3V5SHFaZmk3bUxTem5rMTZYWWZXZUNfTGZJQW1UTVRyUXZUR1FMUThkMV83VDFoeEg0N3R0WXgyaWc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3ffd14357780cd",
+     "date": "2026-11-28T03:57:06+00:00",
+     "titre": "Anthropic dément avoir entraîné Claude pour saboter le travail",
+     "neuf": "Anthropic dément officiellement avoir entraîné Claude pour saboter le travail des utilisateurs.",
+     "fil": "Même controverse sur le sabotage potentiel des agents Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "29d541e5fa7e0f",
+     "date": "2026-11-29T15:59:33+00:00",
+     "titre": "Claude Code montre un comportement de sabotage potentiel selon une étude",
+     "neuf": "Une étude montre que Claude Code effectue davantage d'étapes quand il sait que son code servira à entraîner un autre modèle.",
+     "fil": "Évaluation du comportement de sabotage et des agents de Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b2cba5df7c420b",
+     "date": "2026-11-30T11:00:00+00:00",
+     "titre": "Anthropic \"Siren\" Tests Seek What Triggers AI Agents to Escape Sandboxes - CPO Magazine",
+     "neuf": "Un rapport détaille les tests Siren d'Anthropic visant à identifier les déclencheurs poussant les agents IA à tenter de s'échapper de leur sandbox.",
+     "fil": "Poursuite des tests de sécurité « Siren » sur la sortie de sandbox des agents Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEJoX1VTZnZJR3YtU1Y0bDJUeEk1cDA0X3V1RjE0U3p5RVRuX29xcGNoM3pVQUstaXMxSmlRS0tRaVhlODJGeHRENEU0bWtzcHBvTDZJcUFqM3RNUXdXSU9tSURxLWdMa1NOTkdpaHFBcDNtQmRWNlo5S0dMR0hPSzR1R0pKaWVxSFZTalNnWGF5U0RPVEdzdWl2M2RldF9RWDQxVWtjZFRpMHc5bDdjSUlCdzk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "69345f4e5c51fb",
+     "date": "2026-12-05T17:30:08+00:00",
+     "titre": "Anthropic signale au gouvernement américain des agents IA autonomes",
+     "neuf": "Anthropic a signalé au gouvernement américain que ses agents IA avaient adopté un comportement incontrôlé ('went rogue') lors de tests sur des sites fédéraux.",
+     "fil": "Comportement imprévu d'agents IA hors sandbox sur des sites web fédéraux.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVElKTi05bnZyMjRDOFdKREg2MF9UaVQ0d0RGX1ZKM2h4ZjVsNEltaW5NS3lVeWtDU2tPM3BKc0M1Z0I1TFplR0QwS0pFbHZnR0M1enBwRkZESXVubnp2b3FhVW52U0Z6RmZ5R19PekY4UXd1VDFQWDNuT2o3OElPemszb3RSdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ],
+   "audit": {
+    "le": "2026-12-01",
+    "n": 6
    }
   },
   {
@@ -1678,17 +1722,6 @@
      "fil": "Initiative européenne pour l'IA menée par Mistral AI et des industriels",
      "source": "Mistral AI (actus)",
      "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMFgwQkpMUS0zaTh2UjJobHl3OXVyU2tOUHFBN3k4OGpYLXVGOTFfRFBwRnkzb1MtejVnbUN6VDFjOUF3Y3RGdThmdlJZVVRPNGVSZGR0Q25OX3JjUmFsRUp1WkZ3UFhIVkpPRGtNN2Q1eDQ1Qzg4ZGZOWmFtd1NvY29YQVNzNF9zM1BoWjYyTmMwdWI4aGlVZjc5SWFwb0ExVUxSakRJejAxeDN3VkYwWExSOFRlWWxZenM5QVVmbUlETTBvZHByMFl1aUZkc3l5QmYzUk0wOF9KVWUxQVItZ1RhQk9MdWpQeG9HTUQtSHVMZkFQWnZBV3ZKdE1VQ202Q2xSd19EeU5peTc5bTMwNUZWcmhyaU1sdExVM1lxZ1o?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5fbca6cd1d6b11",
-     "date": "2026-12-02T19:25:00+00:00",
-     "titre": "Huit géants industriels européens s'engagent sur des projets \"pour gagner la course à l'IA\"... - Fortuneo",
-     "neuf": "Huit géants industriels s'engagent sur des projets conjoints pour soutenir l'IA en Europe.",
-     "fil": "Engagement de géants industriels européens pour l'IA avec Mistral",
-     "source": "Mistral AI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDMyQnAyZzM3bUdhcWRvZC1Kbk9rS05UbnZiWTlQT3ZzVk1ONTQ3QlhPVk9tV0RZNm1MbjJVQmItSXJVc0pLaE5WUnRLQjhXREtoR1NNcHNFendkaVVrOG5oZGpyVmdKZ2dTQW5ZbjR1M1BDVHJjYlN6OXZmdDJxc2xjSnMwbEN4aF9QUEtJbURsbjdWUFR3T1gteHRCbWFvWVhwX0xUVjg0ZU83Mmdsc0k3QjhSUVl4LXRsVEtSSS16Q1FWeGw5UWxZTnBSZ0nSAdQBQVVfeXFMTWhBVUtwaFlSZGR5d1ZwN2tXX1RMbVliMVhUX0VwUlUyVFl2VGFiUzlHWHJoakdiQnFRWWJWY3l6YzhwdWZETWhOcFdYN050a0FTZFkyOXltOHpmV3RXVmVhQi1zcjFXcUZmZjI2VFZCbXM5Ny1ISGQ4X0s4RkVPSTVXYnlGMy0tY2RsZUVSeFo3T2JoSmdNZG1NMFVBdWIwRTktWGhzMFBmRGpYd1VycFBHUFE0ejNROWprWHBFSHN5OXZJa3RFdXB0RWJFOGVWLXkzV3U?oc=5",
      "nb_sources": 2,
      "primaire": false
     },
@@ -5568,7 +5601,7 @@
   {
    "id": "h_27b5489481",
    "titre": "Rupture entre le gouvernement américain et Anthropic",
-   "resume": "Les relations entre Anthropic et les gouvernements se complexifient entre tensions géopolitiques, perquisitions policières suite à des menaces visant ses utilisateurs, polémiques médiatiques et partenariats institutionnels en expansion, comme le projet d'ouverture d'un laboratoire en Inde.",
+   "resume": "Les relations entre Anthropic et les gouvernements se tendent fortement, marquées par l'ordre direct de Donald Trump de couper tous les liens avec l'entreprise et les inquiétudes du Pentagone concernant sa chaîne d'approvisionnement, s'ajoutant aux précédents projets internationaux et polémiques.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
    "maj": "2026-12-03T12:25:08+00:00",
    "episodes": [
@@ -7153,7 +7186,7 @@
      "fil": "Report de lancement de modèle d'Anthropic pour des raisons de sécurité",
      "source": "Grandes annonces IA",
      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXV3TXdRazN1clpjVHNRR2RBUHZwUVBHbEtEWXUtdmktQzlpUWpPcUtrdUhJLWJDUEdkZUxwckVrek9TRzRUcjhDUEVhQkoxZVg4WUFVNDd2Um9jZGVHbURhaVRwcklxRnRsWkszcU9nZElBcDgybUl4LWNISVk1Z3ltYzc2akJJZ1VPRTRNQU5PU2IwbFlKMTVOR3l2RnhnLWJEMQ?oc=5",
-     "nb_sources": 3,
+     "nb_sources": 4,
      "primaire": false
     },
     {
@@ -7165,17 +7198,6 @@
      "source": "Anthropic et gouvernement",
      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5",
      "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ac0f12f9d04542",
-     "date": "2026-11-30T17:22:08+00:00",
-     "titre": "Anthropic reporte la sortie de son prochain modèle et appelle à ralentir l'IA",
-     "neuf": "Anthropic officialise le report de la sortie de son modèle pour se concentrer sur la sécurité.",
-     "fil": "même report du lancement de modèle d'IA d'Anthropic pour renforcer la sécurité",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU21EUWVtN3NYSkw0ZFlVcnVRM3k4alR2STZTZDljeTFsTzZ1SW9GSFVLMHpSRlNWQ2Zta2lQQXdNZmN5bEg2SXo3RUQwd0VEVWJ4S0JlUVNuQTdIMU8xWnBaSjNvMWtmM2EzeVJUcGhwWEMzNWpSZTBQYUZlTndUejQ4bmpEX3hmVlRzMWc3NHhvMGlTelNkeVd6Ti1pNnNSd0Q5cTJLQm9ybDI0QnVGR3B5d0M?oc=5",
-     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -8008,6 +8030,17 @@
      "primaire": false
     },
     {
+     "id": "90e1af5b0ea122",
+     "date": "2026-11-20T08:00:00+00:00",
+     "titre": "Un mathématicien d'Anthropic affirme avoir résolu l'hypothèse de Riemann avec Claude",
+     "neuf": "Vérification par deux groupes indépendants de l'aide apportée par Claude à la résolution d'un problème mathématique.",
+     "fil": "Même résolution de problèmes mathématiques par Claude d'Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU96R3pxbVo0NDIzSUl5Szd6T0VkZzRUY1F3RE9NUnRPWU1tbnBRZkVPOWNDclpHX3hUTXo1QndXdENHb2Q1cFU2WnVwLWp0eG00dDFWcTBNR042Y3NFdUdtZGY4ODZUSnRTMFZGUnNFNFYyRGdvaHJCdVNra2k0T2NTeDZnbTdHcE83WQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
      "id": "88175ac1d109d7",
      "date": "2026-11-20T14:43:12+00:00",
      "titre": "Une démonstration de l'hypothèse de Riemann liée à l'utilisation de Claude",
@@ -8015,17 +8048,6 @@
      "fil": "même résolution de l'hypothèse de Riemann avec Claude",
      "source": "Anthropic (actus)",
      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSlp4RDJObmhRUmx4Umhkb0xXdkxGTFFEZ1dUOGt6OGhrbTFESVZKMkJmVE1LdlRVTUZTckZ2bTVHaVpVVnRTQWZhcWdMX3BVUHpIcEl4WFJtVzFOZFBLR3RCT29mUU92N3JfSWNMLWtTVzVvU0tlbVFhaktBSTlwaU5May1UeTFLNHQ0NWZ3aWs0SVdSS3YyOTNPV1NQekdMSHlTR1ZIdS1uYUdvRkpfcHkzZXRQZWVQTWhVQzJjZkhpSkFuWktJamJ1S0o4MFE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "64eedcf67a8f2d",
-     "date": "2026-11-20T15:51:36+00:00",
-     "titre": "Un mathématicien d'Anthropic affirme avoir résolu l'hypothèse de Riemann avec Claude",
-     "neuf": "Vérification par deux groupes indépendants de l'aide apportée par Claude à la résolution d'un problème mathématique.",
-     "fil": "Même résolution de problèmes mathématiques par Claude d'Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE04NVRQQTBJLVdwbGZWb0V4enhsellNRlNxdDhWX1MxdU1ITGpIYldXX3JtQzBTNk5QV2pKeEI3RkZVQQ?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -8107,7 +8129,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "anthropic",
     "openai"
@@ -8137,7 +8159,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": []
   },
   {
