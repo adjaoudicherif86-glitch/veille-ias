@@ -86,7 +86,15 @@ Garde-fous automatiques, exécutés par Claude Code (pas des consignes : ils s'a
 - `verif_python.py` (après Edit/Write d'un `.py`) : compilation (+ ruff s'il est installé) ; l'erreur revient à Claude.
 - `tests_avant_fin.py` (Stop) : si du Python a changé, `python -m unittest discover -s tests` doit passer ; au plus 2 refus d'affilée.
 
-Un message bloqué n'est pas un bug à contourner : expliquer à l'utilisateur et le laisser décider. Le hook de commandes lit tout le texte de la commande, message de commit compris : écrire le message dans un fichier et utiliser `git commit -F`.
+Un message bloqué n'est pas un bug à contourner : expliquer à l'utilisateur et le laisser décider. Le hook de commandes lit tout le texte de la commande, message de commit compris : écrire le message dans un fichier et utiliser `git commit -F`. Même chose pour un script qui contient « git push » et « -f » : l'écrire avec l'outil Write, pas en heredoc.
+
+## Skills (`.claude/skills/<nom>/SKILL.md`, chargés à la demande)
+
+Méthodes pas à pas, avec un script d'aide dans `scripts/` (lecture seule, sans Gemini). Claude les charge seul d'après leur description, ou l'utilisateur tape `/<nom>` :
+- `ajouter-source-flair` : déclarer et tester une source dans `sources.json` (`tester_source.py`).
+- `ajouter-boutique-piece-unique` : boutique Shopify, enseigne ou `MARQUES_CONNUES`, test avec les vraies règles et le prix France (`tester_boutique.py`).
+- `reparer-workflow` : échec GitHub Actions → cause → correctif → relance proposée (`diagnostic.py`) ; préchargé par l'agent expert-actions.
+- `publier-proprement` : checklist avant commit et push (`verifier.py` : données générées, compilation, tests, secrets, doc, retard sur origin).
 
 ## Ne jamais faire
 
