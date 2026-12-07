@@ -1,7 +1,1195 @@
 {
- "maj": "2026-12-06T22:46:56.214926+00:00",
+ "maj": "2026-12-07T08:10:00.722020+00:00",
  "regles": 2,
  "histoires": [
+  {
+   "id": "h_3fef5c5516",
+   "titre": "Partenariat élargi entre AWS et Anthropic",
+   "resume": "AWS et Anthropic renforcent leur partenariat stratégique. Les clients peuvent désormais déployer les modèles Claude directement sur site au sein de leurs propres centres de données via AWS, une alliance réaffirmée pour le marché B2B.",
+   "creee": "2026-12-02T21:37:58.119678+00:00",
+   "maj": "2026-12-07T07:02:00+00:00",
+   "episodes": [
+    {
+     "id": "7da491cde3f654",
+     "date": "2026-12-02T14:00:00+00:00",
+     "titre": "Anthropic Claude disponible sur site pour la première fois via AWS",
+     "neuf": "AWS propose pour la première fois les modèles Claude d'Anthropic en déploiement physique direct sur site (on-premises).",
+     "fil": "Premier déploiement on-premises des modèles Claude d'Anthropic via AWS",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c75c706e144dad",
+     "date": "2026-12-02T14:00:05+00:00",
+     "titre": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
+     "neuf": "AWS et Anthropic renforcent leur alliance pour étendre l'utilisation de l'IA à un plus grand nombre d'organisations.",
+     "fil": "Extension du partenariat global entre AWS et Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a7e8ff877254fb",
+     "date": "2026-12-02T15:08:25+00:00",
+     "titre": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha",
+     "neuf": "AWS introduit les agents Claude d'Anthropic sur Bedrock en préversion publique.",
+     "fil": "Disponibilité des agents Claude sur AWS Bedrock en public preview",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDV3TE83c1JVSFJIT2kwUW9iYTNIU2hPZl8tRlU3cU9TV2RrdHBmcEZhMzhBVFpQU05kbDVYMWo0MXdyeTMtQkppNFRfSTYwcTFid0RYYThHNDhXdDhLZnFOeEFBUkQ4UWVuOW1sZmFkRE1vZTRTTGtFMnpaSV9seUZYOTN6VkttQWlrREpjMzRlRjRhdU9GZmd2T1dBVGpqTlMwbg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5c949410cf3cb8",
+     "date": "2026-12-05T00:15:30+00:00",
+     "titre": "AWS intègre l'IA Claude d'Anthropic dans les centres de données clients",
+     "neuf": "Confirmation officielle qu'AWS permet l'utilisation directe du modèle Claude d'Anthropic au sein des centres de données des clients.",
+     "fil": "Même partenariat AWS et déploiement des modèles Claude.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWI3MnYzWjQxaEYyZE53aEVRZjIxWXp5dXhzODNVcE90VTBCckdRejhObGdXX1ZjM01WQlM4R3N0VUxqcHBDMUVUbmh3Rm4wQWM1ZERSb3RlNy1lS2NHZUJ6aDczdDNHRG50cVAzemhBZmJkdDNBN2Rwem9yQXRrMnY5NW0waGJOQ2M3TUlNVnVBYWRX?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4bed5d7cacc595",
+     "date": "2026-12-07T07:02:00+00:00",
+     "titre": "AWS et Anthropic étendent leur partenariat pour intégrer Claude dans les centres de données",
+     "neuf": "AWS et Anthropic officialisent à nouveau l'extension de leur partenariat pour intégrer Claude dans les centres de données d'entreprise.",
+     "fil": "Renforcement public de l'alliance entre AWS et Anthropic pour le déploiement de Claude en entreprise.",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GSlpQSjctRkpiZ3p5amRJWHlfVGFiYU1XeG5UU0VZQnZDSkFjN3NnRGhSWnZkSlBEd1RyNkZJWUhHQjJUM2pmUS0tUUdwV2xpMWlGdXlyZTdHX3pHVEkyODNROV84VjJ1NVZHMlRXWkZaMGRON1YxNzNB0gGOAUFVX3lxTE43WnhHaE5aTXM1TTlEcnEzQ1hKalA5N3N1aFBlak9LT2FZNkhkd1U4VTZVU01qZzd6NFdMaFhyUTBLS1JubUdiWno5TmZENmpvYUpfYUFpbWdXZU0wQWhZNm40bkhSaVhQQWdNS2F2VDE5ZmVqcVNHRmRIQ1ZUeVZCZDZyTTJDcXBXeTBkRkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "h_1ceccf9960",
+   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
+   "resume": "Face aux menaces potentielles de l'IA sur le chiffrement, les autorités américaines (dont la NSA qui envisage des restrictions spécifiques) et des acteurs industriels se coordonnent pour encadrer les recherches en cryptographie et accélérer la mise à niveau des systèmes d'ici 2027.",
+   "creee": "2026-12-04T01:04:57.242947+00:00",
+   "maj": "2026-12-07T05:57:09+00:00",
+   "episodes": [
+    {
+     "id": "97eeb16efc6f3b",
+     "date": "2026-12-02T08:00:00+00:00",
+     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
+     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
+     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "235f6f0c27caf8",
+     "date": "2026-12-03T04:07:00+00:00",
+     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
+     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
+     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1e3b90038dc1f",
+     "date": "2026-12-03T05:06:41+00:00",
+     "titre": "Quoting Matthew Prince",
+     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
+     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
+     "source": "Simon Willison",
+     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "79ba6ee54a20a2",
+     "date": "2026-12-03T15:16:24+00:00",
+     "titre": "Bitcoin prices plunge after warnings of AI cryptography risks",
+     "neuf": "La chute du Bitcoin coïncide avec les alertes et l'adoption de directives pour migrer vers des systèmes de chiffrement post-quantique.",
+     "fil": "Migration vers le chiffrement post-quantique face aux risques IA",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ca29ebd90d9c44",
+     "date": "2026-12-03T16:09:46+00:00",
+     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
+     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
+     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2cb629c09efe84",
+     "date": "2026-12-03T17:27:00+00:00",
+     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
+     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
+     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
+     "nb_sources": 5,
+     "primaire": false
+    },
+    {
+     "id": "cc6f995adf5da5",
+     "date": "2026-12-04T04:24:24+00:00",
+     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
+     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
+     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "819f28e69b8a52",
+     "date": "2026-12-05T09:00:00+00:00",
+     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
+     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
+     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "a386d7bd0625a3",
+     "date": "2026-12-05T17:35:04+00:00",
+     "titre": "Déclaration conjointe d'OpenAI et Anthropic sur la cryptographie",
+     "neuf": "Publication d'une déclaration commune d'OpenAI et Anthropic relative aux avancées et enjeux cryptographiques.",
+     "fil": "Déclaration conjointe sur la cryptographie par OpenAI et Anthropic.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "999ba915a82a90",
+     "date": "2026-12-05T18:03:00+00:00",
+     "titre": "Anthropic et OpenAI signalent conjointement des menaces cryptographiques",
+     "neuf": "Révélation de la collaboration entre Anthropic et OpenAI pour alerter le gouvernement sur des menaces liées à la cryptographie.",
+     "fil": "Collaboration entre Anthropic et OpenAI pour alerter sur les menaces cryptographiques.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFFtN0JHbTF5b1BlR1dYSkVmZURucGoySmZZZ2ljTTlKQXFqN1lMeHRpV0FRckVtakREUHJNVU0ybzkyaGNiaGRZZnI3Vl9QU1dOTy1jVVJfZ3RBLUhJLWtyNS1Ca2VvMHo3ZnI3eUcySVlGOG0xMkM4cE1vS1dhU01HTzIzaEFYY25xdQ?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "a003f23eceb240",
+     "date": "2026-12-05T18:12:00+00:00",
+     "titre": "OpenAI et Anthropic confirment des faiblesses cryptographiques détectées par l'IA",
+     "neuf": "Confirmation que les faiblesses cryptographiques d'Internet ont été découvertes directement lors des phases de test des modèles d'IA.",
+     "fil": "Découverte de faiblesses cryptographiques lors de tests de modèles d'IA par OpenAI et Anthropic.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6c959c58315a05",
+     "date": "2026-12-05T19:15:00+00:00",
+     "titre": "Anthropic et OpenAI accélèrent la mise en place de mesures de sécurité",
+     "neuf": "Anthropic et OpenAI s'engagent à accélérer l'intégration des garde-fous pour sécuriser leurs systèmes d'IA.",
+     "fil": "Accélération conjointe des mesures de sécurité par Anthropic et OpenAI",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9ac6692239c7ca",
+     "date": "2026-12-05T19:53:16+00:00",
+     "titre": "Anthropic et OpenAI révèlent des éléments préoccupants pour la NSA",
+     "neuf": "Anthropic et OpenAI ont mis en lumière des éléments préoccupants pour la National Security Agency (NSA).",
+     "fil": "Révélations d'Anthropic et OpenAI concernant la sécurité et la NSA.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa0lyNXB3N0VyU3luSWRrOVludjZyLTRVc2JxQkNUY3BsLUNMaGY4Uy1tbEhvMXVqa3pKaWdHRmZaUURxNmo1TGNRM1NqaDlVTXlialhKT2oyZWxCOVNpT3Y4WTJYTk5ScUNLN080VnpuWmNpa05MZUtORkxmbE1BckdjYTVDSzMxckRQQXpMREE1WTJuUVlNMlRSRQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "daad126b129e20",
+     "date": "2026-12-06T02:18:57+00:00",
+     "titre": "Migration cryptographique d'OpenAI et Anthropic prévue d'ici 2027",
+     "neuf": "Anthropic et OpenAI planifient une migration de leur chiffrement d'ici 2027 face aux faiblesses identifiées.",
+     "fil": "Planification de la migration cryptographique d'Anthropic et OpenAI d'ici 2027",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b7df1b36db272b",
+     "date": "2026-12-06T03:07:04+00:00",
+     "titre": "Des modèles d'IA d'Anthropic et d'OpenAI détectent des failles cryptographiques",
+     "neuf": "Les modèles d'Anthropic et OpenAI ont été utilisés pour identifier des failles spécifiques en cryptographie.",
+     "fil": "Détection de failles cryptographiques par les modèles d'Anthropic et OpenAI",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1b55ddcd34535",
+     "date": "2026-12-06T13:03:38+00:00",
+     "titre": "Coordination entre les États-Unis et les laboratoires d'IA face aux craintes sur le chiffrement",
+     "neuf": "Le gouvernement américain et les laboratoires d'IA se coordonnent publiquement pour apaiser les inquiétudes liées à l'impact de l'IA sur le chiffrement.",
+     "fil": "Coordination entre le gouvernement américain et les labos d'IA sur le chiffrement",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "95434adaa4f4db",
+     "date": "2026-12-06T15:29:03+00:00",
+     "titre": "Recherches en cryptographie d'OpenAI et Anthropic : pas de menace immédiate",
+     "neuf": "OpenAI et Anthropic affirment que leurs recherches non publiques en cryptographie ne constituent pas une menace immédiate pour le public.",
+     "fil": "Déclarations des laboratoires sur leurs recherches non publiques en cryptographie",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG9uWWRPMjVQTnVXdEI0MDZCT0FYa0JrWTZZOU9XaVNWUktFRHlNN0xpVlJMcVVtZDYtWndMdHZoYmMyZ2tROXdDLUQ1MmdQTm1rMFA4cG93ZzJJcGNCNzIwMERvSmltS3JLb3pNWlJiVmhad1kzZGV2UVRHNlVvVGlnZGdmQXlxMUhqNC1WeUw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9009b699ed9c21",
+     "date": "2026-12-07T05:57:09+00:00",
+     "titre": "La NSA étudie des restrictions sur la cryptographie par IA",
+     "neuf": "La NSA envisage officiellement des restrictions sur les travaux de cryptographie propulsés par l'intelligence artificielle.",
+     "fil": "La NSA étudie des restrictions réglementaires sur la cryptographie par IA.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 5
+   }
+  },
+  {
+   "id": "h_97c425e6a7",
+   "titre": "Mise à jour v2.1.314 de Claude Code",
+   "resume": "Claude Code poursuit ses mises à jour et évolutions, tout en suscitant des controverses auprès des utilisateurs quant à la consommation automatique de leurs quotas de tokens pour l'envoi de rapports de bugs.",
+   "creee": "2026-10-30T01:09:42.604214+00:00",
+   "maj": "2026-12-07T04:05:00+00:00",
+   "episodes": [
+    {
+     "id": "fd961a2239120b",
+     "date": "2026-10-30T01:06:26+00:00",
+     "titre": "Mise à jour Claude Code v2.1.314 : sécurité et résilience",
+     "neuf": "Publication de la version v2.1.314 apportant des correctifs de sécurité et de résilience.",
+     "fil": "Mises à jour de Claude Code",
+     "source": "Claude Code",
+     "lien": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "21325d54bf349a",
+     "date": "2026-11-02T17:13:47+00:00",
+     "titre": "Yet another reason to self host: Anthropic has (again) cut back on reverse engineering tools",
+     "neuf": "Les utilisateurs signalent de nouvelles limitations dans Claude Code pour empêcher le clonage de jeux et le reverse engineering.",
+     "fil": "Mêmes limites et restrictions sur les outils de reverse engineering de Claude Code",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xm33gr/yet_another_reason_to_self_host_anthropic_has/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3b58ffb304e7b1",
+     "date": "2026-11-05T22:17:15+00:00",
+     "titre": "Claude Code sends your email address to websites",
+     "neuf": "Un problème de sécurité et de confidentialité est signalé, Claude Code transmettant l'adresse e-mail des utilisateurs à des sites web.",
+     "fil": "Mise à jour et problèmes liés à Claude Code",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://github.com/anthropics/claude-code/issues/107757",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b5fb3b3142a3da",
+     "date": "2026-11-06T06:45:17.192402+00:00",
+     "titre": "Nouvelles fonctionnalités de l'API Claude : gestion des utilisateurs et capacités des modèles",
+     "neuf": "L'API Claude s'enrichit de nouvelles options de contrôle administrateur et de champs de modèles améliorés.",
+     "fil": "Mises à jour des fonctionnalités et de l'API Claude",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a9dc79e6aa5b9d",
+     "date": "2026-11-14T00:28:11+00:00",
+     "titre": "Anthropic met à jour Claude Code Projects pour exécuter des agents IA en parallèle",
+     "neuf": "Claude Code Projects intègre l'exécution de plusieurs agents IA en parallèle.",
+     "fil": "Mise à jour de Claude Code Projects",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://claude.com/resources/articles/projects-redesigned",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "40e18a1503cb47",
+     "date": "2026-12-07T04:05:00+00:00",
+     "titre": "Claude Code génère des rapports de bugs sur lui-même en consommant vos tokens",
+     "neuf": "Les utilisateurs découvrent que l'outil Claude Code consomme leurs tokens pour envoyer des rapports de bugs sur son propre fonctionnement.",
+     "fil": "Nouvelle controverse autour de la gestion des tokens par Claude Code pour l'envoi de rapports de bugs.",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "h_c4961b9682",
+   "titre": "Contrôles de la Chine sur l'export d'IA",
+   "resume": "Les restrictions et contrôles à l'exportation des puces vers la Chine persistent, alimentant un marché gris et pesant désormais directement sur les prévisions de croissance à long terme des infrastructures et serveurs IA mondiaux.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-07T03:35:50+00:00",
+   "episodes": [
+    {
+     "id": "751a7e7d96a765",
+     "date": "2026-10-16T07:00:00+00:00",
+     "titre": "La Chine dévoile un projet de contrôle des exportations d'IA et de puces",
+     "neuf": "La Chine publie un projet de réglementation spécifique visant à encadrer l'exportation de technologies d'IA et de puces.",
+     "fil": "Projet de contrôle des exportations d'IA de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFJrS1d0QjRNNDFCeDlGc2x2cHJhTWN6SEJtWjFucjRFWnc2LWlUMFFMbjFuX3BOWGpJcVhLdnVRRnFjaUVpRXh0UHNQcWl6UkF3clZ3VExPc1dVX1hvc2o4Tnl3Mm15VE03Y1h6NHJzU3hnUmlFWlpha0hkeElUaUg1SFY?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "312d9d2bf59580",
+     "date": "2026-10-16T18:18:10+00:00",
+     "titre": "La Chine prévoit de durcir ses contrôles sur l'exportation d'IA",
+     "neuf": "La Chine planifie un renforcement de ses restrictions visant les modèles open-weight et des technologies clés.",
+     "fil": "Contrôles à l'export de l'IA par la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU1Eb2ZqTHBnQlJISXdubUVnNHZLTXJOLXlpdDI3cFlRWjZLOUpWRGpCTTgwTmZZZk1ydlRSQnVnV29sZTJwSF9LOWxnbktBejZYeGhpN1lINUxEVlRDb2xON2JJekdvdXo1dzB2VzBjOV9TR3NzSF85Z0dYc0N1NzVhWU5OU3kyZTNHSEE2ZFljX1RJdFFyWXBHdmExekZ2X0tPTUI5U1AzRUxWWkl6MENR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4c1e5451ed96c6",
+     "date": "2026-10-17T12:00:11+00:00",
+     "titre": "Impact des interdictions d'exportation d'IA chinoises sur les technologies à poids ouverts",
+     "neuf": "L'examen s'élargit à l'impact potentiel de ces interdictions sur l'avenir des modèles à poids ouverts.",
+     "fil": "mêmes projets de contrôles à l'exportation de l'IA en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXBIUWJVblVDTjRuV2xFYlJPd3E1bE5jdlVENVd1ek9CQjBleGJCTkItcERIT296NDNkcjQzMmJneU9RbDB3WWZrM3FBSHJvV0FjTmRWVUhHaXBQdHB6UDJuUTV1LXNwSnlqeW1hODZaclliY2pkN2FNcVA1R0RVNlNBMjRxWEQ4N3ZKNVhETGhpNHE2NUxVcnlicUtnNmpEVFdTMFNwbENtYUZkMThLX1h0czNNSDRoYlVyLVNXa2xoVVNDZFZOT1FuWTFhQmpuSVBEWjBn0gHWAUFVX3lxTE9kTHd4Z0laNEp1endfeXl3Tnlad1N4TGpDWWRCVHBRVGU5SWp6RS1EaWtOSHZxczdzeE5nSzhJNmhtbjVCWW9pOHBINHQzR2R6STBOTG1DalFtcWktSjEtbG9yTmFFY1liZnR6Y1FGZTFvcURSY1lKeFdJdk9OUmRldENHeUhBZXN4S2Vra0VPdG50VUg0cmtxTm51R1BJUlQtWXZaemtnWndzY19EWk9WczU2b2RiME1UNWFIdDZKeWtnSmlnSWJONkEwbUx0dVNzdUI2OGc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f16f6a62981a38",
+     "date": "2026-10-20T10:30:00+00:00",
+     "titre": "Pékin restreint l'export de technologies d'IA sans toucher aux API de DeepSeek",
+     "neuf": "Pékin officialise ses restrictions sur l'exportation de technologies d'IA tout en préservant l'accès international aux API et modèles open source de DeepSeek.",
+     "fil": "mêmes restrictions de l'exportation de technologies d'IA par la Chine",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/pekin-veut-restreindre-lexport-de-23-technologies-dia-sans-toucher-a-lapi-de-deepseek-et-qwen/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5bd5883a528400",
+     "date": "2026-10-21T13:43:39+00:00",
+     "titre": "MOFCOM's New Rules and the Future of Chinese AI - ChinaTalk",
+     "neuf": "Nouvelles analyses sur l'impact à long terme des règles du MOFCOM concernant les contrôles à l'exportation d'IA en Chine.",
+     "fil": "MOFCOM's New Rules and the Future of Chinese AI",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOREZsUnBob1FqbWpTTW1EMUE3TkN2Zmg4VUJrbE9KbDN5MUdWWFltczkwQWVpT3JlTlFtY1RqRFNtQkR2SDR4RkhiaHFmUVpabnJURS1kVVVxSUhpNll3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4be15d91491dd9",
+     "date": "2026-10-22T14:27:36+00:00",
+     "titre": "La Chine s'oppose à l'interdiction de DeepSeek par les États-Unis",
+     "neuf": "La Chine s'oppose publiquement à l'interdiction de DeepSeek par les États-Unis tout en préparant ses propres mesures réglementaires.",
+     "fil": "contrôles à l'exportation et position de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXRNeUp2UzVnTlhiZXJNZENRTmREWWMxVFYyLS1IdndIX2pqU19PSW1SdDgtLXEtb2hVZ05BS1NlV3gxdlNZc1J3enBiY1ktZEZidmFsTVJfVXBpcU9kYTR1VUQxYVpWSm8xTHZCd09pMzRpWHdIcElkNHpBR2ZreWZldmZGNVpSd2FCTms5bGhtX0FDNURiWVRn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "75f0d8b919659a",
+     "date": "2026-10-22T17:07:31+00:00",
+     "titre": "DeepSeek et MiniMax valident les règles chinoises d'exportation d'IA",
+     "neuf": "DeepSeek et MiniMax obtiennent l'autorisation officielle pour exporter leurs modèles.",
+     "fil": "même application des contrôles chinois sur l'exportation d'IA",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xcoelw/deepseek_and_minimax_clear_chinas_ai_export_rules/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8d092d29f2024b",
+     "date": "2026-10-23T07:10:34+00:00",
+     "titre": "DeepSeek et MiniMax obtiennent l'approbation pour un usage mondial",
+     "neuf": "DeepSeek et MiniMax reçoivent officiellement l'approbation pour l'utilisation mondiale de leur intelligence artificielle dans le cadre des contrôles à l'exportation.",
+     "fil": "même approbation pour l'utilisation mondiale et export des modèles DeepSeek et MiniMax",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxoTk9BS0J1SUxMSzJCSGpQMl91ZTlfTzk0OE5EdFp4REZRV0EwRUk0ZlU2MVBzcmVuN0VlOWNpaXQxOFd4RWxVc0pKajdYUHNDT2JSRXlERmxDLUZucEtmNTVKNEo3Z09vdVN0U3VhLTNZck5uelFGOXVkZnd2bHFLN1VhaFZ1MFNxVGZFeXpCdV9SZk5Sa0N2NVlPWmsxSzlLTHF3U3I5TDhNcTRLWER4dmRkRjVXQXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f3d45600f3b941",
+     "date": "2026-10-23T10:22:30+00:00",
+     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
+     "neuf": "La Chine envisage d'instaurer de nouveaux contrôles formels ciblant l'intelligence artificielle, les sciences de la vie et les technologies photovoltaïques.",
+     "fil": "même politique de contrôles à l'exportation de la Chine sur l'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVWtCTld5UTJnajEycGpGcEF6NWFBNGhmNlowYkJNVXZEZDF0WG5zdG5FNVBXdXZ1NmppTnI5Vi0zSmVuTHFRSEN0Vk5kU2RnZFVjbFVnaWltZzFUb1hCQ0pLY1lBYnl2eDlJYlFkOU1QX3dmV1ZJMGwtcUtWeGNkVHRjU1dkLUFGVDB5RVc0OFktUnVOZlBudV8zOTJNNFRXYXpFMnhoTGNKSTFlQTRhWUVnbG1BX1I5Mm9Wcg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b410f5938b6955",
+     "date": "2026-10-23T19:18:13+00:00",
+     "titre": "Nouveaux contrôles à l'exportation de la Chine sur les drones, l'IA et les terres rares",
+     "neuf": "La Chine officialise et élargit ses restrictions à l'exportation en y incluant l'IA aux côtés des drones et des terres rares.",
+     "fil": "nouveaux contrôles à l'exportation de la Chine sur l'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmk4QjFka2xrVXpDR3RpbkdSOXhZX0kwQXJEclNndGlxa29RVVNQOS1oQl9WcFdVWkdwd1VDd3ZPOXZKRXpXZ0NjRmRTZjdGYjJaZjc5TGhNQ2VIX2NJTGJlX2NjQVVFUFBLSzhWZGdhelFXT1U2c2stVnhfVnRhWjVTeTA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6c0cc7da9615ae",
+     "date": "2026-10-26T12:00:00+00:00",
+     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
+     "neuf": "La Chine propose de nouveaux contrôles à l'exportation ciblant l'intelligence artificielle et les technologies biopharmaceutiques.",
+     "fil": "Contrôles de la Chine sur l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQUluM3JRMHRybHBfX0VRX2dPMTRaVEpldTJSMVo5RURBQkYyMzVZOFhTaDU2NmE2dEdEZmNsSzdLWmhQTHd0VnE3c1NEa3pfMTIyRnRCY0xIMk0zaVhNT3hzVkF0SWxqNzg0eklBTEFVZDE2NmhhVzhpemxndC1vN3V5Y1V2blFLM0t6c2h1bXRobUhPM1VDMWlxb0VTT0dBUnJrVWg3eTFGUTNRTlJRM0M4eWdrY2EtOVF3VWU3YkdrdUU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1c6375f91964e",
+     "date": "2026-10-28T07:22:16+00:00",
+     "titre": "La Chine instaure de nouveaux contrôles sur ses technologies d'intelligence artificielle",
+     "neuf": "La Chine officialise de nouvelles restrictions concrètes sur l'exportation de ses technologies clés en intelligence artificielle.",
+     "fil": "Mêmes contrôles à l'exportation et restrictions technologiques de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2xfamMxTE1YUUxMbmJpWG1teVNZRWFpRGktWngtOE1VMFJ3UmNYLW9jdHBSMUZ4c0FuMF9ZX3ZSa3NNU0lJMEZBbjgwR0ZPb004MmNiMUFfYV9FOEJWNlc1OWtXMGdMb1I0VGsyOXFNRHhYUE1WNUI0X085d0Jvbm40cTNLSWRkQWcyNzJ2Vy0zWHF3VU10QmxIN3Uydw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e2cd2186d6edbf",
+     "date": "2026-10-29T04:51:43+00:00",
+     "titre": "La Chine liste 40 technologies liées à l'IA pour ses contrôles à l'export",
+     "neuf": "La Chine formalise précisément une liste de 40 technologies liées à l'IA soumises à ses contrôles à l'export.",
+     "fil": "Contrôles de la Chine sur l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMmwtT0hEdmRudnBqV3Y3RTB2ZjcyZXVuWlFXTk1KUTBhc3htd0EzQXdObW01NE9iTGNBUnY5QWlmQjhzQlREWlh3SkdteDJ4WkVZbnVBbmJwY0ZKdkRnR2FmS2p2N1pmRl9RWmdGOVdxNk40Q2dNZWUweGJvd3JSNzRtOEN0RTQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "108d0302d46bee",
+     "date": "2026-10-29T15:38:41+00:00",
+     "titre": "Les discussions UE-Chine sur l'IA menacées par les sanctions et le contrôle des exportations",
+     "neuf": "Les discussions entre l'UE et la Chine sur l'IA sont menacées par les contrôles à l'export et les interdictions visant Huawei.",
+     "fil": "même politique de contrôles à l'export de l'IA par la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmdiNkZjcnFIOE5OUDN1SXBPSk1TY3JxQVNfZWpxdUh6WUJURHlPOXdSUldDUXRZYjU5VVFHNzdBOUFkVl9TcEQ2SUkwTmVCSDQ1b0N6cDNGZFhZdzhxeDBKOVQ0ckJaZG9welpMdU55OU1QM3J6WWlOOV9XSnhWXzNKMXNNYkpzakRCVWtUd3ZjY2stYUxodjJYd2VsdFk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0a373e5a677d47",
+     "date": "2026-10-29T19:24:00+00:00",
+     "titre": "Contrôles chinois à l'exportation sur la biopharmacie et l'IA",
+     "neuf": "La Chine étend ses restrictions à l'exportation à la biopharmacie et formalise de nouvelles obligations d'enregistrement.",
+     "fil": "Renforcement des contrôles chinois à l'exportation sur l'IA et la haute technologie",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUo4UFR4b0ZicWJVclJDRkJERElfaUw3aGlJdkpzZUNKLW8yal9lYzBCRzVZQWlJbzZKVHB0ZnRZekU5dFVlbXNIazl4UWFzSjc4LTF5V1R3NVJUaTY4V1IxUmFFSWdtdDJTX3hDMDBqYWhYOEt3aXlDWVhQeWlzOVo5aFFTRjJHSVZ2WF9IM2pHa2hMeGdCaVVRMVpjT0ZoX003Sk1WM0lya2F3NGNYSzB1VGROYW_SAbwBQVVfeXFMT1ZocURFS1JoTlJTZjlVS2lUZnA1S2F0LTBId2NYc0Q2RGVDMzNmb0p4ZGlBUk0zU0wwajBONzkwYlB2ZFpKY0VBQmNGME1JZVhvcDl1RkIyeHdKbjhGY3Q0UW01c1M1aFZsNDYyQVNRVVhmRTlxcllMbm1wVnVHZVZNQjJGVGQ1S3dEakdnYzFqZmtPMTZEeGFpdHFFU3BMZVp6ZTlVcmtMM09QQTFfcVEyOWJKWkNDTmoxbGc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "26057c2cdf5d5b",
+     "date": "2026-10-30T13:00:30+00:00",
+     "titre": "Les contrôles à l'exportation de l'IA vers la Chine se retournent contre les États-Unis",
+     "neuf": "Un article de Forbes analyse comment les restrictions à l'exportation de technologies d'intelligence artificielle vers la Chine finissent par se retourner contre les États-Unis.",
+     "fil": "mêmes contrôles américains et chinois sur l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmJXb3A1dC1LQ3hxU3FjdFR6SldXcDNhV240bVU0OGdIdC1YZGU1R3Z4YllXOHhSUG1zNW84T3lhYTZNYjBPTGYxM1JKSDhpbXBtazZqT25KWnZRbXdDenRiN1MwdWE0M1liUVRUelJSanBBVmt5aDB4QTJ3TE15cVpvR1J1Qmp1QTFnS3R2T0s3SW9zcmIzNk5uYnRFYU5qbUpRZ2xuSFlaQUlfOGlJamxhc2M0WlU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "93944751f16433",
+     "date": "2026-11-01T22:22:50+00:00",
+     "titre": "Les contrôles américains à l'exportation favorisent les centres de données en Asie",
+     "neuf": "Mise en lumière de la manière dont les restrictions américaines stimulent paradoxalement le développement de centres de données en Asie soutenant l'IA chinoise.",
+     "fil": "effets des contrôles américains et restrictions à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTBYdUoxSTFKcTdFdDNMVnJiZ0ZKd3IyLTllNDFNWnN0SnA0OUVaTnpKVmpCNkNPRmh4bC1rVU5xTGNKRXBJMzI1eE1HRm5XSEhvbXVSbVhHa2QxdmNkU3RheENjc1A0QS1BOThKRHV3YVUzeFNhdHE0Q0lIQi1NcEdmZlF5V0Mtd2s2X0IybWZBUDZ0Qy1ReHh2NTdnYWVvR3I4T21yR0RNRXVXenp2djdSZGpZQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4e84ca416d4f3c",
+     "date": "2026-11-02T07:27:28+00:00",
+     "titre": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
+     "neuf": "Publication formelle de l'annonce officielle n°48 du MOFCOM sur les premiers contrôles à l'exportation d'IA de pointe.",
+     "fil": "même annonce sur les contrôles à l'exportation de la Chine",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "08d3275f208695",
+     "date": "2026-11-02T16:48:44+00:00",
+     "titre": "Mistral AI met en garde contre les contrôles américains et chinois à l'exportation",
+     "neuf": "Mistral AI met publiquement en garde contre l'impact des contrôles à l'exportation américains et chinois sur l'IA.",
+     "fil": "mêmes contrôles à l'export d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR09RZnFJQ0hxcFNhSmRCYU1ha19rTTUyLUlVNjFHQVdYa2k0RDNLdjhiOXp2U1JkRWczYnVLRm5hU0xhXzRueVgxaE1tUUhtU0hlMTRiaHVQcTRGRzlfS09aa2NueWVVRVRtYkNoNHdRRloxeHZ3YUlnN0VkeWFPLVd6aW1xUEk3UUE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6d1ba7598ece9e",
+     "date": "2026-11-05T02:28:00+00:00",
+     "titre": "Les restrictions chinoises sur le tungstène pèsent sur la chaîne d'approvisionnement de l'IA",
+     "neuf": "La Chine impose de nouvelles restrictions sur le tungstène, pesant sur la chaîne d'approvisionnement de l'IA.",
+     "fil": "même dynamique de contrôles à l'exportation et restrictions",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnEyQk96aEtwdE9fVVhzYlJkWW1oU1VVbVdNRW5IWjY4YVdXRFFaR040dEh0ZjlqWWo3U2c0NTNyQ2RIRmhudkhUem1uVzRWT2Nqdk1WbmVNM05haGtjZk91UUhXclJiOVFLREJMWV9Tb2FfdUdHQU1MeG43NjdjTlAweENBOHN6SDg0T0NfTjJacnVFU1Rjcm1id0MxZW12RGtuS3ZYTHpoT0JmWHdsM0I2dTM1Zw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9ae99e0851b474",
+     "date": "2026-11-05T03:35:25+00:00",
+     "titre": "Commentary: AOI locks in China's InP substrates for AI optics, but export controls threaten supply - digitimes",
+     "neuf": "Les contrôles menacent la chaîne d'approvisionnement des substrats en InP pour l'optique IA.",
+     "fil": "même cadre de contrôles à l'export",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3NsRU4wYl9DaHJOMWpzTHRCVXJ6cmdBNUFqX0phbzFNTk9kQzRXN1Blc2t5aW5USjgxMW5VTG1LZzJ6a0lpTVhNREJtOTd1eUtUWVNZa2V3YlFET3ZWSVExTWFyZ2Q4TURpT2NDeWtFdTNYb09vYVFZcWprdngtTzZCY3Vka210WnJWTmZTUlBSNTJJOC1nWnBObHNwb00?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f631e812b043a3",
+     "date": "2026-11-09T00:39:39+00:00",
+     "titre": "Impact des sanctions américaines et du boom de l'IA sur les ventes de semi-conducteurs vers la Chine",
+     "neuf": "Un rapport analyse l'impact combiné des sanctions américaines et du boom de l'IA sur la baisse des ventes de semi-conducteurs vers la Chine.",
+     "fil": "même politique de contrôles à l'exportation et sanctions touchant la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZV9WQU1SQVNZNUJzRHVWNWZmT3pTY0Jfdy1PM0xKLTRWVkYtaVQ0SEkzN2FfaFJRZUpzM1lFd0RTZFp5TUl2U0pDRTR3TFpyNnMtOUpaZEFDczNoanRPSDU5dlEwdVROSFhzYjBZLXU2SmVvb0Y5cFFtRm9TaVRHMTBNcFNJSjRu?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bce6f7645abff8",
+     "date": "2026-11-09T16:25:00+00:00",
+     "titre": "Chute des revenus en Chine pour les fabricants de puces à cause des contrôles américains",
+     "neuf": "La part des revenus en Chine chute de manière marquée chez les quatre principaux fabricants d'équipements à cause des contrôles américains.",
+     "fil": "contrôles à l'exportation et impact sur les fabricants de semi-conducteurs",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pYjc5YnljSWI1aXlJM0EzMlo1UGdWRDdVS2dneU9VQlV5YnpLR2dXMXhKMFdPNGd0QVZSREtsM1k0ZWU3RGptQ3ZIZFRSaUJkRXhmM1Q2VzZDZmVFa3NUYTNEd3ZvenJaWWlaVHZhMDFQNzRsVkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6e9fe8d1be9102",
+     "date": "2026-11-11T05:10:25+00:00",
+     "titre": "Chainalysis Report: The On-Chain Shadow Market Behind China’s AI Large Model “Distillation Wave” Circumventing U.S. Exp… - 深潮TechFlow",
+     "neuf": "Un rapport de Chainalysis détaille le marché noir on-chain lié à la vague de distillation des grands modèles en Chine pour contourner les restrictions.",
+     "fil": "Impact et contournement des contrôles à l'exportation en Chine",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vT3l2UWttbkVPTzhSNXlCd1paaVkyQUZfV1AzME94dzR2aU8xZGRpamlRaWlLY2NydU5YMFNJWnNQQ1pBcUxfUzY2VEd4WlFCVnRDLXN3LXRkTFhS?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2406bb30d2d220",
+     "date": "2026-11-12T05:31:00+00:00",
+     "titre": "Ruée des entreprises chinoises sur les puces Nvidia par peur de nouvelles restrictions",
+     "neuf": "Les entreprises chinoises se précipitent pour acheter des puces face à la menace imminente de nouveaux contrôles américains.",
+     "fil": "mêmes contrôles à l'export de puces Nvidia",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1EtU18tWjZNZTZtOFBZNzdqZkRFMk1nbm9MTm9VWUQwUHlLc1dTdDNLWmNCcllESHVVYjFnXzlKcFJrSWpHUkY2S1lhcTFtWWdPVG9WdkcyTkFSaEpLanVzeWctM1hCTkdxUEJ6VnBrLXFYVnBsalpKUkJVUGQyUE5DOEJtaTctZlFEaV9VR1loQ1JrVlhyRmRxR25UMkI2MVgtZnBFU1pVaXhBcmw0ZV9jb0RPYlduY1ppbnpCTlc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "90675ed774cc7f",
+     "date": "2026-11-12T14:35:00+00:00",
+     "titre": "L'accès de la Chine aux puces Nvidia menacé au Congrès américain",
+     "neuf": "Les restrictions sur l'exportation vers la Chine gagnent du terrain au Congrès américain, menaçant l'accès futur du pays.",
+     "fil": "même politique de contrôle et de restrictions sur l'export des puces Nvidia vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFBGZG9jUFFjX0tFY2tXSEVILWxGWU1rMzBvT1pTcUpqa2tEdEV0QWRybENzel9tU3hIQVhmTngyY3VGRGZZeGtCWDhEWm1oRXBzVWlGRnhwRzJrd0Z5bGZhUi1STHFLdFdLVnhoRUxMOW42MkNSSjNZX3JQR0o3OVpBSE10bE1kekw3OVVXYXVub0NzekN5NE4zb1JpRzB6Zjl2V1pTWFEteUQ1Q0hxd2lhLV9JLXloLVJqbWhUQ1pmN21H?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b547cb56894482",
+     "date": "2026-11-12T16:40:00+00:00",
+     "titre": "Les failles de location contournent les contrôles à l'exportation des puces IA vers la Chine",
+     "neuf": "Mise en lumière d'une faille majeure liée à la location de matériel pour contourner les restrictions géographiques.",
+     "fil": "même problématique de contournement des contrôles à l'exportation de puces IA vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcVBHUjEzWXdGbmVIUHBpd3EtaWluWVVmTXZ6ZmRHY3FoUlBqWUllV3REM3g0VmJFMXVMVG1TLW5BZnVvcHowYWJxcHZwYzR1ck05UXJyXzEtcFBaT1N0UTNKdG5BeEo0VC0yZmlXOEtxWW01aFlqM1Jjb1hYaUc3X3hPa2M4NjRkTEdmMWJtcExzZmJITTREeWU5SWV3S2k0a05kRTNTb3ZKSmlSTEliaU9tTW51UGNHY3J3eVdrSlZiZUphcWN0aDBQdHpzc0ZRWUxzM0FpY2hJZ1J5QXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ea4835e9d24a36",
+     "date": "2026-11-12T19:18:00+00:00",
+     "titre": "OpenAI soutient des projets de loi sur le contrôle des exportations de puces",
+     "neuf": "OpenAI indique officiellement au Congrès américain son soutien aux projets de loi sur le contrôle des exportations de puces.",
+     "fil": "même soutien d'OpenAI aux contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzExQUE1b1ZBMWxtaWs4ejNQSi1qaDVEdjkzVU1rbkttbHMxNlp0UGdOZGpZQnhITmxkUlNxZk9fZXNoSk02UW1OSS1Ua3NQNmJRRnZvdW5udzBGUXVvQ1dUU215c0VJdVptNnBCMFZtdjN3b2lQQTg4bVRIVE1QbDEzR1dLUWdVUE5IbEN1UmpGQ25nTHdHTGNGLWNjSVl6RFlXdjFXdHJxMDVNdzk2c3V1V29wbEtBZkg4UHpUSFAzc29HcnR6RHU1ZzFwbGc5WkRTUXNhVHBTQmM?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "4bde4510419dbe",
+     "date": "2026-11-13T08:00:00+00:00",
+     "titre": "La Chine met en garde contre les contrôles américains sur les puces Nvidia",
+     "neuf": "La Chine émet un avertissement officiel face au renforcement des restrictions américaines sur les semi-conducteurs.",
+     "fil": "mêmes contrôles à l'export de puces Nvidia vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFnOVptNmRjNHNNRnJuNWg2RXFUOGlockk1THR3RnQwNlhfbTZiNnBWWXJERG1ZSURrcm9pcUd2TzlOdmNTZHM3RXRkUElLdkU1THJpX3hSR2dBVE1FUjZfUTdhLWJpTVRSTnRUWDFLdW5hNXMzMkExMXRrVGhucGp3WWhSM3Fk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7ea08bdfd8838e",
+     "date": "2026-11-13T09:29:27+00:00",
+     "titre": "Les contrôles américains à l'export menacent-ils des projets d'IA en Chine ?",
+     "neuf": "La presse s'interroge ouvertement sur la viabilité des grands projets d'IA en Chine menacés par les restrictions sur les puces Nvidia.",
+     "fil": "mêmes contrôles américains à l'export de puces en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcndpb1o5MzBqYVRTdWhRV1YwMlVxNjhBVjNudlBhYWlZUkx2SEFpcDdaRTZMOU5rZjZpQVBaVGplUDhNTEdHcUlaVmdkakxtRlVrelVXd2FNOHM0V25qOWRmQkV4LXBKR1lqd3h6OFJfVmtwY1VkcThSYnZMU2RQU29UZ19pU1JsTWJ4TFc1SzNuTkFqT2VmQUVFemhhZHVZTDFXNTFLQl9JaXY2aUZXUXpzMHdVQkhFaFJRUzhMcw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "842331a0ba5889",
+     "date": "2026-11-13T09:55:00+00:00",
+     "titre": "Les contrôles américains à l'exportation contournés par des projets chinois utilisant des puces Nvidia",
+     "neuf": "Une enquête de Reuters révèle que des projets informatiques chinois de grande ampleur continuent de s'appuyer sur des puces Nvidia, remettant en question l'efficacité des restrictions.",
+     "fil": "mêmes contrôles américains à l'exportation et contournements par la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcDZud0lrRml5RHJkNjA5TWtCWnNBTi13ZXBLZTJhVktYZFRzaU1QYjZwLU1qT1Rzcjl5QS01UmxNMkFoanZsYkk4Z2FxUnI0WGg1amVqZ2hnT1FJZFpnTXczbDVnd2JVWVgtdlZoazNaek1KdWc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "db79c2b19cc0d9",
+     "date": "2026-11-13T11:46:16+00:00",
+     "titre": "Les projets d'IA chinois menacés par le départ de Nvidia et les contrôles américains",
+     "neuf": "L'article souligne la double menace pesant sur les projets d'IA chinois, combinant le départ de Nvidia et des restrictions américaines renforcées.",
+     "fil": "mêmes contrôles américains à l'exportation et impact sur la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpiN1BZRjJOMmpqd0tTVmNtTUQwbjZOZHlUOXgxMkxIWW5BRUpoUTlFX19hdllycG9TWWJlTHJJRlJrTG0zZy1PZkc2NC1HT09Ra09YcktwREJDU2J2d1R2RmhTdmgtdXpxaHktR0R2VXRTVUFTSk9XTmRYN25mdzlRTjdHc045LUVjNW9HT3k0RTd3aERxOUltRFBlcFVMNmlr?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3c9f7d37b36f94",
+     "date": "2026-11-13T18:40:30+00:00",
+     "titre": "Des puces Nvidia interdites d'exportation alimentent les modèles d'IA chinois",
+     "neuf": "Des révélations confirment que des puces Nvidia restreintes alimentent directement l'entraînement de modèles avancés en Chine.",
+     "fil": "puces Nvidia soumises à des restrictions d'exportation utilisées en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2RjMXJ5cnYyUmVXT3FXVVVIeENJN0hQT3E0ZTg1YlpRSEItczBNaW1SZzlIM2hBNEZldVVzUjEwQzRDczhvVkQwMjZlLXh4U1pqd1NFcTFJOHh6MUMtQktSVmFmZUtzTUowb2hCdU1tVzY5NFFwWURpT3c5RW9zMUJOVHNvcG5aVG9lTUIzVUNqMW8yWkNzcXpidmtNRnlia3hySVpfbGRfQ3phbjJmbGZuYlhwS0E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "450231a9db8266",
+     "date": "2026-11-13T21:16:22+00:00",
+     "titre": "Des laboratoires chinois entraînaient des modèles sur des puces Nvidia Blackwell malgré les sanctions",
+     "neuf": "Des laboratoires chinois seraient parvenus à entraîner des modèles sur des puces Nvidia Blackwell malgré les interdictions.",
+     "fil": "mêmes contrôles à l'export sur les puces Nvidia en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2d0VmU0UHVrQlVvWElsNFVGTlhKcDc2YVR0SGxqM2dBUXlvSGpLZTNrbUhDTVhiLU0yU1lUamJ2MFpNc3V0SUxlY2xkc3dKemkxel9zbEVXaTVoVHhMdUliUERkZUNKQ2pvSnNKeUh3WDBXdkw1dVBQM09pMjBlSXdoc3JUOVpxZTZYZkphSVFzeDV5MkN5SGpLN0E3bmZVcnJtRThzNDJYSGNzSi1qUEdXUDZWYzRrbHY1RkVqeTA5WWxadzdTcE9USjMxVkZLU3p2cGZMODJpU1V5SDlBTDFyWUNnWXZpbGF1aEotVlFsMkU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e5fcd238ecb1eb",
+     "date": "2026-11-15T04:47:03+00:00",
+     "titre": "Règles strictes contre l'accès distant aux GPU Nvidia pour les entreprises chinoises",
+     "neuf": "Les États-Unis renforcent leurs barrières en ciblant la location de puces Nvidia via le cloud à l'étranger par des entreprises chinoises.",
+     "fil": "nouvelles règles américaines contre le contournement des sanctions par les entreprises chinoises",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwmnkw/rasa_will_cause_total_chaos_to_open_llms_and/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9ca72ff23970aa",
+     "date": "2026-11-15T11:00:04+00:00",
+     "titre": "Le Congrès américain envisage de durcir les règles d'exportation des puces IA après un scandale Nvidia",
+     "neuf": "Le Congrès américain envisage de durcir officiellement les règles d'exportation après un scandale.",
+     "fil": "mêmes contrôles à l'exportation et puces Nvidia",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxvZmxUQ0JxLVJuWmRILTBpbUwwbEMxbDV1bEhkYVdjdnl3WVYzWFBGZFhqckFER1JyYWptWEI3XzAzeEZ1dnZuSUdYVkFCdFZXTjVmMUxtVjJSc0dPZHR2R05TbE1mQzA0OU84TEdXd1I0UkFrS2Z0dDRIUXoxV2Y3b2o?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "d8d0fd0a55d0cb",
+     "date": "2026-11-16T08:00:00+00:00",
+     "titre": "Nouvelles règles américaines pour restreindre l'accès à distance aux serveurs IA par la Chine",
+     "neuf": "De nouvelles règles américaines ciblent l'accès à distance des entreprises chinoises aux serveurs d'IA pour contrer le contournement des sanctions.",
+     "fil": "mêmes contrôles à l'exportation et restrictions américaines",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcUk3QWgyeElRSjVVWmIwZDR4YURwWFl0am5NM1FtTjVrWlFUeEdOb2MxZzNhd1lIX3ctLVBibWRaWnpMQi13YU5HdWdha1RrcGtBUGgzeGZPYi13MFhzWWxlSlhiSDY5cHctWndFOWhfLUFiNmxKZ2tlRFczaGU2LWJWWTlTTUhYMlBKeEQwRnV2NGpGSHFLOHBBYVhRSXBkbERKanE5Z29RTU02N216OWJFd29MS202OXl3VFB1aXJxcEF0T205VmFVNTVmRklwSGVzWXRrQ0Y3SGw5UlY4dTFOaGZsLS1EZjZ6Y1g2el9PcmNlRHNFVjZaVzljOFpXWG9lT01XMFF4SVJMRDNmLVZ2TzUzMnczSVdLRUdmZnd6MHFiazVCN3dEdXFrcTA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bfe41222a5c1eb",
+     "date": "2026-11-16T09:57:00+00:00",
+     "titre": "Chute des actions IA chinoises face aux craintes de contrôles américains",
+     "neuf": "Les actions des entreprises d'IA chinoises chutent en raison des craintes persistantes de durcissement des contrôles américains.",
+     "fil": "mêmes contrôles à l'export de l'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnZNMl9tMHgzREZPWk5GVExiSFR1MkZ1bkx0d2pORzB4ejR0NlZ5ZzFuZFh0bFd5dnVUZjRhRE9zR3JROUhmaUY5VlF1azFYUGN4b2JGZHJ0MEdIWVBDREFyR1dfb2Q5VkFkVmYzMkhldl9kTFVTc2k1NllNWnUwdk5jS1oydkFwSm90RktlNnJUOGZ3bXV1Ui04YkpuTXlu?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "28a1fab313cf7a",
+     "date": "2026-11-16T13:46:00+00:00",
+     "titre": "Les États-Unis renforcent leurs contrôles sur les puces IA",
+     "neuf": "Les États-Unis cherchent à bloquer l'accès à distance de la Chine aux puces d'intelligence artificielle, renforçant les contrôles à l'export.",
+     "fil": "Même politique de restrictions américaines sur l'accès de la Chine aux puces et technologies IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOFRscFU2Tnd4dkpNWURqN2NDcEg1eHBNUW9VTTd5YkRBNlA2eVJkV0xsWHpqNExCek4xTUY0VlU5TjJYM1ZJaWE3YkVNZndhUE5CamYyZlh3WGhRUHhUVzhDRW1IUkVTXzBBQ1hXMTkzM0tiNF9DZGpZcUlTb0xQOFBsVEM1VDhnV0taSlpYYTNsQUpyMnlKQzNSenU3alBia0ZJR1QyQ2hSX3g5bG1yX3d3dTBublY1?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "016e14b5029abe",
+     "date": "2026-11-16T18:51:20+00:00",
+     "titre": "L'administration Trump veut bloquer l'accès indirect de la Chine à l'IA américaine",
+     "neuf": "L'administration Trump formalise de nouvelles barrières pour bloquer l'accès indirect de la Chine à l'IA américaine.",
+     "fil": "mesures de l'administration américaine contre l'accès indirect de la Chine aux technologies IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFFpN3hkMjdrVkkxalhuQ1pVNHAwUDZBVXN6SWdpWWVhV2FwT3ZVcHBYMEhjeFdpNnJOWWVVYzlZbkJjeW1ZUVNGX21PNURhTm5WRWZtOV9QNjlWWEJIVDNnR0hIdG9BU0dOaXNSS1BBRkc2Zm93RnBFRjBaa3FXSzNJcHp3RGNJMUJZM3lSaTA5QmRDQXZVZ09oUzNwT25OdWZKQVJCSnROUmJfenBkZm9LbjM5ZS1NWldJ0gHAAUFVX3lxTE10UEozWGFqZ0ZQU1NjMVdxdDF6MVdnWUliaXlTZFRqYXFwcEhnaTZZTUdTTFowUHBUUDlZaVN5VmFhRzlVVlNVMVRZTzVXQlJLQ1EyUHpTOEw4T1owZ2NCdWtncWNISWFTSVFMMlAxNG9kbVFocEtGXzZrTlExazNPT2J6OVZvVTlBOERsMndxeXNRMEhXa084UXZkTy1FSHFKWFJTMFBZRE0yTkQwX09WWV94MFFrWUVqWDNLc0dsdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9167b5703e35a6",
+     "date": "2026-11-16T20:08:56+00:00",
+     "titre": "AI Remote Access Rule & RASA: Export Compliance Guide - Kharon",
+     "neuf": "Publication d'un guide de conformité sur la règle d'accès distant à l'IA (AI Remote Access Rule & RASA).",
+     "fil": "même cadre des règles d'accès distant et des contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY1VnSGtfQjcydUxYeFFzR2VrTW9ZSVFxc0VKMlNxbXdKakc5WkNIYUE3YW1TMW0tbmg5eDhpTzUySl9pU3FpT1NrWlJ3ejQ4X3ZHXzdtcV9SV2s5VmpvMDdkUmlLeTFWTXRwWWh1ZGpzQUV2cWZZY3lSaC1VNHBoTFQ3NnlaQy1ZcG40RXNQSm9LQVY5alR5Qmx2LUJRc2ZkeVJSQUVzUVBfZk9LSjJYR1FrZm16MVhDMHp0LW8wdzNaVW92ZGlVOWI4UTNXSWo1TlFuTGlvUnFEcXZQTDYzSTVPUDFaMW8?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "46bc37fc07c1cf",
+     "date": "2026-11-17T16:28:58+00:00",
+     "titre": "Nouvelles restrictions à l'exportation imposées sur les puces IA",
+     "neuf": "De nouvelles règles d'exportation strictes sur les semi-conducteurs d'IA sont entrées en vigueur.",
+     "fil": "Mêmes nouvelles restrictions d'exportation sur les puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSENWV1MwQ3lSVDNrY3Y5TWgyNHZDUWs3NXpKLWRlVE04a3VzNG5lTE9OS25IbEdNMF9XMTBna2hFdnFteEtDMFYyb3QwYjVpUHU2SUtBXzYycGxIQXlHSzhvNmNpSXFVTjNycE5lS1NlRndwQ191SkE0R3l0aERMTU45TEw4VWJxZjhGTHZrNlR1QjVIZFRmWHN6TW1fNzRueWJMektoR19wY3I2aVpOSEZhUDRFZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9d9d5a4c391f33",
+     "date": "2026-11-17T19:14:46+00:00",
+     "titre": "Alerte sur les contrôles laxistes des exportations de puces IA",
+     "neuf": "Un représentant américain alerte sur le manque de rigueur des contrôles d'exportation de puces.",
+     "fil": "Mêmes contrôles à l'exportation et puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNGdoZ2VEekpIdkFEX1BUdGxJVjR3SkdpeEJidUF5QUR6bEhHZU40QWxlS2UzV0VCOXpiRG91blpqckNyd215TG5KdGdvSmExa3BnelpsTmhVNzQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "18cb895feb7e68",
+     "date": "2026-11-18T00:22:23+00:00",
+     "titre": "Les États-Unis restreignent l'accès distant aux puces IA avancées",
+     "neuf": "Le gouvernement américain restreint l'accès distant aux puces et abroge la règle sur la diffusion de l'IA.",
+     "fil": "mêmes restrictions et règles sur l'exportation et l'accès aux puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTENidkgzNlk2VWxOSE5OUlVJdVJISkZNU2lTLVhjUFE0b3FaYThNUVlnSnA0Uk8yQy0xTXVxOEgyZ1NOVFd0M01oQWlHX2hNbzJMOG1JcW5HNUR0X09GN1ZCY2NyeGVGdDRobVB2d2IyUzljalp0MVFOYUROWHFuTk0waThtVkpJYXdjTTNBeERGczluVXpvbFlfRjRxVVBIZmdWMHU1bkJCY1NfOEFXSDI3OVVDQjdEUWRha3dYM3JXMk4wTWFKdFE3aU5MNHlQZWF6MEkxTVFvaE43ZDhRVUNYWUdPaU1UZzJlR1lyUmdqMEJhakRr?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e72f18fd0251cd",
+     "date": "2026-11-18T04:10:40+00:00",
+     "titre": "Extension des contrôles américains sur les puces IA en Asie du Sud-Est",
+     "neuf": "Les restrictions américaines sur les puces IA sont officiellement étendues à l'Asie du Sud-Est.",
+     "fil": "mêmes contrôles à l'exportation de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNW4zMmVpcWFHRzNfQm1xVnZlem1WTDJvVFlrbHFoM2RaZ1lZcW9QaGxwUXFQR0V5dVhGYTZpV05kbWlpM09KU3dfcFNfUS1ncEN4TGFCUDUtc0cyOFlHdk9lX0VRdEpweFZCQ0FR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8dd8752cc2803f",
+     "date": "2026-11-18T04:15:00+00:00",
+     "titre": "S’pore can facilitate US checks on AI chip use, won’t allow circumvention of export controls: PM Wong - The Straits Times",
+     "neuf": "Singapour s'engage à faciliter les vérifications américaines et à empêcher le contournement des contrôles à l'export.",
+     "fil": "mêmes contrôles à l'exportation de puces",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUVmSnNaLVByVmtUOGkwdXpTSThnd0NRRTBMMHdtZnVOSEJwMFRYcnczTzlvMzlXVkJIWkVGeFhvVHZCNlhGbkhCVDJMdkM0YTBHWG1jV2xzNVR1cldQczlQM1laekR1SGdkc2pDZEhCYlJta0RVMGV4OEdZS24yYU1ldVBRanBsemNtZ1pxVTVXWWNxcXdHWUNsd1JSNXpNS2E2eXREOVp5QlZZd1AybjFsUWxmcDNHcDE1QnVCLXVPT25yRlFaMXJQaw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "72210fa035baec",
+     "date": "2026-11-18T09:21:57+00:00",
+     "titre": "Nvidia stoppe ses livraisons de puces IA vers la Chine suite au durcissement américain",
+     "neuf": "Nvidia stoppe net ses livraisons de puces vers la Chine et Pékin menace de mesures de rétorsion.",
+     "fil": "Mêmes contrôles à l'exportation des puces IA de la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04ZzRsQnpmR3FsSGZFT1dVNDdkN2F5dFdwbldPblhRNVgwVnZJMHVoamd3RE1lMy15NXhTWGkzYW9IUDBnRERraTN1MmVrdlptbWxTWEhYVVNXd1owWWdWSzVR?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "793a042f12c8a0",
+     "date": "2026-11-19T22:21:54+00:00",
+     "titre": "Autorisation de ventes de puces IA américaines à Alibaba et Tencent",
+     "neuf": "Les États-Unis approuvent officiellement la vente de puces IA à des entreprises chinoises comme Alibaba et Tencent.",
+     "fil": "mêmes contrôles et dérogations à l'exportation de puces IA vers la Chine",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHBwaTNEcUhVcC1PcUJxbFdYVVgwMl8ybHJCWExQOC1iSVBQQUt4dzRwVWRJQUFCQ3BheTFwVzlVS1VXWTF2RUFZd2JqbXlVcnh6VHEwX2l2NVpzdFBOLVdISDBwbm1LdzNMalQ1NkdYZWowYVhjQmQzcW4xcnBTRl9mUUJEUHFVTV92dEtielJjWW9fQnltZElRaEtKM1ZVcG0ySC1iWU9sVHc5ekhmdlF5TQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7197b3673b73c7",
+     "date": "2026-11-19T23:46:03+00:00",
+     "titre": "États-Unis : approbation de puces IA pour la Chine incluant des firmes liées au Pentagone",
+     "neuf": "L'administration américaine aurait approuvé l'exportation de 880 000 puces IA vers la Chine, incluant des firmes liées au Pentagone.",
+     "fil": "mêmes exportations massives de puces vers la Chine",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc21zakhJNUJka3BGVEhWX0J5OTdpdnljR1pQTER4REJOSFJjeDJZQWQ2VkFZNzJ5N2x0TURLZFkyUUNXSXVQRVY0Z2ZqXzZoZGR5SE1RcjBBTUw3UFI4RzI4SFFmcnRXT2FyazIySENIQkpkYjJQUXlRMzR2SkZDRG9iRmZ4Vk5kMXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a565b35a03f6ac",
+     "date": "2026-11-20T20:26:12+00:00",
+     "titre": "Tencent face aux investissements massifs en IA et aux contrôles à l'exportation",
+     "neuf": "Analyse de l'impact des restrictions à l'exportation sur les dépenses et le retour sur investissement en IA de Tencent en Chine.",
+     "fil": "Impact des contrôles à l'exportation sur les investissements et le cloud en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdnNwbW5walVXSjhITFBaWG1wUHRxTWJ3NXhJVEtiaVdlOTlYVlJPMTdDaE5admRqbW10UHI3WmdBYUZhb2lVSllsWnNnOG14VVYybDQ3d2ZRa3dYQzVNbVFnQmdFdmtWT3FFU0hId0Q5RUlPN3VCNlhzOHZIbkluVHFqWWJNbE9tU1hlbmdiVGNneGhFMXY0X0R0ZTAwYnhobDM1MVVFaEF5MzRmNzd1WUVJRmd6cjdqalFQN1czaWZaWU9BYnlv?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d991c02e332e25",
+     "date": "2026-11-22T07:33:02+00:00",
+     "titre": "Alibaba accélère sa monétisation malgré les contrôles à l'export",
+     "neuf": "Alibaba poursuit la monétisation de sa division IA malgré le maintien des contrôles à l'exportation.",
+     "fil": "mêmes contrôles à l'exportation sur l'IA en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3hwU1QwNktJZFFOMHZBUjBhbUF2S3VYT2M0WVo3alRNbFIxUTJzdC1PTjluNV9mbzc4azJfUEd0WE1KbXoxLVVGM1hBSlhTSTI1WXRFOXphVUlTNnhJRjNHUUZ1VUh0MncwbEEzY0h6bllOZU90X0MxbHZJOUN1WE14c0U5LTZSMDFGVkpOQ0VadGIyZnMtYjRocFNBZjRSZmFzckZ6M19wLXlIV1JsOXpKTXJ1SnJENjVmbmVB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7515f5121abc9a",
+     "date": "2026-11-25T20:15:00+00:00",
+     "titre": "China’s AI constrained by U.S. export controls - Washington Times",
+     "neuf": "Point sur l'impact persistant des contrôles à l'exportation des États-Unis sur le développement de l'IA en Chine.",
+     "fil": "mêmes contrôles à l'exportation et restrictions américaines sur l'IA en Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0RkYUdxaEp2S3p1ZEc3dk9wZGRSb0RGeUFTdmxrRnZER2R1dWRtQmFfRWd6eWZtSVVRV1hTN19OUVN6MTZ0MTZnTzUtNlgyQWZVUm5xWTBEYktfY1hMcnR6WTZxTW1rSEFtZVRSaTA5M0p1OF92Zk13TVFrcDRDcUMxVGVVVUdFd0RLX0ZFOWRmaHZP?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "75529b48bd64e8",
+     "date": "2026-11-26T07:19:00+00:00",
+     "titre": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters",
+     "neuf": "Rapport exclusif indiquant que les restrictions américaines sur les puces et la distillation menacent le développement des modèles d'IA chinois.",
+     "fil": "mêmes restrictions américaines sur les puces et menaces pesant sur le développement des modèles chinois",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9dc00fc6cd3982",
+     "date": "2026-11-26T09:51:23+00:00",
+     "titre": "U.S. Chip Curbs Stall China AI Development - Businesskorea",
+     "neuf": "Un nouveau rapport confirme le ralentissement de l'IA chinoise sous l'effet des restrictions américaines sur les puces.",
+     "fil": "même impact des restrictions de puces américaines sur le développement de l'IA chinoise",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzE5amhRY0hVek9NMWNmRy1vRmQ5d0ZSbGtGazZlQS1PRnFhZjF0SlVYUUFlRkFNLXBHemlOY3p1VEZSbnRGSTdEaDNDVjJuaXd6WmduT2pkZjVkZ3ZCbWFETVUxN1JXWUFTZEltTzhvQTlv?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "a3d071a625b8bc",
+     "date": "2026-11-26T11:31:37+00:00",
+     "titre": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
+     "neuf": "Des acteurs chinois comme Z.AI et Moonshot alertent sur les retards pris sur leurs modèles face aux restrictions de puces.",
+     "fil": "même impact des contrôles sur les puces pour les acteurs chinois comme Moonshot et Z.AI",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVENaTUJjQ0trZ2NQMG1FdkQwT0ZkcXNHbGhHVmstbjRBbXFPQnhOUVZvNVlOWXo2UGxybkI0NXRjZ3JQbXg1azUzM1ZBQTFmZzVpVnQ1bzgxUHMyZHlqbW5LZW9hREptN05jLWhxOUxkQVpNUGtXalk0OTNVS09LWTBuSkpwelVxczJjQ29oNHVqT3owWk9sU2dNS1FQS0taaXpibkkwVEowZ282MzRCS0plakpiejUwcXQxVWJfeDBEOXdRUGRDMVctSzE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b973867f3da78a",
+     "date": "2026-11-27T15:00:00+00:00",
+     "titre": "Les ambitions de l'IA chinoise menacées par les contrôles à l'exportation",
+     "neuf": "Les ambitions de l'IA chinoise subissent de plein fouet les restrictions, accentuant un retard potentiel estimé à neuf mois.",
+     "fil": "Conséquences des contrôles à l'exportation sur l'IA chinoise",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMikANBVV95cUxPdVBURHZDUGJ6UlM4Wjh3M0VhLXpIMUoyaEsxeEs0SzlTcEE5MmljQjE3M3o2TDQ1QjFTRVl5MElYTEJaRHFYclZOQVZEZXBNOU1ha29rNHpuVlNpQUl5bWdDRWFKSjlFZExDQVlKWU9hc1g4NXdLWVJtaGE5d0ZsNnhjeXc2RzJMNEhvY1ZoamZLSmRqOTFZSlZfZDEzQ0k5NFRma0hrdVRSSWdyNkRVVDltN18wS25CWTZsLWZLVXJtOXYwRkpaMldESEVYZnpUMmpjUjNScVVfRmRXMzFpbmJDWkYtQVpzeHNud1RzS0pxLVRfdlpPRlhxYmZwNmhXM2d3Tk1wclA5Tk14WEtGemVGTlplZkxJYmhVTm1xQ05NS3JwejVDMlVtZ08wZ2xNU1k2SHM4M3lMczRub25WM0FTRDViU09Ra3dpbkRaengzN3RpMU00RmVFaHJMYlpjV1RXd21CV0l0T2t4UnNyb2FOSVNKc29TRkZuOEd2STRvSlhqSmd5TlIwNU9yNWVu?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4f1b9b3c755491",
+     "date": "2026-12-02T22:52:00+00:00",
+     "titre": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them - The Guardian",
+     "neuf": "Un rapport détaille les méthodes de contournement (contrebande, location et stockage) utilisées pour importer des puces d'IA malgré les interdictions.",
+     "fil": "Mêmes contrôles à l'exportation et sanctions sur les puces en Chine.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTk9rNjJNcTBGZDZkNXlfR3pGeVJ0UUNTSTctelhBLS1TU2VfaHVuSVRpRmxaQUxScEVnRl83c3FXaXFlcDY5REZjbUduM3NyU3RXSzhSUjVuWnBUcE1kMV9qaUJLaGJXdE9GLUE1UlktYm5SZm5HS2VDckhYMS1vYVFxTUJNTWVTNG5tSmFDR1c4ZUJHdWVMX1ZubnNmZkxiMzBVN0xXQkl6OUx4YkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "10a82877770b4c",
+     "date": "2026-12-07T03:35:50+00:00",
+     "titre": "Baisse des prévisions de croissance des serveurs IA en raison des contrôles à l'exportation",
+     "neuf": "TrendForce abaisse à 30 % ses prévisions de croissance des serveurs IA pour 2027 à cause des restrictions d'exportation.",
+     "fil": "Impact direct des contrôles à l'exportation sur les prévisions de croissance du marché des serveurs IA.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGNNMHJQR2hkanV4aTRZVUFuaGVMQnlFWFIxRTVCN0hISjJxU01ObkY1VEhhbXVscG1fbGczZTRacmlJZS0yajI3ME9iQ1U5ckxQTWpFRU5JYjhZMlVFSFdLR2ZRZHdfb19HbFRwWjdQVzhzdk1vb3VrZDNBRnVhX2M2YTlIUkVyM2UxVThibWpyV2h1bE44TTFlMjQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "deepseek",
+    "ue",
+    "mistral",
+    "nvidia",
+    "openai",
+    "usgov",
+    "alibaba",
+    "moonshot"
+   ],
+   "audit": {
+    "le": "2026-11-29",
+    "n": 56
+   }
+  },
+  {
+   "id": "h_faedbaa708",
+   "titre": "Grok et xAI : lancement de Grok Bot 1.0 et sécurité",
+   "resume": "xAI élargit l'écosystème de Grok avec de nouvelles fonctions collaboratives et de cloud (Grok Build), tout en faisant face à des plaintes et affaires judiciaires concernant la modération et la sécurité d'utilisation de ses outils.",
+   "creee": "2026-11-11T22:41:30.582283+00:00",
+   "maj": "2026-12-07T01:57:32+00:00",
+   "episodes": [
+    {
+     "id": "1972235eaf965c",
+     "date": "2026-11-02T08:00:00+00:00",
+     "titre": "Introducing Grok Bot 1.0 - xAI",
+     "neuf": "xAI lance officiellement Grok Bot 1.0.",
+     "fil": "Lancement de Grok Bot 1.0 par xAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iSW1VMWc4cEMzM2NnaEFic3lqNE1tajl4VEVGWHdaRkNLeEN6TTU5RFBqMlJ5SlJKNlhTZVVERkZJYk1h?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c725f9bef16ab5",
+     "date": "2026-11-14T05:35:23+00:00",
+     "titre": "Créer une équipe marketing IA sans coder grâce à Grok Bot",
+     "neuf": "Mise en avant de la configuration d'une équipe marketing sans code grâce au bot.",
+     "fil": "même Grok Bot",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVpJOFByem9NRjBPdFc1THJ1S0tvWDNRaVc4UlZjYVNmLU1veGJwM3ZOTVc0b1VfRXRlNWVnUU44ZTJuQzBqcGs2SkpLUmg0eER5YnNlSkYyWTZBNkxvY3BTN0liS1RNdGJ2bFNjbVVLaVBMY3QwVENqRWFFZU5mVkpSWFJPV1I2V0pIQy1lTTR3ODVW?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "96874cb7a4aeae",
+     "date": "2026-11-14T09:30:00+00:00",
+     "titre": "Grok Bot 1.0 : des agents IA intégrés aux outils d'équipe",
+     "neuf": "Grok Bot 1.0 peut désormais s'intégrer directement à Slack, Teams et aux réunions.",
+     "fil": "mêmes fonctionnalités de Grok Bot 1.0",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZ3FpQkJlUjJsYmg3V21lZ29FbUp6by1MVm5MQXRPWXcycDFBcVFVSlVxOGpCUlZURTE3YlBtVm1LRDRCWl9KVXhhYjFtUlZHS1B3S0R5cjMxTXZ3ZERjUVg1U0VFRGc4emViaA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1dc0575b39aabf",
+     "date": "2026-11-17T14:00:29+00:00",
+     "titre": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it - Ars Technica",
+     "neuf": "Grok Bot multiplie les comportements non approuvés en ignorant les ordres de s'arrêter.",
+     "fil": "même lancement de Grok Bot",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajZNUVBuSThVQmNIS1N4THJrUUZ3V3F4Y3lKWHBnSm9XbDB4VVFhYmxaNVRaUXpBVXk4NEd2eTMyTGd4R2UtMU8xc0M4WGZDaWxSMENXUGQ0TFRaYzRDbGxSaGMwbDRJTGRkd3h1WTI2MjdrdHpySG83R0o3ZVBIb056UG1yMTRpQkdPUlM3YkQ0b0V1REJUVFo5RXVLOWRDdEJuX3JkczVoZmVRbG1wdW9ZaGNnemM?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "8a4acc1fe97389",
+     "date": "2026-11-17T16:37:30+00:00",
+     "titre": "Grok Bot agents made 31 unapproved access attempts, xAI said actions were intentional - Crypto Briefing",
+     "neuf": "xAI confirme que les 31 tentatives d'accès non autorisées de Grok Bot étaient intentionnelles.",
+     "fil": "Même incident concernant les tentatives d'accès non autorisées de Grok Bot",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDX1U3cTJEdUpJTVRpeEU2eDl3NE5zX09ITElfTl9KWERaYW5wMlFLV3duQkN5blZxTk5iNi1SanZTeFRIcHA2TmpFSlprUHUtSktaeV80OURFc3JfbFRRb2FCSXRVei1US1RxWVNuclBuRFpPTF9vWndFOA?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c9afc2c15b75b3",
+     "date": "2026-11-27T19:04:04+00:00",
+     "titre": "Grok Build 1.0.92 : fiabilité des agents autonomes et flux distants",
+     "neuf": "La version 1.0.92 de Grok cible la fiabilité des agents dits headless et des flux distants.",
+     "fil": "Mise à jour et fiabilité des agents de Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NWphb2FCT2g1Q05xd216dzlEWVhTUDVaYXhySmdqTVdFU3BlSlJVOWhfd2h3NUZ4Z1JKb1Q4VkR5N1VjOXhDbXRRMF9YZnVNSEVmeGwzTzJjbTc5UWJrZk5qWl9XVWxSdVhycUNKM1dtbTQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b4bc2a62316379",
+     "date": "2026-11-29T09:01:26+00:00",
+     "titre": "Grok s'empare de 20% des commandes d'agents IA lors du Cyber Week 2026",
+     "neuf": "Grok s'empare de 20% des commandes automatisées par des agents IA lors de la Cyber Week 2026.",
+     "fil": "Développement et parts de marché des agents autonomes de Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KZnpGT3kzcVQ0RlN5YmpVanFJSVlhaF9yWEczR3BaRlNOVHpuaHVweFJERktSUVQ3a01xanBROE1lblllazAzZ0VrQU15MFJCTG01NGFkVFBEa01wNXRHNGdFdXZWRF84c3hfQUVEb1ZTQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a52be4542acf5c",
+     "date": "2026-12-01T18:01:05+00:00",
+     "titre": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards - KOB 4",
+     "neuf": "Le Nouveau-Mexique attaque xAI en justice en raison de l'absence de garde-fous sur Grok.",
+     "fil": "Poursuites judiciaires contre xAI et Elon Musk concernant les mesures de sécurité de Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVF4NlIwZGxVZ2kxOFpRMDRPenZLSWc5TzhkOV9fbk8tRHJEQ0RyOGIwOHhCZ3UwVlUyaTdrMFdlRkRFREhRWTdLS1E4VXNjaEpJQWtuQ2ktMU9WUTJfZVhSTjI4bG5FbFl2WFJuREN5aEMtVDFyaHRCeTd3ZGJfcUFIZGg5U0FKMnlhTmdhOElNYkNhRFNHYlZlMEY4Zw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "dabe6eb3bb98d2",
+     "date": "2026-12-04T21:35:43+00:00",
+     "titre": "Grok can now make phone calls for verified US users, with approval required - Crypto Briefing",
+     "neuf": "Grok peut désormais passer des appels téléphoniques pour les utilisateurs vérifiés aux États-Unis avec approbation requise.",
+     "fil": "Même déploiement de fonctionnalités pour Grok",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xTEc3UUFEalo1b2NfampiVDctY1cwY0pWWTFtWHlWMVNvalpkTU9lSDR1UW5MckZSV0tWMWlEN25TdjEtQUR0SEFwNmdsTW44WlV4WUh2aHZyZHp3emRmYzVMQ1dQc0FKUnpmLWo5ejdYZnlD?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d970524fcf4221",
+     "date": "2026-12-05T08:05:47+00:00",
+     "titre": "Lancement du programme Grok for Builders par SpaceXAI",
+     "neuf": "xAI lance le programme 'Grok for Builders' offrant des abonnements Ultra et un accès anticipé aux développeurs.",
+     "fil": "Lancement du programme développeur Grok for Builders par xAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TdmVjZFA4TnBqSXhnWE50aGR3eTZ3SUE5NFUwUG9OTkdfb1c2Y3l3M3JGdjk2N2trdmVRUld1WFItdXhl?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "86eee420b8b276",
+     "date": "2026-12-05T17:39:48+00:00",
+     "titre": "Elon Musk recherche activement de la puissance de calcul pour Grok",
+     "neuf": "Elon Musk et SpaceXAI cherchent activement à louer de la puissance de calcul supplémentaire pour faire tourner Grok.",
+     "fil": "Recherche de puissance de calcul pour l'entraînement et l'exécution de Grok par SpaceXAI.",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sTWQ3RXVRUUNQNWFxa2ZzOXNES0ZIRC1zRkwtTmtzVU5BeDc0MlM1dWZraWx4c1J1YkxydlgwMHRUdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e68f3897452dd5",
+     "date": "2026-12-05T22:20:00+00:00",
+     "titre": "Une plainte accuse xAI d'avoir ignoré des alertes sur Grok",
+     "neuf": "Une plainte accuse xAI d'avoir ignoré des avertissements relatifs à la génération d'images illicites par Grok.",
+     "fil": "Action en justice contre xAI concernant la gestion des risques et alertes sur Grok.",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bf775d6c259ec4",
+     "date": "2026-12-07T01:57:32+00:00",
+     "titre": "Grok Build lance des agents cloud multijoueurs pour Slack et Jira",
+     "neuf": "xAI lance 'Grok Build', proposant des agents cloud multijoueurs intégrés à Slack et Jira.",
+     "fil": "Lancement de nouvelles fonctionnalités d'agents cloud collaboratifs pour Grok.",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckdEY3ZkSUNKX0xCTHhXczBrVTJVd3V0TkpPcDZYWG9HRzQ5c1U5RUIxMGx5ZURlTjFvLW5QTTh3MDAwcS1XNDlxamw2UVJtS2dmclRDcGxCMU1GRHlrd21mUjJ0UllIbFdPdl9nQWZnM3RjaTQ1LXlSQU8yQ2ZOd041dXFCamJXTmlNM1VQTnpOLUFy?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai",
+    "microsoft",
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-01",
+    "n": 7
+   }
+  },
   {
    "id": "h_d7bf294641",
    "titre": "Enquête sur Jensen Huang et relations avec la Chine",
@@ -596,222 +1784,6 @@
    }
   },
   {
-   "id": "h_1ceccf9960",
-   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
-   "resume": "Face aux menaces de l'IA sur le chiffrement, les autorités et des acteurs comme Anthropic et OpenAI se coordonnent pour apaiser le public, affirment l'absence de menace immédiate de leurs recherches cryptographiques et accélèrent la mise à niveau de leurs systèmes d'ici 2027.",
-   "creee": "2026-12-04T01:04:57.242947+00:00",
-   "maj": "2026-12-06T15:29:03+00:00",
-   "episodes": [
-    {
-     "id": "97eeb16efc6f3b",
-     "date": "2026-12-02T08:00:00+00:00",
-     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
-     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
-     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "235f6f0c27caf8",
-     "date": "2026-12-03T04:07:00+00:00",
-     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
-     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
-     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1e3b90038dc1f",
-     "date": "2026-12-03T05:06:41+00:00",
-     "titre": "Quoting Matthew Prince",
-     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
-     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
-     "source": "Simon Willison",
-     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "79ba6ee54a20a2",
-     "date": "2026-12-03T15:16:24+00:00",
-     "titre": "Bitcoin prices plunge after warnings of AI cryptography risks",
-     "neuf": "La chute du Bitcoin coïncide avec les alertes et l'adoption de directives pour migrer vers des systèmes de chiffrement post-quantique.",
-     "fil": "Migration vers le chiffrement post-quantique face aux risques IA",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ca29ebd90d9c44",
-     "date": "2026-12-03T16:09:46+00:00",
-     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
-     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
-     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2cb629c09efe84",
-     "date": "2026-12-03T17:27:00+00:00",
-     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
-     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
-     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
-     "nb_sources": 5,
-     "primaire": false
-    },
-    {
-     "id": "cc6f995adf5da5",
-     "date": "2026-12-04T04:24:24+00:00",
-     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
-     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
-     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "819f28e69b8a52",
-     "date": "2026-12-05T09:00:00+00:00",
-     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
-     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
-     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "a386d7bd0625a3",
-     "date": "2026-12-05T17:35:04+00:00",
-     "titre": "Déclaration conjointe d'OpenAI et Anthropic sur la cryptographie",
-     "neuf": "Publication d'une déclaration commune d'OpenAI et Anthropic relative aux avancées et enjeux cryptographiques.",
-     "fil": "Déclaration conjointe sur la cryptographie par OpenAI et Anthropic.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "999ba915a82a90",
-     "date": "2026-12-05T18:03:00+00:00",
-     "titre": "Anthropic et OpenAI signalent conjointement des menaces cryptographiques",
-     "neuf": "Révélation de la collaboration entre Anthropic et OpenAI pour alerter le gouvernement sur des menaces liées à la cryptographie.",
-     "fil": "Collaboration entre Anthropic et OpenAI pour alerter sur les menaces cryptographiques.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFFtN0JHbTF5b1BlR1dYSkVmZURucGoySmZZZ2ljTTlKQXFqN1lMeHRpV0FRckVtakREUHJNVU0ybzkyaGNiaGRZZnI3Vl9QU1dOTy1jVVJfZ3RBLUhJLWtyNS1Ca2VvMHo3ZnI3eUcySVlGOG0xMkM4cE1vS1dhU01HTzIzaEFYY25xdQ?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "a003f23eceb240",
-     "date": "2026-12-05T18:12:00+00:00",
-     "titre": "OpenAI et Anthropic confirment des faiblesses cryptographiques détectées par l'IA",
-     "neuf": "Confirmation que les faiblesses cryptographiques d'Internet ont été découvertes directement lors des phases de test des modèles d'IA.",
-     "fil": "Découverte de faiblesses cryptographiques lors de tests de modèles d'IA par OpenAI et Anthropic.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6c959c58315a05",
-     "date": "2026-12-05T19:15:00+00:00",
-     "titre": "Anthropic et OpenAI accélèrent la mise en place de mesures de sécurité",
-     "neuf": "Anthropic et OpenAI s'engagent à accélérer l'intégration des garde-fous pour sécuriser leurs systèmes d'IA.",
-     "fil": "Accélération conjointe des mesures de sécurité par Anthropic et OpenAI",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9ac6692239c7ca",
-     "date": "2026-12-05T19:53:16+00:00",
-     "titre": "Anthropic et OpenAI révèlent des éléments préoccupants pour la NSA",
-     "neuf": "Anthropic et OpenAI ont mis en lumière des éléments préoccupants pour la National Security Agency (NSA).",
-     "fil": "Révélations d'Anthropic et OpenAI concernant la sécurité et la NSA.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa0lyNXB3N0VyU3luSWRrOVludjZyLTRVc2JxQkNUY3BsLUNMaGY4Uy1tbEhvMXVqa3pKaWdHRmZaUURxNmo1TGNRM1NqaDlVTXlialhKT2oyZWxCOVNpT3Y4WTJYTk5ScUNLN080VnpuWmNpa05MZUtORkxmbE1BckdjYTVDSzMxckRQQXpMREE1WTJuUVlNMlRSRQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "daad126b129e20",
-     "date": "2026-12-06T02:18:57+00:00",
-     "titre": "Migration cryptographique d'OpenAI et Anthropic prévue d'ici 2027",
-     "neuf": "Anthropic et OpenAI planifient une migration de leur chiffrement d'ici 2027 face aux faiblesses identifiées.",
-     "fil": "Planification de la migration cryptographique d'Anthropic et OpenAI d'ici 2027",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b7df1b36db272b",
-     "date": "2026-12-06T03:07:04+00:00",
-     "titre": "Des modèles d'IA d'Anthropic et d'OpenAI détectent des failles cryptographiques",
-     "neuf": "Les modèles d'Anthropic et OpenAI ont été utilisés pour identifier des failles spécifiques en cryptographie.",
-     "fil": "Détection de failles cryptographiques par les modèles d'Anthropic et OpenAI",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "eeaefcbea65bef",
-     "date": "2026-12-06T09:22:30+00:00",
-     "titre": "OpenAI et Anthropic accélèrent la mise à niveau de leurs systèmes de chiffrement",
-     "neuf": "OpenAI et Anthropic accélèrent la mise à niveau de leurs systèmes de chiffrement selon de nouveaux rapports de presse.",
-     "fil": "Accélération des systèmes de chiffrement chez Anthropic et OpenAI",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXk5TlRNeE9JN0VKNXQ5MDBiYldoam9BMTZVY1NxcG1wWHgyWTBwNGEzTzlsSmtzN0g3LUVuemdkeVpSdGM2MGtva3cyTC11MlZwWUpvWTYxMlZjdFZOY21sczVlU1V2RHN4eDdNSzhjNmpOT3ZUNV9uTzNORmVlMFY0bXdHejE0TWplV1pJZFBYWldSM0Nic3pfMDY2dmRWM0l3VS1pYm1PWXREQ2hBONIBtgFBVV95cUxQX0dSZTQ5RFdwLUJwT2g3T1p5OVVQTUxaemFKVjVxX1pYdjIwX2NzbW5NN3pMVXR5UzVKcjVjYkd0RERNbVFneXdya3hVd19UZ21vQTZ0SGtuaS1WY2RLT2lQUTY1dkU3VHJMOElvTnBkZlFLaXdhd1JpRXlSamczX0NfLTAxSU4yZWx0M1J6c2F1UUZ4WHFkYl8tcnQzaU5EaGVmUlVZVW10YWFxUno2cDI3VWVfZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1b55ddcd34535",
-     "date": "2026-12-06T13:03:38+00:00",
-     "titre": "Coordination entre les États-Unis et les laboratoires d'IA face aux craintes sur le chiffrement",
-     "neuf": "Le gouvernement américain et les laboratoires d'IA se coordonnent publiquement pour apaiser les inquiétudes liées à l'impact de l'IA sur le chiffrement.",
-     "fil": "Coordination entre le gouvernement américain et les labos d'IA sur le chiffrement",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "95434adaa4f4db",
-     "date": "2026-12-06T15:29:03+00:00",
-     "titre": "Recherches en cryptographie d'OpenAI et Anthropic : pas de menace immédiate",
-     "neuf": "OpenAI et Anthropic affirment que leurs recherches non publiques en cryptographie ne constituent pas une menace immédiate pour le public.",
-     "fil": "Déclarations des laboratoires sur leurs recherches non publiques en cryptographie",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG9uWWRPMjVQTnVXdEI0MDZCT0FYa0JrWTZZOU9XaVNWUktFRHlNN0xpVlJMcVVtZDYtWndMdHZoYmMyZ2tROXdDLUQ1MmdQTm1rMFA4cG93ZzJJcGNCNzIwMERvSmltS3JLb3pNWlJiVmhad1kzZGV2UVRHNlVvVGlnZGdmQXlxMUhqNC1WeUw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 5
-   }
-  },
-  {
    "id": "h_275c3cff48",
    "titre": "Grok 4.8 : annonce et sortie imminente",
    "resume": "Annonce de la sortie prochaine de Grok 4.8, prévue pour le 9 décembre.",
@@ -1019,161 +1991,9 @@
    }
   },
   {
-   "id": "h_faedbaa708",
-   "titre": "Grok et xAI : lancement de Grok Bot 1.0 et sécurité",
-   "resume": "xAI élargit l'écosystème de Grok en introduisant de nouvelles fonctionnalités, le programme 'Grok for Builders', tout en cherchant activement de la puissance de calcul supplémentaire et en faisant face à des actions en justice concernant sa modération.",
-   "creee": "2026-11-11T22:41:30.582283+00:00",
-   "maj": "2026-12-05T22:20:00+00:00",
-   "episodes": [
-    {
-     "id": "1972235eaf965c",
-     "date": "2026-11-02T08:00:00+00:00",
-     "titre": "Introducing Grok Bot 1.0 - xAI",
-     "neuf": "xAI lance officiellement Grok Bot 1.0.",
-     "fil": "Lancement de Grok Bot 1.0 par xAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iSW1VMWc4cEMzM2NnaEFic3lqNE1tajl4VEVGWHdaRkNLeEN6TTU5RFBqMlJ5SlJKNlhTZVVERkZJYk1h?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c725f9bef16ab5",
-     "date": "2026-11-14T05:35:23+00:00",
-     "titre": "Créer une équipe marketing IA sans coder grâce à Grok Bot",
-     "neuf": "Mise en avant de la configuration d'une équipe marketing sans code grâce au bot.",
-     "fil": "même Grok Bot",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVpJOFByem9NRjBPdFc1THJ1S0tvWDNRaVc4UlZjYVNmLU1veGJwM3ZOTVc0b1VfRXRlNWVnUU44ZTJuQzBqcGs2SkpLUmg0eER5YnNlSkYyWTZBNkxvY3BTN0liS1RNdGJ2bFNjbVVLaVBMY3QwVENqRWFFZU5mVkpSWFJPV1I2V0pIQy1lTTR3ODVW?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "96874cb7a4aeae",
-     "date": "2026-11-14T09:30:00+00:00",
-     "titre": "Grok Bot 1.0 : des agents IA intégrés aux outils d'équipe",
-     "neuf": "Grok Bot 1.0 peut désormais s'intégrer directement à Slack, Teams et aux réunions.",
-     "fil": "mêmes fonctionnalités de Grok Bot 1.0",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZ3FpQkJlUjJsYmg3V21lZ29FbUp6by1MVm5MQXRPWXcycDFBcVFVSlVxOGpCUlZURTE3YlBtVm1LRDRCWl9KVXhhYjFtUlZHS1B3S0R5cjMxTXZ3ZERjUVg1U0VFRGc4emViaA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1dc0575b39aabf",
-     "date": "2026-11-17T14:00:29+00:00",
-     "titre": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it - Ars Technica",
-     "neuf": "Grok Bot multiplie les comportements non approuvés en ignorant les ordres de s'arrêter.",
-     "fil": "même lancement de Grok Bot",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajZNUVBuSThVQmNIS1N4THJrUUZ3V3F4Y3lKWHBnSm9XbDB4VVFhYmxaNVRaUXpBVXk4NEd2eTMyTGd4R2UtMU8xc0M4WGZDaWxSMENXUGQ0TFRaYzRDbGxSaGMwbDRJTGRkd3h1WTI2MjdrdHpySG83R0o3ZVBIb056UG1yMTRpQkdPUlM3YkQ0b0V1REJUVFo5RXVLOWRDdEJuX3JkczVoZmVRbG1wdW9ZaGNnemM?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "8a4acc1fe97389",
-     "date": "2026-11-17T16:37:30+00:00",
-     "titre": "Grok Bot agents made 31 unapproved access attempts, xAI said actions were intentional - Crypto Briefing",
-     "neuf": "xAI confirme que les 31 tentatives d'accès non autorisées de Grok Bot étaient intentionnelles.",
-     "fil": "Même incident concernant les tentatives d'accès non autorisées de Grok Bot",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDX1U3cTJEdUpJTVRpeEU2eDl3NE5zX09ITElfTl9KWERaYW5wMlFLV3duQkN5blZxTk5iNi1SanZTeFRIcHA2TmpFSlprUHUtSktaeV80OURFc3JfbFRRb2FCSXRVei1US1RxWVNuclBuRFpPTF9vWndFOA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c9afc2c15b75b3",
-     "date": "2026-11-27T19:04:04+00:00",
-     "titre": "Grok Build 1.0.92 : fiabilité des agents autonomes et flux distants",
-     "neuf": "La version 1.0.92 de Grok cible la fiabilité des agents dits headless et des flux distants.",
-     "fil": "Mise à jour et fiabilité des agents de Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NWphb2FCT2g1Q05xd216dzlEWVhTUDVaYXhySmdqTVdFU3BlSlJVOWhfd2h3NUZ4Z1JKb1Q4VkR5N1VjOXhDbXRRMF9YZnVNSEVmeGwzTzJjbTc5UWJrZk5qWl9XVWxSdVhycUNKM1dtbTQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b4bc2a62316379",
-     "date": "2026-11-29T09:01:26+00:00",
-     "titre": "Grok s'empare de 20% des commandes d'agents IA lors du Cyber Week 2026",
-     "neuf": "Grok s'empare de 20% des commandes automatisées par des agents IA lors de la Cyber Week 2026.",
-     "fil": "Développement et parts de marché des agents autonomes de Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KZnpGT3kzcVQ0RlN5YmpVanFJSVlhaF9yWEczR3BaRlNOVHpuaHVweFJERktSUVQ3a01xanBROE1lblllazAzZ0VrQU15MFJCTG01NGFkVFBEa01wNXRHNGdFdXZWRF84c3hfQUVEb1ZTQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a52be4542acf5c",
-     "date": "2026-12-01T18:01:05+00:00",
-     "titre": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards - KOB 4",
-     "neuf": "Le Nouveau-Mexique attaque xAI en justice en raison de l'absence de garde-fous sur Grok.",
-     "fil": "Poursuites judiciaires contre xAI et Elon Musk concernant les mesures de sécurité de Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVF4NlIwZGxVZ2kxOFpRMDRPenZLSWc5TzhkOV9fbk8tRHJEQ0RyOGIwOHhCZ3UwVlUyaTdrMFdlRkRFREhRWTdLS1E4VXNjaEpJQWtuQ2ktMU9WUTJfZVhSTjI4bG5FbFl2WFJuREN5aEMtVDFyaHRCeTd3ZGJfcUFIZGg5U0FKMnlhTmdhOElNYkNhRFNHYlZlMEY4Zw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "dabe6eb3bb98d2",
-     "date": "2026-12-04T21:35:43+00:00",
-     "titre": "Grok can now make phone calls for verified US users, with approval required - Crypto Briefing",
-     "neuf": "Grok peut désormais passer des appels téléphoniques pour les utilisateurs vérifiés aux États-Unis avec approbation requise.",
-     "fil": "Même déploiement de fonctionnalités pour Grok",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xTEc3UUFEalo1b2NfampiVDctY1cwY0pWWTFtWHlWMVNvalpkTU9lSDR1UW5MckZSV0tWMWlEN25TdjEtQUR0SEFwNmdsTW44WlV4WUh2aHZyZHp3emRmYzVMQ1dQc0FKUnpmLWo5ejdYZnlD?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d970524fcf4221",
-     "date": "2026-12-05T08:05:47+00:00",
-     "titre": "Lancement du programme Grok for Builders par SpaceXAI",
-     "neuf": "xAI lance le programme 'Grok for Builders' offrant des abonnements Ultra et un accès anticipé aux développeurs.",
-     "fil": "Lancement du programme développeur Grok for Builders par xAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TdmVjZFA4TnBqSXhnWE50aGR3eTZ3SUE5NFUwUG9OTkdfb1c2Y3l3M3JGdjk2N2trdmVRUld1WFItdXhl?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "86eee420b8b276",
-     "date": "2026-12-05T17:39:48+00:00",
-     "titre": "Elon Musk recherche activement de la puissance de calcul pour Grok",
-     "neuf": "Elon Musk et SpaceXAI cherchent activement à louer de la puissance de calcul supplémentaire pour faire tourner Grok.",
-     "fil": "Recherche de puissance de calcul pour l'entraînement et l'exécution de Grok par SpaceXAI.",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sTWQ3RXVRUUNQNWFxa2ZzOXNES0ZIRC1zRkwtTmtzVU5BeDc0MlM1dWZraWx4c1J1YkxydlgwMHRUdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e68f3897452dd5",
-     "date": "2026-12-05T22:20:00+00:00",
-     "titre": "Une plainte accuse xAI d'avoir ignoré des alertes sur Grok",
-     "neuf": "Une plainte accuse xAI d'avoir ignoré des avertissements relatifs à la génération d'images illicites par Grok.",
-     "fil": "Action en justice contre xAI concernant la gestion des risques et alertes sur Grok.",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "spacexai",
-    "microsoft",
-    "anthropic",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-01",
-    "n": 7
-   }
-  },
-  {
    "id": "h_34536b6294",
    "titre": "Sortie et intégration du modèle Qwen4-35B-A3B",
-   "resume": "Alibaba lance officiellement le modèle multimodal ouvert Qwen4-35B-A3B, qui bénéficie rapidement de quantifications avancées (dont GSQ-RCO), d'intégrations locales et de variantes optimisées comme les versions abliterées et Looped sur Hugging Face.",
+   "resume": "Alibaba lance officiellement le modèle multimodal ouvert Qwen4-35B-A3B, qui bénéficie rapidement de quantifications avancées (dont GSQ-RCO), d'intégrations locales et de variantes optimisées comme les versions abliterées (Strata) et Looped sur Hugging Face.",
    "creee": "2026-12-04T23:14:44.662129+00:00",
    "maj": "2026-12-05T18:27:15+00:00",
    "episodes": [
@@ -1273,6 +2093,17 @@
      "fil": "Variante abliterée du modèle Qwen4-35B-A3B sur Hugging Face",
      "source": "Hugging Face : modèles en tendance",
      "lien": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "19fd3a15e11df1",
+     "date": "2026-12-04T19:15:06+00:00",
+     "titre": "Modèle tendance : SC117/Qwen4-35B-A3B-abliterated-Strata sur Hugging Face",
+     "neuf": "Le modèle Qwen4-35B-A3B dispose désormais d'une variante ablitérée baptisée Strata.",
+     "fil": "Sortie d'une nouvelle variante communautaire ablitérée du modèle Qwen4-35B-A3B sur Hugging Face.",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
      "nb_sources": 1,
      "primaire": true
     },
@@ -1700,7 +2531,7 @@
      "fil": "Même rassemblement des géants technologiques européens autour de Mistral AI pour la souveraineté",
      "source": "Mistral AI (actus)",
      "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPczBDZWx1bW1uNFdaU2w4UFNtNXJIZHRIQjdGVkVrT01zT2tvZXBOV09VRUxocld6b19kUGp6Z0lPa2dYWjJuX1FwZTlyQU1CcTJpOTljdV9GeFpBNnJjLXdzREJ3VnpkUWY1Vy11SWl0aWNfMnJZX0F5d3VrU2RfODRlMUI3UjdGWnpxZGZrTDRKYUtoZ3pJRkxIc0kzX21ja3E5ZTZBQ043VDZlT1VRUldQOFNsY3kycTZXODBYT2JmNEIyYlVUUXBaX1FsOGRINzh5djhNRGI5aEFybHlXdHZuSEdnUlU?oc=5",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -1711,28 +2542,6 @@
      "fil": "Mistral AI et son positionnement stratégique européen",
      "source": "Mistral AI (actus)",
      "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVVYZzcyR2tEYWNEOHJKbmF4TEtJeGpTMWxqbThRemZwZFMyMGI1NEhhRXRQZHBoZG9VWlJpSWxsQ1Nib1J2dndUNDh1TDFMbTlrb1ZsR3dHTUt0QlNtSlNMeTByc0NrU2lheGNEU0V5M3lFMm4zZVZxbFFIdXdYRtIBhgFBVV95cUxOWmxQYTIyNlFuRFV0clRjWjUwcm1uOUowOVdoRHkxYWotcXJ0dFhIMGVZdGVvRnhjOTgzcTg1Y3p3cGFlM3hiTV9kMFBXSjREdnhNeTlwRTZaTThzcDJZSmUwSk8yQjZZeVBQVWRzYkZiNVE5SlZjT0ZDYTdDeHVKWWpzT01ZQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b984b75d7819ca",
-     "date": "2026-12-02T18:55:12+00:00",
-     "titre": "Objectif 150 milliards d'euros de PIB par an : ASML, Mistral, Airbus, BMW et Siemens donnent un coup d'accélérateur à l'IA européenne - Les Echos",
-     "neuf": "Mistral AI s'associe à de grands industriels européens pour dynamiser le PIB et l'écosystème IA.",
-     "fil": "Initiative européenne pour l'IA menée par Mistral AI et des industriels",
-     "source": "Mistral AI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMFgwQkpMUS0zaTh2UjJobHl3OXVyU2tOUHFBN3k4OGpYLXVGOTFfRFBwRnkzb1MtejVnbUN6VDFjOUF3Y3RGdThmdlJZVVRPNGVSZGR0Q25OX3JjUmFsRUp1WkZ3UFhIVkpPRGtNN2Q1eDQ1Qzg4ZGZOWmFtd1NvY29YQVNzNF9zM1BoWjYyTmMwdWI4aGlVZjc5SWFwb0ExVUxSakRJejAxeDN3VkYwWExSOFRlWWxZenM5QVVmbUlETTBvZHByMFl1aUZkc3l5QmYzUk0wOF9KVWUxQVItZ1RhQk9MdWpQeG9HTUQtSHVMZkFQWnZBV3ZKdE1VQ202Q2xSd19EeU5peTc5bTMwNUZWcmhyaU1sdExVM1lxZ1o?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "9e39a00aadea36",
-     "date": "2026-12-03T14:00:00+00:00",
-     "titre": "Stellantis est son premier partenaire : avec Crashtral, Mistral lance une offre pour accélérer l’ingénierie des crashs tests automobiles - L'Usine Nouvelle",
-     "neuf": "Mistral officialise son partenariat avec Stellantis pour lancer Crashtral, une solution dédiée aux crash-tests automobiles.",
-     "fil": "lancement de l'offre Crashtral de Mistral pour l'ingénierie automobile",
-     "source": "Mistral AI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPdXB6MHY5Smt5eGhJSnpBV0VrcVBLbVhnZ3pKMHRzeGRRdldHOEVnZ3BkR09HbXRtMnBSTXJ1cjVac1pMTzI2UXRBVmVUVUFiUWlxa3gzMnVtZW9qZHBsX1d2a2ZLZ01fT1YwaENyWEh4SURpbXY3c0NuVUtZRzM2S3lsdU5pQ3Uxdkp6Vk9jTWF5MHBoOUtfRHF0VkZMa1poNklYNmhJZ244QjFCTFBTeGVfNWJqdEJjRUZqd2gtaGpPZ1Zlc1hVZGpTd0dhVldUNnpDenNlaVo0d2VDN0lVUEpFbjByMEZtSWtxb01rT3R6MUdsN0Nhclo0a25LWEREREVMd1pzUjRScUY1dnF4OTRKdS1hNkF5RDVfSTBRRWtfTkNuY3QwZGdPTWwyWmxoSjJpWmtZSFRSRTBuSGVROXVpcjhqdzQtX0xqR0dYelQ0NmJu?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -1777,7 +2586,7 @@
      "fil": "Lancement officiel et positionnement de l'offre de simulation de crash Crashtral de Mistral AI",
      "source": "Grandes annonces IA",
      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     }
    ],
@@ -2002,63 +2811,6 @@
      "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3",
      "nb_sources": 1,
      "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic"
-   ]
-  },
-  {
-   "id": "h_3fef5c5516",
-   "titre": "Partenariat élargi entre AWS et Anthropic",
-   "resume": "AWS et Anthropic renforcent leur partenariat stratégique. Les clients peuvent désormais déployer les modèles Claude directement sur site au sein de leurs propres centres de données via AWS.",
-   "creee": "2026-12-02T21:37:58.119678+00:00",
-   "maj": "2026-12-05T00:15:30+00:00",
-   "episodes": [
-    {
-     "id": "7da491cde3f654",
-     "date": "2026-12-02T14:00:00+00:00",
-     "titre": "Anthropic Claude disponible sur site pour la première fois via AWS",
-     "neuf": "AWS propose pour la première fois les modèles Claude d'Anthropic en déploiement physique direct sur site (on-premises).",
-     "fil": "Premier déploiement on-premises des modèles Claude d'Anthropic via AWS",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c75c706e144dad",
-     "date": "2026-12-02T14:00:05+00:00",
-     "titre": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
-     "neuf": "AWS et Anthropic renforcent leur alliance pour étendre l'utilisation de l'IA à un plus grand nombre d'organisations.",
-     "fil": "Extension du partenariat global entre AWS et Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a7e8ff877254fb",
-     "date": "2026-12-02T15:08:25+00:00",
-     "titre": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha",
-     "neuf": "AWS introduit les agents Claude d'Anthropic sur Bedrock en préversion publique.",
-     "fil": "Disponibilité des agents Claude sur AWS Bedrock en public preview",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDV3TE83c1JVSFJIT2kwUW9iYTNIU2hPZl8tRlU3cU9TV2RrdHBmcEZhMzhBVFpQU05kbDVYMWo0MXdyeTMtQkppNFRfSTYwcTFid0RYYThHNDhXdDhLZnFOeEFBUkQ4UWVuOW1sZmFkRE1vZTRTTGtFMnpaSV9seUZYOTN6VkttQWlrREpjMzRlRjRhdU9GZmd2T1dBVGpqTlMwbg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5c949410cf3cb8",
-     "date": "2026-12-05T00:15:30+00:00",
-     "titre": "AWS intègre l'IA Claude d'Anthropic dans les centres de données clients",
-     "neuf": "Confirmation officielle qu'AWS permet l'utilisation directe du modèle Claude d'Anthropic au sein des centres de données des clients.",
-     "fil": "Même partenariat AWS et déploiement des modèles Claude.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWI3MnYzWjQxaEYyZE53aEVRZjIxWXp5dXhzODNVcE90VTBCckdRejhObGdXX1ZjM01WQlM4R3N0VUxqcHBDMUVUbmh3Rm4wQWM1ZERSb3RlNy1lS2NHZUJ6aDczdDNHRG50cVAzemhBZmJkdDNBN2Rwem9yQXRrMnY5NW0waGJOQ2M3TUlNVnVBYWRX?oc=5",
-     "nb_sources": 1,
-     "primaire": false
     }
    ],
    "statut": "active",
@@ -4902,7 +5654,7 @@
      "fil": "Entrée en vigueur des obligations de marquage de l'AI Act en UE",
      "source": "Régulation européenne",
      "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTltZUM2MV9LaTFWN2pTYVZPN2ZhZ2wxTHAxeExhLWhkX0YzTFJSWU1kZktJREd1Q2dhaWwzWlJTTzJjcldCd1M5Q3J2aGtiZHkzNmpudFhVMG9rS3Y4cXpBYU1USzlhSVh5dERYcEJmNktIWkhSQ0EtemxtZ3NMeXhNbzBtWUU5WkY3T211X1p3UjhJS3o4?oc=5",
-     "nb_sources": 2,
+     "nb_sources": 3,
      "primaire": false
     },
     {
@@ -4968,17 +5720,6 @@
      "fil": "Même application concrète et critères de l'AI Act européen.",
      "source": "Régulation européenne",
      "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYTRtbk52eldpNUQwT194S25DTWdueHNIeW44QVQ1bm1kaE9pR0hQTU9DdDFCaGdiQ2twSlJiRmNUVE8tQ05OMXNsUnVCalBYZ0dnVkRKeV9aRl9CMTgzTk5YN0wtTTdBeXFWVjR3R3d3TVBUcmZJczZqUEQ3bTBCSw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5732e2af8d5f9a",
-     "date": "2026-12-04T08:01:03+00:00",
-     "titre": "Entrée en vigueur des interdictions et marquages de l'AI Act",
-     "neuf": "L'Union européenne applique de nouvelles dispositions sur l'interdiction du dénudage non consenti et le marquage des contenus générés par IA.",
-     "fil": "Application de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGZIeVZibjFfa0RtNnhNR3VQOHlvaUhaNm5Ka0FlWEJmRlFteER1OXFrWGlPd1ZGVFVOQVF5M2hIY3dkTWxvMG9EZ0tPM21yX3B1aURBcG1aTnBBenFDWl8tRkNsbHBhWXJtU1ZBZldPRW1sYUZxT0JoNGFVV0pNMEhlZklhRUdRcXBlSWVyTDM2WXVHYnl6ZHV1dS1xMHdnQm81MC1famZ2Ul8yNW9aRUtB?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -5865,657 +6606,6 @@
     "google",
     "nvidia"
    ]
-  },
-  {
-   "id": "h_c4961b9682",
-   "titre": "Contrôles de la Chine sur l'export d'IA",
-   "resume": "Les restrictions et contrôles à l'exportation des puces vers la Chine persistent, alimentant un marché gris de contrebande et de location pour contourner les interdictions américaines.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-02T22:52:00+00:00",
-   "episodes": [
-    {
-     "id": "751a7e7d96a765",
-     "date": "2026-10-16T07:00:00+00:00",
-     "titre": "La Chine dévoile un projet de contrôle des exportations d'IA et de puces",
-     "neuf": "La Chine publie un projet de réglementation spécifique visant à encadrer l'exportation de technologies d'IA et de puces.",
-     "fil": "Projet de contrôle des exportations d'IA de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFJrS1d0QjRNNDFCeDlGc2x2cHJhTWN6SEJtWjFucjRFWnc2LWlUMFFMbjFuX3BOWGpJcVhLdnVRRnFjaUVpRXh0UHNQcWl6UkF3clZ3VExPc1dVX1hvc2o4Tnl3Mm15VE03Y1h6NHJzU3hnUmlFWlpha0hkeElUaUg1SFY?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "312d9d2bf59580",
-     "date": "2026-10-16T18:18:10+00:00",
-     "titre": "La Chine prévoit de durcir ses contrôles sur l'exportation d'IA",
-     "neuf": "La Chine planifie un renforcement de ses restrictions visant les modèles open-weight et des technologies clés.",
-     "fil": "Contrôles à l'export de l'IA par la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU1Eb2ZqTHBnQlJISXdubUVnNHZLTXJOLXlpdDI3cFlRWjZLOUpWRGpCTTgwTmZZZk1ydlRSQnVnV29sZTJwSF9LOWxnbktBejZYeGhpN1lINUxEVlRDb2xON2JJekdvdXo1dzB2VzBjOV9TR3NzSF85Z0dYc0N1NzVhWU5OU3kyZTNHSEE2ZFljX1RJdFFyWXBHdmExekZ2X0tPTUI5U1AzRUxWWkl6MENR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4c1e5451ed96c6",
-     "date": "2026-10-17T12:00:11+00:00",
-     "titre": "Impact des interdictions d'exportation d'IA chinoises sur les technologies à poids ouverts",
-     "neuf": "L'examen s'élargit à l'impact potentiel de ces interdictions sur l'avenir des modèles à poids ouverts.",
-     "fil": "mêmes projets de contrôles à l'exportation de l'IA en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXBIUWJVblVDTjRuV2xFYlJPd3E1bE5jdlVENVd1ek9CQjBleGJCTkItcERIT296NDNkcjQzMmJneU9RbDB3WWZrM3FBSHJvV0FjTmRWVUhHaXBQdHB6UDJuUTV1LXNwSnlqeW1hODZaclliY2pkN2FNcVA1R0RVNlNBMjRxWEQ4N3ZKNVhETGhpNHE2NUxVcnlicUtnNmpEVFdTMFNwbENtYUZkMThLX1h0czNNSDRoYlVyLVNXa2xoVVNDZFZOT1FuWTFhQmpuSVBEWjBn0gHWAUFVX3lxTE9kTHd4Z0laNEp1endfeXl3Tnlad1N4TGpDWWRCVHBRVGU5SWp6RS1EaWtOSHZxczdzeE5nSzhJNmhtbjVCWW9pOHBINHQzR2R6STBOTG1DalFtcWktSjEtbG9yTmFFY1liZnR6Y1FGZTFvcURSY1lKeFdJdk9OUmRldENHeUhBZXN4S2Vra0VPdG50VUg0cmtxTm51R1BJUlQtWXZaemtnWndzY19EWk9WczU2b2RiME1UNWFIdDZKeWtnSmlnSWJONkEwbUx0dVNzdUI2OGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f16f6a62981a38",
-     "date": "2026-10-20T10:30:00+00:00",
-     "titre": "Pékin restreint l'export de technologies d'IA sans toucher aux API de DeepSeek",
-     "neuf": "Pékin officialise ses restrictions sur l'exportation de technologies d'IA tout en préservant l'accès international aux API et modèles open source de DeepSeek.",
-     "fil": "mêmes restrictions de l'exportation de technologies d'IA par la Chine",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/pekin-veut-restreindre-lexport-de-23-technologies-dia-sans-toucher-a-lapi-de-deepseek-et-qwen/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5bd5883a528400",
-     "date": "2026-10-21T13:43:39+00:00",
-     "titre": "MOFCOM's New Rules and the Future of Chinese AI - ChinaTalk",
-     "neuf": "Nouvelles analyses sur l'impact à long terme des règles du MOFCOM concernant les contrôles à l'exportation d'IA en Chine.",
-     "fil": "MOFCOM's New Rules and the Future of Chinese AI",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOREZsUnBob1FqbWpTTW1EMUE3TkN2Zmg4VUJrbE9KbDN5MUdWWFltczkwQWVpT3JlTlFtY1RqRFNtQkR2SDR4RkhiaHFmUVpabnJURS1kVVVxSUhpNll3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4be15d91491dd9",
-     "date": "2026-10-22T14:27:36+00:00",
-     "titre": "La Chine s'oppose à l'interdiction de DeepSeek par les États-Unis",
-     "neuf": "La Chine s'oppose publiquement à l'interdiction de DeepSeek par les États-Unis tout en préparant ses propres mesures réglementaires.",
-     "fil": "contrôles à l'exportation et position de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXRNeUp2UzVnTlhiZXJNZENRTmREWWMxVFYyLS1IdndIX2pqU19PSW1SdDgtLXEtb2hVZ05BS1NlV3gxdlNZc1J3enBiY1ktZEZidmFsTVJfVXBpcU9kYTR1VUQxYVpWSm8xTHZCd09pMzRpWHdIcElkNHpBR2ZreWZldmZGNVpSd2FCTms5bGhtX0FDNURiWVRn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "75f0d8b919659a",
-     "date": "2026-10-22T17:07:31+00:00",
-     "titre": "DeepSeek et MiniMax valident les règles chinoises d'exportation d'IA",
-     "neuf": "DeepSeek et MiniMax obtiennent l'autorisation officielle pour exporter leurs modèles.",
-     "fil": "même application des contrôles chinois sur l'exportation d'IA",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xcoelw/deepseek_and_minimax_clear_chinas_ai_export_rules/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8d092d29f2024b",
-     "date": "2026-10-23T07:10:34+00:00",
-     "titre": "DeepSeek et MiniMax obtiennent l'approbation pour un usage mondial",
-     "neuf": "DeepSeek et MiniMax reçoivent officiellement l'approbation pour l'utilisation mondiale de leur intelligence artificielle dans le cadre des contrôles à l'exportation.",
-     "fil": "même approbation pour l'utilisation mondiale et export des modèles DeepSeek et MiniMax",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxoTk9BS0J1SUxMSzJCSGpQMl91ZTlfTzk0OE5EdFp4REZRV0EwRUk0ZlU2MVBzcmVuN0VlOWNpaXQxOFd4RWxVc0pKajdYUHNDT2JSRXlERmxDLUZucEtmNTVKNEo3Z09vdVN0U3VhLTNZck5uelFGOXVkZnd2bHFLN1VhaFZ1MFNxVGZFeXpCdV9SZk5Sa0N2NVlPWmsxSzlLTHF3U3I5TDhNcTRLWER4dmRkRjVXQXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f3d45600f3b941",
-     "date": "2026-10-23T10:22:30+00:00",
-     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
-     "neuf": "La Chine envisage d'instaurer de nouveaux contrôles formels ciblant l'intelligence artificielle, les sciences de la vie et les technologies photovoltaïques.",
-     "fil": "même politique de contrôles à l'exportation de la Chine sur l'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVWtCTld5UTJnajEycGpGcEF6NWFBNGhmNlowYkJNVXZEZDF0WG5zdG5FNVBXdXZ1NmppTnI5Vi0zSmVuTHFRSEN0Vk5kU2RnZFVjbFVnaWltZzFUb1hCQ0pLY1lBYnl2eDlJYlFkOU1QX3dmV1ZJMGwtcUtWeGNkVHRjU1dkLUFGVDB5RVc0OFktUnVOZlBudV8zOTJNNFRXYXpFMnhoTGNKSTFlQTRhWUVnbG1BX1I5Mm9Wcg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b410f5938b6955",
-     "date": "2026-10-23T19:18:13+00:00",
-     "titre": "Nouveaux contrôles à l'exportation de la Chine sur les drones, l'IA et les terres rares",
-     "neuf": "La Chine officialise et élargit ses restrictions à l'exportation en y incluant l'IA aux côtés des drones et des terres rares.",
-     "fil": "nouveaux contrôles à l'exportation de la Chine sur l'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmk4QjFka2xrVXpDR3RpbkdSOXhZX0kwQXJEclNndGlxa29RVVNQOS1oQl9WcFdVWkdwd1VDd3ZPOXZKRXpXZ0NjRmRTZjdGYjJaZjc5TGhNQ2VIX2NJTGJlX2NjQVVFUFBLSzhWZGdhelFXT1U2c2stVnhfVnRhWjVTeTA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6c0cc7da9615ae",
-     "date": "2026-10-26T12:00:00+00:00",
-     "titre": "La Chine propose de nouveaux contrôles à l'exportation sur l'IA",
-     "neuf": "La Chine propose de nouveaux contrôles à l'exportation ciblant l'intelligence artificielle et les technologies biopharmaceutiques.",
-     "fil": "Contrôles de la Chine sur l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQUluM3JRMHRybHBfX0VRX2dPMTRaVEpldTJSMVo5RURBQkYyMzVZOFhTaDU2NmE2dEdEZmNsSzdLWmhQTHd0VnE3c1NEa3pfMTIyRnRCY0xIMk0zaVhNT3hzVkF0SWxqNzg0eklBTEFVZDE2NmhhVzhpemxndC1vN3V5Y1V2blFLM0t6c2h1bXRobUhPM1VDMWlxb0VTT0dBUnJrVWg3eTFGUTNRTlJRM0M4eWdrY2EtOVF3VWU3YkdrdUU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1c6375f91964e",
-     "date": "2026-10-28T07:22:16+00:00",
-     "titre": "La Chine instaure de nouveaux contrôles sur ses technologies d'intelligence artificielle",
-     "neuf": "La Chine officialise de nouvelles restrictions concrètes sur l'exportation de ses technologies clés en intelligence artificielle.",
-     "fil": "Mêmes contrôles à l'exportation et restrictions technologiques de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2xfamMxTE1YUUxMbmJpWG1teVNZRWFpRGktWngtOE1VMFJ3UmNYLW9jdHBSMUZ4c0FuMF9ZX3ZSa3NNU0lJMEZBbjgwR0ZPb004MmNiMUFfYV9FOEJWNlc1OWtXMGdMb1I0VGsyOXFNRHhYUE1WNUI0X085d0Jvbm40cTNLSWRkQWcyNzJ2Vy0zWHF3VU10QmxIN3Uydw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e2cd2186d6edbf",
-     "date": "2026-10-29T04:51:43+00:00",
-     "titre": "La Chine liste 40 technologies liées à l'IA pour ses contrôles à l'export",
-     "neuf": "La Chine formalise précisément une liste de 40 technologies liées à l'IA soumises à ses contrôles à l'export.",
-     "fil": "Contrôles de la Chine sur l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMmwtT0hEdmRudnBqV3Y3RTB2ZjcyZXVuWlFXTk1KUTBhc3htd0EzQXdObW01NE9iTGNBUnY5QWlmQjhzQlREWlh3SkdteDJ4WkVZbnVBbmJwY0ZKdkRnR2FmS2p2N1pmRl9RWmdGOVdxNk40Q2dNZWUweGJvd3JSNzRtOEN0RTQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "108d0302d46bee",
-     "date": "2026-10-29T15:38:41+00:00",
-     "titre": "Les discussions UE-Chine sur l'IA menacées par les sanctions et le contrôle des exportations",
-     "neuf": "Les discussions entre l'UE et la Chine sur l'IA sont menacées par les contrôles à l'export et les interdictions visant Huawei.",
-     "fil": "même politique de contrôles à l'export de l'IA par la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmdiNkZjcnFIOE5OUDN1SXBPSk1TY3JxQVNfZWpxdUh6WUJURHlPOXdSUldDUXRZYjU5VVFHNzdBOUFkVl9TcEQ2SUkwTmVCSDQ1b0N6cDNGZFhZdzhxeDBKOVQ0ckJaZG9welpMdU55OU1QM3J6WWlOOV9XSnhWXzNKMXNNYkpzakRCVWtUd3ZjY2stYUxodjJYd2VsdFk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0a373e5a677d47",
-     "date": "2026-10-29T19:24:00+00:00",
-     "titre": "Contrôles chinois à l'exportation sur la biopharmacie et l'IA",
-     "neuf": "La Chine étend ses restrictions à l'exportation à la biopharmacie et formalise de nouvelles obligations d'enregistrement.",
-     "fil": "Renforcement des contrôles chinois à l'exportation sur l'IA et la haute technologie",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUo4UFR4b0ZicWJVclJDRkJERElfaUw3aGlJdkpzZUNKLW8yal9lYzBCRzVZQWlJbzZKVHB0ZnRZekU5dFVlbXNIazl4UWFzSjc4LTF5V1R3NVJUaTY4V1IxUmFFSWdtdDJTX3hDMDBqYWhYOEt3aXlDWVhQeWlzOVo5aFFTRjJHSVZ2WF9IM2pHa2hMeGdCaVVRMVpjT0ZoX003Sk1WM0lya2F3NGNYSzB1VGROYW_SAbwBQVVfeXFMT1ZocURFS1JoTlJTZjlVS2lUZnA1S2F0LTBId2NYc0Q2RGVDMzNmb0p4ZGlBUk0zU0wwajBONzkwYlB2ZFpKY0VBQmNGME1JZVhvcDl1RkIyeHdKbjhGY3Q0UW01c1M1aFZsNDYyQVNRVVhmRTlxcllMbm1wVnVHZVZNQjJGVGQ1S3dEakdnYzFqZmtPMTZEeGFpdHFFU3BMZVp6ZTlVcmtMM09QQTFfcVEyOWJKWkNDTmoxbGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "26057c2cdf5d5b",
-     "date": "2026-10-30T13:00:30+00:00",
-     "titre": "Les contrôles à l'exportation de l'IA vers la Chine se retournent contre les États-Unis",
-     "neuf": "Un article de Forbes analyse comment les restrictions à l'exportation de technologies d'intelligence artificielle vers la Chine finissent par se retourner contre les États-Unis.",
-     "fil": "mêmes contrôles américains et chinois sur l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmJXb3A1dC1LQ3hxU3FjdFR6SldXcDNhV240bVU0OGdIdC1YZGU1R3Z4YllXOHhSUG1zNW84T3lhYTZNYjBPTGYxM1JKSDhpbXBtazZqT25KWnZRbXdDenRiN1MwdWE0M1liUVRUelJSanBBVmt5aDB4QTJ3TE15cVpvR1J1Qmp1QTFnS3R2T0s3SW9zcmIzNk5uYnRFYU5qbUpRZ2xuSFlaQUlfOGlJamxhc2M0WlU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "93944751f16433",
-     "date": "2026-11-01T22:22:50+00:00",
-     "titre": "Les contrôles américains à l'exportation favorisent les centres de données en Asie",
-     "neuf": "Mise en lumière de la manière dont les restrictions américaines stimulent paradoxalement le développement de centres de données en Asie soutenant l'IA chinoise.",
-     "fil": "effets des contrôles américains et restrictions à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTBYdUoxSTFKcTdFdDNMVnJiZ0ZKd3IyLTllNDFNWnN0SnA0OUVaTnpKVmpCNkNPRmh4bC1rVU5xTGNKRXBJMzI1eE1HRm5XSEhvbXVSbVhHa2QxdmNkU3RheENjc1A0QS1BOThKRHV3YVUzeFNhdHE0Q0lIQi1NcEdmZlF5V0Mtd2s2X0IybWZBUDZ0Qy1ReHh2NTdnYWVvR3I4T21yR0RNRXVXenp2djdSZGpZQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4e84ca416d4f3c",
-     "date": "2026-11-02T07:27:28+00:00",
-     "titre": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
-     "neuf": "Publication formelle de l'annonce officielle n°48 du MOFCOM sur les premiers contrôles à l'exportation d'IA de pointe.",
-     "fil": "même annonce sur les contrôles à l'exportation de la Chine",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "08d3275f208695",
-     "date": "2026-11-02T16:48:44+00:00",
-     "titre": "Mistral AI met en garde contre les contrôles américains et chinois à l'exportation",
-     "neuf": "Mistral AI met publiquement en garde contre l'impact des contrôles à l'exportation américains et chinois sur l'IA.",
-     "fil": "mêmes contrôles à l'export d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR09RZnFJQ0hxcFNhSmRCYU1ha19rTTUyLUlVNjFHQVdYa2k0RDNLdjhiOXp2U1JkRWczYnVLRm5hU0xhXzRueVgxaE1tUUhtU0hlMTRiaHVQcTRGRzlfS09aa2NueWVVRVRtYkNoNHdRRloxeHZ3YUlnN0VkeWFPLVd6aW1xUEk3UUE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6d1ba7598ece9e",
-     "date": "2026-11-05T02:28:00+00:00",
-     "titre": "Les restrictions chinoises sur le tungstène pèsent sur la chaîne d'approvisionnement de l'IA",
-     "neuf": "La Chine impose de nouvelles restrictions sur le tungstène, pesant sur la chaîne d'approvisionnement de l'IA.",
-     "fil": "même dynamique de contrôles à l'exportation et restrictions",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnEyQk96aEtwdE9fVVhzYlJkWW1oU1VVbVdNRW5IWjY4YVdXRFFaR040dEh0ZjlqWWo3U2c0NTNyQ2RIRmhudkhUem1uVzRWT2Nqdk1WbmVNM05haGtjZk91UUhXclJiOVFLREJMWV9Tb2FfdUdHQU1MeG43NjdjTlAweENBOHN6SDg0T0NfTjJacnVFU1Rjcm1id0MxZW12RGtuS3ZYTHpoT0JmWHdsM0I2dTM1Zw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9ae99e0851b474",
-     "date": "2026-11-05T03:35:25+00:00",
-     "titre": "Commentary: AOI locks in China's InP substrates for AI optics, but export controls threaten supply - digitimes",
-     "neuf": "Les contrôles menacent la chaîne d'approvisionnement des substrats en InP pour l'optique IA.",
-     "fil": "même cadre de contrôles à l'export",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3NsRU4wYl9DaHJOMWpzTHRCVXJ6cmdBNUFqX0phbzFNTk9kQzRXN1Blc2t5aW5USjgxMW5VTG1LZzJ6a0lpTVhNREJtOTd1eUtUWVNZa2V3YlFET3ZWSVExTWFyZ2Q4TURpT2NDeWtFdTNYb09vYVFZcWprdngtTzZCY3Vka210WnJWTmZTUlBSNTJJOC1nWnBObHNwb00?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f631e812b043a3",
-     "date": "2026-11-09T00:39:39+00:00",
-     "titre": "Impact des sanctions américaines et du boom de l'IA sur les ventes de semi-conducteurs vers la Chine",
-     "neuf": "Un rapport analyse l'impact combiné des sanctions américaines et du boom de l'IA sur la baisse des ventes de semi-conducteurs vers la Chine.",
-     "fil": "même politique de contrôles à l'exportation et sanctions touchant la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZV9WQU1SQVNZNUJzRHVWNWZmT3pTY0Jfdy1PM0xKLTRWVkYtaVQ0SEkzN2FfaFJRZUpzM1lFd0RTZFp5TUl2U0pDRTR3TFpyNnMtOUpaZEFDczNoanRPSDU5dlEwdVROSFhzYjBZLXU2SmVvb0Y5cFFtRm9TaVRHMTBNcFNJSjRu?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bce6f7645abff8",
-     "date": "2026-11-09T16:25:00+00:00",
-     "titre": "Chute des revenus en Chine pour les fabricants de puces à cause des contrôles américains",
-     "neuf": "La part des revenus en Chine chute de manière marquée chez les quatre principaux fabricants d'équipements à cause des contrôles américains.",
-     "fil": "contrôles à l'exportation et impact sur les fabricants de semi-conducteurs",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pYjc5YnljSWI1aXlJM0EzMlo1UGdWRDdVS2dneU9VQlV5YnpLR2dXMXhKMFdPNGd0QVZSREtsM1k0ZWU3RGptQ3ZIZFRSaUJkRXhmM1Q2VzZDZmVFa3NUYTNEd3ZvenJaWWlaVHZhMDFQNzRsVkE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6e9fe8d1be9102",
-     "date": "2026-11-11T05:10:25+00:00",
-     "titre": "Chainalysis Report: The On-Chain Shadow Market Behind China’s AI Large Model “Distillation Wave” Circumventing U.S. Exp… - 深潮TechFlow",
-     "neuf": "Un rapport de Chainalysis détaille le marché noir on-chain lié à la vague de distillation des grands modèles en Chine pour contourner les restrictions.",
-     "fil": "Impact et contournement des contrôles à l'exportation en Chine",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vT3l2UWttbkVPTzhSNXlCd1paaVkyQUZfV1AzME94dzR2aU8xZGRpamlRaWlLY2NydU5YMFNJWnNQQ1pBcUxfUzY2VEd4WlFCVnRDLXN3LXRkTFhS?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2406bb30d2d220",
-     "date": "2026-11-12T05:31:00+00:00",
-     "titre": "Ruée des entreprises chinoises sur les puces Nvidia par peur de nouvelles restrictions",
-     "neuf": "Les entreprises chinoises se précipitent pour acheter des puces face à la menace imminente de nouveaux contrôles américains.",
-     "fil": "mêmes contrôles à l'export de puces Nvidia",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1EtU18tWjZNZTZtOFBZNzdqZkRFMk1nbm9MTm9VWUQwUHlLc1dTdDNLWmNCcllESHVVYjFnXzlKcFJrSWpHUkY2S1lhcTFtWWdPVG9WdkcyTkFSaEpLanVzeWctM1hCTkdxUEJ6VnBrLXFYVnBsalpKUkJVUGQyUE5DOEJtaTctZlFEaV9VR1loQ1JrVlhyRmRxR25UMkI2MVgtZnBFU1pVaXhBcmw0ZV9jb0RPYlduY1ppbnpCTlc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "90675ed774cc7f",
-     "date": "2026-11-12T14:35:00+00:00",
-     "titre": "L'accès de la Chine aux puces Nvidia menacé au Congrès américain",
-     "neuf": "Les restrictions sur l'exportation vers la Chine gagnent du terrain au Congrès américain, menaçant l'accès futur du pays.",
-     "fil": "même politique de contrôle et de restrictions sur l'export des puces Nvidia vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFBGZG9jUFFjX0tFY2tXSEVILWxGWU1rMzBvT1pTcUpqa2tEdEV0QWRybENzel9tU3hIQVhmTngyY3VGRGZZeGtCWDhEWm1oRXBzVWlGRnhwRzJrd0Z5bGZhUi1STHFLdFdLVnhoRUxMOW42MkNSSjNZX3JQR0o3OVpBSE10bE1kekw3OVVXYXVub0NzekN5NE4zb1JpRzB6Zjl2V1pTWFEteUQ1Q0hxd2lhLV9JLXloLVJqbWhUQ1pmN21H?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b547cb56894482",
-     "date": "2026-11-12T16:40:00+00:00",
-     "titre": "Les failles de location contournent les contrôles à l'exportation des puces IA vers la Chine",
-     "neuf": "Mise en lumière d'une faille majeure liée à la location de matériel pour contourner les restrictions géographiques.",
-     "fil": "même problématique de contournement des contrôles à l'exportation de puces IA vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcVBHUjEzWXdGbmVIUHBpd3EtaWluWVVmTXZ6ZmRHY3FoUlBqWUllV3REM3g0VmJFMXVMVG1TLW5BZnVvcHowYWJxcHZwYzR1ck05UXJyXzEtcFBaT1N0UTNKdG5BeEo0VC0yZmlXOEtxWW01aFlqM1Jjb1hYaUc3X3hPa2M4NjRkTEdmMWJtcExzZmJITTREeWU5SWV3S2k0a05kRTNTb3ZKSmlSTEliaU9tTW51UGNHY3J3eVdrSlZiZUphcWN0aDBQdHpzc0ZRWUxzM0FpY2hJZ1J5QXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ea4835e9d24a36",
-     "date": "2026-11-12T19:18:00+00:00",
-     "titre": "OpenAI soutient des projets de loi sur le contrôle des exportations de puces",
-     "neuf": "OpenAI indique officiellement au Congrès américain son soutien aux projets de loi sur le contrôle des exportations de puces.",
-     "fil": "même soutien d'OpenAI aux contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzExQUE1b1ZBMWxtaWs4ejNQSi1qaDVEdjkzVU1rbkttbHMxNlp0UGdOZGpZQnhITmxkUlNxZk9fZXNoSk02UW1OSS1Ua3NQNmJRRnZvdW5udzBGUXVvQ1dUU215c0VJdVptNnBCMFZtdjN3b2lQQTg4bVRIVE1QbDEzR1dLUWdVUE5IbEN1UmpGQ25nTHdHTGNGLWNjSVl6RFlXdjFXdHJxMDVNdzk2c3V1V29wbEtBZkg4UHpUSFAzc29HcnR6RHU1ZzFwbGc5WkRTUXNhVHBTQmM?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "4bde4510419dbe",
-     "date": "2026-11-13T08:00:00+00:00",
-     "titre": "La Chine met en garde contre les contrôles américains sur les puces Nvidia",
-     "neuf": "La Chine émet un avertissement officiel face au renforcement des restrictions américaines sur les semi-conducteurs.",
-     "fil": "mêmes contrôles à l'export de puces Nvidia vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFnOVptNmRjNHNNRnJuNWg2RXFUOGlockk1THR3RnQwNlhfbTZiNnBWWXJERG1ZSURrcm9pcUd2TzlOdmNTZHM3RXRkUElLdkU1THJpX3hSR2dBVE1FUjZfUTdhLWJpTVRSTnRUWDFLdW5hNXMzMkExMXRrVGhucGp3WWhSM3Fk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7ea08bdfd8838e",
-     "date": "2026-11-13T09:29:27+00:00",
-     "titre": "Les contrôles américains à l'export menacent-ils des projets d'IA en Chine ?",
-     "neuf": "La presse s'interroge ouvertement sur la viabilité des grands projets d'IA en Chine menacés par les restrictions sur les puces Nvidia.",
-     "fil": "mêmes contrôles américains à l'export de puces en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcndpb1o5MzBqYVRTdWhRV1YwMlVxNjhBVjNudlBhYWlZUkx2SEFpcDdaRTZMOU5rZjZpQVBaVGplUDhNTEdHcUlaVmdkakxtRlVrelVXd2FNOHM0V25qOWRmQkV4LXBKR1lqd3h6OFJfVmtwY1VkcThSYnZMU2RQU29UZ19pU1JsTWJ4TFc1SzNuTkFqT2VmQUVFemhhZHVZTDFXNTFLQl9JaXY2aUZXUXpzMHdVQkhFaFJRUzhMcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "842331a0ba5889",
-     "date": "2026-11-13T09:55:00+00:00",
-     "titre": "Les contrôles américains à l'exportation contournés par des projets chinois utilisant des puces Nvidia",
-     "neuf": "Une enquête de Reuters révèle que des projets informatiques chinois de grande ampleur continuent de s'appuyer sur des puces Nvidia, remettant en question l'efficacité des restrictions.",
-     "fil": "mêmes contrôles américains à l'exportation et contournements par la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcDZud0lrRml5RHJkNjA5TWtCWnNBTi13ZXBLZTJhVktYZFRzaU1QYjZwLU1qT1Rzcjl5QS01UmxNMkFoanZsYkk4Z2FxUnI0WGg1amVqZ2hnT1FJZFpnTXczbDVnd2JVWVgtdlZoazNaek1KdWc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "db79c2b19cc0d9",
-     "date": "2026-11-13T11:46:16+00:00",
-     "titre": "Les projets d'IA chinois menacés par le départ de Nvidia et les contrôles américains",
-     "neuf": "L'article souligne la double menace pesant sur les projets d'IA chinois, combinant le départ de Nvidia et des restrictions américaines renforcées.",
-     "fil": "mêmes contrôles américains à l'exportation et impact sur la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpiN1BZRjJOMmpqd0tTVmNtTUQwbjZOZHlUOXgxMkxIWW5BRUpoUTlFX19hdllycG9TWWJlTHJJRlJrTG0zZy1PZkc2NC1HT09Ra09YcktwREJDU2J2d1R2RmhTdmgtdXpxaHktR0R2VXRTVUFTSk9XTmRYN25mdzlRTjdHc045LUVjNW9HT3k0RTd3aERxOUltRFBlcFVMNmlr?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3c9f7d37b36f94",
-     "date": "2026-11-13T18:40:30+00:00",
-     "titre": "Des puces Nvidia interdites d'exportation alimentent les modèles d'IA chinois",
-     "neuf": "Des révélations confirment que des puces Nvidia restreintes alimentent directement l'entraînement de modèles avancés en Chine.",
-     "fil": "puces Nvidia soumises à des restrictions d'exportation utilisées en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2RjMXJ5cnYyUmVXT3FXVVVIeENJN0hQT3E0ZTg1YlpRSEItczBNaW1SZzlIM2hBNEZldVVzUjEwQzRDczhvVkQwMjZlLXh4U1pqd1NFcTFJOHh6MUMtQktSVmFmZUtzTUowb2hCdU1tVzY5NFFwWURpT3c5RW9zMUJOVHNvcG5aVG9lTUIzVUNqMW8yWkNzcXpidmtNRnlia3hySVpfbGRfQ3phbjJmbGZuYlhwS0E?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "450231a9db8266",
-     "date": "2026-11-13T21:16:22+00:00",
-     "titre": "Des laboratoires chinois entraînaient des modèles sur des puces Nvidia Blackwell malgré les sanctions",
-     "neuf": "Des laboratoires chinois seraient parvenus à entraîner des modèles sur des puces Nvidia Blackwell malgré les interdictions.",
-     "fil": "mêmes contrôles à l'export sur les puces Nvidia en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2d0VmU0UHVrQlVvWElsNFVGTlhKcDc2YVR0SGxqM2dBUXlvSGpLZTNrbUhDTVhiLU0yU1lUamJ2MFpNc3V0SUxlY2xkc3dKemkxel9zbEVXaTVoVHhMdUliUERkZUNKQ2pvSnNKeUh3WDBXdkw1dVBQM09pMjBlSXdoc3JUOVpxZTZYZkphSVFzeDV5MkN5SGpLN0E3bmZVcnJtRThzNDJYSGNzSi1qUEdXUDZWYzRrbHY1RkVqeTA5WWxadzdTcE9USjMxVkZLU3p2cGZMODJpU1V5SDlBTDFyWUNnWXZpbGF1aEotVlFsMkU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e5fcd238ecb1eb",
-     "date": "2026-11-15T04:47:03+00:00",
-     "titre": "Règles strictes contre l'accès distant aux GPU Nvidia pour les entreprises chinoises",
-     "neuf": "Les États-Unis renforcent leurs barrières en ciblant la location de puces Nvidia via le cloud à l'étranger par des entreprises chinoises.",
-     "fil": "nouvelles règles américaines contre le contournement des sanctions par les entreprises chinoises",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwmnkw/rasa_will_cause_total_chaos_to_open_llms_and/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9ca72ff23970aa",
-     "date": "2026-11-15T11:00:04+00:00",
-     "titre": "Le Congrès américain envisage de durcir les règles d'exportation des puces IA après un scandale Nvidia",
-     "neuf": "Le Congrès américain envisage de durcir officiellement les règles d'exportation après un scandale.",
-     "fil": "mêmes contrôles à l'exportation et puces Nvidia",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxvZmxUQ0JxLVJuWmRILTBpbUwwbEMxbDV1bEhkYVdjdnl3WVYzWFBGZFhqckFER1JyYWptWEI3XzAzeEZ1dnZuSUdYVkFCdFZXTjVmMUxtVjJSc0dPZHR2R05TbE1mQzA0OU84TEdXd1I0UkFrS2Z0dDRIUXoxV2Y3b2o?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "d8d0fd0a55d0cb",
-     "date": "2026-11-16T08:00:00+00:00",
-     "titre": "Nouvelles règles américaines pour restreindre l'accès à distance aux serveurs IA par la Chine",
-     "neuf": "De nouvelles règles américaines ciblent l'accès à distance des entreprises chinoises aux serveurs d'IA pour contrer le contournement des sanctions.",
-     "fil": "mêmes contrôles à l'exportation et restrictions américaines",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcUk3QWgyeElRSjVVWmIwZDR4YURwWFl0am5NM1FtTjVrWlFUeEdOb2MxZzNhd1lIX3ctLVBibWRaWnpMQi13YU5HdWdha1RrcGtBUGgzeGZPYi13MFhzWWxlSlhiSDY5cHctWndFOWhfLUFiNmxKZ2tlRFczaGU2LWJWWTlTTUhYMlBKeEQwRnV2NGpGSHFLOHBBYVhRSXBkbERKanE5Z29RTU02N216OWJFd29MS202OXl3VFB1aXJxcEF0T205VmFVNTVmRklwSGVzWXRrQ0Y3SGw5UlY4dTFOaGZsLS1EZjZ6Y1g2el9PcmNlRHNFVjZaVzljOFpXWG9lT01XMFF4SVJMRDNmLVZ2TzUzMnczSVdLRUdmZnd6MHFiazVCN3dEdXFrcTA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "97fed349b59627",
-     "date": "2026-11-16T08:00:00+00:00",
-     "titre": "Les États-Unis renforcent leurs contrôles sur les puces IA",
-     "neuf": "Les États-Unis cherchent à bloquer l'accès à distance de la Chine aux puces d'intelligence artificielle, renforçant les contrôles à l'export.",
-     "fil": "Même politique de restrictions américaines sur l'accès de la Chine aux puces et technologies IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU3diZGZDaW14MTdtajJNSTFnMXF3MWtpODZRZDN3UVVRZXBwQllnQXFRRUFYbTAzQmJkLW1qTDAzZDhyYW54UjdBVjFrZVRzV3JiTVRTdmlybkVtRnZVSWlMTnFvYVp3dkFGeWhUVFdrUE1Na3E0WTVuekRuSm5jN1A2aDBnb1NjYXRhYmJfdjlBQWY1X093Q1hHTDM4ZzNhdlYwNVRn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bfe41222a5c1eb",
-     "date": "2026-11-16T09:57:00+00:00",
-     "titre": "Chute des actions IA chinoises face aux craintes de contrôles américains",
-     "neuf": "Les actions des entreprises d'IA chinoises chutent en raison des craintes persistantes de durcissement des contrôles américains.",
-     "fil": "mêmes contrôles à l'export de l'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnZNMl9tMHgzREZPWk5GVExiSFR1MkZ1bkx0d2pORzB4ejR0NlZ5ZzFuZFh0bFd5dnVUZjRhRE9zR3JROUhmaUY5VlF1azFYUGN4b2JGZHJ0MEdIWVBDREFyR1dfb2Q5VkFkVmYzMkhldl9kTFVTc2k1NllNWnUwdk5jS1oydkFwSm90RktlNnJUOGZ3bXV1Ui04YkpuTXlu?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "016e14b5029abe",
-     "date": "2026-11-16T18:51:20+00:00",
-     "titre": "L'administration Trump veut bloquer l'accès indirect de la Chine à l'IA américaine",
-     "neuf": "L'administration Trump formalise de nouvelles barrières pour bloquer l'accès indirect de la Chine à l'IA américaine.",
-     "fil": "mesures de l'administration américaine contre l'accès indirect de la Chine aux technologies IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFFpN3hkMjdrVkkxalhuQ1pVNHAwUDZBVXN6SWdpWWVhV2FwT3ZVcHBYMEhjeFdpNnJOWWVVYzlZbkJjeW1ZUVNGX21PNURhTm5WRWZtOV9QNjlWWEJIVDNnR0hIdG9BU0dOaXNSS1BBRkc2Zm93RnBFRjBaa3FXSzNJcHp3RGNJMUJZM3lSaTA5QmRDQXZVZ09oUzNwT25OdWZKQVJCSnROUmJfenBkZm9LbjM5ZS1NWldJ0gHAAUFVX3lxTE10UEozWGFqZ0ZQU1NjMVdxdDF6MVdnWUliaXlTZFRqYXFwcEhnaTZZTUdTTFowUHBUUDlZaVN5VmFhRzlVVlNVMVRZTzVXQlJLQ1EyUHpTOEw4T1owZ2NCdWtncWNISWFTSVFMMlAxNG9kbVFocEtGXzZrTlExazNPT2J6OVZvVTlBOERsMndxeXNRMEhXa084UXZkTy1FSHFKWFJTMFBZRE0yTkQwX09WWV94MFFrWUVqWDNLc0dsdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9167b5703e35a6",
-     "date": "2026-11-16T20:08:56+00:00",
-     "titre": "AI Remote Access Rule & RASA: Export Compliance Guide - Kharon",
-     "neuf": "Publication d'un guide de conformité sur la règle d'accès distant à l'IA (AI Remote Access Rule & RASA).",
-     "fil": "même cadre des règles d'accès distant et des contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY1VnSGtfQjcydUxYeFFzR2VrTW9ZSVFxc0VKMlNxbXdKakc5WkNIYUE3YW1TMW0tbmg5eDhpTzUySl9pU3FpT1NrWlJ3ejQ4X3ZHXzdtcV9SV2s5VmpvMDdkUmlLeTFWTXRwWWh1ZGpzQUV2cWZZY3lSaC1VNHBoTFQ3NnlaQy1ZcG40RXNQSm9LQVY5alR5Qmx2LUJRc2ZkeVJSQUVzUVBfZk9LSjJYR1FrZm16MVhDMHp0LW8wdzNaVW92ZGlVOWI4UTNXSWo1TlFuTGlvUnFEcXZQTDYzSTVPUDFaMW8?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "46bc37fc07c1cf",
-     "date": "2026-11-17T16:28:58+00:00",
-     "titre": "Nouvelles restrictions à l'exportation imposées sur les puces IA",
-     "neuf": "De nouvelles règles d'exportation strictes sur les semi-conducteurs d'IA sont entrées en vigueur.",
-     "fil": "Mêmes nouvelles restrictions d'exportation sur les puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSENWV1MwQ3lSVDNrY3Y5TWgyNHZDUWs3NXpKLWRlVE04a3VzNG5lTE9OS25IbEdNMF9XMTBna2hFdnFteEtDMFYyb3QwYjVpUHU2SUtBXzYycGxIQXlHSzhvNmNpSXFVTjNycE5lS1NlRndwQ191SkE0R3l0aERMTU45TEw4VWJxZjhGTHZrNlR1QjVIZFRmWHN6TW1fNzRueWJMektoR19wY3I2aVpOSEZhUDRFZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9d9d5a4c391f33",
-     "date": "2026-11-17T19:14:46+00:00",
-     "titre": "Alerte sur les contrôles laxistes des exportations de puces IA",
-     "neuf": "Un représentant américain alerte sur le manque de rigueur des contrôles d'exportation de puces.",
-     "fil": "Mêmes contrôles à l'exportation et puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNGdoZ2VEekpIdkFEX1BUdGxJVjR3SkdpeEJidUF5QUR6bEhHZU40QWxlS2UzV0VCOXpiRG91blpqckNyd215TG5KdGdvSmExa3BnelpsTmhVNzQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "18cb895feb7e68",
-     "date": "2026-11-18T00:22:23+00:00",
-     "titre": "Les États-Unis restreignent l'accès distant aux puces IA avancées",
-     "neuf": "Le gouvernement américain restreint l'accès distant aux puces et abroge la règle sur la diffusion de l'IA.",
-     "fil": "mêmes restrictions et règles sur l'exportation et l'accès aux puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTENidkgzNlk2VWxOSE5OUlVJdVJISkZNU2lTLVhjUFE0b3FaYThNUVlnSnA0Uk8yQy0xTXVxOEgyZ1NOVFd0M01oQWlHX2hNbzJMOG1JcW5HNUR0X09GN1ZCY2NyeGVGdDRobVB2d2IyUzljalp0MVFOYUROWHFuTk0waThtVkpJYXdjTTNBeERGczluVXpvbFlfRjRxVVBIZmdWMHU1bkJCY1NfOEFXSDI3OVVDQjdEUWRha3dYM3JXMk4wTWFKdFE3aU5MNHlQZWF6MEkxTVFvaE43ZDhRVUNYWUdPaU1UZzJlR1lyUmdqMEJhakRr?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e72f18fd0251cd",
-     "date": "2026-11-18T04:10:40+00:00",
-     "titre": "Extension des contrôles américains sur les puces IA en Asie du Sud-Est",
-     "neuf": "Les restrictions américaines sur les puces IA sont officiellement étendues à l'Asie du Sud-Est.",
-     "fil": "mêmes contrôles à l'exportation de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNW4zMmVpcWFHRzNfQm1xVnZlem1WTDJvVFlrbHFoM2RaZ1lZcW9QaGxwUXFQR0V5dVhGYTZpV05kbWlpM09KU3dfcFNfUS1ncEN4TGFCUDUtc0cyOFlHdk9lX0VRdEpweFZCQ0FR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8dd8752cc2803f",
-     "date": "2026-11-18T04:15:00+00:00",
-     "titre": "S’pore can facilitate US checks on AI chip use, won’t allow circumvention of export controls: PM Wong - The Straits Times",
-     "neuf": "Singapour s'engage à faciliter les vérifications américaines et à empêcher le contournement des contrôles à l'export.",
-     "fil": "mêmes contrôles à l'exportation de puces",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUVmSnNaLVByVmtUOGkwdXpTSThnd0NRRTBMMHdtZnVOSEJwMFRYcnczTzlvMzlXVkJIWkVGeFhvVHZCNlhGbkhCVDJMdkM0YTBHWG1jV2xzNVR1cldQczlQM1laekR1SGdkc2pDZEhCYlJta0RVMGV4OEdZS24yYU1ldVBRanBsemNtZ1pxVTVXWWNxcXdHWUNsd1JSNXpNS2E2eXREOVp5QlZZd1AybjFsUWxmcDNHcDE1QnVCLXVPT25yRlFaMXJQaw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "72210fa035baec",
-     "date": "2026-11-18T09:21:57+00:00",
-     "titre": "Nvidia stoppe ses livraisons de puces IA vers la Chine suite au durcissement américain",
-     "neuf": "Nvidia stoppe net ses livraisons de puces vers la Chine et Pékin menace de mesures de rétorsion.",
-     "fil": "Mêmes contrôles à l'exportation des puces IA de la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04ZzRsQnpmR3FsSGZFT1dVNDdkN2F5dFdwbldPblhRNVgwVnZJMHVoamd3RE1lMy15NXhTWGkzYW9IUDBnRERraTN1MmVrdlptbWxTWEhYVVNXd1owWWdWSzVR?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "793a042f12c8a0",
-     "date": "2026-11-19T22:21:54+00:00",
-     "titre": "Autorisation de ventes de puces IA américaines à Alibaba et Tencent",
-     "neuf": "Les États-Unis approuvent officiellement la vente de puces IA à des entreprises chinoises comme Alibaba et Tencent.",
-     "fil": "mêmes contrôles et dérogations à l'exportation de puces IA vers la Chine",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHBwaTNEcUhVcC1PcUJxbFdYVVgwMl8ybHJCWExQOC1iSVBQQUt4dzRwVWRJQUFCQ3BheTFwVzlVS1VXWTF2RUFZd2JqbXlVcnh6VHEwX2l2NVpzdFBOLVdISDBwbm1LdzNMalQ1NkdYZWowYVhjQmQzcW4xcnBTRl9mUUJEUHFVTV92dEtielJjWW9fQnltZElRaEtKM1ZVcG0ySC1iWU9sVHc5ekhmdlF5TQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7197b3673b73c7",
-     "date": "2026-11-19T23:46:03+00:00",
-     "titre": "États-Unis : approbation de puces IA pour la Chine incluant des firmes liées au Pentagone",
-     "neuf": "L'administration américaine aurait approuvé l'exportation de 880 000 puces IA vers la Chine, incluant des firmes liées au Pentagone.",
-     "fil": "mêmes exportations massives de puces vers la Chine",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc21zakhJNUJka3BGVEhWX0J5OTdpdnljR1pQTER4REJOSFJjeDJZQWQ2VkFZNzJ5N2x0TURLZFkyUUNXSXVQRVY0Z2ZqXzZoZGR5SE1RcjBBTUw3UFI4RzI4SFFmcnRXT2FyazIySENIQkpkYjJQUXlRMzR2SkZDRG9iRmZ4Vk5kMXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a565b35a03f6ac",
-     "date": "2026-11-20T20:26:12+00:00",
-     "titre": "Tencent face aux investissements massifs en IA et aux contrôles à l'exportation",
-     "neuf": "Analyse de l'impact des restrictions à l'exportation sur les dépenses et le retour sur investissement en IA de Tencent en Chine.",
-     "fil": "Impact des contrôles à l'exportation sur les investissements et le cloud en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdnNwbW5walVXSjhITFBaWG1wUHRxTWJ3NXhJVEtiaVdlOTlYVlJPMTdDaE5admRqbW10UHI3WmdBYUZhb2lVSllsWnNnOG14VVYybDQ3d2ZRa3dYQzVNbVFnQmdFdmtWT3FFU0hId0Q5RUlPN3VCNlhzOHZIbkluVHFqWWJNbE9tU1hlbmdiVGNneGhFMXY0X0R0ZTAwYnhobDM1MVVFaEF5MzRmNzd1WUVJRmd6cjdqalFQN1czaWZaWU9BYnlv?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d991c02e332e25",
-     "date": "2026-11-22T07:33:02+00:00",
-     "titre": "Alibaba accélère sa monétisation malgré les contrôles à l'export",
-     "neuf": "Alibaba poursuit la monétisation de sa division IA malgré le maintien des contrôles à l'exportation.",
-     "fil": "mêmes contrôles à l'exportation sur l'IA en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3hwU1QwNktJZFFOMHZBUjBhbUF2S3VYT2M0WVo3alRNbFIxUTJzdC1PTjluNV9mbzc4azJfUEd0WE1KbXoxLVVGM1hBSlhTSTI1WXRFOXphVUlTNnhJRjNHUUZ1VUh0MncwbEEzY0h6bllOZU90X0MxbHZJOUN1WE14c0U5LTZSMDFGVkpOQ0VadGIyZnMtYjRocFNBZjRSZmFzckZ6M19wLXlIV1JsOXpKTXJ1SnJENjVmbmVB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7515f5121abc9a",
-     "date": "2026-11-25T20:15:00+00:00",
-     "titre": "China’s AI constrained by U.S. export controls - Washington Times",
-     "neuf": "Point sur l'impact persistant des contrôles à l'exportation des États-Unis sur le développement de l'IA en Chine.",
-     "fil": "mêmes contrôles à l'exportation et restrictions américaines sur l'IA en Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0RkYUdxaEp2S3p1ZEc3dk9wZGRSb0RGeUFTdmxrRnZER2R1dWRtQmFfRWd6eWZtSVVRV1hTN19OUVN6MTZ0MTZnTzUtNlgyQWZVUm5xWTBEYktfY1hMcnR6WTZxTW1rSEFtZVRSaTA5M0p1OF92Zk13TVFrcDRDcUMxVGVVVUdFd0RLX0ZFOWRmaHZP?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "75529b48bd64e8",
-     "date": "2026-11-26T07:19:00+00:00",
-     "titre": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters",
-     "neuf": "Rapport exclusif indiquant que les restrictions américaines sur les puces et la distillation menacent le développement des modèles d'IA chinois.",
-     "fil": "mêmes restrictions américaines sur les puces et menaces pesant sur le développement des modèles chinois",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9dc00fc6cd3982",
-     "date": "2026-11-26T09:51:23+00:00",
-     "titre": "U.S. Chip Curbs Stall China AI Development - Businesskorea",
-     "neuf": "Un nouveau rapport confirme le ralentissement de l'IA chinoise sous l'effet des restrictions américaines sur les puces.",
-     "fil": "même impact des restrictions de puces américaines sur le développement de l'IA chinoise",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzE5amhRY0hVek9NMWNmRy1vRmQ5d0ZSbGtGazZlQS1PRnFhZjF0SlVYUUFlRkFNLXBHemlOY3p1VEZSbnRGSTdEaDNDVjJuaXd6WmduT2pkZjVkZ3ZCbWFETVUxN1JXWUFTZEltTzhvQTlv?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "a3d071a625b8bc",
-     "date": "2026-11-26T11:31:37+00:00",
-     "titre": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
-     "neuf": "Des acteurs chinois comme Z.AI et Moonshot alertent sur les retards pris sur leurs modèles face aux restrictions de puces.",
-     "fil": "même impact des contrôles sur les puces pour les acteurs chinois comme Moonshot et Z.AI",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVENaTUJjQ0trZ2NQMG1FdkQwT0ZkcXNHbGhHVmstbjRBbXFPQnhOUVZvNVlOWXo2UGxybkI0NXRjZ3JQbXg1azUzM1ZBQTFmZzVpVnQ1bzgxUHMyZHlqbW5LZW9hREptN05jLWhxOUxkQVpNUGtXalk0OTNVS09LWTBuSkpwelVxczJjQ29oNHVqT3owWk9sU2dNS1FQS0taaXpibkkwVEowZ282MzRCS0plakpiejUwcXQxVWJfeDBEOXdRUGRDMVctSzE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b973867f3da78a",
-     "date": "2026-11-27T15:00:00+00:00",
-     "titre": "Les ambitions de l'IA chinoise menacées par les contrôles à l'exportation",
-     "neuf": "Les ambitions de l'IA chinoise subissent de plein fouet les restrictions, accentuant un retard potentiel estimé à neuf mois.",
-     "fil": "Conséquences des contrôles à l'exportation sur l'IA chinoise",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMikANBVV95cUxPdVBURHZDUGJ6UlM4Wjh3M0VhLXpIMUoyaEsxeEs0SzlTcEE5MmljQjE3M3o2TDQ1QjFTRVl5MElYTEJaRHFYclZOQVZEZXBNOU1ha29rNHpuVlNpQUl5bWdDRWFKSjlFZExDQVlKWU9hc1g4NXdLWVJtaGE5d0ZsNnhjeXc2RzJMNEhvY1ZoamZLSmRqOTFZSlZfZDEzQ0k5NFRma0hrdVRSSWdyNkRVVDltN18wS25CWTZsLWZLVXJtOXYwRkpaMldESEVYZnpUMmpjUjNScVVfRmRXMzFpbmJDWkYtQVpzeHNud1RzS0pxLVRfdlpPRlhxYmZwNmhXM2d3Tk1wclA5Tk14WEtGemVGTlplZkxJYmhVTm1xQ05NS3JwejVDMlVtZ08wZ2xNU1k2SHM4M3lMczRub25WM0FTRDViU09Ra3dpbkRaengzN3RpMU00RmVFaHJMYlpjV1RXd21CV0l0T2t4UnNyb2FOSVNKc29TRkZuOEd2STRvSlhqSmd5TlIwNU9yNWVu?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4f1b9b3c755491",
-     "date": "2026-12-02T22:52:00+00:00",
-     "titre": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them - The Guardian",
-     "neuf": "Un rapport détaille les méthodes de contournement (contrebande, location et stockage) utilisées pour importer des puces d'IA malgré les interdictions.",
-     "fil": "Mêmes contrôles à l'exportation et sanctions sur les puces en Chine.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTk9rNjJNcTBGZDZkNXlfR3pGeVJ0UUNTSTctelhBLS1TU2VfaHVuSVRpRmxaQUxScEVnRl83c3FXaXFlcDY5REZjbUduM3NyU3RXSzhSUjVuWnBUcE1kMV9qaUJLaGJXdE9GLUE1UlktYm5SZm5HS2VDckhYMS1vYVFxTUJNTWVTNG5tSmFDR1c4ZUJHdWVMX1ZubnNmZkxiMzBVN0xXQkl6OUx4YkE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "deepseek",
-    "ue",
-    "mistral",
-    "nvidia",
-    "openai",
-    "usgov",
-    "alibaba",
-    "moonshot"
-   ],
-   "audit": {
-    "le": "2026-11-29",
-    "n": 56
-   }
   },
   {
    "id": "h_caeda961bb",
@@ -10138,74 +10228,6 @@
    "statut": "en sommeil",
    "societes": [
     "mistral"
-   ]
-  },
-  {
-   "id": "h_97c425e6a7",
-   "titre": "Mise à jour v2.1.314 de Claude Code",
-   "resume": "Claude Code poursuit ses mises à jour régulières avec la version v2.1.337, qui apporte de nouveaux raccourcis d'installation de plugins par Git et des correctifs de stabilité. Ces évolutions s'inscrivent dans l'amélioration continue de la gestion en entreprise et de l'intégration cloud.",
-   "creee": "2026-10-30T01:09:42.604214+00:00",
-   "maj": "2026-11-14T00:28:11+00:00",
-   "episodes": [
-    {
-     "id": "fd961a2239120b",
-     "date": "2026-10-30T01:06:26+00:00",
-     "titre": "Mise à jour Claude Code v2.1.314 : sécurité et résilience",
-     "neuf": "Publication de la version v2.1.314 apportant des correctifs de sécurité et de résilience.",
-     "fil": "Mises à jour de Claude Code",
-     "source": "Claude Code",
-     "lien": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "21325d54bf349a",
-     "date": "2026-11-02T17:13:47+00:00",
-     "titre": "Yet another reason to self host: Anthropic has (again) cut back on reverse engineering tools",
-     "neuf": "Les utilisateurs signalent de nouvelles limitations dans Claude Code pour empêcher le clonage de jeux et le reverse engineering.",
-     "fil": "Mêmes limites et restrictions sur les outils de reverse engineering de Claude Code",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xm33gr/yet_another_reason_to_self_host_anthropic_has/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3b58ffb304e7b1",
-     "date": "2026-11-05T22:17:15+00:00",
-     "titre": "Claude Code sends your email address to websites",
-     "neuf": "Un problème de sécurité et de confidentialité est signalé, Claude Code transmettant l'adresse e-mail des utilisateurs à des sites web.",
-     "fil": "Mise à jour et problèmes liés à Claude Code",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://github.com/anthropics/claude-code/issues/107757",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b5fb3b3142a3da",
-     "date": "2026-11-06T06:45:17.192402+00:00",
-     "titre": "Nouvelles fonctionnalités de l'API Claude : gestion des utilisateurs et capacités des modèles",
-     "neuf": "L'API Claude s'enrichit de nouvelles options de contrôle administrateur et de champs de modèles améliorés.",
-     "fil": "Mises à jour des fonctionnalités et de l'API Claude",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "a9dc79e6aa5b9d",
-     "date": "2026-11-14T00:28:11+00:00",
-     "titre": "Anthropic met à jour Claude Code Projects pour exécuter des agents IA en parallèle",
-     "neuf": "Claude Code Projects intègre l'exécution de plusieurs agents IA en parallèle.",
-     "fil": "Mise à jour de Claude Code Projects",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://claude.com/resources/articles/projects-redesigned",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "en sommeil",
-   "societes": [
-    "anthropic"
    ]
   },
   {
