@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T19:47:02.178259+00:00",
+ "maj": "2026-12-07T20:16:59.756232+00:00",
  "avis_verifies_le": "2026-11-10",
  "ecartees": [
   {
@@ -43,10 +43,10 @@
    "hors_ue": false,
    "retour": "14 jours",
    "retour_gratuit": true,
-   "livraison": "1 à 3 jours",
+   "livraison": "Gratuite, 1 à 3 jours",
    "livraison_gratuite_des": "0 €",
    "remboursement": "argent",
-   "alerte": "Boxers ni repris ni échangés"
+   "alerte": "Boxers non retournables pour hygiène."
   },
   {
    "boutique": "Minimum",
@@ -75,7 +75,7 @@
    "livraison": "8 € en France, 2 à 5 jours",
    "livraison_gratuite_des": "100 €",
    "remboursement": "argent",
-   "alerte": "Livraison gratuite uniquement en point relais"
+   "alerte": "Livraison gratuite uniquement en point relais."
   },
   {
    "boutique": "Bonne Gueule",
@@ -89,11 +89,11 @@
    "hors_ue": false,
    "retour": "15 jours, gratuit en France",
    "retour_gratuit": true,
-   "livraison": "5 à 6 € en France, 2 à 4 jours",
+   "livraison": "5 à 6 €, 2 à 4 jours",
    "livraison_gratuite_des": "200 €",
    "remboursement": "argent",
    "douane": "droits payés par la boutique",
-   "alerte": "Pas de retour gratuit sur soldes et archives"
+   "alerte": "Pas de retour gratuit sur articles soldés"
   },
   {
    "boutique": "Hast",
@@ -105,12 +105,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, payant (8 euros)",
+   "retour": "14 jours, payant",
    "retour_gratuit": false,
    "livraison": "Dès 3 €, 2 à 3 jours",
    "livraison_gratuite_des": "200 €",
    "remboursement": "argent",
-   "alerte": "Pas de remboursement après un premier échange"
+   "alerte": "Frais de retour déduits du remboursement"
   },
   {
    "boutique": "Represent",
@@ -136,7 +136,7 @@
    "hors_ue": true,
    "retour": "14 jours",
    "remboursement": "argent",
-   "alerte": "Conditions spécifiques aux USA, pas de France"
+   "alerte": "Informations de livraison spécifiques aux USA"
   },
   {
    "boutique": "Stan Ray",
@@ -217,7 +217,7 @@
    "livraison_gratuite_des": "300 €",
    "remboursement": "argent",
    "douane": "droits payés par la boutique",
-   "alerte": "Frais de retour international à votre charge"
+   "alerte": "Frais de retour déduits du remboursement"
   },
   {
    "boutique": "Kestin",
@@ -229,13 +229,13 @@
    "pays": "UK",
    "pays_nom": "Royaume-Uni",
    "hors_ue": true,
-   "retour": "14 jours, retour payant",
+   "retour": "14 jours, retour à votre charge",
    "retour_gratuit": false,
-   "livraison": "5 à 10 jours, calculé au checkout",
+   "livraison": "Calculé au paiement, 5 à 10 jours",
    "livraison_gratuite_des": "250 €",
    "remboursement": "argent",
-   "douane": "droits payés par la boutique",
-   "alerte": "Marquer le colis retourné comme tel"
+   "douane": "Droits et taxes inclus au paiement",
+   "alerte": "Marquer le colis retourné pour éviter taxes"
   },
   {
    "boutique": "Stuarts London",
@@ -264,7 +264,7 @@
    "livraison": "International, calculé au checkout",
    "remboursement": "argent",
    "douane": "frais de douane à votre charge",
-   "alerte": "Frais de douane et de retour à votre charge depuis la France."
+   "alerte": "Frais de retour et douane à votre charge"
   },
   {
    "boutique": "Goodhood",
@@ -289,12 +289,12 @@
    "pays": "UK",
    "pays_nom": "Royaume-Uni",
    "hors_ue": true,
-   "retour": "14 jours, retour payant",
+   "retour": "14 jours, retour à vos frais",
    "retour_gratuit": false,
    "livraison": "2 à 4 jours",
    "remboursement": "argent",
    "douane": "droits payés par la boutique",
-   "alerte": "Pas d'échange international, frais de retour payants"
+   "alerte": "Frais de retour international à votre charge"
   },
   {
    "boutique": "Taylor Stitch",
@@ -320,7 +320,7 @@
    "hors_ue": true,
    "retour": "21 jours, retour payant",
    "retour_gratuit": false,
-   "livraison": "calculé selon poids et distance",
+   "livraison": "Calculé selon poids et distance",
    "remboursement": "argent",
    "douane": "droits à la charge du client",
    "alerte": "Frais de retour et douane payants"
@@ -347,9 +347,9 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "30 jours pour changer d'avis",
+   "retour": "30 jours, retours offerts",
    "retour_gratuit": true,
-   "livraison": "Indiquée avant la commande",
+   "livraison": "France, délais indicatifs sur le site",
    "livraison_gratuite_des": "150 €",
    "remboursement": "argent"
   },
@@ -375,12 +375,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "30 jours, 3 € de frais",
+   "retour": "30 jours, 3 € déduits du remboursement",
    "retour_gratuit": false,
    "livraison": "3,90 € à 9,90 €, 48h",
    "livraison_gratuite_des": "39 €",
    "remboursement": "argent",
-   "alerte": "3 € déduits du remboursement pour les retours."
+   "alerte": "3 € déduits du remboursement pour le retour"
   },
   {
    "boutique": "Olaf Hussein",
@@ -434,7 +434,7 @@
    "retour_gratuit": false,
    "livraison": "3 à 5 jours",
    "remboursement": "argent",
-   "alerte": "Articles soldés remboursés en avoir seulement"
+   "alerte": "Articles soldés remboursés en avoir seulement."
   },
   {
    "boutique": "Hélas",
@@ -461,7 +461,7 @@
    "retour_gratuit": false,
    "livraison": "12 € en France, 2 à 10 jours",
    "remboursement": "argent",
-   "douane": "Droits payés pour l'UE",
+   "douane": "TVA incluse pour l'UE",
    "alerte": "Frais de retour à votre charge"
   },
   {
@@ -485,10 +485,10 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "30 jours, retour postal",
+   "retour": "30 jours, par voie postale",
    "livraison": "Colissimo avec signature",
    "remboursement": "argent",
-   "alerte": "Risques transport à votre charge"
+   "alerte": "Risques transport à charge de l'acheteur"
   },
   {
    "boutique": "Afew",
@@ -500,9 +500,8 @@
    "pays": "DE",
    "pays_nom": "Allemagne",
    "hors_ue": false,
-   "retour": "14 jours, retour à charge client",
+   "retour": "14 jours, retour à votre charge",
    "retour_gratuit": false,
-   "livraison": "Expédition depuis l'Allemagne",
    "remboursement": "argent",
    "alerte": "Frais de retour à votre charge"
   },
@@ -533,8 +532,8 @@
    "livraison": "13 € en France, 3 à 4 jours",
    "livraison_gratuite_des": "250 €",
    "remboursement": "argent",
-   "douane": "droits inclus (Italie/UE)",
-   "alerte": "Frais de retour et taxes déduits du remboursement"
+   "douane": "droits inclus (Italie vers UE)",
+   "alerte": "Frais de retour et taxes déduits du remboursement."
   },
   {
    "boutique": "Aries",
@@ -560,8 +559,10 @@
    "hors_ue": true,
    "retour": "14 jours, retour payant",
    "retour_gratuit": false,
+   "livraison": "Depuis le Royaume-Uni (DHL/Royal Mail)",
    "remboursement": "argent",
-   "alerte": "frais de retour à votre charge"
+   "douane": "frais de douane possibles",
+   "alerte": "Envoi depuis le Royaume-Uni, attention aux frais"
   },
   {
    "boutique": "Urban Industry",
@@ -575,7 +576,7 @@
    "hors_ue": true,
    "livraison": "10 € en France, 3 à 7 jours",
    "douane": "Droits et taxes à la charge du client",
-   "alerte": "Frais de douane applicables depuis le Royaume-Uni"
+   "alerte": "Frais de douane et taxes à payer"
   },
   {
    "boutique": "Couverture & The Garbstore",
@@ -599,7 +600,7 @@
    "pays": "UK",
    "pays_nom": "Royaume-Uni",
    "hors_ue": true,
-   "alerte": "Boutique anglaise, attention aux frais de douane"
+   "alerte": "Conditions de retour et livraison non trouvées."
   },
   {
    "boutique": "Triads",
@@ -625,10 +626,10 @@
    "hors_ue": true,
    "retour": "21 jours, retour payant",
    "retour_gratuit": false,
-   "livraison": "DHL Express, tarif calculé au panier",
+   "livraison": "DHL Express, calculé au panier",
    "remboursement": "argent",
-   "douane": "frais à la charge du client",
-   "alerte": "déclarer comme retour pour éviter douane"
+   "douane": "frais de douane à votre charge",
+   "alerte": "déclarer unwanted returns pour éviter frais"
   },
   {
    "boutique": "Wax London",
@@ -675,10 +676,10 @@
    "pays": "UK",
    "pays_nom": "Royaume-Uni",
    "hors_ue": true,
-   "retour": "28 jours, remboursement uniquement",
+   "retour": "28 jours, retour payant",
    "retour_gratuit": false,
    "remboursement": "argent",
-   "alerte": "Pas de détails de livraison visibles"
+   "alerte": "Frais de douane potentiels depuis UK"
   },
   {
    "boutique": "Albam",
@@ -690,12 +691,12 @@
    "pays": "UK",
    "pays_nom": "Royaume-Uni",
    "hors_ue": true,
-   "retour": "28 jours, retour payant à vos frais",
+   "retour": "28 jours, retour payant",
    "retour_gratuit": false,
-   "livraison": "Environ 20 £, 1 à 3 jours",
+   "livraison": "19,99 £ en EU, 1 à 3 jours",
    "remboursement": "argent",
-   "douane": "Droits de douane à la charge du client",
-   "alerte": "Retours internationaux à vos frais, frais de douane applicables"
+   "douane": "droits de douane à la charge du client",
+   "alerte": "frais de retour et de douane à votre charge"
   },
   {
    "boutique": "Stüssy",
@@ -709,10 +710,10 @@
    "hors_ue": false,
    "retour": "14 jours, retour payant",
    "retour_gratuit": false,
-   "livraison": "12 €, 3 à 5 jours",
+   "livraison": "12 € en France",
    "livraison_gratuite_des": "200 €",
    "remboursement": "argent",
-   "alerte": "Frais de retour déduits du remboursement."
+   "alerte": "Frais de retour déduits du remboursement"
   },
   {
    "boutique": "Pop Trading Company",
@@ -741,12 +742,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, gratuit pour la France",
+   "retour": "14 jours",
    "retour_gratuit": true,
-   "livraison": "Dès 7 € en France",
+   "livraison": "7 à 10 € en France",
    "livraison_gratuite_des": "300 €",
    "remboursement": "argent",
-   "douane": "Droits inclus pour la France",
+   "douane": "droits inclus pour la France",
    "alerte": "Chaussettes et sous-vêtements non remboursables"
   },
   {
@@ -759,13 +760,13 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, 10 € de frais",
+   "retour": "14 jours, retour payant (10 €)",
    "retour_gratuit": false,
    "livraison": "10 € à 15 €, 2 à 3 jours",
    "livraison_gratuite_des": "150 €",
    "remboursement": "argent",
    "douane": "droits inclus pour la France",
-   "alerte": "10 € déduits pour le retour"
+   "alerte": "10 € de frais de retour"
   },
   {
    "boutique": "Polar Skate Co.",
@@ -777,7 +778,7 @@
    "pays": "NL",
    "pays_nom": "Pays-Bas",
    "hors_ue": false,
-   "retour": "14 jours, retour à vos frais",
+   "retour": "14 jours, retour payant",
    "retour_gratuit": false,
    "remboursement": "argent",
    "alerte": "Frais de retour à votre charge"
@@ -797,7 +798,7 @@
    "livraison": "Calculé au paiement, délais variables",
    "remboursement": "argent",
    "douane": "TVA et droits calculés au paiement",
-   "alerte": "Étiquette de retour payante à votre charge"
+   "alerte": "Frais de retour à votre charge"
   },
   {
    "boutique": "Portuguese Flannel",
@@ -809,11 +810,10 @@
    "pays": "PT",
    "pays_nom": "Portugal",
    "hors_ue": false,
-   "retour": "14 jours, retour à vos frais",
+   "retour": "14 jours, retour payant",
    "retour_gratuit": false,
    "remboursement": "argent",
-   "douane": "droits payés par la boutique",
-   "alerte": "Frais de port retour à votre charge"
+   "alerte": "Frais de retour à votre charge."
   },
   {
    "boutique": "Norse Projects",
@@ -827,10 +827,9 @@
    "hors_ue": false,
    "retour": "14 jours, retour payant",
    "retour_gratuit": false,
-   "livraison": "15 à 20 € en France, 1 à 4 jours",
+   "livraison": "15 à 20 € en France",
    "livraison_gratuite_des": "350 €",
    "remboursement": "argent",
-   "douane": "expédié depuis le Danemark",
    "alerte": "Frais de retour à votre charge"
   },
   {
@@ -845,10 +844,11 @@
    "hors_ue": true,
    "retour": "14 jours, retour payant",
    "retour_gratuit": false,
-   "livraison": "8,95 £ standard, 18,95 £ express",
+   "livraison": "Gratuit standard ou 18,95 £ express",
+   "livraison_gratuite_des": "0 €",
    "remboursement": "argent",
    "douane": "droits payés par la boutique",
-   "alerte": "Marquer le colis 'RETURNED GOODS' pour la douane"
+   "alerte": "Marquer les retours comme 'Returned Goods'."
   },
   {
    "boutique": "Peggs & Son",
@@ -872,12 +872,12 @@
    "pays": "UK",
    "pays_nom": "Royaume-Uni",
    "hors_ue": true,
-   "retour": "14 jours, retour payant max 40 €",
+   "retour": "14 jours, retour payant (40 € max)",
    "retour_gratuit": false,
-   "livraison": "Non précisée pour la France",
+   "livraison": "Non spécifiée pour la France",
    "remboursement": "argent",
    "douane": "Frais de douane à votre charge",
-   "alerte": "Frais de douane et de retour payants"
+   "alerte": "Frais de douane et de retour à votre charge"
   },
   {
    "boutique": "Sunspel",
@@ -902,7 +902,7 @@
    "hors_ue": true,
    "retour": "14 jours",
    "remboursement": "argent",
-   "alerte": "Retours UE plus longs suite au Brexit."
+   "alerte": "Retours retardés vers l'UE suite au Brexit"
   },
   {
    "boutique": "Aimé Leon Dore",
@@ -942,12 +942,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "30 jours, gratuit",
+   "retour": "30 jours, retour gratuit",
    "retour_gratuit": true,
-   "livraison": "3,90 € à 7,90 €",
+   "livraison": "Dès 3,90 €, 3 à 5 jours",
    "livraison_gratuite_des": "90 €",
    "remboursement": "argent",
-   "alerte": "Pas d'échange, uniquement des remboursements."
+   "alerte": "Pas d'échange, uniquement des remboursements"
   },
   {
    "boutique": "Footdistrict",
@@ -975,8 +975,7 @@
    "retour_gratuit": false,
    "livraison": "Expédié depuis l'Espagne",
    "remboursement": "argent",
-   "douane": "Pas de douane pour la France",
-   "alerte": "Frais de retour à votre charge"
+   "douane": "Pas de douane (UE)"
   },
   {
    "boutique": "Chevignon",
@@ -999,12 +998,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, retour gratuit en France",
+   "retour": "14 jours",
    "retour_gratuit": true,
-   "livraison": "3 à 5 jours en France",
+   "livraison": "3 à 5 jours ouvrés",
    "livraison_gratuite_des": "150 €",
    "remboursement": "argent",
-   "alerte": "Articles personnalisés non retournables"
+   "alerte": "Délais allongés pendant les soldes"
   },
   {
    "boutique": "Olow",
@@ -1035,7 +1034,7 @@
    "retour_gratuit": false,
    "livraison": "7 jours maximum",
    "remboursement": "argent",
-   "alerte": "Risques du transport à la charge du client"
+   "alerte": "Risques du transport à la charge client"
   },
   {
    "boutique": "Kappa",
@@ -1047,12 +1046,11 @@
    "pays": "IT",
    "pays_nom": "Italie",
    "hors_ue": false,
-   "retour": "30 jours, retour payant",
-   "retour_gratuit": false,
-   "livraison": "9,90 € en France, 3 à 5 jours",
+   "retour": "30 jours, non précisé",
+   "livraison": "9,90 €, 3 à 5 jours",
    "livraison_gratuite_des": "99 €",
    "remboursement": "argent",
-   "alerte": "Pas d'échange possible, uniquement des retours."
+   "alerte": "Pas d'échange, retour à vos frais si refusé"
   },
   {
    "boutique": "Cuisse de Grenouille",
@@ -1075,12 +1073,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, retour payant",
+   "retour": "14 jours, frais à votre charge",
    "retour_gratuit": false,
-   "livraison": "6 €, 2 à 5 jours",
+   "livraison": "6 € en France, 2 à 5 jours",
    "livraison_gratuite_des": "80 €",
    "remboursement": "argent",
-   "alerte": "Pas d'échange possible, uniquement un remboursement"
+   "alerte": "Frais de retour à votre charge"
   },
   {
    "boutique": "Le Slip Français",
@@ -1103,11 +1101,11 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, retour gratuit en France",
+   "retour": "14 jours, gratuit en France",
    "retour_gratuit": true,
-   "livraison": "4 à 6 € en France, 3 à 6 jours",
+   "livraison": "4€ à 6€, 3 à 6 jours",
    "remboursement": "argent",
-   "alerte": "Retours web impossibles en boutique physique."
+   "alerte": "Retours web impossibles en boutique"
   },
   {
    "boutique": "Teddy Smith",
@@ -1119,9 +1117,9 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, frais de retour non précisés",
+   "retour": "14 jours, frais non précisés",
    "remboursement": "argent",
-   "alerte": "Articles en lot remboursés selon conditions promo."
+   "alerte": "Articles non portés et non ouverts."
   },
   {
    "boutique": "Loom",
@@ -1150,12 +1148,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "30 jours, retour gratuit en France",
+   "retour": "30 jours, gratuit en France",
    "retour_gratuit": true,
    "livraison": "4,90 € à 10 €, 2 à 5 jours",
    "livraison_gratuite_des": "100 €",
    "remboursement": "argent",
-   "alerte": "Pas d'échange possible, uniquement remboursement."
+   "alerte": "Pas d'échange, obligation de repasser commande"
   },
   {
    "boutique": "Asphaltgold",
@@ -1172,7 +1170,7 @@
    "livraison": "4,95 €, 3 à 5 jours",
    "livraison_gratuite_des": "100 €",
    "remboursement": "argent",
-   "douane": "pas de frais dans l'UE",
+   "douane": "droits payés par la boutique",
    "alerte": "Retour payant si moins de 60 €"
   },
   {
@@ -1185,11 +1183,11 @@
    "pays": "DK",
    "pays_nom": "Danemark",
    "hors_ue": false,
-   "retour": "30 jours, retour payant",
+   "retour": "30 jours, retour payant à la charge du client",
    "retour_gratuit": false,
    "remboursement": "argent",
-   "douane": "droits de douane non inclus",
-   "alerte": "Boîte à chaussures endommagée refuse le retour"
+   "douane": "Droits et taxes hors UE non pris en charge",
+   "alerte": "Risque de frais de douane et boîte à chaussures intacte obligatoire"
   },
   {
    "boutique": "JOTT",
@@ -1206,7 +1204,7 @@
    "livraison": "Voir au checkout",
    "livraison_gratuite_des": "90 €",
    "remboursement": "argent",
-   "alerte": "Frais de retour à votre charge"
+   "alerte": "Contact obligatoire avant tout retour"
   },
   {
    "boutique": "Picture Organic",
@@ -1218,12 +1216,12 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "30 jours, gratuit",
+   "retour": "30 jours, retour gratuit",
    "retour_gratuit": true,
-   "livraison": "3 à 5 jours, environ 5 €",
+   "livraison": "3 à 5 jours, payante",
    "livraison_gratuite_des": "100 €",
    "remboursement": "argent",
-   "alerte": "Pas d'échange possible, remboursement uniquement"
+   "alerte": "Colis non modifiable après validation"
   },
   {
    "boutique": "Maison Labiche",
@@ -1237,7 +1235,7 @@
    "hors_ue": false,
    "retour": "15 jours, gratuit en France",
    "retour_gratuit": true,
-   "livraison": "5 € (3-4 jours) en France",
+   "livraison": "5 € en France, 3 à 4 jours",
    "livraison_gratuite_des": "150 €",
    "remboursement": "argent",
    "alerte": "Articles personnalisés ni repris ni échangés"
@@ -1252,9 +1250,9 @@
    "pays": "FR",
    "pays_nom": "France",
    "hors_ue": false,
-   "retour": "14 jours, retour gratuit en France",
+   "retour": "14 jours, retour prépayé",
    "retour_gratuit": true,
-   "livraison": "5,90 € à 7,90 €, 2 à 5 jours",
+   "livraison": "5.90 € à 7.90 €, 2 à 5 jours",
    "livraison_gratuite_des": "90 €",
    "remboursement": "argent",
    "alerte": "Frais de port initiaux non remboursés"
@@ -1313,8 +1311,8 @@
    "hors_ue": false,
    "retour": "30 jours, 3,95 € de frais",
    "retour_gratuit": false,
-   "livraison": "Dès 5,95 €, 2 à 5 jours",
-   "livraison_gratuite_des": "99 €",
+   "livraison": "Dès 5,95 €, expédié depuis le Danemark",
+   "livraison_gratuite_des": "89 €",
    "remboursement": "argent",
    "alerte": "Frais de retour de 3,95 €"
   },
@@ -1328,11 +1326,11 @@
    "pays": "DE",
    "pays_nom": "Allemagne",
    "hors_ue": false,
-   "retour": "14 jours, 2,95 € de frais",
+   "retour": "14 jours, 2,95 € par retour",
    "retour_gratuit": false,
-   "livraison": "4,99 € via DHL, 2 à 5 jours",
+   "livraison": "4,99 € (DHL), 2 à 5 jours",
    "remboursement": "argent",
-   "alerte": "Pas de livraison dans les DOM-TOM français"
+   "alerte": "Pas de livraison dans les DOM-TOM."
   },
   {
    "boutique": "Kith",
