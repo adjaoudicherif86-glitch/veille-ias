@@ -11,6 +11,11 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(RACINE))
 import veille  # noqa: E402  (le module ne lance rien à l'import)
+import primaires  # noqa: E402
+
+# Le test lit le vrai etat/ (pages et modèles déjà vus) mais n'y écrit jamais :
+# sinon le vrai passage suivant croirait la source déjà vue, et etat/ serait modifié.
+primaires._sauver = lambda nom, valeur: None
 
 TYPES = {"officiel", "presse", "recherche", "communaute", "fr", "primaire"}
 KINDS = {"rss", "github", "hf_modeles", "hf_papiers", "page"}
