@@ -1,6 +1,6 @@
 ---
 name: publier-proprement
-description: À utiliser dès que l'utilisateur veut envoyer son travail sur GitHub - « envoie sur GitHub », « pousse », « push », « commit », « publie », « mets en ligne », « c'est bon, on valide » - pour un changement de veille-ias (code, config, site, agents, skills). Checklist avant publication : tests, secrets, données générées non committées, CLAUDE.md à jour, message de commit, pull --rebase, push, puis contrôle des workflows.
+description: "À utiliser dès que l'utilisateur veut envoyer son travail sur GitHub (« envoie sur GitHub », « pousse », « push », « commit », « publie », « mets en ligne », « c'est bon, on valide ») pour un changement de veille-ias : code, config, site, agents, skills. Checklist avant publication (tests, secrets, données générées non committées, CLAUDE.md à jour, message de commit), puis pull --rebase, push et contrôle des workflows. Pas pour un robot qui n'a pas publié (épisode, promos) : voir reparer-workflow."
 ---
 
 # Publier proprement
