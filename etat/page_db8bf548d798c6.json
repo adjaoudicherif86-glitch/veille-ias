@@ -1,11 +1,12 @@
 {
  "url": "https://platform.claude.com/docs/en/release-notes/overview",
- "maj": "2026-12-10T03:00:10.105151+00:00",
+ "maj": "2026-12-10T19:41:48.915776+00:00",
  "lignes": [
   "Release notes",
   "Claude Platform release notes",
   "Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.",
   "The Claude Platform release notes list changes to the Claude API, the client SDKs, and the Claude Console, newest first.",
+  "December 10, 2026",
   "December 9, 2026",
   "- We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply. See Custom tools.",
   "- You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.",

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T03:00:10.115718+00:00",
+ "maj": "2026-12-10T19:41:48.925092+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,6 +29,7 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
+  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -58,53 +59,49 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
-   "nom": "Hacker News (IA, 100+ pts)",
-   "erreur": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100 (Caused by ConnectTime"
-  },
-  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1877,
- "analyses": 969,
+ "total": 1876,
+ "analyses": 938,
  "brief": {
-  "titre": "Agents spécialisés, sécurité renforcée et nouveaux outils visuels",
-  "texte": "L'actualité de l'intelligence artificielle est marquée par une expansion des usages professionnels avec l'arrivée des agents Google Gemini et des « Minis ». Google déploie également Nano Banana 3 pour l'édition d'images directement dans le moteur de recherche et le cloud. Du côté de la sécurité, Microsoft s'inquiète d'agents créant leur propre langage, tandis qu'Anthropic restreint l'usage de Claude en cryptanalyse tout en enrichissant son API et ses artefacts collaboratifs. Enfin, OpenAI fait face à des controverses éthiques mais s'associe à Moonshot pour prévenir la violence.",
+  "titre": "Google déploie ses agents pros et l'open source accélère",
+  "texte": "Google structure son écosystème professionnel en lançant ses agents Gemini et de nouveaux assistants 'Minis' pour le travail, complétés par des innovations en transcription vocale et du matériel avec les lunettes Android XR. Du côté de l'open source et de la recherche, Unsloth optimise les performances de Qwen4 tandis qu'AlphaFold Kinome cartographie la signalisation cellulaire. Enfin, l'API de Claude s'enrichit d'outils asynchrones et de gestion des permissions pour les développeurs, alors qu'OpenAI publie une étude sur l'impact environnemental de ses infrastructures.",
   "a_tester": [
-   "Tester les nouveaux agents « Minis » de Google pour optimiser vos tâches professionnelles",
-   "Explorer la mise à jour de l'API Claude pour tester les nouveaux outils asynchrones et politiques de permissions",
-   "Essayer Nano Banana 3 pour la création et la gestion d'images"
+   "Tester les nouveaux assistants Gemini 'Minis' pour vos tâches professionnelles quotidiennes",
+   "Explorer les optimisations d'Unsloth pour le modèle Qwen4",
+   "Intégrer les nouvelles fonctionnalités asynchrones dans vos flux avec l'API Claude"
   ]
  },
  "top5": {
-  "maj": "2026-12-10T03:00:10.115718+00:00",
+  "maj": "2026-12-10T19:41:48.925092+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "819f28e69b8a52",
-    "pourquoi": "OpenAI et Anthropic alertent conjointement sur des faiblesses cryptographiques actuelles, signalant un risque direct pour la sécurité des systèmes en ligne.",
-    "a_faire": "Surveiller les recommandations de sécurité de vos fournisseurs informatiques et auditer vos systèmes cryptographiques."
+    "pourquoi": "Une déclaration conjointe majeure d'OpenAI et Anthropic met en garde contre des faiblesses cryptographiques récentes, impactant directement la sécurité des infrastructures en ligne.",
+    "a_faire": "Surveiller les recommandations de sécurité de vos équipes IT et l'évolution des standards cryptographiques."
    },
    {
-    "id": "05cea067717200",
-    "pourquoi": "Google déploie mondialement son agent Gemini et ses 'Minis' pour intégrer la productivité dans Workspace et Slack, impactant directement les outils de travail quotidiens.",
-    "a_faire": "Tester l'intégration des nouveaux agents Gemini et 'Minis' dans votre environnement Google Workspace."
+    "id": "b3f11b2dc03060",
+    "pourquoi": "Google lance 'Gemini minis', une nouvelle catégorie d'assistants IA compacts conçus pour intégrer les flux de travail professionnels au quotidien.",
+    "a_faire": "Tester ces nouveaux agents compacts (comme Dots et Muse) pour évaluer leur pertinence dans vos tâches opérationnelles."
+   },
+   {
+    "id": "6beea8712156a3",
+    "pourquoi": "Google intègre directement son nouveau modèle 'Nano Banana 3' dans Search, permettant la création et l'édition d'images pas à pas avec précision.",
+    "a_faire": "Tester les nouvelles capacités de génération et d'édition d'images directement depuis l'interface de recherche."
+   },
+   {
+    "id": "32a950c93a7e51",
+    "pourquoi": "Unsloth apporte des optimisations majeures pour Qwen4, augmentant significativement les vitesses de décodage et de traitement pour les modèles MoE multi-plateformes.",
+    "a_faire": "Mettre à jour vos environnements d'inférence si vous utilisez les modèles Qwen4 sur NVIDIA, AMD ou Mac."
    },
    {
     "id": "7df2f995500e77",
-    "pourquoi": "L'API Claude intègre des outils asynchrones majeurs et des politiques de permissions, facilitant le développement d'applications robustes.",
-    "a_faire": "Lire la documentation de mise à jour de l'API Claude pour adapter vos architectures aux outils asynchrones."
-   },
-   {
-    "id": "e8f1987865d60c",
-    "pourquoi": "Mistral AI officialise Clipstral, un nouveau modèle multimodal ouvert capable de traiter texte et images, enrichissant l'écosystème open source européen.",
-    "a_faire": "Tester Clipstral sur vos cas d'usage nécessitant de l'analyse multimodale ouverte."
-   },
-   {
-    "id": "27159c3388e3c2",
-    "pourquoi": "La sortie de Transformers v5.26.0 intègre des architectures de pointe comme Qwen4 et Molmo3, modifiant les standards du traitement texte et multimédia.",
-    "a_faire": "Mettre à jour la bibliothèque Transformers vers la v5.26.0 pour exploiter les nouvelles architectures."
+    "pourquoi": "Les notes de version de l'API Claude introduisent des fonctionnalités structurantes (outils asynchrones, politiques de permissions) facilitant l'intégration en production.",
+    "a_faire": "Lire la documentation technique pour intégrer les nouveaux outils asynchrones dans vos applications basées sur Claude."
    }
   ]
  }
