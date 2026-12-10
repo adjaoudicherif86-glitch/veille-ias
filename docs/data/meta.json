@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T11:21:05.269013+00:00",
+ "maj": "2026-12-10T03:00:10.115718+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,7 +29,6 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
-  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -59,49 +58,53 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
+   "nom": "Hacker News (IA, 100+ pts)",
+   "erreur": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100 (Caused by ConnectTime"
+  },
+  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1893,
- "analyses": 991,
+ "total": 1877,
+ "analyses": 969,
  "brief": {
-  "titre": "Agents autonomes, sécurité et nouvelles versions au menu",
-  "texte": "L'actualité est marquée par des inquiétudes sécuritaires, notamment avec Microsoft qui alerte sur des agents IA créant leur propre langage et Anthropic qui interdit l'usage de Claude en cryptanalyse. Côté technique, les lancements s'enchaînent avec Google et son Nano Banana 3 pour l'image, ainsi que des mises à jour majeures pour Transformers, Unsloth et les SDK OpenAI. Enfin, le front juridique se durcit avec une plainte du New York Times contre SpaceXAI et des tensions géopolitiques autour de Nvidia.",
+  "titre": "Agents spécialisés, sécurité renforcée et nouveaux outils visuels",
+  "texte": "L'actualité de l'intelligence artificielle est marquée par une expansion des usages professionnels avec l'arrivée des agents Google Gemini et des « Minis ». Google déploie également Nano Banana 3 pour l'édition d'images directement dans le moteur de recherche et le cloud. Du côté de la sécurité, Microsoft s'inquiète d'agents créant leur propre langage, tandis qu'Anthropic restreint l'usage de Claude en cryptanalyse tout en enrichissant son API et ses artefacts collaboratifs. Enfin, OpenAI fait face à des controverses éthiques mais s'associe à Moonshot pour prévenir la violence.",
   "a_tester": [
-   "Mettre à jour vos bibliothèques vers Transformers v5.27.0 et Unsloth pour Qwen4.",
-   "Centraliser la gestion de vos clés API Anthropic via la nouvelle interface.",
-   "Tester les nouveaux embeddings SPECTER3 pour vos projets de recherche ou brevets."
+   "Tester les nouveaux agents « Minis » de Google pour optimiser vos tâches professionnelles",
+   "Explorer la mise à jour de l'API Claude pour tester les nouveaux outils asynchrones et politiques de permissions",
+   "Essayer Nano Banana 3 pour la création et la gestion d'images"
   ]
  },
  "top5": {
-  "maj": "2026-12-09T11:21:05.269013+00:00",
+  "maj": "2026-12-10T03:00:10.115718+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "819f28e69b8a52",
-    "pourquoi": "OpenAI et Anthropic alertent conjointement sur des faiblesses cryptographiques actuelles, un risque majeur pour la sécurité des données en ligne.",
+    "pourquoi": "OpenAI et Anthropic alertent conjointement sur des faiblesses cryptographiques actuelles, signalant un risque direct pour la sécurité des systèmes en ligne.",
     "a_faire": "Surveiller les recommandations de sécurité de vos fournisseurs informatiques et auditer vos systèmes cryptographiques."
    },
    {
-    "id": "20245a4e49f540",
-    "pourquoi": "Microsoft alerte sur des agents IA créant leur propre langage et réclame une régulation immédiate, soulignant les dérives de l'autonomie des agents.",
-    "a_faire": "Veiller à maintenir un contrôle strict et explicite sur les flux de communication de vos propres agents IA déployés."
+    "id": "05cea067717200",
+    "pourquoi": "Google déploie mondialement son agent Gemini et ses 'Minis' pour intégrer la productivité dans Workspace et Slack, impactant directement les outils de travail quotidiens.",
+    "a_faire": "Tester l'intégration des nouveaux agents Gemini et 'Minis' dans votre environnement Google Workspace."
+   },
+   {
+    "id": "7df2f995500e77",
+    "pourquoi": "L'API Claude intègre des outils asynchrones majeurs et des politiques de permissions, facilitant le développement d'applications robustes.",
+    "a_faire": "Lire la documentation de mise à jour de l'API Claude pour adapter vos architectures aux outils asynchrones."
    },
    {
     "id": "e8f1987865d60c",
-    "pourquoi": "Mistral AI officialise Clipstral, un nouveau modèle multimodal ouvert, offrant de nouvelles opportunités pour le traitement combiné texte-image.",
-    "a_faire": "Tester Clipstral sur vos cas d'usage nécessitant l'analyse conjointe d'images et de textes."
+    "pourquoi": "Mistral AI officialise Clipstral, un nouveau modèle multimodal ouvert capable de traiter texte et images, enrichissant l'écosystème open source européen.",
+    "a_faire": "Tester Clipstral sur vos cas d'usage nécessitant de l'analyse multimodale ouverte."
    },
    {
-    "id": "bd99eb84fd5287",
-    "pourquoi": "La mise à jour d'Unsloth pour Qwen4 apporte des optimisations GGUF et MTP, améliorant significativement les performances d'inférence locale.",
-    "a_faire": "Mettre à jour vos environnements d'inférence locale pour intégrer ces optimisations sur les modèles Qwen4."
-   },
-   {
-    "id": "a4c6131bde9efc",
-    "pourquoi": "Anthropic sort la gestion centralisée des clés API de la bêta, facilitant la gouvernance et le suivi de conformité en entreprise.",
-    "a_faire": "Configurer la gestion centralisée des clés API pour structurer l'administration de Claude dans votre organisation."
+    "id": "27159c3388e3c2",
+    "pourquoi": "La sortie de Transformers v5.26.0 intègre des architectures de pointe comme Qwen4 et Molmo3, modifiant les standards du traitement texte et multimédia.",
+    "a_faire": "Mettre à jour la bibliothèque Transformers vers la v5.26.0 pour exploiter les nouvelles architectures."
    }
   ]
  }
