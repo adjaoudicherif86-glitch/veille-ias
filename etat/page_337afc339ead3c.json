@@ -1,9 +1,15 @@
 {
  "url": "https://developers.openai.com/api/docs/changelog",
- "maj": "2026-12-11T10:14:43.457957+00:00",
+ "maj": "2026-12-12T05:53:11.802408+00:00",
  "lignes": [
   "Changelog",
   "December, 2026",
+  "GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API, you can send audio directly and ask about speech or other sounds without transcribing the recording first.",
+  "See how to migrate from GPT-6.2 Astra.",
+  "Use the video understanding tool (video_read) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect. It can revisit a segment to sample more frames or listen to the audio.",
+  "Persistent reasoning is now in beta in the Responses API. Give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work, and try another approach.",
+  "Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API. When these models use web search, they search a dedicated index of medical sources.",
+  "If your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output. Projects inherit the organization default unless you set a project override.",
   "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
   "Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of user-owned project API keys and service account API keys.",
   "Manage these settings through the Admin API, the OpenAI CLI, supported OpenAI SDKs, or the OpenAI Terraform provider.",

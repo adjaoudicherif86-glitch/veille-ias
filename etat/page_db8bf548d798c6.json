@@ -1,11 +1,13 @@
 {
  "url": "https://platform.claude.com/docs/en/release-notes/overview",
- "maj": "2026-12-11T10:14:43.457957+00:00",
+ "maj": "2026-12-12T05:53:11.802408+00:00",
  "lignes": [
   "Release notes",
   "Claude Platform release notes",
   "Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.",
   "The Claude Platform release notes list changes to the Claude API, the client SDKs, and the Claude Console, newest first.",
+  "December 11, 2026",
+  "- The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience.",
   "December 10, 2026",
   "- The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.",
   "December 9, 2026",
