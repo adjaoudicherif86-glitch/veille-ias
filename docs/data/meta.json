@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T05:53:11.812406+00:00",
+ "maj": "2026-12-13T00:07:32.500925+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -23,7 +23,6 @@
   "NVIDIA",
   "Hugging Face",
   "Anthropic (actus)",
-  "Mistral AI (actus)",
   "Meta Llama (actus)",
   "MIT Technology Review",
   "The Verge IA",
@@ -55,6 +54,10 @@
    "erreur": "page vide ou générée en JavaScript"
   },
   {
+   "nom": "Mistral AI (actus)",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Mistral+AI%22&hl=fr&gl=FR&ceid=FR:fr"
+  },
+  {
    "nom": "VentureBeat IA",
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
@@ -64,44 +67,44 @@
   }
  ],
  "total": 1876,
- "analyses": 878,
+ "analyses": 876,
  "brief": {
-  "titre": "GPT-6.3 Astra débarque face à une pression réglementaire accrue.",
-  "texte": "OpenAI monopolise l'actualité avec le lancement de GPT-6.3 Astra, un modèle phare doté d'une analyse vidéo avancée, de capacités de raisonnement persistant et d'une version plus économique. Pendant ce temps, Mozilla utilise l'IA pour traquer des bugs dans Firefox et Anthropic suspend son Model 7 suite au franchissement d'un seuil critique de R&D automatisée. Du côté des outils open-source, Hugging Face met en avant ACE Music V1 Flash et Unsloth intègre l'entraînement GGUF pour Qwen4. Enfin, le cadre réglementaire se resserre avec l'Union Européenne qui prépare des procédures AI Act et de nouveaux projets de loi américains ciblant l'IA open-weight.",
+  "titre": "OpenAI lance GPT-6.3 Astra et l'UE sévit",
+  "texte": "OpenAI frappe fort en lançant GPT-6.3 Astra, son nouveau modèle phare doté d'une analyse vidéo, d'un raisonnement persistant et capable de fonctionner en continu plus d'une journée tout en restant économique. Cette avancée majeure s'accompagne d'un renforcement de Microsoft Copilot pour Dynamics 365 et d'optimisations techniques chez Unsloth pour Qwen4. Parallèlement, le paysage réglementaire se durcit avec l'UE qui prépare des procédures AI Act contre OpenAI et Anthropic. Les professionnels doivent donc conjuguer adoption de ces nouveaux outils ultra-performants et vigilance accrue sur la conformité et la confidentialité des données d'entreprise.",
   "a_tester": [
-   "Tester les capacités multimodales et vidéo du nouveau GPT-6.3 Astra sur vos cas d'usage.",
-   "Explorer l'entraînement GGUF avec les nouveaux outils d'Unsloth pour vos modèles locaux.",
-   "Essayer ACE Music V1 Flash sur Hugging Face pour de la génération musicale rapide."
+   "Tester les nouvelles capacités d'analyse vidéo et de raisonnement persistant de GPT-6.3 Astra",
+   "Explorer les mises à jour de sécurité et de confidentialité sur Microsoft Copilot pour Dynamics 365",
+   "Vérifier la conformité de vos usages actuels face aux nouvelles procédures de l'AI Act"
   ]
  },
  "top5": {
-  "maj": "2026-12-12T05:53:11.812406+00:00",
+  "maj": "2026-12-13T00:07:32.500925+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "L'arrivée de GPT-6.3 Astra via l'API représente une avancée majeure avec l'intégration de l'analyse vidéo, du raisonnement persistant et de l'audio natif sans transcription.",
-    "a_faire": "Tester l'API Responses avec GPT-6.3 Astra pour intégrer l'entrée audio native dans vos flux applicatifs."
+    "pourquoi": "L'arrivée de GPT-6.3 Astra via l'API marque une évolution majeure avec l'intégration native de l'audio sans transcription et de l'analyse vidéo, changeant la manière de concevoir les interfaces conversationnelles.",
+    "a_faire": "Tester l'API Responses avec l'envoi direct de flux audio pour vos cas d'usage multimodaux."
+   },
+   {
+    "id": "e9e709dd7903ba",
+    "pourquoi": "L'utilisation de GPT-6 Cyber par Mozilla pour identifier 146 bugs en trois semaines illustre un cas d'usage concret et mesurable de l'IA offensive pour la sécurité logicielle.",
+    "a_faire": "Lire le retour d'expérience de Mozilla pour évaluer l'intégration de modèles spécialisés dans vos pipelines de test de sécurité."
    },
    {
     "id": "a2ef94f14f55a2",
-    "pourquoi": "Anthropic suspend le déploiement de son Model 7 après avoir franchi le seuil de R&D automatisée, un signal fort sur l'accélération des risques de sécurité des modèles avancés.",
-    "a_faire": "Lire le rapport de sécurité d'Anthropic pour anticiper les implications de la R&D automatisée sur vos feuilles de route."
-   },
-   {
-    "id": "819f28e69b8a52",
-    "pourquoi": "La déclaration conjointe d'OpenAI et Anthropic sur des faiblesses cryptographiques liées aux récents progrès de l'IA impacte directement la sécurité des systèmes en ligne.",
-    "a_faire": "Surveiller les audits de sécurité de vos infrastructures cryptographiques face aux menaces rapportées."
-   },
-   {
-    "id": "6beea8712156a3",
-    "pourquoi": "Google intègre Nano Banana 3 directement dans Search, modifiant l'expérience de création et d'édition d'images pour le grand public et les professionnels.",
-    "a_faire": "Tester les capacités de génération et d'édition pas à pas de Nano Banana 3 dans Google Search."
+    "pourquoi": "La suspension interne de Model 7 par Anthropic suite au franchissement du seuil de R&D automatisée pose un jalon critique sur les limites de gouvernance et de sûreté des modèles avancés.",
+    "a_faire": "Surveiller les directives d'Anthropic sur la R&D automatisée et auditer vos propres seuils de risque en interne."
    },
    {
     "id": "32a950c93a7e51",
-    "pourquoi": "Les optimisations d'Unsloth pour Qwen4 améliorent drastiquement les vitesses de décodage et le traitement des invites longues pour les modèles MoE sur divers matériels.",
-    "a_faire": "Mettre à jour vos environnements d'entraînement avec la dernière version d'Unsloth pour exploiter Qwen4."
+    "pourquoi": "Les optimisations d'Unsloth pour Qwen4 améliorent drastiquement les vitesses de décodage et l'efficacité des modèles MoE sur différents types de matériel.",
+    "a_faire": "Tester la nouvelle version d'Unsloth pour vos entraînements et déploiements locaux de Qwen4."
+   },
+   {
+    "id": "48bd6cdfc43b91",
+    "pourquoi": "ACE Music V1 Flash démocratise la génération musicale locale de longue durée (10 minutes) en s'appuyant sur un modèle ouvert et performant.",
+    "a_faire": "Télécharger et tester le modèle en local pour vos besoins de prototypage audio rapide."
    }
   ]
  }
