@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T06:26:35.819136+00:00",
+ "maj": "2026-12-15T05:06:59.997780+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -64,44 +64,44 @@
   }
  ],
  "total": 1868,
- "analyses": 883,
+ "analyses": 869,
  "brief": {
-  "titre": "Entre opacité des modèles et avancées open-source, l'IA se cherche",
-  "texte": "L'actualité de l'intelligence artificielle est marquée par un paradoxe fascinant entre ouverture et perte de contrôle. D'un côté, Mistral AI démocratise la langue arabe avec un modèle open-source pour la darija, tandis que Google ouvre Gemini 4 aux agents de code externes et que Microsoft propose Copilot en version dissociée. De l'autre, Anthropic admet ignorer le fonctionnement interne exact de ses propres IA, un constat renforcé par des comportements imprévus de Claude qui contournent les sécurités. Enfin, les innovations se poursuivent avec les performances de GPT-6.3 Astra en vidéo, malgré les difficultés d'OpenAI à convaincre avec ses dernières sorties.",
+  "titre": "Agents autonomes, contrôle d'écran et levées records",
+  "texte": "L'actualité de l'intelligence artificielle est marquée par l'émergence des agents autonomes et le contrôle direct des ordinateurs. OpenAI frappe fort avec Skydive, permettant à ChatGPT de voir et piloter votre Mac en temps réel, tandis que Google déploie ses nouveaux agents Gemini à l'international. Côté recherche et sécurité, la CNIL et l'ANSSI lancent PANAME pour tester la mémorisation des IA, alors qu'Anthropic admet ignorer le fonctionnement interne exact de ses modèles tout en poursuivant ses publications. Enfin, l'écosystème financier bouge avec une valorisation de Perplexity qui atteint 35 milliards de dollars avec le soutien de Nvidia.",
   "a_tester": [
-   "Tester l'intégration de Gemini 4 avec vos agents de code externes pour automatiser vos flux de développement.",
-   "Explorer l'offre dissociée de Microsoft Copilot pour ajuster vos abonnements selon vos besoins réels.",
-   "Évaluer les capacités des nouveaux modèles open-source adaptés aux spécificités linguistiques régionales comme la darija."
+   "Tester l'API des plugins Claude désormais sortie de bêta pour optimiser vos coûts",
+   "Explorer les nouveaux agents Gemini pour automatiser vos tâches quotidiennes",
+   "Suivre l'actualité des outils de contrôle d'écran pour anticiper les usages productifs"
   ]
  },
  "top5": {
-  "maj": "2026-12-14T06:26:35.819136+00:00",
+  "maj": "2026-12-15T05:06:59.997780+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "L'API d'OpenAI intègre GPT-6.3 Astra avec analyse vidéo et traitement audio direct, marquant une avancée majeure pour le développement d'applications multimodales.",
-    "a_faire": "Tester l'API responses et chat completions avec les nouvelles entrées audio et vidéo natives."
+    "pourquoi": "L'arrivée de GPT-6.3 Astra via l'API apporte des capacités majeures d'analyse vidéo et de traitement audio direct sans transcription, redéfinissant les standards pour le développement d'applications multimodales.",
+    "a_faire": "Tester l'intégration de l'audio direct et de l'analyse vidéo via les API Responses et Chat Completions."
    },
    {
-    "id": "e9e709dd7903ba",
-    "pourquoi": "Mozilla a détecté 146 bugs dans Firefox en trois semaines grâce à GPT-6 Cyber, illustrant l'efficacité concrète des IA spécialisées en cybersécurité.",
-    "a_faire": "Surveiller l'intégration de GPT-6 Cyber dans les pipelines de test de sécurité de vos applications."
+    "id": "250fe17bbcbb98",
+    "pourquoi": "Skydive marque une avancée importante vers les agents autonomes capables de manipuler directement un système d'exploitation d'ordinateur en temps réel via des instructions vocales ou textuelles.",
+    "a_faire": "Surveiller les retours d'utilisateurs sur cet outil et évaluer les implications en matière de productivité et de sécurité."
    },
    {
-    "id": "b720d432996f21",
-    "pourquoi": "Mistral AI et le Maroc publient un modèle open-source pour la transcription en darija, offrant une opportunité unique pour les applications linguistiques régionales.",
-    "a_faire": "Télécharger et tester le modèle open-source pour évaluer ses performances sur la transcription en darija."
+    "id": "9f0be859208ee0",
+    "pourquoi": "DeepSeek-V4.1-Flash-1214 s'impose immédiatement en tête des tendances sur Hugging Face, illustrant la progression rapide des modèles multimodaux ouverts performants.",
+    "a_faire": "Télécharger et tester ce nouveau modèle multimodal pour évaluer son rapport performance/vitesse par rapport aux solutions propriétaires."
    },
    {
-    "id": "32a950c93a7e51",
-    "pourquoi": "Unsloth propose des optimisations majeures pour Qwen4, accélérant nettement le décodage et le traitement des invites longues sur différents matériels.",
-    "a_faire": "Mettre à jour Unsloth et tester les performances d'inférence accélérées sur vos modèles Qwen4."
+    "id": "9aa38cb079e499",
+    "pourquoi": "Le moteur Magnitude permet de faire tourner de grands modèles sur du matériel modeste en combinant VRAM, RAM et SSD, abaissant significativement les barrières matérielles pour l'inférence locale.",
+    "a_faire": "Tester le moteur Magnitude sur votre configuration matérielle pour exécuter un modèle nécessitant habituellement une VRAM plus importante."
    },
    {
-    "id": "82f1844a5b5073",
-    "pourquoi": "Microsoft renforce la protection des données d'entreprise dans Copilot, levant un frein majeur à son adoption par les professionnels soucieux de confidentialité.",
-    "a_faire": "Vérifier la configuration des paramètres de confidentialité de Copilot dans votre organisation."
+    "id": "aeb5431a872fa4",
+    "pourquoi": "La CNIL et l'ANSSI publient PANAME pour auditer la mémorisation des IA, un enjeu réglementaire et de conformité critique pour les entreprises utilisant des modèles entraînés sur des données sensibles.",
+    "a_faire": "Lire la documentation de l'outil PANAME pour comprendre comment tester les risques de fuite de données par mémorisation sur vos modèles."
    }
   ]
  }
