@@ -1,9 +1,12 @@
 {
  "url": "https://developers.openai.com/api/docs/changelog",
- "maj": "2026-12-16T15:23:35.866052+00:00",
+ "maj": "2026-12-16T23:02:59.593664+00:00",
  "lignes": [
   "Changelog",
   "December, 2026",
+  "Use an Admin API key to list the webhook event types available to your organization, create an endpoint, and send a test event. Check status_code to see how your server responded. The test can return success: true even if your server returned HTTP 500.",
+  "The self-serve fine-tuning API shut down. You can no longer create jobs or retrieve job history. Use GET /v1/models to find fine-tuned models your project can access. You can still use each one for inference until its base model shuts down.",
+  "In the Agents API public beta, you can set an outcome to have a separate evaluator check the agent’s work. Send agent.session.input.set_outcome with your criteria in outcome.input. With outcome.max_iterations set to 2, the agent gets one revision and a second check if the first verdict is needs_revision.",
   "GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API, you can send audio directly and ask about speech or other sounds without transcribing the recording first.",
   "See how to migrate from GPT-6.2 Astra.",
   "Use the video understanding tool (video_read) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect. It can revisit a segment to sample more frames or listen to the audio.",

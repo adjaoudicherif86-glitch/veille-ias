@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T15:23:35.874735+00:00",
+ "maj": "2026-12-16T23:02:59.600827+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,6 +29,7 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
+  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -58,48 +59,49 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
-   "nom": "Hacker News (IA, 100+ pts)",
-   "erreur": "502 Server Error: Bad Gateway for url: https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100"
-  },
-  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1929,
- "analyses": 835,
+ "total": 1950,
+ "analyses": 833,
  "brief": {
-  "titre": "Agents autonomes, nouveaux modèles et contrôle en temps réel",
-  "texte": "L'actualité de l'intelligence artificielle est marquée par une accélération spectaculaire des capacités des agents et des modèles de pointe. OpenAI dévoile Skydive, permettant à ChatGPT de voir et contrôler un Mac en temps réel, tandis que Google DeepMind renforce ses capacités décisionnelles et musicales avec Gemini Decision 2 et Lyria 4. Du côté de l'open source et des infrastructures, Nvidia lance son premier modèle de décision aux poids ouverts et Unsloth intègre DeepSeek-V4.1-Flash. Enfin, les développeurs profitent de mises à jour majeures sur les API de Claude et OpenAI pour sécuriser et tracer leurs déploiements.",
+  "titre": "Modèles massifs, IA open source et cybersécurité au premier plan",
+  "texte": "L'actualité est marquée par des annonces d'envergure, entre l'arrivée du modèle ouvert Amazon Ergo et l'offensive de Google sur la cybersécurité avec Titanium et Gemini Titanium. Les chercheurs bénéficient de nouvelles avancées avec Gemini 4 et Lyria 4 pour la musique, tandis que l'IA locale progresse grâce à Unsloth et Loyal 6GB. Côté robotique, OpenAI relance les discussions avec Skydive, malgré des poursuites judiciaires de plusieurs États américains et des mesures de contrôle dans les écoles.",
   "a_tester": [
-   "Tester le contrôle en temps réel de votre poste de travail avec les nouvelles interfaces type Skydive.",
-   "Explorer les nouveautés des API Claude pour améliorer le traçage et la sécurité de vos agents.",
-   "Intégrer les derniers modèles de décision et optimiser vos flux de recherche scientifique avec Gemini."
+   "Tester les performances du nouveau modèle ouvert Amazon Ergo",
+   "Explorer l'intégration de DeepSeek-V4.1-Flash avec Unsloth pour l'IA locale",
+   "Examiner les options de désactivation de l'IA de recherche pour les environnements scolaires"
   ]
  },
  "top5": {
-  "maj": "2026-12-16T03:44:01.655571+00:00",
+  "maj": "2026-12-16T23:02:59.600827+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "Sortie majeure d'OpenAI avec GPT-6.3 Astra, introduisant l'analyse vidéo, le raisonnement persistant et l'audio natif via l'API.",
-    "a_faire": "Tester l'API Réponses et Chat Completions avec GPT-6.3 Astra pour intégrer ses nouvelles capacités multimodales dans vos flux de développement."
+    "pourquoi": "L'arrivée de GPT-6.3 Astra via l'API marque une avancée majeure avec l'intégration native de l'analyse vidéo et du traitement audio direct sans transcription.",
+    "a_faire": "Tester l'API Chat Completions / Responses avec vos flux audio et vidéo pour évaluer les gains de performance."
    },
    {
     "id": "250fe17bbcbb98",
-    "pourquoi": "Skydive d'OpenAI permet à ChatGPT d'observer et de contrôler un Mac en temps réel, ouvrant de nouvelles perspectives d'automatisation des tâches.",
-    "a_faire": "Surveiller les retours d'utilisation et tester l'outil pour automatiser des workflows complexes sur macOS."
+    "pourquoi": "Skydive d'OpenAI introduit un contrôle direct et en temps réel de l'interface Mac par ChatGPT, ouvrant la voie à l'automatisation avancée de tâches sur poste de travail.",
+    "a_faire": "Surveiller les retours d'utilisateurs sur cet outil de contrôle d'ordinateur pour anticiper les cas d'usage en entreprise."
+   },
+   {
+    "id": "cf4bb5bd686394",
+    "pourquoi": "Amazon entre dans la cour des très grands modèles ouverts avec Ergo (1,1 000 milliards de paramètres), modifiant le paysage des LLM open-weight pour les acteurs du cloud.",
+    "a_faire": "Lire la documentation technique d'Amazon Ergo pour évaluer sa pertinence dans une démarche d'hébergement interne."
+   },
+   {
+    "id": "65f327356e0e10",
+    "pourquoi": "Le modèle 'Loyal 6GB' utilise des poids ternaires pour compresser un modèle de 27B à seulement 6 Go, rendant l'IA locale beaucoup plus accessible sur du matériel standard.",
+    "a_faire": "Télécharger et tester ce modèle ternaire sur une configuration locale pour mesurer la préservation des performances."
    },
    {
     "id": "9f0be859208ee0",
-    "pourquoi": "DeepSeek-V4.1-Flash-1214 s'impose en tête sur Hugging Face avec des performances multimodales de pointe.",
-    "a_faire": "Évaluer les performances de ce nouveau modèle sur vos cas d'usage multimodaux (image-texte)."
-   },
-   {
-    "id": "55b1cb68fa1c9a",
-    "pourquoi": "Les nouvelles fonctionnalités de l'API Claude (traçage étendu, agents managés et serveurs MCP) renforcent la gouvernance des applications d'IA.",
-    "a_faire": "Lire la documentation technique de mise à jour pour auditer la traçage et la sécurité de vos agents Claude actuels."
+    "pourquoi": "La sortie de DeepSeek-V4.1-Flash-1214 s'impose immédiatement en tête des tendances sur Hugging Face grâce à ses performances multimodales accrues.",
+    "a_faire": "Tester le modèle DeepSeek-V4.1-Flash-1214 sur Hugging Face pour vos cas d'usage multimodaux (image-texte)."
    }
   ]
  }

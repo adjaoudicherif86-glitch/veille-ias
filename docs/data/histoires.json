@@ -1,7 +1,1651 @@
 {
- "maj": "2026-12-16T15:23:35.874509+00:00",
+ "maj": "2026-12-16T23:02:59.600646+00:00",
  "regles": 2,
  "histoires": [
+  {
+   "id": "h_16baf84ddd",
+   "titre": "Mise à jour v2.11.0 du SDK Anthropic",
+   "resume": "Le SDK d'Anthropic progresse avec la stabilisation d'OpenTelemetry, l'arrivée d'un SDK Rust en bêta publique, l'intégration d'un compte de connexion SSO et des améliorations continues de traçage et de sécurité.",
+   "creee": "2026-11-19T23:03:26.698196+00:00",
+   "maj": "2026-12-16T23:02:59.593664+00:00",
+   "episodes": [
+    {
+     "id": "3fa84539955afe",
+     "date": "2026-11-19T19:14:21+00:00",
+     "titre": "SDK Anthropic v2.11.0",
+     "neuf": "",
+     "fil": "Mise à jour du SDK Anthropic v2.11.0",
+     "source": "SDK Anthropic",
+     "lien": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "fc6eacda44e2af",
+     "date": "2026-11-23T20:13:53.888683+00:00",
+     "titre": "Anthropic annonce la dépréciation de Claude Opus 4.5 et lance EFS",
+     "neuf": "Officialisation de la dépréciation de Claude Opus 4.5 et lancement des Enterprise Frontier Safeguards (EFS).",
+     "fil": "Même sujet sur la mise à jour du SDK Anthropic et la dépréciation d'Opus 4.5.",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "387be9e13761e4",
+     "date": "2026-11-25T14:22:11.116558+00:00",
+     "titre": "Anthropic ajoute des codes d'erreur structurés au SDK Claude",
+     "neuf": "Le SDK de l'API Claude intègre des codes d'erreur structurés et des classes d'exception pour faciliter la gestion des pannes.",
+     "fil": "Mises à jour et SDK d'Anthropic",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "562a23b32bad32",
+     "date": "2026-12-01T02:02:31.705259+00:00",
+     "titre": "Notes de version Claude API : nouveautés Analytics, Compliance et modèles",
+     "neuf": "L'API Claude s'enrichit de nouvelles options Enterprise, de suivi de conformité et de la suppression de modèles obsolètes.",
+     "fil": "notes de version et mises à jour de l'API Claude",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "f7a2ace1060708",
+     "date": "2026-12-04T01:04:57.232898+00:00",
+     "titre": "Anthropic lance son fournisseur Terraform en version bêta",
+     "neuf": "Anthropic lance un fournisseur Terraform en version bêta pour gérer ses ressources.",
+     "fil": "Mises à jour du SDK et outils de gestion Anthropic",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a4c6131bde9efc",
+     "date": "2026-12-08T23:33:22.289051+00:00",
+     "titre": "Anthropic sort la gestion centralisée des clés API de la bêta",
+     "neuf": "La gestion centralisée des clés API passe en version stable avec des clés multi-organisations.",
+     "fil": "Sortie de bêta de la gestion centralisée des clés API Anthropic",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "1a665249d64df6",
+     "date": "2026-12-11T10:14:43.457957+00:00",
+     "titre": "Notes de version API Claude : nouveaux suivis de requêtes et sortie de bêta du Security Center",
+     "neuf": "L'API Claude ajoute des suivis de requêtes pour les lots de messages et officialise la sortie de bêta du Security Center.",
+     "fil": "Mise à jour et nouvelles fonctionnalités de l'API Claude",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "004bc5f98ed8b9",
+     "date": "2026-12-12T05:53:11.802408+00:00",
+     "titre": "Mise à jour de l'API Claude : suppression de projets et de fichiers",
+     "neuf": "L'API de conformité d'Anthropic permet désormais de supprimer des projets et leurs fichiers associés ainsi que les sessions distantes.",
+     "fil": "Mises à jour de l'API et du SDK Anthropic",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "c1e663becafd83",
+     "date": "2026-12-15T05:06:59.986974+00:00",
+     "titre": "API des plugins Claude sortie de bêta et nouvelles analyses de coûts",
+     "neuf": "L'API des plugins d'Anthropic sort de bêta et l'API d'analyse intègre le suivi par projet.",
+     "fil": "API des plugins d'Anthropic et analyses de coûts",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "55b1cb68fa1c9a",
+     "date": "2026-12-16T03:44:01.646062+00:00",
+     "titre": "Mises à jour de l'API Claude : traçage étendu et sécurité des agents",
+     "neuf": "L'API Claude renforce son traçage OpenTelemetry et durcit la sécurité de ses bacs à sable cloud.",
+     "fil": "Mises à jour de l'API Claude (traçage et bacs à sable)",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "d2903ba6fd34eb",
+     "date": "2026-12-16T23:02:59.593664+00:00",
+     "titre": "Mises à jour API Claude : OpenTelemetry stable, SDK Rust et SSO",
+     "neuf": "Anthropic stabilise OpenTelemetry, lance un SDK Rust en bêta publique et introduit la connexion SSO.",
+     "fil": "Mêmes mises à jour de l'API et du SDK Anthropic",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ],
+   "audit": {
+    "le": "2026-12-13",
+    "n": 8,
+    "echec": true
+   }
+  },
+  {
+   "id": "h_7364c62ef1",
+   "titre": "Mises à jour du SDK OpenAI",
+   "resume": "Le SDK OpenAI continue de se mettre à jour régulièrement, atteignant la version 3.72.0 avec l'introduction du support pour les statuts, commandes et événements de sessions d'agents.",
+   "creee": "2026-11-17T23:30:11.822089+00:00",
+   "maj": "2026-12-16T22:29:46+00:00",
+   "episodes": [
+    {
+     "id": "3eb5940aa6de39",
+     "date": "2026-11-17T22:42:56+00:00",
+     "titre": "SDK OpenAI v3.54.0",
+     "neuf": "Publication de la version 3.54.0 du SDK OpenAI intégrant les événements de budget pour Managed Agents.",
+     "fil": "Notes de version du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.54.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "203a00f51b6711",
+     "date": "2026-11-18T05:21:54+00:00",
+     "titre": "Mise à jour du SDK OpenAI v3.55.0 avec support MCP",
+     "neuf": "Le SDK OpenAI est mis à jour en version v3.55.0 avec l'ajout de la configuration de serveurs Live MCP.",
+     "fil": "même SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a856e30c624783",
+     "date": "2026-11-19T20:56:27+00:00",
+     "titre": "SDK OpenAI v3.56.0",
+     "neuf": "Publication du SDK OpenAI v3.56.0 intégrant gpt-live-1.1 parmi les choix de modèles Live.",
+     "fil": "Mise à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "d0d254836794d2",
+     "date": "2026-11-20T01:27:57+00:00",
+     "titre": "Mise à jour du SDK OpenAI avec le support de Live WebRTC",
+     "neuf": "La version 3.57.0 du SDK OpenAI intègre le support du mode Live WebRTC standby.",
+     "fil": "même SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "f72cfee8c62d97",
+     "date": "2026-11-23T19:00:21+00:00",
+     "titre": "SDK OpenAI v3.58.0",
+     "neuf": "Publication de la version v3.58.0 du SDK OpenAI avec la gestion des limites de dépenses des sessions d'agents.",
+     "fil": "Mise à jour du SDK OpenAI v3.58.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "6a649a7b920d38",
+     "date": "2026-11-24T19:18:59+00:00",
+     "titre": "Sortie du SDK OpenAI v3.59.0 avec support de modèles santé",
+     "neuf": "Le SDK OpenAI passe en version 3.59.0 en introduisant des identifiants pour des modèles de santé et des renforcements de sécurité.",
+     "fil": "mises à jour successives du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "677adf806e7711",
+     "date": "2026-11-26T07:09:55+00:00",
+     "titre": "Sortie du SDK OpenAI v3.60.0 avec alertes de dépenses",
+     "neuf": "Sortie de la version 3.60.0 du SDK OpenAI intégrant des alertes de dépenses et la compaction des réponses.",
+     "fil": "même version du SDK OpenAI avec l'arrivée de la mise à jour v3.60.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "09055831d39ae8",
+     "date": "2026-11-30T21:21:41+00:00",
+     "titre": "Sortie de la version 3.61.0 du SDK OpenAI",
+     "neuf": "Sortie du SDK OpenAI v3.61.0 qui déprécie Evals et les références de prompts tout en corrigeant des bugs.",
+     "fil": "nouvelle version du SDK OpenAI v3.61.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "e2f557dbb8265c",
+     "date": "2026-12-01T22:57:00+00:00",
+     "titre": "SDK OpenAI v3.62.0",
+     "neuf": "Le SDK OpenAI passe à la version 3.62.0 en introduisant des alertes de santé et la récupération de notifications.",
+     "fil": "Mise à jour suivante du SDK OpenAI avec la version 3.62.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "e969c32fe92ecc",
+     "date": "2026-12-03T05:40:40+00:00",
+     "titre": "SDK OpenAI v3.63.0",
+     "neuf": "Sortie de la version v3.63.0 du SDK OpenAI introduisant des limites de dépenses mensuelles par clé de projet.",
+     "fil": "Même suite des versions du SDK OpenAI avec la sortie de la v3.63.0.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "eaf2b11d7b24a7",
+     "date": "2026-12-05T04:19:10+00:00",
+     "titre": "Sortie du SDK OpenAI v3.65.0 avec suivi des coûts par fenêtre",
+     "neuf": "Sortie du SDK OpenAI v3.65.0 introduisant le suivi et le regroupement des coûts par fenêtre de complétion.",
+     "fil": "Même évolution du SDK OpenAI.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "dcbacd390201f8",
+     "date": "2026-12-07T20:09:43+00:00",
+     "titre": "Sortie du SDK OpenAI v3.66.0 avec options de modération et suivi des sous-agents",
+     "neuf": "Sortie de la version v3.66.0 du SDK OpenAI intégrant le suivi des sous-agents et de nouvelles options de modération.",
+     "fil": "Mises à jour successives du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "10efd8d8dc7922",
+     "date": "2026-12-12T04:27:21+00:00",
+     "titre": "Mise à jour SDK OpenAI v3.68.0 : support des sessions d'agents",
+     "neuf": "Le SDK OpenAI passe à la version 3.68.0 avec l'introduction officielle du support de l'expiration des sessions d'agents.",
+     "fil": "Mises à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "01647c946a7561",
+     "date": "2026-12-14T22:08:00+00:00",
+     "titre": "Mise à jour du SDK OpenAI v3.69.1",
+     "neuf": "Sortie de la version 3.69.1 apportant des corrections de bugs mineurs et des améliorations internes.",
+     "fil": "Mise à jour v3.69.1 du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "d3844b1a2df36b",
+     "date": "2026-12-16T01:52:35+00:00",
+     "titre": "Sortie du SDK OpenAI v3.70.0 avec support du modèle gpt-6.3-astra-law",
+     "neuf": "Le SDK OpenAI passe à la version 3.70.0 en ajoutant le support du modèle gpt-6.3-astra-law et la gestion des budgets de session.",
+     "fil": "Sortie du SDK OpenAI v3.70.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "77b8591c3e5ef6",
+     "date": "2026-12-16T22:29:46+00:00",
+     "titre": "SDK OpenAI v3.72.0",
+     "neuf": "Sortie du SDK OpenAI v3.72.0 avec l'exposition des statuts et commandes de sessions d'agents.",
+     "fil": "Mêmes mises à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 9
+   }
+  },
+  {
+   "id": "h_c5fc128ee6",
+   "titre": "Amazon lance son premier modèle open-weight Ergo",
+   "resume": "Amazon accélère sa stratégie dans l'IA avec son modèle open-weights Ergo, doté de 1,1 000 milliards de paramètres, s'inscrivant dans le tournant amorcé lors d'AWS re:Invent.",
+   "creee": "2026-12-01T22:38:15.643309+00:00",
+   "maj": "2026-12-16T21:12:53+00:00",
+   "episodes": [
+    {
+     "id": "ebe2cd2d1e1101",
+     "date": "2026-11-23T19:59:25+00:00",
+     "titre": "En tendance sur Hugging Face : Amazon-FMR/Ergo",
+     "neuf": "Le modèle Ergo d'Amazon fait son apparition sur Hugging Face dans les tendances.",
+     "fil": "publication du modèle Ergo d'Amazon sur Hugging Face",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/Amazon-FMR/Ergo",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "29f10c4b1dcc74",
+     "date": "2026-12-01T17:35:00+00:00",
+     "titre": "Amazon lance son modèle d'IA open-weight Ergo",
+     "neuf": "Officialisation d'Ergo, présenté comme le modèle open-weight le plus performant d'Amazon à ce jour.",
+     "fil": "lancement du modèle open-weight Ergo d'Amazon",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjhaTEkxMUtKTG4wS1lrdDY0T3JXNEdfNWFYak53dlZUUTljaWdBcEI3UXhGRnNYczg5dEo4WGk3c0VXaVkyMnNSR0ZMM1VqbW9zVnhzeDJkbUhybV9BQ2FoRWdRaFozajJoRXlVRXJYV2Y3TFR4cFNDQm5aU3dqWDN4cTRoeGZGUk9xUUZsRklLdGMzdVJZRk9ZdDc0bTg?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "34c5bbb61c7db5",
+     "date": "2026-12-01T17:45:00+00:00",
+     "titre": "Amazon lance son premier modèle open-weight, Ergo, pour les entreprises",
+     "neuf": "Amazon entre sur le marché des modèles à poids ouverts avec Ergo.",
+     "fil": "Lancement du premier modèle open-weight Ergo par Amazon",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a9fc83b57a505e",
+     "date": "2026-12-01T17:45:01+00:00",
+     "titre": "Amazon lance un modèle d'IA à poids ouverts",
+     "neuf": "Amazon diversifie son offre avec un nouveau modèle open-weights.",
+     "fil": "Lancement du modèle à poids ouverts Ergo par Amazon",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "906917c2395fe7",
+     "date": "2026-12-01T21:01:31+00:00",
+     "titre": "Amazon lance un nouveau modèle d'IA open-weight et une puce plus rapide",
+     "neuf": "Amazon complète le lancement de son modèle Ergo par la présentation d'une nouvelle puce plus rapide lors de sa conférence annuelle.",
+     "fil": "Mêmes annonces de modèles open-weight et de puces par Amazon lors de sa conférence",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ebeb679bcc4e3f",
+     "date": "2026-12-01T22:04:07+00:00",
+     "titre": "AWS re:Invent 2026 : Amazon repense son infonuagique pour l’ère des agents d’intelligence artificielle - Mon Carnet – de l'actualité numérique",
+     "neuf": "Amazon réorganise son infonuagique autour de ses nouvelles solutions d'IA lors de l'événement AWS re:Invent.",
+     "fil": "Même stratégie cloud d'Amazon pour l'ère des agents",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTkVEYU1CbFpSMHR6TUpLR056VGRTUjZIa2pkeWpISWJEd0Z4amlZQ2FlVVFHWEZJbUtkMUpFNWRHdXc3UWRkSmRkZGY2Mm9zWFBYLWpRMXRETTNQMktiVlZjM09RTDZqZFgyQ05ueGZjbGotZ0VHcmpTZWNISkJaSndELV9ZSVdmSmRYRnlpS3I3bmpUajZvNmcwMjRja0E0TUlUUnF3VEdVYVJaY2MzNjYwSmhaR1Q2MDFHanhEcWRIUkFMTkFoWjlHQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3faeb77312d283",
+     "date": "2026-12-02T10:08:14+00:00",
+     "titre": "Amazon se relance dans la course aux modèles d'IA après un big bang interne - Les Echos",
+     "neuf": "La presse revient sur le « big bang interne » ayant poussé Amazon à se relancer agressivement dans la course aux modèles d'IA.",
+     "fil": "Stratégie globale d'Amazon et de ses modèles d'IA",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTHpoOGEyQ0JsUENnSFNrZ3drWXAxSGhpSTlFQ2xfSnBOWlFiSHdqbzFvaGozLUctUTlJR1hhdW9xanEwc3lBc3dmNno3elo1NnViUmJzemJVajByTzZhMUtRYnRNZEpMQnI1dEhKSFhucG5HRU1vbDhkRXoyRlQ1NHdWUzhZQ0Q3ajRxMmIwbUZKeFZ2eXhEeDdqbS1Ra0ZxdWFBNTJtSmFCdTMya2s4RGlSck9vanN2U0JFSWFFTTZQVU9OTnc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "cf4bb5bd686394",
+     "date": "2026-12-16T21:12:53+00:00",
+     "titre": "Amazon lance Amazon Ergo, son premier modèle d'IA ouvert de 1,1 000 milliards de paramètres",
+     "neuf": "Amazon détaille son modèle ouvert Ergo doté de 1,1 000 milliards de paramètres.",
+     "fil": "Même lancement du modèle ouvert Ergo d'Amazon",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnNwUTRQR2NQMFdmUUVxZzFiY3ZUdU54ZmFjdWJaakZ2NTVzSGtxYURyQnVkVFhpUlBkT2pzMFM4SFd4WFVKdVZwMER6MHRXd1pxUjJWSHdlZ0xuVkhocnFEZmRaTWVWS0lORGI1RTNnc1ppcklOUlpEU3dSS1hBXw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "amazon"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 8,
+    "echec": true
+   }
+  },
+  {
+   "id": "h_cf4dd9c401",
+   "titre": "Des États américains intentent des poursuites contre OpenAI",
+   "resume": "OpenAI et d'autres laboratoires font face à une offensive judiciaire coordonnée d'États américains s'appuyant sur des lois de négligence et d'activité ultra-dangereuse pour exiger une surveillance de sécurité.",
+   "creee": "2026-10-21T08:48:34.440401+00:00",
+   "maj": "2026-12-16T21:10:09+00:00",
+   "episodes": [
+    {
+     "id": "6d73c7f8c35ea2",
+     "date": "2026-10-20T18:15:59+00:00",
+     "titre": "Des États américains intentent des poursuites contre OpenAI",
+     "neuf": "",
+     "fil": "les poursuites judiciaires intentées par des États américains contre OpenAI",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzlJb1RCQXhXaWpJR1BwalZOSlhBZXZBel93Vm5hU3pOTm9qbWpBMmxYN0hpLTR3TWY4NmM3enBVV09HdGZ2Smo4T202TDNDeUhlak1aVG9LelhwMXFOR3J4dTdYTWMzWkVEZkdDQU1Fa3M0dko3QUlRbHo5TnliTzR0d1JyNGQ4cU9ZZGs5NmVBMHhOS3o0UzB3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c3c6d44083d68a",
+     "date": "2026-10-27T18:17:46+00:00",
+     "titre": "Huit États américains attaquent OpenAI en justice pour manquements à la sécurité",
+     "neuf": "Huit procureurs généraux d'États américains unissent leurs forces pour intenter un procès coordonné contre OpenAI sur ses manquements à la sécurité.",
+     "fil": "mêmes poursuites intentées par des États américains contre OpenAI",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMERDdm9zVkVyS3F6LVVSd2U1V3ZESHI5dHpSYUlrb1plSnVNaGxhRGJtQjZEWkM2cExhdVFkSVBESDg0MmJhWGhxWEh6cUp0OWJoVzk0QTdYcFlqWDk4Nm5CQWpTTkxCbi0xck1IaUFqMExXaC1kZzVoZ1FGRElDOTBmbk1VY21iT0k5U0ROWEVLbXZiM0NoNTByUG9pY2tKVlpDWkZYYjJmRnFubzhPUC1xSFhtWmNiMHBtaGNGdzNWTldaNkJ1SkdEQjcwcGVvNU1iVFF3LTR0dmpuN3h3MVRqNWVLamk3MHloV2htSkluT012MEV4b1lfSXVfc3V4MV9uNDR4Qkp1WDh5bkZzYUZscE5ZQmxUQWlIZ1Jhc3pSOWszVzU2eWZiOE55SEd5YmNXYzl6RmNBbUxzUDN4UnktQ25zcnJYTm5rV2ZTcVUtS0t6SFk0SXY4VW1fcGs4ZmM3SnFB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7c849e9715bb58",
+     "date": "2026-12-16T12:25:32+00:00",
+     "titre": "Quatre États américains poursuivent OpenAI et d'autres géants de l'IA pour des raisons de sécurité",
+     "neuf": "Quatre États américains élargissent les poursuites judiciaires en justice en ciblant OpenAI, Anthropic et d'autres géants sur la sécurité.",
+     "fil": "nouvelle plainte coordonnée de procureurs d'États américains contre les labos d'IA",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "153dc1203ac8c4",
+     "date": "2026-12-16T13:21:01+00:00",
+     "titre": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
+     "neuf": "Des États intentent une action en justice commune pour exiger l'arrêt du développement des IA de pointe.",
+     "fil": "action en justice conjointe d'États américains contre OpenAI et d'autres laboratoires",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "d4c7a23ce37b91",
+     "date": "2026-12-16T19:08:45+00:00",
+     "titre": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+     "neuf": "Quatre États américains poursuivent des géants de l'IA américains et chinois pour exiger une surveillance indépendante de la sécurité.",
+     "fil": "Même action en justice de plusieurs États américains contre les laboratoires d'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c958c4d0f87efd",
+     "date": "2026-12-16T20:48:54+00:00",
+     "titre": "State AGs say they don’t need new laws to rein in frontier AI",
+     "neuf": "Les procureurs généraux expliquent s'appuyer sur des lois existantes de négligence et de nuisance publique plutôt que d'attendre de nouvelles lois.",
+     "fil": "Mêmes poursuites judiciaires menées par des procureurs généraux d'États américains",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2ec418bebd5fc3",
+     "date": "2026-12-16T21:10:09+00:00",
+     "titre": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
+     "neuf": "Des États poursuivent les entreprises d'IA pour 'activité ultra-dangereuse'.",
+     "fil": "Même plainte d'États américains contre les entreprises d'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai"
+   ]
+  },
+  {
+   "id": "h_d7bf294641",
+   "titre": "Enquête sur Jensen Huang et relations avec la Chine",
+   "resume": "Nvidia et son PDG Jensen Huang font face à des analyses continues au Congrès et dans les médias, illustrées par la publication de chronologies détaillées sur sa gestion et sa réintégration.",
+   "creee": "2026-11-09T18:48:52.645091+00:00",
+   "maj": "2026-12-16T20:40:00+00:00",
+   "episodes": [
+    {
+     "id": "67abd93f196f85",
+     "date": "2026-11-08T22:54:50+00:00",
+     "titre": "Here’s the full text of Jensen Huang’s memo to Nvidia",
+     "neuf": "",
+     "fil": "Enquête sur Jensen Huang et ses liens présumés avec une agent chinoise",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a06869aa80e569",
+     "date": "2026-11-09T17:36:08+00:00",
+     "titre": "Controverse autour de la vie privée de Jensen Huang",
+     "neuf": "Un nouvel article de presse revient sur la controverse personnelle impliquant le PDG de NVIDIA, Jensen Huang.",
+     "fil": "même enquête sur Jensen Huang",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1029990/jensen-huang-the-spy-who-loved-me",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "05d31a5bc4a78d",
+     "date": "2026-11-09T22:23:42+00:00",
+     "titre": "The race is on to sue Nvidia",
+     "neuf": "L'action de Nvidia chute de plus de 4% après l'ouverture de l'enquête du conseil d'administration sur les relations du PDG avec un espion chinois présumé.",
+     "fil": "même enquête sur Jensen Huang et la Chine",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f469998b0ebdf8",
+     "date": "2026-11-09T22:46:09+00:00",
+     "titre": "A short seller flagged Nvidia CEO’s ties to a suspected Chinese spy six months before the scandal",
+     "neuf": "Révélation qu'un vendeur à découvert avait soulevé ces liens suspects six mois avant le scandale.",
+     "fil": "même enquête sur les liens entre Jensen Huang et un espion chinois",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "fd48ce2874be78",
+     "date": "2026-11-09T23:47:46+00:00",
+     "titre": "Trump réagit aux allégations concernant le PDG de Nvidia Jensen Huang",
+     "neuf": "Réaction publique du président Trump lors d'une conférence de presse.",
+     "fil": "même scandale concernant Jensen Huang",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1030446/trump-jensen-huang-press-conference",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "0a0607701a4fae",
+     "date": "2026-11-10T11:53:38+00:00",
+     "titre": "Le scandale \"honey-trap\" de Huang et les contrôles des exportations de puces",
+     "neuf": "Un article d'opinion analyse le scandale \"honey-trap\" de Huang en lien direct avec les contrôles des puces.",
+     "fil": "L'affaire Huang et les contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzB0YVlZdDRMWnc1OGM0MjQ0UHVEVG1iVUs2NDE0UVEwaktqSjlVV203QkFLUFJtSS1QamtlV01sVlhEUmJiTzdKeDg1REd5ZDlrM3lvMVhQQVg5WjQ2RzVXdFl2RzlSZzZvX293Q0hFUzRTSmc4dUUxdi1lX0JRZ05MVFVvcW9KQWtkdUt0cXBuckEzTVhWQzVWelgwV0hzNEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "809726d46edceb",
+     "date": "2026-11-10T12:23:33+00:00",
+     "titre": "Nobody wondering why the US takes Nvidia CEO affair public?",
+     "neuf": "Des interrogations s'élèvent sur la décision américaine de rendre publique l'affaire concernant le PDG de Nvidia comme coup politique.",
+     "fil": "Enquête et affaire publique sur le PDG de Nvidia",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xsljn6/nobody_wondering_why_the_us_takes_nvidia_ceo/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "940b8a321b9420",
+     "date": "2026-11-10T17:04:19+00:00",
+     "titre": "Nvidia CEO Jensen Huang’s affair with alleged Chinese spy: a timeline",
+     "neuf": "Une chronologie détaillée revient sur l'affaire d'espionnage impliquant Jensen Huang et ses conséquences potentielles sur la sécurité nationale.",
+     "fil": "Chronologie et répercussions de l'affaire du PDG de Nvidia",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "34a6071342ff5a",
+     "date": "2026-11-10T19:04:05+00:00",
+     "titre": "The US is winning the AI race. Jensen Huang could have blown it",
+     "neuf": "Analyse critique soulignant les risques potentiels de l'affaire Jensen Huang sur la course aux infrastructures IA.",
+     "fil": "même affaire impliquant Jensen Huang et la sécurité géopolitique",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "32bc3a2f6211a8",
+     "date": "2026-11-11T16:16:07+00:00",
+     "titre": "Is Jensen Huang’s bad behavior more commonplace than it seems?",
+     "neuf": "Le débat s'élargit sur la complaisance de l'industrie face aux agissements controversés de Jensen Huang.",
+     "fil": "Nouvelles révélations sur le comportement de Jensen Huang et l'affaire d'espionnage",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/11/is-jensen-huangs-bad-behavior-more-commonplace-than-it-seems/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "90a2e60457e0b4",
+     "date": "2026-11-11T19:22:22+00:00",
+     "titre": "Congress to call Jensen Huang in to answer for alleged Chinese spy affair",
+     "neuf": "Le Congrès américain convoque formellement Jensen Huang pour une audition à huis clos concernant l'affaire de l'agent chinois.",
+     "fil": "Convocation parlementaire de Jensen Huang suite à l'affaire d'espionnage",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/11/congress-to-call-jensen-huang-in-to-answer-for-alleged-chinese-spy-affair/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ffb441e7267ce5",
+     "date": "2026-11-12T03:44:00+00:00",
+     "titre": "Des sénateurs américains demandent la conservation des registres d'exportation de Nvidia vers la Chine",
+     "neuf": "Des sénateurs demandent la conservation des registres d'exportation de Nvidia vers la Chine.",
+     "fil": "mêmes relations et contrôles liés à Nvidia et la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2otaHFORWxkN3E2TnF1cllybUxndHc4b3d1SlI3bExwOWNnV2F6VXRnU2h4eWFWMFBEUy1pcWxhaUNUTVNjZ0NZU21OMTFnRERCeGlMeW9UbkpNa3g2ZDZLNG9VanFCbzk3OGdXWWE4ZFM4MVozZzItTFVWVGdJdXNmTzlGM2U1QWtBYXp5SFhwUWlTQ0sxckxYdjlvZWJFSGFuVUVHSGZwTnJDaXlGRGlFSmllODd3WkpfeF9sOEVxeXdKU3JZ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1ed3750459d0e2",
+     "date": "2026-11-12T05:47:48+00:00",
+     "titre": "Hausse des mentions de la Chine par le PDG de NVIDIA après les contrôles américains",
+     "neuf": "Hausse notable des mentions de la Chine par Jensen Huang suite aux contrôles américains.",
+     "fil": "mêmes relations entre Jensen Huang, Nvidia et la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUpvRUw1ZjAyemU4TGxkc0p0OUl0eXBvVkpCdVpNREE2U1d6MnpvVXNQY09LU3haRzhPa1N3ZkxzbFlUZEF5Ym04cG53VHVsMFZvakZoQ3VvcDlzam92NFlvM21qTU5uRGI5a2NIMkJlNTlwSEl0UzVqOGRpc1B0eWNFWnhTSVRw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e632c5d395404f",
+     "date": "2026-11-12T13:56:51+00:00",
+     "titre": "Nvidia's Jensen Huang Resigns as CEO, Colette Kress Named Interim",
+     "neuf": "Colette Kress est nommée directrice générale par intérim de Nvidia après la démission de Jensen Huang.",
+     "fil": "même affaire de gouvernance et de direction chez Nvidia suite au départ de Jensen Huang",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xudeev/nvidias_jensen_huang_resigns_as_ceo_colette_kress/",
+     "nb_sources": 5,
+     "primaire": false
+    },
+    {
+     "id": "578248f5a8ebbf",
+     "date": "2026-11-12T19:39:48+00:00",
+     "titre": "Jensen today at Nvidia board meeting",
+     "neuf": "Jensen Huang assiste à une réunion du conseil d'administration de Nvidia en pleine tourmente.",
+     "fil": "participation de Jensen Huang au conseil d'administration de Nvidia",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xumhm3/jensen_today_at_nvidia_board_meeting/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e153c4dc0f7fcb",
+     "date": "2026-11-12T20:26:47+00:00",
+     "titre": "Jensen Huang was having a third affair, Reuters reports",
+     "neuf": "Un nouveau scandale touche Jensen Huang avec des révélations sur une troisième liaison impliquant une employée de Nvidia.",
+     "fil": "nouvelles révélations sur la vie privée de Jensen Huang",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "645eb73047b8c4",
+     "date": "2026-11-13T02:47:47+00:00",
+     "titre": "US intel isn’t sure if businesswoman spied on Nvidia for China, doesn’t mean she wasn’t a risk, sources say",
+     "neuf": "Le FBI enquête depuis un an sur les liens potentiels entre Jensen Huang, la Chine et une femme d'affaires dans le cadre du scandale.",
+     "fil": "même enquête sur Jensen Huang et la Chine",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xuwf9w/us_intel_isnt_sure_if_businesswoman_spied_on/",
+     "nb_sources": 9,
+     "primaire": false
+    },
+    {
+     "id": "fbbdc33e663065",
+     "date": "2026-11-15T09:48:00+00:00",
+     "titre": "NVIDIA et les contournements des contrôles à l'exportation vers la Chine",
+     "neuf": "Un article du Wall Street Journal relance les soupçons sur les manœuvres de Jensen Huang pour maintenir la Chine dans la course à l'IA.",
+     "fil": "implication de Jensen Huang et de Nvidia dans les stratégies de contournement vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WRVRId0ZUcVRGRlNaOFhjRE5vUUVQWnZ6OElxc0llcUVsaXAxbDFxdXJocTh6UTc2OGN6VnZuN2sxMnZROVhnaU1aTWVVUlZLbU1KRzFYT2ljczNYTV9FTVQxWnFrS2xNdDdZQ2FHejNDUjh2d29PbHRROA?oc=5",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "0b5fe7dce536bb",
+     "date": "2026-11-16T18:11:10+00:00",
+     "titre": "Sam Altman estime que l'industrie de l'IA survivrait à un départ de Jensen Huang",
+     "neuf": "Sam Altman estime que l'industrie de l'IA survivrait au départ de Jensen Huang de Nvidia.",
+     "fil": "déclarations sur Jensen Huang et Nvidia",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
+     "nb_sources": 5,
+     "primaire": false
+    },
+    {
+     "id": "f25ed4ab141b46",
+     "date": "2026-11-17T07:26:09+00:00",
+     "titre": "Affaire Jensen Huang : Washington s'attaque aux GPU Nvidia loués à la Chine",
+     "neuf": "Le département américain du Commerce publie une règle provisoire soumettant à licence les puces avancées destinées aux centres de données fournissant un haut niveau de TPP, suite aux récents remous chez Nvidia.",
+     "fil": "même affaire Jensen Huang et restrictions sur les GPU",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/affaire-jensen-huang-washington-sattaque-aux-gpu-nvidia-loues-a-la-chine/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "cb8293f821d94f",
+     "date": "2026-11-17T16:19:03+00:00",
+     "titre": "The DOJ says it’s investigating Megaspeed",
+     "neuf": "Les ministères de la Justice et du Commerce enquêtent officiellement sur la société Megaspeed liée à la démission de Jensen Huang.",
+     "fil": "Même enquête fédérale visant Megaspeed en lien avec Jensen Huang",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "4ac15e9812addb",
+     "date": "2026-11-17T21:58:25+00:00",
+     "titre": "Les États-Unis renforcent les contrôles sur les puces IA et enquêtent sur Megaspeed",
+     "neuf": "Les autorités durcissent les contrôles et enquêtent formellement sur Megaspeed.",
+     "fil": "Mêmes enquêtes et contrôles à l'export",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVVkd0trVkVKenlZLW5uN0dwNl9wcERIeTVGZG9QN05YZ1FuWVcxZlhHSmVlbzJCa3ltSVB6R09vVHZmXzFXMnF2M21KREJDWWNzMng3VkpVNEhsbTI5by1iaGFQaUt3ZmZuUHFUd1VISGcybV93bXg4b2VpNVBRaVF1X0x3dmdtN0MzcFNQT0lfZkpwdzV2NVhn?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "28509d8a3a743a",
+     "date": "2026-11-17T23:37:48+00:00",
+     "titre": "Nvidia is abandoning China after Jensen Huang’s ouster",
+     "neuf": "La direction par intérim de NVIDIA annonce l'arrêt total de la vente de puces à destination de la Chine.",
+     "fil": "même gestion de crise post-départ de Jensen Huang chez NVIDIA",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "0fce38fbf302bf",
+     "date": "2026-11-18T03:05:00+00:00",
+     "titre": "Nvidia aurait mis Alibaba en contact avec Alice Huang pour contourner les contrôles",
+     "neuf": "Des révélations montrent que NVIDIA aurait tenté de faciliter des contacts pour contourner les contrôles à l'export.",
+     "fil": "mêmes tensions et contournements des sanctions liées à NVIDIA et la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2VuRGM4M1ZfdlRsUi1PR3FKaS05aGRublk4ZFJFQmpWa0ZhY2Z3X2liTTZkOWxRZVhVenlqTjNuZkRFZmFxalp0QjhhRmpoSUQxQ0wtdk01dXBzZ3ZFQkNneWlVV2tQTnI5Y3A0ajhJWXd3M2hXT0ZXeGZnQTB1amR5eGlRUjhJaHlsQzBWbHVsX3NxMDNQLTFHS2hjb3NYUEYtbVhTZ0tpSkV6?oc=5",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "09afcc847896cd",
+     "date": "2026-11-23T14:04:24+00:00",
+     "titre": "Jensen Huang is back as Nvidia’s CEO",
+     "neuf": "NVIDIA réintègre unanimement Jensen Huang au poste de directeur général.",
+     "fil": "même dirigeant Jensen Huang et gouvernance de NVIDIA",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
+     "nb_sources": 11,
+     "primaire": false
+    },
+    {
+     "id": "00645791680a08",
+     "date": "2026-11-23T18:10:00+00:00",
+     "titre": "Jensen Huang's return to Nvidia is bad news for Anthropic. Here's why. - Business Insider",
+     "neuf": "Analyse des répercussions négatives du retour de Jensen Huang chez Nvidia pour ses concurrents comme Anthropic.",
+     "fil": "conséquences du retour de Jensen Huang sur les concurrents",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObXgzVE1yZHJ1MkNCY1RBQW0tY243OUpiWkJsSTJwMk1USy1wa3I0ZE1LdldmU1RweHlxcmxMcDZEcktSMHVtdGE1OTdxc01nZ1FQR1ZyVURjU19HLXl0Ty10dFAwamwtZWo1S1FIb1lVQzBJOEp0c3E2aXRBX0FPeGRERXYtOTM1VEEtelJZRGplaEVk?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "9d1f6a725104ce",
+     "date": "2026-11-23T21:25:42+00:00",
+     "titre": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
+     "neuf": "Megaspeed, au cœur du scandale, est menacée d'une liste noire américaine.",
+     "fil": "Même affaire concernant l'enquête et l'impact sur l'entreprise Megaspeed liée au scandale Jensen Huang.",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "7a5947019eec71",
+     "date": "2026-11-24T22:27:52+00:00",
+     "titre": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+     "neuf": "Jensen Huang défend publiquement l'absence de plan de succession formel chez Nvidia.",
+     "fil": "gouvernance et statut de Jensen Huang chez Nvidia",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "05f887d0221c3a",
+     "date": "2026-11-25T00:12:02+00:00",
+     "titre": "Critique de Nvidia : un risque pour la puissance industrielle américaine ?",
+     "neuf": "Le retour de Jensen Huang relance les critiques sur la responsabilité juridique de Nvidia et le contrôle des puces.",
+     "fil": "critiques et responsabilités autour de Jensen Huang et Nvidia",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "fb5a7d58c9a946",
+     "date": "2026-11-25T19:54:57+00:00",
+     "titre": "Le PDG de Nvidia Jensen Huang a enfreint le code de conduite",
+     "neuf": "Jensen Huang a enfreint le code de conduite de Nvidia, ce qui pèse sur la gouvernance de l'entreprise.",
+     "fil": "violations de gouvernance et code de conduite par Jensen Huang chez Nvidia",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "707319c903aa5a",
+     "date": "2026-11-25T22:44:32+00:00",
+     "titre": "S&P envisage d'abaisser la note de crédit de NVIDIA",
+     "neuf": "S&P envisage d'abaisser la note de crédit de NVIDIA en raison de risques de gouvernance et de dépendance envers des hommes clés.",
+     "fil": "risques de gouvernance et notation de crédit de NVIDIA",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "584c5af9baed6a",
+     "date": "2026-11-26T06:32:48+00:00",
+     "titre": "Le Pentagone envisage une loi de guerre pour nommer le PDG de Nvidia",
+     "neuf": "Des responsables du Pentagone évoquent l'usage potentiel d'une loi de temps de guerre concernant le PDG de NVIDIA.",
+     "fil": "mêmes pressions institutionnelles et politiques sur la direction de NVIDIA",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDJ0UmNqUTc2UWNoaVh0STB6ZHRZTnV6WGVPX2Q0VDhmRWU4Wk5hV2lZMTZOZUV4ZEwzOVBnVmVtbnB0eXlpekIyMVF5cG91WmVxLTNIeWx1MzhLN3czOHFLbFRuVTdYRUIwdk4zMTlfcEtLb2J3Y1lQM0l1OTREU2p5UzBxaXI5aExoOGlyUVctZlJZcllacVRzTU9zVXlNaVVMNThZRE85NWdlaEo2WUJKd3FtTVBRZ00xU0l0V2tMLTRiLUE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5e8e56494bfe81",
+     "date": "2026-11-29T21:43:48+00:00",
+     "titre": "Jensen Huang et Nvidia auditionnés par le Congrès américain",
+     "neuf": "Jensen Huang et son directeur juridique se présentent formellement devant plusieurs commissions du Congrès.",
+     "fil": "Auditions de Jensen Huang et de Nvidia au Congrès américain",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e7766147ab632a",
+     "date": "2026-11-30T14:45:53+00:00",
+     "titre": "Nvidia annonce de nouveaux contrôles à l'exportation de puces avant des auditions",
+     "neuf": "Nvidia dévoile de nouvelles restrictions d'export juste avant les auditions de Jensen Huang au Congrès.",
+     "fil": "Annonce de contrôles à l'exportation par Nvidia avant les auditions au Congrès",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWG1UWndGRk12WjlEb0YyWDZNN2d1Z3J0T2xvNG5LVVl0QzFHdHRaS3VodFpsZUxZeTVReUpQNS1TWkRIVWtQYkg3NlBEaWFOV3ZROTltVHhNLVVNTkUyMlcwT0VaYy1qUzFGeDVXeHNKUzdZZUNLTFI3cFV4YUpyT0pqNjFHRkwzUTltOTlfUDdIOS05S0JBckh3V0FoWk44Q3NFU3QwNFZWNVhxMjBtM3VnSTIycEQwVlNtdml4bkpLWXgydVh5dGhfQmNCRGxkbzYzZkdtYw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a8f0a0f01eff91",
+     "date": "2026-11-30T15:03:11+00:00",
+     "titre": "Nvidia adopte une position ferme face aux contrôles des exportations d'IA",
+     "neuf": "Le PDG de Nvidia annonce une attitude plus stricte concernant les contrôles à l'export des technologies d'IA.",
+     "fil": "Position ferme de Jensen Huang sur les contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ241dl9wNlFIRGV2UDkxV0pRV0EyMEN1NFZFcGoxcV8zLUFVYU8wc3E0akZGNHBya3REMTdzdlBFS1RSQ0FlVldGRDR5WnZUdFlDdC1vZ0p1X1lCQW14VXprNWlSYm1NOFFTWXdCTW1vSmJ2RHJFcXVOREtuV0NaM1RtV0c4WTVHM0tCYzIxSzM0c2h1bTZmMnY0VlU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "91808a9b191a58",
+     "date": "2026-12-01T15:10:22+00:00",
+     "titre": "Huang defends China chip strategy, denies national security violations",
+     "neuf": "Jensen Huang défend sa stratégie commerciale chinoise et nie toute violation des contrôles à l'exportation lors de son audition au Congrès.",
+     "fil": "Témoignage de Jensen Huang au Congrès sur sa stratégie en Chine et la sécurité nationale",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7407e5910cc4fc",
+     "date": "2026-12-01T15:21:28+00:00",
+     "titre": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+     "neuf": "Jensen Huang publie ses déclarations d'ouverture reconnaissant de graves erreurs et clarifiant ses relations avec une collaboratrice.",
+     "fil": "Publication des déclarations d'ouverture de Jensen Huang devant le Congrès",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "1596e90e41318a",
+     "date": "2026-12-02T16:42:23+00:00",
+     "titre": "Le directeur juridique de Nvidia auditionné par la Chambre sur les puces",
+     "neuf": "Le directeur juridique de Nvidia, Tim Teter, est à son tour auditionné par la Chambre des représentants sur la conformité des exportations.",
+     "fil": "Auditions de responsables de Nvidia par le Congrès américain",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQWXNOb0xZLTJKZG1OQWJwaHFseGZ0YlF6MkZBUmUyNG5PbVc2UlBoV2FMVF9XWlRTSGI2eHRjUWVSY21VbmRGVU1kYlVaY2d0NHJ3ZHhkU1JfSWhmQXNlc1dYdGdxTktJRThldmZQM2s?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "28c6317fa24435",
+     "date": "2026-12-02T16:55:23+00:00",
+     "titre": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+     "neuf": "Lors d'un témoignage de 12 heures, Jensen Huang a admis le détournement de puces vers la Chine et évoqué des pressions politiques.",
+     "fil": "Auditions de Jensen Huang et enquêtes sur les relations avec la Chine",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "373c9ec1ba2f66",
+     "date": "2026-12-03T15:35:29+00:00",
+     "titre": "Contrôles à l'exportation des puces IA et questions autour de Nvidia",
+     "neuf": "Les débats au Congrès se poursuivent autour du respect des contrôles à l'exportation des puces IA par Jensen Huang.",
+     "fil": "audition du PDG de Nvidia Jensen Huang sur les contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk9JNjI0NjY5VE9pVDUtVUM4aGNMM1ZoZDlrTHlPdW9EM1VEVnZuMm5hcGNYcXRUaHhzYkdKN011ZzdPMV9sMjdmdmVPTEZDS2NNSGotZjZ1NEZiRk9hNW9zcE50bXdHcmcycEpZY2diVy1MeEM3UEZ3WXJob3YyLUl6U2NkdzFKMmRiQ1dLemY?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "01e04018a78a16",
+     "date": "2026-12-03T15:48:02+00:00",
+     "titre": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+     "neuf": "La sénatrice Elizabeth Warren critique vertement Jensen Huang concernant les ventes de puces à la Chine et des affaires internes.",
+     "fil": "Audition de Jensen Huang au Congrès sur la Chine et la direction de Nvidia",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "1c806ea541cdf0",
+     "date": "2026-12-03T17:36:34+00:00",
+     "titre": "‘The board did not ask me to leave,’ Jensen Huang says",
+     "neuf": "Jensen Huang témoigne sur les raisons de sa démission liée à une infraction au code de conduite de l'entreprise.",
+     "fil": "Déclarations de Jensen Huang sur son départ et le code de conduite",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "03329e0b5db78d",
+     "date": "2026-12-03T19:52:11+00:00",
+     "titre": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+     "neuf": "Jensen Huang admet lors d'une audition au Sénat que NVIDIA ne peut pas tracer de manière fiable ses puces si les clients les revendent.",
+     "fil": "Auditions de Jensen Huang sur la chaîne d'approvisionnement NVIDIA",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "286737d5131ec4",
+     "date": "2026-12-03T20:06:03+00:00",
+     "titre": "Audition du PDG de NVIDIA par le Sénat américain sur les contrôles à l'exportation",
+     "neuf": "Le PDG de NVIDIA a été auditionné par la commission bancaire du Sénat américain menée par le sénateur Jim Banks.",
+     "fil": "Mêmes relations politiques et auditions de Jensen Huang concernant les contrôles à l'exportation.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeHdlRE5qM2E1QlFBOVhFaGpWaVJzRTZVaDVtckRXZmRYUUVNTFJ4SEk5ZWpIWWoteThFLV9CQXh4RjNDeW85anphVS03SVUyUnRsZkp1OFUtdzNnSVcwTms2M1dORlJsNWYyU25NS0RrZFd0MzNLX0RzT0tLVWZBcC12YVZoU1R4OHRBM0cxTWdhanJyZ3l3dERNdjU3dmliM0hScXRXTzdoSHVicTNCLXZCbGtfLUZrWkI2NGZMUjJMR1llMW1jaVZ4Snp2YXlVVXJxVGJIajFWOWh1LUg0QmNIcw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3622330f83c022",
+     "date": "2026-12-03T23:08:00+00:00",
+     "titre": "Une audition sur Nvidia remet les contrôles des exportations de puces IA au premier plan",
+     "neuf": "Une audition concernant NVIDIA replace les contrôles à l'exportation des puces IA au centre des débats.",
+     "fil": "Auditions de NVIDIA et contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlBTVzlpTk5SdEFIX0RZMC01X1MxZ3RzQWU1bnNHajBqc29sRks5RWg3MlJDa1hRb21fNmV6T0FKS3FIRTNoNDAyOEJ3SGpxSmlmTTZiYlhFSXh4MlFrLV96WHRTeFFPTWRCTHZPMHpNNExJaDlEWlAzeTlaeHh5anEyaGU2RU96MTF4VzdqX2k1Z21ZTkFfYWpUN2ZVWjg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a9a9d5e638d839",
+     "date": "2026-12-03T23:15:00+00:00",
+     "titre": "Silicon Valley, is this your king?",
+     "neuf": "Remise en cause médiatique de l'infaillibilité et du rôle central de Jensen Huang chez NVIDIA.",
+     "fil": "Critiques et controverses autour de Jensen Huang",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2e521f27aec30b",
+     "date": "2026-12-03T23:16:55+00:00",
+     "titre": "Top 5 moments: Lawmakers press Huang on export controls, affairs and succession plans - KDNL",
+     "neuf": "Les législateurs américains continuent de presser le PDG de Nvidia sur les contrôles à l'export et sa planification de succession.",
+     "fil": "pression des législateurs sur Jensen Huang concernant l'exportation et la gouvernance",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHBTSm5nZ19EaF9PekJMcGNLUms3Y0RTQVhzT3R5eG9JYWxtdjJrWk8yak1lb3FadFlsT1JqM1JYM2tFQTFxUmxoT0VhcGhQR2QyckVtWE9XaU03ZXVvTlZpdlZGa0dWRTVqUDNyNU1uaGhJc2VmbXdsVG9FR19oa21jZEt2OWtnbmVqVWhHWWpmUG41Ty04cU9jaVF2TUx6WjJpTjVQb1d5LTl3UjZaTndJQ01Ddm1D?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "65c68bfa98c850",
+     "date": "2026-12-04T00:14:12+00:00",
+     "titre": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+     "neuf": "Une sénatrice américaine demande le renvoi de Jensen Huang au Département de la justice pour parjure potentiel.",
+     "fil": "Poursuites et enquêtes parlementaires contre Jensen Huang",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4e02ed2490cfa8",
+     "date": "2026-12-04T18:45:03+00:00",
+     "titre": "Trump soutient temporairement le PDG de Nvidia Jensen Huang",
+     "neuf": "Donald Trump apporte un soutien temporaire à Jensen Huang en écartant pour l'instant l'idée d'un acte criminel après son audition.",
+     "fil": "Même affaire concernant les relations et l'audition de Jensen Huang",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8925283b2a21f1",
+     "date": "2026-12-05T16:45:11+00:00",
+     "titre": "Témoignage de Jensen Huang devant le Congrès américain",
+     "neuf": "Jensen Huang livre des réponses jugées évasives lors d'une audition à huis clos devant le Congrès américain.",
+     "fil": "Audition et témoignage de Jensen Huang devant le Congrès américain",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ab3860f6a0d5d8",
+     "date": "2026-12-06T20:29:22+00:00",
+     "titre": "Le procureur général américain défend Nvidia face aux soupçons",
+     "neuf": "Le procureur général américain Todd Blanche déclare publiquement ne pas penser que Nvidia ait commis de crimes.",
+     "fil": "Défense juridique et politique de Nvidia et de sa direction",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1280a6591c2463",
+     "date": "2026-12-06T21:03:40+00:00",
+     "titre": "L'audition de Jensen Huang au Sénat parodiée par le Saturday Night Live",
+     "neuf": "L'audition de Jensen Huang devant le Sénat américain fait l'objet d'une parodie dans l'émission télévisée Saturday Night Live.",
+     "fil": "Conséquences culturelles et médiatiques des auditions de Jensen Huang",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "41a48b44660fc7",
+     "date": "2026-12-07T20:00:00+00:00",
+     "titre": "Accélération des contrôles sur l'exportation des puces IA après une semaine difficile pour Jensen Huang",
+     "neuf": "Les contrôles à l'exportation des puces IA s'accélèrent à la suite d'une semaine difficile pour Jensen Huang.",
+     "fil": "Renforcement des contrôles à l'exportation ciblant NVIDIA et Jensen Huang",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUo0d1BPX19Ld1YxRTk4cjRCbGsycmg3REhmUUxROHY1ZnI4d3RhZW1MMkc1TjBZQjJWNFBSTjF5TWViUzlpcU1oa1g5RVdVQnhVX0ZBXzdmT1F5aExxQk9ZdkV3WEpIYlo0LTBWNVdzMFBuRkNqOG1qRHg1RENFMlYwYVNkZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a5d4a135aaf868",
+     "date": "2026-12-07T20:28:13+00:00",
+     "titre": "JD Vance exhorte le Congrès à renforcer les contrôles sur les puces IA",
+     "neuf": "JD Vance exhorte le Congrès à durcir les contrôles à l'exportation suite à l'audition de Jensen Huang.",
+     "fil": "Les pressions politiques et les auditions sur les contrôles à l'exportation des puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNHhXMzBjTGFLMWxSRmNhNGxoMU5yVTh1QnlubmJwNkF3S3Q3amVOV1RwM0FFMzBmN1FTamZVQ3pCMlFfZVVvdlZLbVd5N3ZtRU0tbWNQSXc0eTFYRjJZY2k2bHdwc3g1Q1VKQXlkcnJXRXYwWUZ5WTVFQmlyMHM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1a0feb354722ac",
+     "date": "2026-12-10T00:38:14+00:00",
+     "titre": "Nvidia just issued a slew of new warnings about problems with its business",
+     "neuf": "Nvidia publie un rapport 10-Q débordant d'avertissements sur ses problèmes commerciaux, la conformité à l'export et ses ventes en Chine.",
+     "fil": "Nouvelles alertes et avertissements officiels dans le rapport financier 10-Q de Nvidia.",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7c0c07d53168f8",
+     "date": "2026-12-10T21:20:03+00:00",
+     "titre": "Le plan de Jensen Huang pour contrer le détournement des puces Nvidia",
+     "neuf": "Jensen Huang témoigne pour la troisième fois ce mois-ci au Congrès sur le contrôle des flux de puces.",
+     "fil": "Témoignage de Jensen Huang au Congrès sur les contrôles d'exportation",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "be0ed0aed89ec7",
+     "date": "2026-12-11T11:14:00+00:00",
+     "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
+     "neuf": "Nvidia détaille dans un rapport trimestriel la liste des enquêtes menées par la SEC, la Justice et le Commerce.",
+     "fil": "Enquêtes réglementaires et judiciaires visant Nvidia",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4733519b2d2525",
+     "date": "2026-12-11T15:59:27+00:00",
+     "titre": "Jensen Huang had another bad day in Congress",
+     "neuf": "Jensen Huang fait face à de nouvelles critiques virulentes de la part de législateurs américains au Congrès.",
+     "fil": "Convocations et auditions de Jensen Huang au Congrès américain",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9762098f81f115",
+     "date": "2026-12-16T20:40:00+00:00",
+     "titre": "The unfolding Jensen Huang scandal: a timeline",
+     "neuf": "Publication d'une chronologie détaillée sur la démission et la réintégration du PDG de Nvidia Jensen Huang.",
+     "fil": "Même enquête et scandale autour de Jensen Huang de Nvidia",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "nvidia",
+    "anthropic",
+    "openai",
+    "microsoft",
+    "usgov"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 46
+   }
+  },
+  {
+   "id": "h_580b53331a",
+   "titre": "Intégration de Grok dans les taxis autonomes Tesla",
+   "resume": "Grok consolide sa présence dans l'écosystème Tesla avec la mise à jour Holiday 2026 qui simplifie les interactions vocales à bord et supprime définitivement les anciennes commandes vocales.",
+   "creee": "2026-10-26T01:06:19.676384+00:00",
+   "maj": "2026-12-16T19:58:00+00:00",
+   "episodes": [
+    {
+     "id": "4c011587cb2f99",
+     "date": "2026-10-25T21:04:11+00:00",
+     "titre": "Intégration de Grok dans les taxis autonomes Tesla",
+     "neuf": "Grok est désormais intégré aux taxis autonomes Tesla pour assurer l'interaction avec les passagers.",
+     "fil": "Intégration de Grok dans les véhicules Tesla",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnJLSG50TFZmV2JiTHhEZjVqOFRXN0plbVBTRjEyUXRlUVpYUDBjNi10OUxvd3g0WU05Q3BLRUI2b1ZNMWdCaUhGOHFWYktEOVBsbXktUlhRMnRZQ25FX25YSXdLekRxVUlXZkJ1VlZGaUU4a1FETnJpRzU2cG5ibUx6cWcyMDhHanphd2pKV0NsdU9MM29CLQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5e665c6489ecf9",
+     "date": "2026-11-03T18:04:56+00:00",
+     "titre": "Grok Bot as Personal Assistant: 5 Details That Matter - BASENOR - Tesla Accessories",
+     "neuf": "Grok étend ses fonctionnalités en tant qu'assistant personnel, confirmant son intégration poussée dans l'écosystème Tesla.",
+     "fil": "Intégration de Grok dans les produits Tesla",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGlsMU01a0J6ZFNlN0hsLXlBbzlpYnkySXlmbFRmbHQ5N25MQ3dLUUR6MURhTS0yVEdjbFJFWTdXejVLYlh6bVFBTHBsWE90dnlIaVc5UG84UjkzTnRJTTlkS25EVTJ4UDZ0LTM5OWJsR1hnS2U0bzd5Q1FfbmRMcmVWVUZjbTI0Y3hNamZkNG0?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9ae158a91aaec5",
+     "date": "2026-11-25T10:05:36+00:00",
+     "titre": "Elon Musk Says Grok Makes Tesla Road Trips More Fun - BASENOR - Tesla Accessories",
+     "neuf": "Elon Musk souligne comment Grok rend les longs trajets en Tesla plus divertissants.",
+     "fil": "Intégration et usages de Grok dans les véhicules Tesla",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnIyR2c5Q2NvLXNzcWRtY0hSeTQzQllIS3B4SWJxdWFlY3RlWDd6TTRwaGJWelVJbmlxdDJROXNxUVFfOHRjekM5d1d4S2U4V1M5UWtsdlhybkRnd0VOR2VZc2d3T2lpMlhPdzNEaHpRVXl5UFlzbXZubUZqTENFaTB1ZnFLWldFbHFSY2JaRQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "00eb7caa773371",
+     "date": "2026-12-14T20:05:00+00:00",
+     "titre": "Tesla Retires Voice Commands, Grok No Longer Requires Premium Connectivity - Not a Tesla App",
+     "neuf": "Tesla retire les commandes vocales traditionnelles et supprime l'obligation d'un abonnement Premium pour utiliser Grok.",
+     "fil": "Évolution de l'intégration de Grok dans les véhicules Tesla et fin de l'obligation Premium",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmVxZHVpdXhlN2EyM3RHNUNqRWJJZUUydVdzcC1icU9pXzExUDhLSFZpbDJDTFNRb1c0XzF5VFk4V2d6cVROQVoxaUNXWDY4cUl1a19keHl5MHBkNzh6NVFzTTBrWl9pbUdSeFdIM3FrQ3kyRl9DTlRBZC1MMjlXNDNXNXBESVFMNUQ5dGE0S2pUR19xZWJhaXotNA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7f6ae6667ea5c9",
+     "date": "2026-12-16T19:58:00+00:00",
+     "titre": "Tesla Made It Even Easier To Talk To Grok In The Car - InsideEVs",
+     "neuf": "Tesla simplifie encore l'interaction vocale avec Grok à bord des véhicules.",
+     "fil": "Même intégration de Grok dans les véhicules Tesla",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ndkVPLWd3aTlBbzdnME01RnZsSG0tTWxqZk05MGhjdkpqc2JlUUY3bGp2Mk4xMjFuWW9tUFFZdnhVbVFBSE5wTDV4cTZPd1otbGRMTng2Q3ZaSFo0OFFJaGVkUUZzOENkay1QeDdySVBkNmNS?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai"
+   ]
+  },
+  {
+   "id": "h_e5873f2e04",
+   "titre": "Mises à jour de ComfyUI",
+   "resume": "ComfyUI poursuit ses publications rapprochées avec le passage à la version v0.49.2, apportant de nouveaux correctifs de bugs et améliorations de fiabilité pour la génération d'images.",
+   "creee": "2026-11-17T23:30:11.822089+00:00",
+   "maj": "2026-12-16T19:29:14+00:00",
+   "episodes": [
+    {
+     "id": "6a40f7c6d282d9",
+     "date": "2026-11-17T22:47:35+00:00",
+     "titre": "ComfyUI v0.45.6",
+     "neuf": "Sortie de ComfyUI v0.45.6.",
+     "fil": "Notes de version de ComfyUI",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.6",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "7b384b126b90d1",
+     "date": "2026-11-19T21:33:50+00:00",
+     "titre": "ComfyUI v0.46.1",
+     "neuf": "Publication de la version ComfyUI v0.46.1.",
+     "fil": "Mises à jour de ComfyUI",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "abf283b78e77d8",
+     "date": "2026-12-01T02:36:11+00:00",
+     "titre": "ComfyUI v0.47.0",
+     "neuf": "ComfyUI passe à la version v0.47.0.",
+     "fil": "Même projet ComfyUI et ses versions successives",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "ae1f44666fc477",
+     "date": "2026-12-02T00:58:11+00:00",
+     "titre": "ComfyUI v0.47.1",
+     "neuf": "ComfyUI passe à la version mineure corrective v0.47.1.",
+     "fil": "Mise à jour suivante de ComfyUI en version v0.47.1",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "e110bd80eb91a1",
+     "date": "2026-12-04T01:28:51+00:00",
+     "titre": "ComfyUI v0.47.2",
+     "neuf": "ComfyUI déploie la version corrective v0.47.2.",
+     "fil": "mise à jour ComfyUI v0.47.2",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "b1ba45f230dacc",
+     "date": "2026-12-07T21:26:18+00:00",
+     "titre": "ComfyUI v0.47.4",
+     "neuf": "Sortie de ComfyUI v0.47.4.",
+     "fil": "Mises à jour successives de ComfyUI",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "85c42e7be40ca8",
+     "date": "2026-12-08T18:29:54+00:00",
+     "titre": "ComfyUI v0.47.5",
+     "neuf": "ComfyUI publie la mise à jour mineure v0.47.5.",
+     "fil": "Publication de ComfyUI v0.47.5",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "11d429f3648b92",
+     "date": "2026-12-09T20:37:32+00:00",
+     "titre": "ComfyUI v0.48.0",
+     "neuf": "ComfyUI passe en version v0.48.0 en intégrant Ideogram 4.6, la sparse attention pour Nvidia/AMD et de nombreuses améliorations d'interface.",
+     "fil": "Publication de ComfyUI v0.48.0",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "bc9246f32711d1",
+     "date": "2026-12-15T02:51:13+00:00",
+     "titre": "ComfyUI v0.49.1",
+     "neuf": "Publication des notes de version officielles pour ComfyUI v0.49.1.",
+     "fil": "ComfyUI v0.49.1",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "cff9f4cbdee385",
+     "date": "2026-12-16T19:29:14+00:00",
+     "titre": "ComfyUI v0.49.2",
+     "neuf": "ComfyUI passe à la version v0.49.2.",
+     "fil": "Mêmes notes de version de ComfyUI",
+     "source": "ComfyUI",
+     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "nvidia"
+   ],
+   "audit": {
+    "le": "2026-12-10",
+    "n": 7
+   }
+  },
+  {
+   "id": "h_da06066ad1",
+   "titre": "Meta dévoile son nouveau modèle Muse Wonder",
+   "resume": "L'agent Meta Muse poursuit son expansion multiplateforme avec un déploiement bêta sur les lunettes connectées de la marque aux États-Unis, en plus de ses versions sur Messenger et autres plateformes.",
+   "creee": "2026-10-21T08:48:34.440401+00:00",
+   "maj": "2026-12-16T18:30:00+00:00",
+   "episodes": [
+    {
+     "id": "6fc6a6f5cb21f3",
+     "date": "2026-10-12T07:00:00+00:00",
+     "titre": "Meta dévoile Muse Wonder pour concurrencer ChatGPT",
+     "neuf": "Lancement de l'assistant Muse Wonder pour concurrencer ChatGPT.",
+     "fil": "même modèle Muse Wonder de Meta",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUNBUWdzWkxHQ0RRdG5PRjJXbFJnMnNyQlZmd0pKelJXVHlZc1BvUVdQbE9jcDBsX0VfdTlPRnNSVEloeERsX053MlRUVVBVR0RWRmNqWERLVlVIancxYklVTjhhQWNXR0stNHlheHNWVmUxMzJuaTE5YzEyOXNkdFNHQXhJMWJpUzc0VlFod0U5TThBMXlZX055Y0JzOTd3eUlxamJqNkU1TFB6dkxHMmk1R2RuN01DanItSUdHTkU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "206dc2c9af9716",
+     "date": "2026-10-12T07:00:00+00:00",
+     "titre": "Meta releases its first frontier model, Muse Wonder - TechCrunch",
+     "neuf": "Meta officialise le lancement de son tout premier modèle de pointe, Muse Wonder.",
+     "fil": "Meta lance Muse Wonder",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkdnR0wyZkdNUGRYU2hGTDdfWTRncjBxeThHRUVhWXRndW5OYU1Ya3FJWEtCdWwwY2d0c1FEd29KWExNN2N1VkRCU01hVW9NYjE5UWFFV3MzNDRpREQ3ZWJVaEhZbXJkN2JEdlV0QXpYcWtETVNXYXFfU1NrWXN6RzI2VjhpcjNtdmhpdnBB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7f9781199dee27",
+     "date": "2026-10-12T17:00:25+00:00",
+     "titre": "Meta dévoile Muse Wonder, son nouveau modèle d'intelligence artificielle",
+     "neuf": "",
+     "fil": "l'introduction du nouveau modèle Muse Wonder de Meta",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11QldFTGNiMGg4N0FwZHE0OGl5ZTBoZkZGdnBjZ1ZyOURmb1lxUHZScVViOXQzMzNmZnJBdlNPbE1xdkVTWEpLSXVPR1R1ajRmTElvSi1JNG5YbHk0SnlnUUhVZzR5SG16YXZyMWFQQWQ2YzRUUmpZ0gF8QVVfeXFMUFVKWjBUSUhEcDFKSk1lQ2M0dVNWMHYtZVVlbkRfS0ZTVnZIQ0E2elc1UEdSbkFKcXRncjhOVjAteDJ0Y0R2YzVhRGlOY0tOWnpuUjN0dmxHSy0zUVk3bW5RWFBlUTJ5LWd0WWMxaEpqVkoxY05pdzY4a3JzSA?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "3ea3de408bbe32",
+     "date": "2026-10-13T03:55:09+00:00",
+     "titre": "Meta lance un nouveau modèle ouvert puissant aux États-Unis",
+     "neuf": "Meta annonce un nouveau modèle d'intelligence artificielle ouvert présenté comme le plus puissant des États-Unis.",
+     "fil": "même lancement de modèle ouvert de Meta",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSGNacDBzQ0tMM21scXpVRF9JRDkwcVpZNDBwb0Uzb2JYVkFhZnhYbm9rLVhkNFRDaVl1QkdHTHp1eXdCMU5rcGtPZTlHTEw3dWtRRkdsa0NwM0JoS2VCWnYwaDRmSXk1dGRIUkVLX3FnTzVfOEs1TmhzdXNKTEhmY1RXWlIwMGVxc0QyeWpUTDVGVWF2S2RKVWw1WW9yekVWTXB1dVIyUjRhR3dtbWJ0eE1zNmkzNllXdG1aOUFrbzBxSkpmZ0hJTk9GUFVxOEg2VDVZTlJvUHRMQS1XblBjTmNoNXFhdGw1ZFdBSk9mU0VSRE05YmRKVU9NOWM?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "de4b7835271034",
+     "date": "2026-10-15T07:00:00+00:00",
+     "titre": "Meta lance un nouveau modèle d'intelligence artificielle ouvert",
+     "neuf": "Meta positionne son nouveau modèle ouvert comme l'un des plus puissants des États-Unis.",
+     "fil": "même modèle Meta Muse Wonder",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkZDVUh1dExYWmFNYTBrakk4UmxwOTkzYm5NNXA3REdSSmRrWmlGSkpZaWxPdENSQXhHS1VyeWN0ZldzRVFsbVFMMVRFblJYRXVUMWtSNmtvWTJpclRFa0dMaldxWWVaUWpabXp3ZEVueWE5UUJnRy15dEt5S0NhUzVkcGJMQ29VdDV3Mkt0Sk1Va1Ftdi1JR2ZOZEJqRnF5T3FsWjNhWjh3Smt1NTFYUXZMd0l6MUEyRUF1VkQ2V29pYXlLTE8wQk5NNHRJaFlxZFE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "41a18fe1bc4c8c",
+     "date": "2026-10-15T07:00:00+00:00",
+     "titre": "Meta lance un modèle à poids ouverts optimisé pour les Mac d'Apple",
+     "neuf": "Meta sort un nouveau modèle à poids ouverts optimisé pour fonctionner nativement sur les ordinateurs Mac.",
+     "fil": "Meta lance un nouveau modèle open weights",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXFoMUYtNWZXUTBqSnNMQzlzQ2s4c3dDNkY4MnlOMFFoQUpTRW9XTmVjTm9fRDlVRmw3d0k2dFBhdHFfcWdwdjdrMzdBN1JoYzUtQWRGejNXdG1maGhUeThPVjJncmg3RFUwWVRSNE5lLWhBakRBRDdJeU9nMGNwaFl3N2M4OFIzWjJnQ2pSakxVZkVTOVhtVUNtYS1VZE5QN1lWclA3ZlBqd3dlb0RMdGMtdzdKSXNtb3JvNUF6aWM1SERTakYtSFdZaHk1TW1NWUpzdlhNYkY1a0REeVFvcWlpcGhxWWZ6QTVRSw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c6134d61030c25",
+     "date": "2026-11-05T19:03:04+00:00",
+     "titre": "Muse has a voice mode now",
+     "neuf": "Meta ajoute un mode vocal en temps réel pour l'agent IA Muse sur iOS.",
+     "fil": "même assistant Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9d6202c03434e4",
+     "date": "2026-11-05T19:48:28+00:00",
+     "titre": "Meta says US users can now video chat with their Muse AI avatar",
+     "neuf": "L'avatar animé de l'agent Muse de Meta peut désormais passer des appels vidéo.",
+     "fil": "même assistant Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "52e0623fab799a",
+     "date": "2026-11-06T18:10:10+00:00",
+     "titre": "Meta intègre des \"espaces\" personnalisables dans son assistant Muse",
+     "neuf": "Meta enrichit son écosystème Muse en permettant aux utilisateurs de concevoir des interfaces et des mini-applications personnalisées au sein de l'assistant.",
+     "fil": "Intégration de nouvelles fonctions dans l'assistant Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "46e88a02e03424",
+     "date": "2026-11-06T18:44:20+00:00",
+     "titre": "Meta lance Spaces pour collaborer avec ses agents Muse",
+     "neuf": "Meta introduit officiellement Spaces pour structurer la collaboration des utilisateurs avec ses agents IA Muse.",
+     "fil": "Déploiement de la fonctionnalité Spaces pour les agents Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "05045298619b51",
+     "date": "2026-11-10T15:29:30+00:00",
+     "titre": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
+     "neuf": "L'agent IA Muse de Meta est désormais déployé sur Apple Watch et Android Wear OS.",
+     "fil": "Extension des plateformes pour les agents Meta Muse",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1a628d755dc37d",
+     "date": "2026-11-12T22:22:28+00:00",
+     "titre": "Muse can now place calls to US businesses — if you pay",
+     "neuf": "L'agent Muse de Meta peut désormais passer des appels vers des entreprises américaines moyennant paiement.",
+     "fil": "nouvelles fonctionnalités d'appels payants pour l'agent Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b0341a0ae37508",
+     "date": "2026-11-19T20:22:17+00:00",
+     "titre": "Le gadget IA Muse Charm de Meta serait vendu à 300 dollars",
+     "neuf": "Annonce de la commercialisation du boîtier Muse Charm à l'écran pour 300 dollars pour les fêtes.",
+     "fil": "Développement et commercialisation des produits liés à l'agent Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "106e5d1cffec64",
+     "date": "2026-11-23T11:00:00+00:00",
+     "titre": "Meta Muse intègre Walmart pour faire vos achats de Black Friday",
+     "neuf": "L'agent Meta Muse s'intègre à Walmart pour les achats de Black Friday.",
+     "fil": "même agent Meta Muse",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "eaadf2423721fd",
+     "date": "2026-11-24T17:00:00+00:00",
+     "titre": "Meta intègre son assistant IA Muse directement dans les messages privés d'Instagram",
+     "neuf": "Meta déploie son assistant Muse directement dans les messages privés d'Instagram.",
+     "fil": "expansion et intégration de l'agent Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "418747f37420e4",
+     "date": "2026-12-04T22:04:00+00:00",
+     "titre": "Méfiance envers l'agent IA Muse de Meta pour les achats",
+     "neuf": "Des avertissements publics recommandent la prudence quant à l'utilisation de l'agent Muse pour les achats de fin d'année.",
+     "fil": "Même agent IA Muse de Meta et ses usages grand public.",
+     "source": "Vie privée et assistants IA",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a9a4264e79f631",
+     "date": "2026-12-09T12:45:00+00:00",
+     "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+     "neuf": "Meta déploie officiellement Muse auprès des majeurs de l'UE (dont plusieurs enseignes françaises) avec des options de paiement intégrées.",
+     "fil": "Déploiement et expansion de l'agent d'IA Muse de Meta sur les plateformes et sites marchands.",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "78515a54a9d5be",
+     "date": "2026-12-09T17:50:19+00:00",
+     "titre": "Meta intègre son assistant Muse directement dans Messenger",
+     "neuf": "Meta intègre officiellement son assistant Muse directement dans l'application Messenger.",
+     "fil": "Extension de l'agent Meta Muse dans Messenger",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3765540da7d1ce",
+     "date": "2026-12-15T18:46:25+00:00",
+     "titre": "Muse AI now has a Windows app",
+     "neuf": "Meta déploie une application native Windows pour son agent Muse sur le Microsoft Store.",
+     "fil": "Expansion de l'agent Meta Muse sur de nouvelles plateformes",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bdbf3bef212298",
+     "date": "2026-12-16T03:42:00+00:00",
+     "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "neuf": "Meta déploie son application Muse en Inde sur iOS.",
+     "fil": "Expansion de Meta Muse en Inde",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ea7daf6e72e11b",
+     "date": "2026-12-16T18:30:00+00:00",
+     "titre": "Meta déploie son modèle Muse sur ses lunettes connectées",
+     "neuf": "Meta déploie son agent Muse en version bêta sur ses lunettes connectées aux États-Unis.",
+     "fil": "Même expansion multiplateforme de l'agent Meta Muse",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "nb_sources": 2,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "meta",
+    "openai",
+    "google"
+   ],
+   "audit": {
+    "le": "2026-11-30",
+    "n": 15
+   }
+  },
   {
    "id": "h_caeda961bb",
    "titre": "Déploiement et démocratisation de l'agent OpenAI Dots",
@@ -882,63 +2526,6 @@
    }
   },
   {
-   "id": "h_cf4dd9c401",
-   "titre": "Des États américains intentent des poursuites contre OpenAI",
-   "resume": "OpenAI et d'autres laboratoires font face à une offensive judiciaire coordonnée et élargie de procureurs généraux d'États américains pour des manquements à la sécurité et pour demander l'arrêt du développement des IA de pointe.",
-   "creee": "2026-10-21T08:48:34.440401+00:00",
-   "maj": "2026-12-16T13:21:01+00:00",
-   "episodes": [
-    {
-     "id": "6d73c7f8c35ea2",
-     "date": "2026-10-20T18:15:59+00:00",
-     "titre": "Des États américains intentent des poursuites contre OpenAI",
-     "neuf": "",
-     "fil": "les poursuites judiciaires intentées par des États américains contre OpenAI",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzlJb1RCQXhXaWpJR1BwalZOSlhBZXZBel93Vm5hU3pOTm9qbWpBMmxYN0hpLTR3TWY4NmM3enBVV09HdGZ2Smo4T202TDNDeUhlak1aVG9LelhwMXFOR3J4dTdYTWMzWkVEZkdDQU1Fa3M0dko3QUlRbHo5TnliTzR0d1JyNGQ4cU9ZZGs5NmVBMHhOS3o0UzB3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c3c6d44083d68a",
-     "date": "2026-10-27T18:17:46+00:00",
-     "titre": "Huit États américains attaquent OpenAI en justice pour manquements à la sécurité",
-     "neuf": "Huit procureurs généraux d'États américains unissent leurs forces pour intenter un procès coordonné contre OpenAI sur ses manquements à la sécurité.",
-     "fil": "mêmes poursuites intentées par des États américains contre OpenAI",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMERDdm9zVkVyS3F6LVVSd2U1V3ZESHI5dHpSYUlrb1plSnVNaGxhRGJtQjZEWkM2cExhdVFkSVBESDg0MmJhWGhxWEh6cUp0OWJoVzk0QTdYcFlqWDk4Nm5CQWpTTkxCbi0xck1IaUFqMExXaC1kZzVoZ1FGRElDOTBmbk1VY21iT0k5U0ROWEVLbXZiM0NoNTByUG9pY2tKVlpDWkZYYjJmRnFubzhPUC1xSFhtWmNiMHBtaGNGdzNWTldaNkJ1SkdEQjcwcGVvNU1iVFF3LTR0dmpuN3h3MVRqNWVLamk3MHloV2htSkluT012MEV4b1lfSXVfc3V4MV9uNDR4Qkp1WDh5bkZzYUZscE5ZQmxUQWlIZ1Jhc3pSOWszVzU2eWZiOE55SEd5YmNXYzl6RmNBbUxzUDN4UnktQ25zcnJYTm5rV2ZTcVUtS0t6SFk0SXY4VW1fcGs4ZmM3SnFB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7c849e9715bb58",
-     "date": "2026-12-16T12:25:32+00:00",
-     "titre": "Quatre États américains poursuivent OpenAI et d'autres géants de l'IA pour des raisons de sécurité",
-     "neuf": "Quatre États américains élargissent les poursuites judiciaires en justice en ciblant OpenAI, Anthropic et d'autres géants sur la sécurité.",
-     "fil": "nouvelle plainte coordonnée de procureurs d'États américains contre les labos d'IA",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "153dc1203ac8c4",
-     "date": "2026-12-16T13:21:01+00:00",
-     "titre": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
-     "neuf": "Des États intentent une action en justice commune pour exiger l'arrêt du développement des IA de pointe.",
-     "fil": "action en justice conjointe d'États américains contre OpenAI et d'autres laboratoires",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "openai"
-   ]
-  },
-  {
    "id": "h_5c1baf3986",
    "titre": "DeepSeek-V4.1-Flash : variantes et optimisations locales",
    "resume": "Le modèle DeepSeek-V4.1-Flash connaît une adoption record auprès des développeurs, portée par la disponibilité de versions optimisées et quantifiées en GGUF par Unsloth, des déclinaisons communautaires non censurées sur Hugging Face, et une accélération de ses appels d'outils pour les agents.",
@@ -1097,555 +2684,6 @@
    "audit": {
     "le": "2026-12-04",
     "n": 7
-   }
-  },
-  {
-   "id": "h_16baf84ddd",
-   "titre": "Mise à jour v2.11.0 du SDK Anthropic",
-   "resume": "Le SDK d'Anthropic progresse vers ses versions récentes, officialisant l'API des plugins, améliorant l'analyse des coûts par projet et renforçant le traçage OpenTelemetry ainsi que la sécurité de ses bacs à sable.",
-   "creee": "2026-11-19T23:03:26.698196+00:00",
-   "maj": "2026-12-16T03:44:01.646062+00:00",
-   "episodes": [
-    {
-     "id": "3fa84539955afe",
-     "date": "2026-11-19T19:14:21+00:00",
-     "titre": "SDK Anthropic v2.11.0",
-     "neuf": "",
-     "fil": "Mise à jour du SDK Anthropic v2.11.0",
-     "source": "SDK Anthropic",
-     "lien": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "fc6eacda44e2af",
-     "date": "2026-11-23T20:13:53.888683+00:00",
-     "titre": "Anthropic annonce la dépréciation de Claude Opus 4.5 et lance EFS",
-     "neuf": "Officialisation de la dépréciation de Claude Opus 4.5 et lancement des Enterprise Frontier Safeguards (EFS).",
-     "fil": "Même sujet sur la mise à jour du SDK Anthropic et la dépréciation d'Opus 4.5.",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "387be9e13761e4",
-     "date": "2026-11-25T14:22:11.116558+00:00",
-     "titre": "Anthropic ajoute des codes d'erreur structurés au SDK Claude",
-     "neuf": "Le SDK de l'API Claude intègre des codes d'erreur structurés et des classes d'exception pour faciliter la gestion des pannes.",
-     "fil": "Mises à jour et SDK d'Anthropic",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "562a23b32bad32",
-     "date": "2026-12-01T02:02:31.705259+00:00",
-     "titre": "Notes de version Claude API : nouveautés Analytics, Compliance et modèles",
-     "neuf": "L'API Claude s'enrichit de nouvelles options Enterprise, de suivi de conformité et de la suppression de modèles obsolètes.",
-     "fil": "notes de version et mises à jour de l'API Claude",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "f7a2ace1060708",
-     "date": "2026-12-04T01:04:57.232898+00:00",
-     "titre": "Anthropic lance son fournisseur Terraform en version bêta",
-     "neuf": "Anthropic lance un fournisseur Terraform en version bêta pour gérer ses ressources.",
-     "fil": "Mises à jour du SDK et outils de gestion Anthropic",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "a4c6131bde9efc",
-     "date": "2026-12-08T23:33:22.289051+00:00",
-     "titre": "Anthropic sort la gestion centralisée des clés API de la bêta",
-     "neuf": "La gestion centralisée des clés API passe en version stable avec des clés multi-organisations.",
-     "fil": "Sortie de bêta de la gestion centralisée des clés API Anthropic",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "1a665249d64df6",
-     "date": "2026-12-11T10:14:43.457957+00:00",
-     "titre": "Notes de version API Claude : nouveaux suivis de requêtes et sortie de bêta du Security Center",
-     "neuf": "L'API Claude ajoute des suivis de requêtes pour les lots de messages et officialise la sortie de bêta du Security Center.",
-     "fil": "Mise à jour et nouvelles fonctionnalités de l'API Claude",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "004bc5f98ed8b9",
-     "date": "2026-12-12T05:53:11.802408+00:00",
-     "titre": "Mise à jour de l'API Claude : suppression de projets et de fichiers",
-     "neuf": "L'API de conformité d'Anthropic permet désormais de supprimer des projets et leurs fichiers associés ainsi que les sessions distantes.",
-     "fil": "Mises à jour de l'API et du SDK Anthropic",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "c1e663becafd83",
-     "date": "2026-12-15T05:06:59.986974+00:00",
-     "titre": "API des plugins Claude sortie de bêta et nouvelles analyses de coûts",
-     "neuf": "L'API des plugins d'Anthropic sort de bêta et l'API d'analyse intègre le suivi par projet.",
-     "fil": "API des plugins d'Anthropic et analyses de coûts",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "55b1cb68fa1c9a",
-     "date": "2026-12-16T03:44:01.646062+00:00",
-     "titre": "Mises à jour de l'API Claude : traçage étendu et sécurité des agents",
-     "neuf": "L'API Claude renforce son traçage OpenTelemetry et durcit la sécurité de ses bacs à sable cloud.",
-     "fil": "Mises à jour de l'API Claude (traçage et bacs à sable)",
-     "source": "Notes de version Claude (API)",
-     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic"
-   ],
-   "audit": {
-    "le": "2026-12-13",
-    "n": 8,
-    "echec": true
-   }
-  },
-  {
-   "id": "h_da06066ad1",
-   "titre": "Meta dévoile son nouveau modèle Muse Wonder",
-   "resume": "L'agent Meta Muse poursuit son expansion commerciale multiplateforme avec un déploiement dans Messenger, sur les sites marchands de l'UE, sur iOS en Inde et désormais via une application Windows officielle.",
-   "creee": "2026-10-21T08:48:34.440401+00:00",
-   "maj": "2026-12-16T03:42:00+00:00",
-   "episodes": [
-    {
-     "id": "6fc6a6f5cb21f3",
-     "date": "2026-10-12T07:00:00+00:00",
-     "titre": "Meta dévoile Muse Wonder pour concurrencer ChatGPT",
-     "neuf": "Lancement de l'assistant Muse Wonder pour concurrencer ChatGPT.",
-     "fil": "même modèle Muse Wonder de Meta",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUNBUWdzWkxHQ0RRdG5PRjJXbFJnMnNyQlZmd0pKelJXVHlZc1BvUVdQbE9jcDBsX0VfdTlPRnNSVEloeERsX053MlRUVVBVR0RWRmNqWERLVlVIancxYklVTjhhQWNXR0stNHlheHNWVmUxMzJuaTE5YzEyOXNkdFNHQXhJMWJpUzc0VlFod0U5TThBMXlZX055Y0JzOTd3eUlxamJqNkU1TFB6dkxHMmk1R2RuN01DanItSUdHTkU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "206dc2c9af9716",
-     "date": "2026-10-12T07:00:00+00:00",
-     "titre": "Meta releases its first frontier model, Muse Wonder - TechCrunch",
-     "neuf": "Meta officialise le lancement de son tout premier modèle de pointe, Muse Wonder.",
-     "fil": "Meta lance Muse Wonder",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkdnR0wyZkdNUGRYU2hGTDdfWTRncjBxeThHRUVhWXRndW5OYU1Ya3FJWEtCdWwwY2d0c1FEd29KWExNN2N1VkRCU01hVW9NYjE5UWFFV3MzNDRpREQ3ZWJVaEhZbXJkN2JEdlV0QXpYcWtETVNXYXFfU1NrWXN6RzI2VjhpcjNtdmhpdnBB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7f9781199dee27",
-     "date": "2026-10-12T17:00:25+00:00",
-     "titre": "Meta dévoile Muse Wonder, son nouveau modèle d'intelligence artificielle",
-     "neuf": "",
-     "fil": "l'introduction du nouveau modèle Muse Wonder de Meta",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11QldFTGNiMGg4N0FwZHE0OGl5ZTBoZkZGdnBjZ1ZyOURmb1lxUHZScVViOXQzMzNmZnJBdlNPbE1xdkVTWEpLSXVPR1R1ajRmTElvSi1JNG5YbHk0SnlnUUhVZzR5SG16YXZyMWFQQWQ2YzRUUmpZ0gF8QVVfeXFMUFVKWjBUSUhEcDFKSk1lQ2M0dVNWMHYtZVVlbkRfS0ZTVnZIQ0E2elc1UEdSbkFKcXRncjhOVjAteDJ0Y0R2YzVhRGlOY0tOWnpuUjN0dmxHSy0zUVk3bW5RWFBlUTJ5LWd0WWMxaEpqVkoxY05pdzY4a3JzSA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "3ea3de408bbe32",
-     "date": "2026-10-13T03:55:09+00:00",
-     "titre": "Meta lance un nouveau modèle ouvert puissant aux États-Unis",
-     "neuf": "Meta annonce un nouveau modèle d'intelligence artificielle ouvert présenté comme le plus puissant des États-Unis.",
-     "fil": "même lancement de modèle ouvert de Meta",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSGNacDBzQ0tMM21scXpVRF9JRDkwcVpZNDBwb0Uzb2JYVkFhZnhYbm9rLVhkNFRDaVl1QkdHTHp1eXdCMU5rcGtPZTlHTEw3dWtRRkdsa0NwM0JoS2VCWnYwaDRmSXk1dGRIUkVLX3FnTzVfOEs1TmhzdXNKTEhmY1RXWlIwMGVxc0QyeWpUTDVGVWF2S2RKVWw1WW9yekVWTXB1dVIyUjRhR3dtbWJ0eE1zNmkzNllXdG1aOUFrbzBxSkpmZ0hJTk9GUFVxOEg2VDVZTlJvUHRMQS1XblBjTmNoNXFhdGw1ZFdBSk9mU0VSRE05YmRKVU9NOWM?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "de4b7835271034",
-     "date": "2026-10-15T07:00:00+00:00",
-     "titre": "Meta lance un nouveau modèle d'intelligence artificielle ouvert",
-     "neuf": "Meta positionne son nouveau modèle ouvert comme l'un des plus puissants des États-Unis.",
-     "fil": "même modèle Meta Muse Wonder",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkZDVUh1dExYWmFNYTBrakk4UmxwOTkzYm5NNXA3REdSSmRrWmlGSkpZaWxPdENSQXhHS1VyeWN0ZldzRVFsbVFMMVRFblJYRXVUMWtSNmtvWTJpclRFa0dMaldxWWVaUWpabXp3ZEVueWE5UUJnRy15dEt5S0NhUzVkcGJMQ29VdDV3Mkt0Sk1Va1Ftdi1JR2ZOZEJqRnF5T3FsWjNhWjh3Smt1NTFYUXZMd0l6MUEyRUF1VkQ2V29pYXlLTE8wQk5NNHRJaFlxZFE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "41a18fe1bc4c8c",
-     "date": "2026-10-15T07:00:00+00:00",
-     "titre": "Meta lance un modèle à poids ouverts optimisé pour les Mac d'Apple",
-     "neuf": "Meta sort un nouveau modèle à poids ouverts optimisé pour fonctionner nativement sur les ordinateurs Mac.",
-     "fil": "Meta lance un nouveau modèle open weights",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXFoMUYtNWZXUTBqSnNMQzlzQ2s4c3dDNkY4MnlOMFFoQUpTRW9XTmVjTm9fRDlVRmw3d0k2dFBhdHFfcWdwdjdrMzdBN1JoYzUtQWRGejNXdG1maGhUeThPVjJncmg3RFUwWVRSNE5lLWhBakRBRDdJeU9nMGNwaFl3N2M4OFIzWjJnQ2pSakxVZkVTOVhtVUNtYS1VZE5QN1lWclA3ZlBqd3dlb0RMdGMtdzdKSXNtb3JvNUF6aWM1SERTakYtSFdZaHk1TW1NWUpzdlhNYkY1a0REeVFvcWlpcGhxWWZ6QTVRSw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c6134d61030c25",
-     "date": "2026-11-05T19:03:04+00:00",
-     "titre": "Muse has a voice mode now",
-     "neuf": "Meta ajoute un mode vocal en temps réel pour l'agent IA Muse sur iOS.",
-     "fil": "même assistant Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9d6202c03434e4",
-     "date": "2026-11-05T19:48:28+00:00",
-     "titre": "Meta says US users can now video chat with their Muse AI avatar",
-     "neuf": "L'avatar animé de l'agent Muse de Meta peut désormais passer des appels vidéo.",
-     "fil": "même assistant Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "52e0623fab799a",
-     "date": "2026-11-06T18:10:10+00:00",
-     "titre": "Meta intègre des \"espaces\" personnalisables dans son assistant Muse",
-     "neuf": "Meta enrichit son écosystème Muse en permettant aux utilisateurs de concevoir des interfaces et des mini-applications personnalisées au sein de l'assistant.",
-     "fil": "Intégration de nouvelles fonctions dans l'assistant Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "46e88a02e03424",
-     "date": "2026-11-06T18:44:20+00:00",
-     "titre": "Meta lance Spaces pour collaborer avec ses agents Muse",
-     "neuf": "Meta introduit officiellement Spaces pour structurer la collaboration des utilisateurs avec ses agents IA Muse.",
-     "fil": "Déploiement de la fonctionnalité Spaces pour les agents Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "05045298619b51",
-     "date": "2026-11-10T15:29:30+00:00",
-     "titre": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
-     "neuf": "L'agent IA Muse de Meta est désormais déployé sur Apple Watch et Android Wear OS.",
-     "fil": "Extension des plateformes pour les agents Meta Muse",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1a628d755dc37d",
-     "date": "2026-11-12T22:22:28+00:00",
-     "titre": "Muse can now place calls to US businesses — if you pay",
-     "neuf": "L'agent Muse de Meta peut désormais passer des appels vers des entreprises américaines moyennant paiement.",
-     "fil": "nouvelles fonctionnalités d'appels payants pour l'agent Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b0341a0ae37508",
-     "date": "2026-11-19T20:22:17+00:00",
-     "titre": "Le gadget IA Muse Charm de Meta serait vendu à 300 dollars",
-     "neuf": "Annonce de la commercialisation du boîtier Muse Charm à l'écran pour 300 dollars pour les fêtes.",
-     "fil": "Développement et commercialisation des produits liés à l'agent Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "106e5d1cffec64",
-     "date": "2026-11-23T11:00:00+00:00",
-     "titre": "Meta Muse intègre Walmart pour faire vos achats de Black Friday",
-     "neuf": "L'agent Meta Muse s'intègre à Walmart pour les achats de Black Friday.",
-     "fil": "même agent Meta Muse",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "eaadf2423721fd",
-     "date": "2026-11-24T17:00:00+00:00",
-     "titre": "Meta intègre son assistant IA Muse directement dans les messages privés d'Instagram",
-     "neuf": "Meta déploie son assistant Muse directement dans les messages privés d'Instagram.",
-     "fil": "expansion et intégration de l'agent Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "418747f37420e4",
-     "date": "2026-12-04T22:04:00+00:00",
-     "titre": "Méfiance envers l'agent IA Muse de Meta pour les achats",
-     "neuf": "Des avertissements publics recommandent la prudence quant à l'utilisation de l'agent Muse pour les achats de fin d'année.",
-     "fil": "Même agent IA Muse de Meta et ses usages grand public.",
-     "source": "Vie privée et assistants IA",
-     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a9a4264e79f631",
-     "date": "2026-12-09T12:45:00+00:00",
-     "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
-     "neuf": "Meta déploie officiellement Muse auprès des majeurs de l'UE (dont plusieurs enseignes françaises) avec des options de paiement intégrées.",
-     "fil": "Déploiement et expansion de l'agent d'IA Muse de Meta sur les plateformes et sites marchands.",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "78515a54a9d5be",
-     "date": "2026-12-09T17:50:19+00:00",
-     "titre": "Meta intègre son assistant Muse directement dans Messenger",
-     "neuf": "Meta intègre officiellement son assistant Muse directement dans l'application Messenger.",
-     "fil": "Extension de l'agent Meta Muse dans Messenger",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3765540da7d1ce",
-     "date": "2026-12-15T18:46:25+00:00",
-     "titre": "Muse AI now has a Windows app",
-     "neuf": "Meta déploie une application native Windows pour son agent Muse sur le Microsoft Store.",
-     "fil": "Expansion de l'agent Meta Muse sur de nouvelles plateformes",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bdbf3bef212298",
-     "date": "2026-12-16T03:42:00+00:00",
-     "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-     "neuf": "Meta déploie son application Muse en Inde sur iOS.",
-     "fil": "Expansion de Meta Muse en Inde",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "meta",
-    "openai",
-    "google"
-   ],
-   "audit": {
-    "le": "2026-11-30",
-    "n": 15
-   }
-  },
-  {
-   "id": "h_7364c62ef1",
-   "titre": "Mises à jour du SDK OpenAI",
-   "resume": "Le SDK OpenAI continue de se mettre à jour régulièrement, atteignant la version 3.70.0 avec le support du modèle gpt-6.3-astra-law et la gestion des budgets de session.",
-   "creee": "2026-11-17T23:30:11.822089+00:00",
-   "maj": "2026-12-16T01:52:35+00:00",
-   "episodes": [
-    {
-     "id": "3eb5940aa6de39",
-     "date": "2026-11-17T22:42:56+00:00",
-     "titre": "SDK OpenAI v3.54.0",
-     "neuf": "Publication de la version 3.54.0 du SDK OpenAI intégrant les événements de budget pour Managed Agents.",
-     "fil": "Notes de version du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.54.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "203a00f51b6711",
-     "date": "2026-11-18T05:21:54+00:00",
-     "titre": "Mise à jour du SDK OpenAI v3.55.0 avec support MCP",
-     "neuf": "Le SDK OpenAI est mis à jour en version v3.55.0 avec l'ajout de la configuration de serveurs Live MCP.",
-     "fil": "même SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "a856e30c624783",
-     "date": "2026-11-19T20:56:27+00:00",
-     "titre": "SDK OpenAI v3.56.0",
-     "neuf": "Publication du SDK OpenAI v3.56.0 intégrant gpt-live-1.1 parmi les choix de modèles Live.",
-     "fil": "Mise à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "d0d254836794d2",
-     "date": "2026-11-20T01:27:57+00:00",
-     "titre": "Mise à jour du SDK OpenAI avec le support de Live WebRTC",
-     "neuf": "La version 3.57.0 du SDK OpenAI intègre le support du mode Live WebRTC standby.",
-     "fil": "même SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "f72cfee8c62d97",
-     "date": "2026-11-23T19:00:21+00:00",
-     "titre": "SDK OpenAI v3.58.0",
-     "neuf": "Publication de la version v3.58.0 du SDK OpenAI avec la gestion des limites de dépenses des sessions d'agents.",
-     "fil": "Mise à jour du SDK OpenAI v3.58.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "6a649a7b920d38",
-     "date": "2026-11-24T19:18:59+00:00",
-     "titre": "Sortie du SDK OpenAI v3.59.0 avec support de modèles santé",
-     "neuf": "Le SDK OpenAI passe en version 3.59.0 en introduisant des identifiants pour des modèles de santé et des renforcements de sécurité.",
-     "fil": "mises à jour successives du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "677adf806e7711",
-     "date": "2026-11-26T07:09:55+00:00",
-     "titre": "Sortie du SDK OpenAI v3.60.0 avec alertes de dépenses",
-     "neuf": "Sortie de la version 3.60.0 du SDK OpenAI intégrant des alertes de dépenses et la compaction des réponses.",
-     "fil": "même version du SDK OpenAI avec l'arrivée de la mise à jour v3.60.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "09055831d39ae8",
-     "date": "2026-11-30T21:21:41+00:00",
-     "titre": "Sortie de la version 3.61.0 du SDK OpenAI",
-     "neuf": "Sortie du SDK OpenAI v3.61.0 qui déprécie Evals et les références de prompts tout en corrigeant des bugs.",
-     "fil": "nouvelle version du SDK OpenAI v3.61.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "e2f557dbb8265c",
-     "date": "2026-12-01T22:57:00+00:00",
-     "titre": "SDK OpenAI v3.62.0",
-     "neuf": "Le SDK OpenAI passe à la version 3.62.0 en introduisant des alertes de santé et la récupération de notifications.",
-     "fil": "Mise à jour suivante du SDK OpenAI avec la version 3.62.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "e969c32fe92ecc",
-     "date": "2026-12-03T05:40:40+00:00",
-     "titre": "SDK OpenAI v3.63.0",
-     "neuf": "Sortie de la version v3.63.0 du SDK OpenAI introduisant des limites de dépenses mensuelles par clé de projet.",
-     "fil": "Même suite des versions du SDK OpenAI avec la sortie de la v3.63.0.",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "eaf2b11d7b24a7",
-     "date": "2026-12-05T04:19:10+00:00",
-     "titre": "Sortie du SDK OpenAI v3.65.0 avec suivi des coûts par fenêtre",
-     "neuf": "Sortie du SDK OpenAI v3.65.0 introduisant le suivi et le regroupement des coûts par fenêtre de complétion.",
-     "fil": "Même évolution du SDK OpenAI.",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "dcbacd390201f8",
-     "date": "2026-12-07T20:09:43+00:00",
-     "titre": "Sortie du SDK OpenAI v3.66.0 avec options de modération et suivi des sous-agents",
-     "neuf": "Sortie de la version v3.66.0 du SDK OpenAI intégrant le suivi des sous-agents et de nouvelles options de modération.",
-     "fil": "Mises à jour successives du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "10efd8d8dc7922",
-     "date": "2026-12-12T04:27:21+00:00",
-     "titre": "Mise à jour SDK OpenAI v3.68.0 : support des sessions d'agents",
-     "neuf": "Le SDK OpenAI passe à la version 3.68.0 avec l'introduction officielle du support de l'expiration des sessions d'agents.",
-     "fil": "Mises à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "01647c946a7561",
-     "date": "2026-12-14T22:08:00+00:00",
-     "titre": "Mise à jour du SDK OpenAI v3.69.1",
-     "neuf": "Sortie de la version 3.69.1 apportant des corrections de bugs mineurs et des améliorations internes.",
-     "fil": "Mise à jour v3.69.1 du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "d3844b1a2df36b",
-     "date": "2026-12-16T01:52:35+00:00",
-     "titre": "Sortie du SDK OpenAI v3.70.0 avec support du modèle gpt-6.3-astra-law",
-     "neuf": "Le SDK OpenAI passe à la version 3.70.0 en ajoutant le support du modèle gpt-6.3-astra-law et la gestion des budgets de session.",
-     "fil": "Sortie du SDK OpenAI v3.70.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 9
    }
   },
   {
@@ -4571,123 +5609,6 @@
    ]
   },
   {
-   "id": "h_e5873f2e04",
-   "titre": "Mises à jour de ComfyUI",
-   "resume": "ComfyUI poursuit ses publications rapprochées avec le passage à la version v0.49.1, consolidant ses intégrations et ses optimisations d'interface pour la génération d'images.",
-   "creee": "2026-11-17T23:30:11.822089+00:00",
-   "maj": "2026-12-15T02:51:13+00:00",
-   "episodes": [
-    {
-     "id": "6a40f7c6d282d9",
-     "date": "2026-11-17T22:47:35+00:00",
-     "titre": "ComfyUI v0.45.6",
-     "neuf": "Sortie de ComfyUI v0.45.6.",
-     "fil": "Notes de version de ComfyUI",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.6",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "7b384b126b90d1",
-     "date": "2026-11-19T21:33:50+00:00",
-     "titre": "ComfyUI v0.46.1",
-     "neuf": "Publication de la version ComfyUI v0.46.1.",
-     "fil": "Mises à jour de ComfyUI",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.1",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "abf283b78e77d8",
-     "date": "2026-12-01T02:36:11+00:00",
-     "titre": "ComfyUI v0.47.0",
-     "neuf": "ComfyUI passe à la version v0.47.0.",
-     "fil": "Même projet ComfyUI et ses versions successives",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "ae1f44666fc477",
-     "date": "2026-12-02T00:58:11+00:00",
-     "titre": "ComfyUI v0.47.1",
-     "neuf": "ComfyUI passe à la version mineure corrective v0.47.1.",
-     "fil": "Mise à jour suivante de ComfyUI en version v0.47.1",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "e110bd80eb91a1",
-     "date": "2026-12-04T01:28:51+00:00",
-     "titre": "ComfyUI v0.47.2",
-     "neuf": "ComfyUI déploie la version corrective v0.47.2.",
-     "fil": "mise à jour ComfyUI v0.47.2",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "b1ba45f230dacc",
-     "date": "2026-12-07T21:26:18+00:00",
-     "titre": "ComfyUI v0.47.4",
-     "neuf": "Sortie de ComfyUI v0.47.4.",
-     "fil": "Mises à jour successives de ComfyUI",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "85c42e7be40ca8",
-     "date": "2026-12-08T18:29:54+00:00",
-     "titre": "ComfyUI v0.47.5",
-     "neuf": "ComfyUI publie la mise à jour mineure v0.47.5.",
-     "fil": "Publication de ComfyUI v0.47.5",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "11d429f3648b92",
-     "date": "2026-12-09T20:37:32+00:00",
-     "titre": "ComfyUI v0.48.0",
-     "neuf": "ComfyUI passe en version v0.48.0 en intégrant Ideogram 4.6, la sparse attention pour Nvidia/AMD et de nombreuses améliorations d'interface.",
-     "fil": "Publication de ComfyUI v0.48.0",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "bc9246f32711d1",
-     "date": "2026-12-15T02:51:13+00:00",
-     "titre": "ComfyUI v0.49.1",
-     "neuf": "Publication des notes de version officielles pour ComfyUI v0.49.1.",
-     "fil": "ComfyUI v0.49.1",
-     "source": "ComfyUI",
-     "lien": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "nvidia"
-   ],
-   "audit": {
-    "le": "2026-12-10",
-    "n": 7
-   }
-  },
-  {
    "id": "h_984eeaca04",
    "titre": "DeepSeek V5 et pré-entraînement sur puces Huawei Ascend",
    "resume": "Les avancées de DeepSeek, notamment son utilisation de puces Huawei pour le pré-entraînement, continuent d'être scrutées comme un défi direct aux restrictions américaines à l'exportation.",
@@ -4984,63 +5905,6 @@
    "statut": "active",
    "societes": [
     "ollama"
-   ]
-  },
-  {
-   "id": "h_580b53331a",
-   "titre": "Intégration de Grok dans les taxis autonomes Tesla",
-   "resume": "Grok étend sa présence dans l'écosystème Tesla avec un accès direct depuis les véhicules, tandis que Tesla supprime l'obligation d'un abonnement Premium pour l'utiliser et retire ses anciennes commandes vocales suite à l'abandon du projet de fusion.",
-   "creee": "2026-10-26T01:06:19.676384+00:00",
-   "maj": "2026-12-14T20:05:00+00:00",
-   "episodes": [
-    {
-     "id": "4c011587cb2f99",
-     "date": "2026-10-25T21:04:11+00:00",
-     "titre": "Intégration de Grok dans les taxis autonomes Tesla",
-     "neuf": "Grok est désormais intégré aux taxis autonomes Tesla pour assurer l'interaction avec les passagers.",
-     "fil": "Intégration de Grok dans les véhicules Tesla",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnJLSG50TFZmV2JiTHhEZjVqOFRXN0plbVBTRjEyUXRlUVpYUDBjNi10OUxvd3g0WU05Q3BLRUI2b1ZNMWdCaUhGOHFWYktEOVBsbXktUlhRMnRZQ25FX25YSXdLekRxVUlXZkJ1VlZGaUU4a1FETnJpRzU2cG5ibUx6cWcyMDhHanphd2pKV0NsdU9MM29CLQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5e665c6489ecf9",
-     "date": "2026-11-03T18:04:56+00:00",
-     "titre": "Grok Bot as Personal Assistant: 5 Details That Matter - BASENOR - Tesla Accessories",
-     "neuf": "Grok étend ses fonctionnalités en tant qu'assistant personnel, confirmant son intégration poussée dans l'écosystème Tesla.",
-     "fil": "Intégration de Grok dans les produits Tesla",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGlsMU01a0J6ZFNlN0hsLXlBbzlpYnkySXlmbFRmbHQ5N25MQ3dLUUR6MURhTS0yVEdjbFJFWTdXejVLYlh6bVFBTHBsWE90dnlIaVc5UG84UjkzTnRJTTlkS25EVTJ4UDZ0LTM5OWJsR1hnS2U0bzd5Q1FfbmRMcmVWVUZjbTI0Y3hNamZkNG0?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9ae158a91aaec5",
-     "date": "2026-11-25T10:05:36+00:00",
-     "titre": "Elon Musk Says Grok Makes Tesla Road Trips More Fun - BASENOR - Tesla Accessories",
-     "neuf": "Elon Musk souligne comment Grok rend les longs trajets en Tesla plus divertissants.",
-     "fil": "Intégration et usages de Grok dans les véhicules Tesla",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnIyR2c5Q2NvLXNzcWRtY0hSeTQzQllIS3B4SWJxdWFlY3RlWDd6TTRwaGJWelVJbmlxdDJROXNxUVFfOHRjekM5d1d4S2U4V1M5UWtsdlhybkRnd0VOR2VZc2d3T2lpMlhPdzNEaHpRVXl5UFlzbXZubUZqTENFaTB1ZnFLWldFbHFSY2JaRQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "00eb7caa773371",
-     "date": "2026-12-14T20:05:00+00:00",
-     "titre": "Tesla Retires Voice Commands, Grok No Longer Requires Premium Connectivity - Not a Tesla App",
-     "neuf": "Tesla retire les commandes vocales traditionnelles et supprime l'obligation d'un abonnement Premium pour utiliser Grok.",
-     "fil": "Évolution de l'intégration de Grok dans les véhicules Tesla et fin de l'obligation Premium",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmVxZHVpdXhlN2EyM3RHNUNqRWJJZUUydVdzcC1icU9pXzExUDhLSFZpbDJDTFNRb1c0XzF5VFk4V2d6cVROQVoxaUNXWDY4cUl1a19keHl5MHBkNzh6NVFzTTBrWl9pbUdSeFdIM3FrQ3kyRl9DTlRBZC1MMjlXNDNXNXBESVFMNUQ5dGE0S2pUR19xZWJhaXotNA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "spacexai"
    ]
   },
   {
@@ -6195,665 +7059,6 @@
    "audit": {
     "le": "2026-12-06",
     "n": 8
-   }
-  },
-  {
-   "id": "h_d7bf294641",
-   "titre": "Enquête sur Jensen Huang et relations avec la Chine",
-   "resume": "Nvidia et son PDG Jensen Huang font face à des pressions politiques continues, illustrées par de nouveaux témoignages au Congrès sur le contrôle des flux de puces et le détail des enquêtes de la SEC et de la Justice.",
-   "creee": "2026-11-09T18:48:52.645091+00:00",
-   "maj": "2026-12-11T15:59:27+00:00",
-   "episodes": [
-    {
-     "id": "67abd93f196f85",
-     "date": "2026-11-08T22:54:50+00:00",
-     "titre": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-     "neuf": "",
-     "fil": "Enquête sur Jensen Huang et ses liens présumés avec une agent chinoise",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a06869aa80e569",
-     "date": "2026-11-09T17:36:08+00:00",
-     "titre": "Controverse autour de la vie privée de Jensen Huang",
-     "neuf": "Un nouvel article de presse revient sur la controverse personnelle impliquant le PDG de NVIDIA, Jensen Huang.",
-     "fil": "même enquête sur Jensen Huang",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1029990/jensen-huang-the-spy-who-loved-me",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "05d31a5bc4a78d",
-     "date": "2026-11-09T22:23:42+00:00",
-     "titre": "The race is on to sue Nvidia",
-     "neuf": "L'action de Nvidia chute de plus de 4% après l'ouverture de l'enquête du conseil d'administration sur les relations du PDG avec un espion chinois présumé.",
-     "fil": "même enquête sur Jensen Huang et la Chine",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f469998b0ebdf8",
-     "date": "2026-11-09T22:46:09+00:00",
-     "titre": "A short seller flagged Nvidia CEO’s ties to a suspected Chinese spy six months before the scandal",
-     "neuf": "Révélation qu'un vendeur à découvert avait soulevé ces liens suspects six mois avant le scandale.",
-     "fil": "même enquête sur les liens entre Jensen Huang et un espion chinois",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "fd48ce2874be78",
-     "date": "2026-11-09T23:47:46+00:00",
-     "titre": "Trump réagit aux allégations concernant le PDG de Nvidia Jensen Huang",
-     "neuf": "Réaction publique du président Trump lors d'une conférence de presse.",
-     "fil": "même scandale concernant Jensen Huang",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1030446/trump-jensen-huang-press-conference",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "0a0607701a4fae",
-     "date": "2026-11-10T11:53:38+00:00",
-     "titre": "Le scandale \"honey-trap\" de Huang et les contrôles des exportations de puces",
-     "neuf": "Un article d'opinion analyse le scandale \"honey-trap\" de Huang en lien direct avec les contrôles des puces.",
-     "fil": "L'affaire Huang et les contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzB0YVlZdDRMWnc1OGM0MjQ0UHVEVG1iVUs2NDE0UVEwaktqSjlVV203QkFLUFJtSS1QamtlV01sVlhEUmJiTzdKeDg1REd5ZDlrM3lvMVhQQVg5WjQ2RzVXdFl2RzlSZzZvX293Q0hFUzRTSmc4dUUxdi1lX0JRZ05MVFVvcW9KQWtkdUt0cXBuckEzTVhWQzVWelgwV0hzNEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "809726d46edceb",
-     "date": "2026-11-10T12:23:33+00:00",
-     "titre": "Nobody wondering why the US takes Nvidia CEO affair public?",
-     "neuf": "Des interrogations s'élèvent sur la décision américaine de rendre publique l'affaire concernant le PDG de Nvidia comme coup politique.",
-     "fil": "Enquête et affaire publique sur le PDG de Nvidia",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xsljn6/nobody_wondering_why_the_us_takes_nvidia_ceo/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "940b8a321b9420",
-     "date": "2026-11-10T17:04:19+00:00",
-     "titre": "Nvidia CEO Jensen Huang’s affair with alleged Chinese spy: a timeline",
-     "neuf": "Une chronologie détaillée revient sur l'affaire d'espionnage impliquant Jensen Huang et ses conséquences potentielles sur la sécurité nationale.",
-     "fil": "Chronologie et répercussions de l'affaire du PDG de Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "34a6071342ff5a",
-     "date": "2026-11-10T19:04:05+00:00",
-     "titre": "The US is winning the AI race. Jensen Huang could have blown it",
-     "neuf": "Analyse critique soulignant les risques potentiels de l'affaire Jensen Huang sur la course aux infrastructures IA.",
-     "fil": "même affaire impliquant Jensen Huang et la sécurité géopolitique",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "32bc3a2f6211a8",
-     "date": "2026-11-11T16:16:07+00:00",
-     "titre": "Is Jensen Huang’s bad behavior more commonplace than it seems?",
-     "neuf": "Le débat s'élargit sur la complaisance de l'industrie face aux agissements controversés de Jensen Huang.",
-     "fil": "Nouvelles révélations sur le comportement de Jensen Huang et l'affaire d'espionnage",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/11/is-jensen-huangs-bad-behavior-more-commonplace-than-it-seems/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "90a2e60457e0b4",
-     "date": "2026-11-11T19:22:22+00:00",
-     "titre": "Congress to call Jensen Huang in to answer for alleged Chinese spy affair",
-     "neuf": "Le Congrès américain convoque formellement Jensen Huang pour une audition à huis clos concernant l'affaire de l'agent chinois.",
-     "fil": "Convocation parlementaire de Jensen Huang suite à l'affaire d'espionnage",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/11/congress-to-call-jensen-huang-in-to-answer-for-alleged-chinese-spy-affair/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ffb441e7267ce5",
-     "date": "2026-11-12T03:44:00+00:00",
-     "titre": "Des sénateurs américains demandent la conservation des registres d'exportation de Nvidia vers la Chine",
-     "neuf": "Des sénateurs demandent la conservation des registres d'exportation de Nvidia vers la Chine.",
-     "fil": "mêmes relations et contrôles liés à Nvidia et la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2otaHFORWxkN3E2TnF1cllybUxndHc4b3d1SlI3bExwOWNnV2F6VXRnU2h4eWFWMFBEUy1pcWxhaUNUTVNjZ0NZU21OMTFnRERCeGlMeW9UbkpNa3g2ZDZLNG9VanFCbzk3OGdXWWE4ZFM4MVozZzItTFVWVGdJdXNmTzlGM2U1QWtBYXp5SFhwUWlTQ0sxckxYdjlvZWJFSGFuVUVHSGZwTnJDaXlGRGlFSmllODd3WkpfeF9sOEVxeXdKU3JZ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1ed3750459d0e2",
-     "date": "2026-11-12T05:47:48+00:00",
-     "titre": "Hausse des mentions de la Chine par le PDG de NVIDIA après les contrôles américains",
-     "neuf": "Hausse notable des mentions de la Chine par Jensen Huang suite aux contrôles américains.",
-     "fil": "mêmes relations entre Jensen Huang, Nvidia et la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUpvRUw1ZjAyemU4TGxkc0p0OUl0eXBvVkpCdVpNREE2U1d6MnpvVXNQY09LU3haRzhPa1N3ZkxzbFlUZEF5Ym04cG53VHVsMFZvakZoQ3VvcDlzam92NFlvM21qTU5uRGI5a2NIMkJlNTlwSEl0UzVqOGRpc1B0eWNFWnhTSVRw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e632c5d395404f",
-     "date": "2026-11-12T13:56:51+00:00",
-     "titre": "Nvidia's Jensen Huang Resigns as CEO, Colette Kress Named Interim",
-     "neuf": "Colette Kress est nommée directrice générale par intérim de Nvidia après la démission de Jensen Huang.",
-     "fil": "même affaire de gouvernance et de direction chez Nvidia suite au départ de Jensen Huang",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xudeev/nvidias_jensen_huang_resigns_as_ceo_colette_kress/",
-     "nb_sources": 5,
-     "primaire": false
-    },
-    {
-     "id": "578248f5a8ebbf",
-     "date": "2026-11-12T19:39:48+00:00",
-     "titre": "Jensen today at Nvidia board meeting",
-     "neuf": "Jensen Huang assiste à une réunion du conseil d'administration de Nvidia en pleine tourmente.",
-     "fil": "participation de Jensen Huang au conseil d'administration de Nvidia",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xumhm3/jensen_today_at_nvidia_board_meeting/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e153c4dc0f7fcb",
-     "date": "2026-11-12T20:26:47+00:00",
-     "titre": "Jensen Huang was having a third affair, Reuters reports",
-     "neuf": "Un nouveau scandale touche Jensen Huang avec des révélations sur une troisième liaison impliquant une employée de Nvidia.",
-     "fil": "nouvelles révélations sur la vie privée de Jensen Huang",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "645eb73047b8c4",
-     "date": "2026-11-13T02:47:47+00:00",
-     "titre": "US intel isn’t sure if businesswoman spied on Nvidia for China, doesn’t mean she wasn’t a risk, sources say",
-     "neuf": "Le FBI enquête depuis un an sur les liens potentiels entre Jensen Huang, la Chine et une femme d'affaires dans le cadre du scandale.",
-     "fil": "même enquête sur Jensen Huang et la Chine",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xuwf9w/us_intel_isnt_sure_if_businesswoman_spied_on/",
-     "nb_sources": 9,
-     "primaire": false
-    },
-    {
-     "id": "fbbdc33e663065",
-     "date": "2026-11-15T09:48:00+00:00",
-     "titre": "NVIDIA et les contournements des contrôles à l'exportation vers la Chine",
-     "neuf": "Un article du Wall Street Journal relance les soupçons sur les manœuvres de Jensen Huang pour maintenir la Chine dans la course à l'IA.",
-     "fil": "implication de Jensen Huang et de Nvidia dans les stratégies de contournement vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WRVRId0ZUcVRGRlNaOFhjRE5vUUVQWnZ6OElxc0llcUVsaXAxbDFxdXJocTh6UTc2OGN6VnZuN2sxMnZROVhnaU1aTWVVUlZLbU1KRzFYT2ljczNYTV9FTVQxWnFrS2xNdDdZQ2FHejNDUjh2d29PbHRROA?oc=5",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "0b5fe7dce536bb",
-     "date": "2026-11-16T18:11:10+00:00",
-     "titre": "Sam Altman estime que l'industrie de l'IA survivrait à un départ de Jensen Huang",
-     "neuf": "Sam Altman estime que l'industrie de l'IA survivrait au départ de Jensen Huang de Nvidia.",
-     "fil": "déclarations sur Jensen Huang et Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-     "nb_sources": 5,
-     "primaire": false
-    },
-    {
-     "id": "f25ed4ab141b46",
-     "date": "2026-11-17T07:26:09+00:00",
-     "titre": "Affaire Jensen Huang : Washington s'attaque aux GPU Nvidia loués à la Chine",
-     "neuf": "Le département américain du Commerce publie une règle provisoire soumettant à licence les puces avancées destinées aux centres de données fournissant un haut niveau de TPP, suite aux récents remous chez Nvidia.",
-     "fil": "même affaire Jensen Huang et restrictions sur les GPU",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/affaire-jensen-huang-washington-sattaque-aux-gpu-nvidia-loues-a-la-chine/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "cb8293f821d94f",
-     "date": "2026-11-17T16:19:03+00:00",
-     "titre": "The DOJ says it’s investigating Megaspeed",
-     "neuf": "Les ministères de la Justice et du Commerce enquêtent officiellement sur la société Megaspeed liée à la démission de Jensen Huang.",
-     "fil": "Même enquête fédérale visant Megaspeed en lien avec Jensen Huang",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "4ac15e9812addb",
-     "date": "2026-11-17T21:58:25+00:00",
-     "titre": "Les États-Unis renforcent les contrôles sur les puces IA et enquêtent sur Megaspeed",
-     "neuf": "Les autorités durcissent les contrôles et enquêtent formellement sur Megaspeed.",
-     "fil": "Mêmes enquêtes et contrôles à l'export",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVVkd0trVkVKenlZLW5uN0dwNl9wcERIeTVGZG9QN05YZ1FuWVcxZlhHSmVlbzJCa3ltSVB6R09vVHZmXzFXMnF2M21KREJDWWNzMng3VkpVNEhsbTI5by1iaGFQaUt3ZmZuUHFUd1VISGcybV93bXg4b2VpNVBRaVF1X0x3dmdtN0MzcFNQT0lfZkpwdzV2NVhn?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "28509d8a3a743a",
-     "date": "2026-11-17T23:37:48+00:00",
-     "titre": "Nvidia is abandoning China after Jensen Huang’s ouster",
-     "neuf": "La direction par intérim de NVIDIA annonce l'arrêt total de la vente de puces à destination de la Chine.",
-     "fil": "même gestion de crise post-départ de Jensen Huang chez NVIDIA",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "0fce38fbf302bf",
-     "date": "2026-11-18T03:05:00+00:00",
-     "titre": "Nvidia aurait mis Alibaba en contact avec Alice Huang pour contourner les contrôles",
-     "neuf": "Des révélations montrent que NVIDIA aurait tenté de faciliter des contacts pour contourner les contrôles à l'export.",
-     "fil": "mêmes tensions et contournements des sanctions liées à NVIDIA et la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2VuRGM4M1ZfdlRsUi1PR3FKaS05aGRublk4ZFJFQmpWa0ZhY2Z3X2liTTZkOWxRZVhVenlqTjNuZkRFZmFxalp0QjhhRmpoSUQxQ0wtdk01dXBzZ3ZFQkNneWlVV2tQTnI5Y3A0ajhJWXd3M2hXT0ZXeGZnQTB1amR5eGlRUjhJaHlsQzBWbHVsX3NxMDNQLTFHS2hjb3NYUEYtbVhTZ0tpSkV6?oc=5",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "09afcc847896cd",
-     "date": "2026-11-23T14:04:24+00:00",
-     "titre": "Jensen Huang is back as Nvidia’s CEO",
-     "neuf": "NVIDIA réintègre unanimement Jensen Huang au poste de directeur général.",
-     "fil": "même dirigeant Jensen Huang et gouvernance de NVIDIA",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
-     "nb_sources": 11,
-     "primaire": false
-    },
-    {
-     "id": "00645791680a08",
-     "date": "2026-11-23T18:10:00+00:00",
-     "titre": "Jensen Huang's return to Nvidia is bad news for Anthropic. Here's why. - Business Insider",
-     "neuf": "Analyse des répercussions négatives du retour de Jensen Huang chez Nvidia pour ses concurrents comme Anthropic.",
-     "fil": "conséquences du retour de Jensen Huang sur les concurrents",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObXgzVE1yZHJ1MkNCY1RBQW0tY243OUpiWkJsSTJwMk1USy1wa3I0ZE1LdldmU1RweHlxcmxMcDZEcktSMHVtdGE1OTdxc01nZ1FQR1ZyVURjU19HLXl0Ty10dFAwamwtZWo1S1FIb1lVQzBJOEp0c3E2aXRBX0FPeGRERXYtOTM1VEEtelJZRGplaEVk?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "9d1f6a725104ce",
-     "date": "2026-11-23T21:25:42+00:00",
-     "titre": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-     "neuf": "Megaspeed, au cœur du scandale, est menacée d'une liste noire américaine.",
-     "fil": "Même affaire concernant l'enquête et l'impact sur l'entreprise Megaspeed liée au scandale Jensen Huang.",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "7a5947019eec71",
-     "date": "2026-11-24T22:27:52+00:00",
-     "titre": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-     "neuf": "Jensen Huang défend publiquement l'absence de plan de succession formel chez Nvidia.",
-     "fil": "gouvernance et statut de Jensen Huang chez Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "05f887d0221c3a",
-     "date": "2026-11-25T00:12:02+00:00",
-     "titre": "Critique de Nvidia : un risque pour la puissance industrielle américaine ?",
-     "neuf": "Le retour de Jensen Huang relance les critiques sur la responsabilité juridique de Nvidia et le contrôle des puces.",
-     "fil": "critiques et responsabilités autour de Jensen Huang et Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "fb5a7d58c9a946",
-     "date": "2026-11-25T19:54:57+00:00",
-     "titre": "Le PDG de Nvidia Jensen Huang a enfreint le code de conduite",
-     "neuf": "Jensen Huang a enfreint le code de conduite de Nvidia, ce qui pèse sur la gouvernance de l'entreprise.",
-     "fil": "violations de gouvernance et code de conduite par Jensen Huang chez Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "707319c903aa5a",
-     "date": "2026-11-25T22:44:32+00:00",
-     "titre": "S&P envisage d'abaisser la note de crédit de NVIDIA",
-     "neuf": "S&P envisage d'abaisser la note de crédit de NVIDIA en raison de risques de gouvernance et de dépendance envers des hommes clés.",
-     "fil": "risques de gouvernance et notation de crédit de NVIDIA",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "584c5af9baed6a",
-     "date": "2026-11-26T06:32:48+00:00",
-     "titre": "Le Pentagone envisage une loi de guerre pour nommer le PDG de Nvidia",
-     "neuf": "Des responsables du Pentagone évoquent l'usage potentiel d'une loi de temps de guerre concernant le PDG de NVIDIA.",
-     "fil": "mêmes pressions institutionnelles et politiques sur la direction de NVIDIA",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDJ0UmNqUTc2UWNoaVh0STB6ZHRZTnV6WGVPX2Q0VDhmRWU4Wk5hV2lZMTZOZUV4ZEwzOVBnVmVtbnB0eXlpekIyMVF5cG91WmVxLTNIeWx1MzhLN3czOHFLbFRuVTdYRUIwdk4zMTlfcEtLb2J3Y1lQM0l1OTREU2p5UzBxaXI5aExoOGlyUVctZlJZcllacVRzTU9zVXlNaVVMNThZRE85NWdlaEo2WUJKd3FtTVBRZ00xU0l0V2tMLTRiLUE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5e8e56494bfe81",
-     "date": "2026-11-29T21:43:48+00:00",
-     "titre": "Jensen Huang et Nvidia auditionnés par le Congrès américain",
-     "neuf": "Jensen Huang et son directeur juridique se présentent formellement devant plusieurs commissions du Congrès.",
-     "fil": "Auditions de Jensen Huang et de Nvidia au Congrès américain",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e7766147ab632a",
-     "date": "2026-11-30T14:45:53+00:00",
-     "titre": "Nvidia annonce de nouveaux contrôles à l'exportation de puces avant des auditions",
-     "neuf": "Nvidia dévoile de nouvelles restrictions d'export juste avant les auditions de Jensen Huang au Congrès.",
-     "fil": "Annonce de contrôles à l'exportation par Nvidia avant les auditions au Congrès",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWG1UWndGRk12WjlEb0YyWDZNN2d1Z3J0T2xvNG5LVVl0QzFHdHRaS3VodFpsZUxZeTVReUpQNS1TWkRIVWtQYkg3NlBEaWFOV3ZROTltVHhNLVVNTkUyMlcwT0VaYy1qUzFGeDVXeHNKUzdZZUNLTFI3cFV4YUpyT0pqNjFHRkwzUTltOTlfUDdIOS05S0JBckh3V0FoWk44Q3NFU3QwNFZWNVhxMjBtM3VnSTIycEQwVlNtdml4bkpLWXgydVh5dGhfQmNCRGxkbzYzZkdtYw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a8f0a0f01eff91",
-     "date": "2026-11-30T15:03:11+00:00",
-     "titre": "Nvidia adopte une position ferme face aux contrôles des exportations d'IA",
-     "neuf": "Le PDG de Nvidia annonce une attitude plus stricte concernant les contrôles à l'export des technologies d'IA.",
-     "fil": "Position ferme de Jensen Huang sur les contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ241dl9wNlFIRGV2UDkxV0pRV0EyMEN1NFZFcGoxcV8zLUFVYU8wc3E0akZGNHBya3REMTdzdlBFS1RSQ0FlVldGRDR5WnZUdFlDdC1vZ0p1X1lCQW14VXprNWlSYm1NOFFTWXdCTW1vSmJ2RHJFcXVOREtuV0NaM1RtV0c4WTVHM0tCYzIxSzM0c2h1bTZmMnY0VlU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "91808a9b191a58",
-     "date": "2026-12-01T15:10:22+00:00",
-     "titre": "Huang defends China chip strategy, denies national security violations",
-     "neuf": "Jensen Huang défend sa stratégie commerciale chinoise et nie toute violation des contrôles à l'exportation lors de son audition au Congrès.",
-     "fil": "Témoignage de Jensen Huang au Congrès sur sa stratégie en Chine et la sécurité nationale",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7407e5910cc4fc",
-     "date": "2026-12-01T15:21:28+00:00",
-     "titre": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-     "neuf": "Jensen Huang publie ses déclarations d'ouverture reconnaissant de graves erreurs et clarifiant ses relations avec une collaboratrice.",
-     "fil": "Publication des déclarations d'ouverture de Jensen Huang devant le Congrès",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "1596e90e41318a",
-     "date": "2026-12-02T16:42:23+00:00",
-     "titre": "Le directeur juridique de Nvidia auditionné par la Chambre sur les puces",
-     "neuf": "Le directeur juridique de Nvidia, Tim Teter, est à son tour auditionné par la Chambre des représentants sur la conformité des exportations.",
-     "fil": "Auditions de responsables de Nvidia par le Congrès américain",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQWXNOb0xZLTJKZG1OQWJwaHFseGZ0YlF6MkZBUmUyNG5PbVc2UlBoV2FMVF9XWlRTSGI2eHRjUWVSY21VbmRGVU1kYlVaY2d0NHJ3ZHhkU1JfSWhmQXNlc1dYdGdxTktJRThldmZQM2s?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "28c6317fa24435",
-     "date": "2026-12-02T16:55:23+00:00",
-     "titre": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-     "neuf": "Lors d'un témoignage de 12 heures, Jensen Huang a admis le détournement de puces vers la Chine et évoqué des pressions politiques.",
-     "fil": "Auditions de Jensen Huang et enquêtes sur les relations avec la Chine",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "373c9ec1ba2f66",
-     "date": "2026-12-03T15:35:29+00:00",
-     "titre": "Contrôles à l'exportation des puces IA et questions autour de Nvidia",
-     "neuf": "Les débats au Congrès se poursuivent autour du respect des contrôles à l'exportation des puces IA par Jensen Huang.",
-     "fil": "audition du PDG de Nvidia Jensen Huang sur les contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk9JNjI0NjY5VE9pVDUtVUM4aGNMM1ZoZDlrTHlPdW9EM1VEVnZuMm5hcGNYcXRUaHhzYkdKN011ZzdPMV9sMjdmdmVPTEZDS2NNSGotZjZ1NEZiRk9hNW9zcE50bXdHcmcycEpZY2diVy1MeEM3UEZ3WXJob3YyLUl6U2NkdzFKMmRiQ1dLemY?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "01e04018a78a16",
-     "date": "2026-12-03T15:48:02+00:00",
-     "titre": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-     "neuf": "La sénatrice Elizabeth Warren critique vertement Jensen Huang concernant les ventes de puces à la Chine et des affaires internes.",
-     "fil": "Audition de Jensen Huang au Congrès sur la Chine et la direction de Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "1c806ea541cdf0",
-     "date": "2026-12-03T17:36:34+00:00",
-     "titre": "‘The board did not ask me to leave,’ Jensen Huang says",
-     "neuf": "Jensen Huang témoigne sur les raisons de sa démission liée à une infraction au code de conduite de l'entreprise.",
-     "fil": "Déclarations de Jensen Huang sur son départ et le code de conduite",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "03329e0b5db78d",
-     "date": "2026-12-03T19:52:11+00:00",
-     "titre": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-     "neuf": "Jensen Huang admet lors d'une audition au Sénat que NVIDIA ne peut pas tracer de manière fiable ses puces si les clients les revendent.",
-     "fil": "Auditions de Jensen Huang sur la chaîne d'approvisionnement NVIDIA",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "286737d5131ec4",
-     "date": "2026-12-03T20:06:03+00:00",
-     "titre": "Audition du PDG de NVIDIA par le Sénat américain sur les contrôles à l'exportation",
-     "neuf": "Le PDG de NVIDIA a été auditionné par la commission bancaire du Sénat américain menée par le sénateur Jim Banks.",
-     "fil": "Mêmes relations politiques et auditions de Jensen Huang concernant les contrôles à l'exportation.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeHdlRE5qM2E1QlFBOVhFaGpWaVJzRTZVaDVtckRXZmRYUUVNTFJ4SEk5ZWpIWWoteThFLV9CQXh4RjNDeW85anphVS03SVUyUnRsZkp1OFUtdzNnSVcwTms2M1dORlJsNWYyU25NS0RrZFd0MzNLX0RzT0tLVWZBcC12YVZoU1R4OHRBM0cxTWdhanJyZ3l3dERNdjU3dmliM0hScXRXTzdoSHVicTNCLXZCbGtfLUZrWkI2NGZMUjJMR1llMW1jaVZ4Snp2YXlVVXJxVGJIajFWOWh1LUg0QmNIcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3622330f83c022",
-     "date": "2026-12-03T23:08:00+00:00",
-     "titre": "Une audition sur Nvidia remet les contrôles des exportations de puces IA au premier plan",
-     "neuf": "Une audition concernant NVIDIA replace les contrôles à l'exportation des puces IA au centre des débats.",
-     "fil": "Auditions de NVIDIA et contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlBTVzlpTk5SdEFIX0RZMC01X1MxZ3RzQWU1bnNHajBqc29sRks5RWg3MlJDa1hRb21fNmV6T0FKS3FIRTNoNDAyOEJ3SGpxSmlmTTZiYlhFSXh4MlFrLV96WHRTeFFPTWRCTHZPMHpNNExJaDlEWlAzeTlaeHh5anEyaGU2RU96MTF4VzdqX2k1Z21ZTkFfYWpUN2ZVWjg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a9a9d5e638d839",
-     "date": "2026-12-03T23:15:00+00:00",
-     "titre": "Silicon Valley, is this your king?",
-     "neuf": "Remise en cause médiatique de l'infaillibilité et du rôle central de Jensen Huang chez NVIDIA.",
-     "fil": "Critiques et controverses autour de Jensen Huang",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2e521f27aec30b",
-     "date": "2026-12-03T23:16:55+00:00",
-     "titre": "Top 5 moments: Lawmakers press Huang on export controls, affairs and succession plans - KDNL",
-     "neuf": "Les législateurs américains continuent de presser le PDG de Nvidia sur les contrôles à l'export et sa planification de succession.",
-     "fil": "pression des législateurs sur Jensen Huang concernant l'exportation et la gouvernance",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHBTSm5nZ19EaF9PekJMcGNLUms3Y0RTQVhzT3R5eG9JYWxtdjJrWk8yak1lb3FadFlsT1JqM1JYM2tFQTFxUmxoT0VhcGhQR2QyckVtWE9XaU03ZXVvTlZpdlZGa0dWRTVqUDNyNU1uaGhJc2VmbXdsVG9FR19oa21jZEt2OWtnbmVqVWhHWWpmUG41Ty04cU9jaVF2TUx6WjJpTjVQb1d5LTl3UjZaTndJQ01Ddm1D?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "65c68bfa98c850",
-     "date": "2026-12-04T00:14:12+00:00",
-     "titre": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-     "neuf": "Une sénatrice américaine demande le renvoi de Jensen Huang au Département de la justice pour parjure potentiel.",
-     "fil": "Poursuites et enquêtes parlementaires contre Jensen Huang",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4e02ed2490cfa8",
-     "date": "2026-12-04T18:45:03+00:00",
-     "titre": "Trump soutient temporairement le PDG de Nvidia Jensen Huang",
-     "neuf": "Donald Trump apporte un soutien temporaire à Jensen Huang en écartant pour l'instant l'idée d'un acte criminel après son audition.",
-     "fil": "Même affaire concernant les relations et l'audition de Jensen Huang",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8925283b2a21f1",
-     "date": "2026-12-05T16:45:11+00:00",
-     "titre": "Témoignage de Jensen Huang devant le Congrès américain",
-     "neuf": "Jensen Huang livre des réponses jugées évasives lors d'une audition à huis clos devant le Congrès américain.",
-     "fil": "Audition et témoignage de Jensen Huang devant le Congrès américain",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ab3860f6a0d5d8",
-     "date": "2026-12-06T20:29:22+00:00",
-     "titre": "Le procureur général américain défend Nvidia face aux soupçons",
-     "neuf": "Le procureur général américain Todd Blanche déclare publiquement ne pas penser que Nvidia ait commis de crimes.",
-     "fil": "Défense juridique et politique de Nvidia et de sa direction",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1280a6591c2463",
-     "date": "2026-12-06T21:03:40+00:00",
-     "titre": "L'audition de Jensen Huang au Sénat parodiée par le Saturday Night Live",
-     "neuf": "L'audition de Jensen Huang devant le Sénat américain fait l'objet d'une parodie dans l'émission télévisée Saturday Night Live.",
-     "fil": "Conséquences culturelles et médiatiques des auditions de Jensen Huang",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "41a48b44660fc7",
-     "date": "2026-12-07T20:00:00+00:00",
-     "titre": "Accélération des contrôles sur l'exportation des puces IA après une semaine difficile pour Jensen Huang",
-     "neuf": "Les contrôles à l'exportation des puces IA s'accélèrent à la suite d'une semaine difficile pour Jensen Huang.",
-     "fil": "Renforcement des contrôles à l'exportation ciblant NVIDIA et Jensen Huang",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUo0d1BPX19Ld1YxRTk4cjRCbGsycmg3REhmUUxROHY1ZnI4d3RhZW1MMkc1TjBZQjJWNFBSTjF5TWViUzlpcU1oa1g5RVdVQnhVX0ZBXzdmT1F5aExxQk9ZdkV3WEpIYlo0LTBWNVdzMFBuRkNqOG1qRHg1RENFMlYwYVNkZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a5d4a135aaf868",
-     "date": "2026-12-07T20:28:13+00:00",
-     "titre": "JD Vance exhorte le Congrès à renforcer les contrôles sur les puces IA",
-     "neuf": "JD Vance exhorte le Congrès à durcir les contrôles à l'exportation suite à l'audition de Jensen Huang.",
-     "fil": "Les pressions politiques et les auditions sur les contrôles à l'exportation des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNHhXMzBjTGFLMWxSRmNhNGxoMU5yVTh1QnlubmJwNkF3S3Q3amVOV1RwM0FFMzBmN1FTamZVQ3pCMlFfZVVvdlZLbVd5N3ZtRU0tbWNQSXc0eTFYRjJZY2k2bHdwc3g1Q1VKQXlkcnJXRXYwWUZ5WTVFQmlyMHM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1a0feb354722ac",
-     "date": "2026-12-10T00:38:14+00:00",
-     "titre": "Nvidia just issued a slew of new warnings about problems with its business",
-     "neuf": "Nvidia publie un rapport 10-Q débordant d'avertissements sur ses problèmes commerciaux, la conformité à l'export et ses ventes en Chine.",
-     "fil": "Nouvelles alertes et avertissements officiels dans le rapport financier 10-Q de Nvidia.",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7c0c07d53168f8",
-     "date": "2026-12-10T21:20:03+00:00",
-     "titre": "Le plan de Jensen Huang pour contrer le détournement des puces Nvidia",
-     "neuf": "Jensen Huang témoigne pour la troisième fois ce mois-ci au Congrès sur le contrôle des flux de puces.",
-     "fil": "Témoignage de Jensen Huang au Congrès sur les contrôles d'exportation",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "be0ed0aed89ec7",
-     "date": "2026-12-11T11:14:00+00:00",
-     "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
-     "neuf": "Nvidia détaille dans un rapport trimestriel la liste des enquêtes menées par la SEC, la Justice et le Commerce.",
-     "fil": "Enquêtes réglementaires et judiciaires visant Nvidia",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4733519b2d2525",
-     "date": "2026-12-11T15:59:27+00:00",
-     "titre": "Jensen Huang had another bad day in Congress",
-     "neuf": "Jensen Huang fait face à de nouvelles critiques virulentes de la part de législateurs américains au Congrès.",
-     "fil": "Convocations et auditions de Jensen Huang au Congrès américain",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "nvidia",
-    "anthropic",
-    "openai",
-    "microsoft",
-    "usgov"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 46
    }
   },
   {
@@ -8129,7 +8334,7 @@
   {
    "id": "h_97c425e6a7",
    "titre": "Mise à jour v2.1.314 de Claude Code",
-   "resume": "Claude Code progresse avec la version v2.1.348 intégrant des améliorations pour les hooks UserPromptSubmit, la gestion plein écran et des optimisations continues de performance.",
+   "resume": "Claude Code progresse avec la version v2.1.350 intégrant des correctifs de bugs et des améliorations continues de performance et de fiabilité.",
    "creee": "2026-10-30T01:09:42.604214+00:00",
    "maj": "2026-12-10T16:03:04+00:00",
    "episodes": [
@@ -9683,7 +9888,7 @@
      "primaire": true
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "huggingface"
    ]
@@ -9707,7 +9912,7 @@
      "primaire": true
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "huggingface"
    ]
@@ -9731,7 +9936,7 @@
      "primaire": true
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "huggingface"
    ]
@@ -10076,7 +10281,7 @@
   {
    "id": "h_73467b93ea",
    "titre": "Lancement de Gemini 4 Live et de sa traduction",
-   "resume": "Google officialise le lancement de Gemini 4 Live et Gemini 4 Live Translate, marquant une avancée majeure dans les capacités d'interaction vocale et de traduction multilingue en temps réel avec des réponses accélérées.",
+   "resume": "Google officialise le lancement de Gemini Live 1 et Gemini Live Duplex 1, marquant une avancée majeure dans les capacités d'interaction vocale et de traduction en temps réel.",
    "creee": "2026-12-02T21:37:58.119678+00:00",
    "maj": "2026-12-02T17:13:01+00:00",
    "episodes": [
@@ -10188,101 +10393,6 @@
    "societes": [
     "google"
    ]
-  },
-  {
-   "id": "h_c5fc128ee6",
-   "titre": "Amazon lance son premier modèle open-weight Ergo",
-   "resume": "Amazon accélère sa stratégie dans l'IA suite à un tournant interne, illustré par le lancement de son modèle open-weights Ergo, de puces plus rapides, de services cloud orientés agents lors d'AWS re:Invent et l'apparition de variantes communautaires.",
-   "creee": "2026-12-01T22:38:15.643309+00:00",
-   "maj": "2026-12-02T10:08:14+00:00",
-   "episodes": [
-    {
-     "id": "ebe2cd2d1e1101",
-     "date": "2026-11-23T19:59:25+00:00",
-     "titre": "En tendance sur Hugging Face : Amazon-FMR/Ergo",
-     "neuf": "Le modèle Ergo d'Amazon fait son apparition sur Hugging Face dans les tendances.",
-     "fil": "publication du modèle Ergo d'Amazon sur Hugging Face",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/Amazon-FMR/Ergo",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "29f10c4b1dcc74",
-     "date": "2026-12-01T17:35:00+00:00",
-     "titre": "Amazon lance son modèle d'IA open-weight Ergo",
-     "neuf": "Officialisation d'Ergo, présenté comme le modèle open-weight le plus performant d'Amazon à ce jour.",
-     "fil": "lancement du modèle open-weight Ergo d'Amazon",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjhaTEkxMUtKTG4wS1lrdDY0T3JXNEdfNWFYak53dlZUUTljaWdBcEI3UXhGRnNYczg5dEo4WGk3c0VXaVkyMnNSR0ZMM1VqbW9zVnhzeDJkbUhybV9BQ2FoRWdRaFozajJoRXlVRXJYV2Y3TFR4cFNDQm5aU3dqWDN4cTRoeGZGUk9xUUZsRklLdGMzdVJZRk9ZdDc0bTg?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "34c5bbb61c7db5",
-     "date": "2026-12-01T17:45:00+00:00",
-     "titre": "Amazon lance son premier modèle open-weight, Ergo, pour les entreprises",
-     "neuf": "Amazon entre sur le marché des modèles à poids ouverts avec Ergo.",
-     "fil": "Lancement du premier modèle open-weight Ergo par Amazon",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a9fc83b57a505e",
-     "date": "2026-12-01T17:45:01+00:00",
-     "titre": "Amazon lance un modèle d'IA à poids ouverts",
-     "neuf": "Amazon diversifie son offre avec un nouveau modèle open-weights.",
-     "fil": "Lancement du modèle à poids ouverts Ergo par Amazon",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "906917c2395fe7",
-     "date": "2026-12-01T21:01:31+00:00",
-     "titre": "Amazon lance un nouveau modèle d'IA open-weight et une puce plus rapide",
-     "neuf": "Amazon complète le lancement de son modèle Ergo par la présentation d'une nouvelle puce plus rapide lors de sa conférence annuelle.",
-     "fil": "Mêmes annonces de modèles open-weight et de puces par Amazon lors de sa conférence",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ebeb679bcc4e3f",
-     "date": "2026-12-01T22:04:07+00:00",
-     "titre": "AWS re:Invent 2026 : Amazon repense son infonuagique pour l’ère des agents d’intelligence artificielle - Mon Carnet – de l'actualité numérique",
-     "neuf": "Amazon réorganise son infonuagique autour de ses nouvelles solutions d'IA lors de l'événement AWS re:Invent.",
-     "fil": "Même stratégie cloud d'Amazon pour l'ère des agents",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTkVEYU1CbFpSMHR6TUpLR056VGRTUjZIa2pkeWpISWJEd0Z4amlZQ2FlVVFHWEZJbUtkMUpFNWRHdXc3UWRkSmRkZGY2Mm9zWFBYLWpRMXRETTNQMktiVlZjM09RTDZqZFgyQ05ueGZjbGotZ0VHcmpTZWNISkJaSndELV9ZSVdmSmRYRnlpS3I3bmpUajZvNmcwMjRja0E0TUlUUnF3VEdVYVJaY2MzNjYwSmhaR1Q2MDFHanhEcWRIUkFMTkFoWjlHQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3faeb77312d283",
-     "date": "2026-12-02T10:08:14+00:00",
-     "titre": "Amazon se relance dans la course aux modèles d'IA après un big bang interne - Les Echos",
-     "neuf": "La presse revient sur le « big bang interne » ayant poussé Amazon à se relancer agressivement dans la course aux modèles d'IA.",
-     "fil": "Stratégie globale d'Amazon et de ses modèles d'IA",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTHpoOGEyQ0JsUENnSFNrZ3drWXAxSGhpSTlFQ2xfSnBOWlFiSHdqbzFvaGozLUctUTlJR1hhdW9xanEwc3lBc3dmNno3elo1NnViUmJzemJVajByTzZhMUtRYnRNZEpMQnI1dEhKSFhucG5HRU1vbDhkRXoyRlQ1NHdWUzhZQ0Q3ajRxMmIwbUZKeFZ2eXhEeDdqbS1Ra0ZxdWFBNTJtSmFCdTMya2s4RGlSck9vanN2U0JFSWFFTTZQVU9OTnc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "en sommeil",
-   "societes": [
-    "amazon"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 8,
-    "echec": true
-   }
   },
   {
    "id": "h_3a8b40c862",
