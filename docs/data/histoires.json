@@ -1,7 +1,1104 @@
 {
- "maj": "2026-12-16T03:44:01.655335+00:00",
+ "maj": "2026-12-16T15:23:35.874509+00:00",
  "regles": 2,
  "histoires": [
+  {
+   "id": "h_caeda961bb",
+   "titre": "Déploiement et démocratisation de l'agent OpenAI Dots",
+   "resume": "OpenAI déploie activement les fonctionnalités de son agent ChatGPT Dots, incluant l'envoi d'e-mails, de nouveaux tests d'appels téléphoniques et une ouverture élargie de l'accès aux sites web pour ses agents.",
+   "creee": "2026-12-02T21:37:58.119678+00:00",
+   "maj": "2026-12-16T14:44:46+00:00",
+   "episodes": [
+    {
+     "id": "472e764eb88a46",
+     "date": "2026-12-02T00:00:00+00:00",
+     "titre": "OpenAI déploie son assistant proactif Dots pour les abonnés Plus",
+     "neuf": "L'assistant proactif Dots est désormais accessible à l'échelle mondiale pour tous les abonnés ChatGPT Plus.",
+     "fil": "Même déploiement mondial de l'assistant Dots pour les abonnés Plus",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "a7ba952ed867e5",
+     "date": "2026-12-02T01:05:00+00:00",
+     "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+     "neuf": "L'agent Dots et ChatGPT étendent leurs intégrations d'entreprise grâce à un partenariat avec Salesforce.",
+     "fil": "Intégration des workflows Salesforce dans l'agent Dots et ChatGPT",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/expanding-our-salesforce-partnership",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "0497202c14d617",
+     "date": "2026-12-02T14:30:00+00:00",
+     "titre": "OpenAI just dropped the cost of Dots by $80 a month",
+     "neuf": "OpenAI rend ses agents Dots accessibles dès le forfait ChatGPT Plus à 20 dollars par mois, baissant considérablement le coût initial.",
+     "fil": "Baisse de prix et élargissement de l'accès aux agents OpenAI Dots",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "fa9d6df69c2fbf",
+     "date": "2026-12-02T14:30:00+00:00",
+     "titre": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share - Business Insider",
+     "neuf": "ChatGPT atteint 100 millions d'utilisateurs payants tout en étendant l'accès à son agent Dots.",
+     "fil": "même expansion de l'agent Dots d'OpenAI et stratégie commerciale",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1hERXZfY0FJTFNaU2U4cTZDTWNqbzIzMHdwYmt6ZlVsc0RaZEI4QnB5Uk85V1p1c2tuUzdvWG82SWRfOGp0bk9LSjVYWnBzUWpTbzdwbk81VTFibUVfazhQXzFhMW5YM05oSnd0aG1FN09xZFlQV0Z4VHNsa2l6Yw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e4000a8892dca3",
+     "date": "2026-12-02T14:30:17+00:00",
+     "titre": "OpenAI étend le déploiement de son agent persistant Dots",
+     "neuf": "OpenAI élargit l'accès à son nouvel agent autonome et permanent baptisé Dots.",
+     "fil": "Élargissement du déploiement de l'agent persistant Dots",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8bb2a58043e378",
+     "date": "2026-12-02T16:48:29+00:00",
+     "titre": "ChatGPT Brings Redesigned App to iPhone Duo, Expands 'Dots' Access - MacRumors",
+     "neuf": "ChatGPT déploie une application redessinée sur iPhone tout en élargissant l'accès à l'agent Dots.",
+     "fil": "Mise à jour de l'application iOS ChatGPT et déploiement élargi de Dots",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXlEUG1LMllzNUZEaTItSzFuSm5MWEpjT0w0dFo4VjkzRlp3dUFSUFJQVjI5UWZ5YlljWHRSS0R0RXc2RGE3b0tkTmdnbWpyQnhRZk5MT3kxV0hXNkVJeks5VUpaT0xRZFVzMk50Y3NPdU50ZkVEeXRaR1RER3JPcVJrVzVTRTA?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "0f8c415c8a3e7f",
+     "date": "2026-12-08T22:15:00+00:00",
+     "titre": "OpenAI lance les adresses e-mail Dotmail pour ChatGPT Dots",
+     "neuf": "OpenAI complète l'intégration de ChatGPT Dots avec des adresses e-mail dédiées.",
+     "fil": "Introduction des adresses e-mail Dotmail pour ChatGPT Dots",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjdoLXFXVnJZOW1SSXdRckNzRUxjb3Q0NU51ZXlkOEpna2VnbVltM09yM1ljS0hjQkpvRVM5ME1oSWVKc08tR1ZnRFJqWVVJZlVMM2NIc1RzbXdBRE1keEs2UVZPdS1uQzNnWGpBZGZYaGEzWV9KdWNhekZXZlpNUnE0aDliWkpjYUdqTWloVW9JUUxjRFRyeXYyVGFIeW0zOTh6MkV3UlFrN29YUVF1N1NR?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "12dca839106594",
+     "date": "2026-12-10T13:25:31+00:00",
+     "titre": "OpenAI is testing outbound phone calls for its ChatGPT AI agent, Dots - Quartz",
+     "neuf": "OpenAI teste des appels téléphoniques sortants pour son agent IA Dots.",
+     "fil": "les nouvelles fonctionnalités et tests de l'agent ChatGPT Dots",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GT1JWNkYzY05KTGFJMmZ4RW5JZ2lCZ3NMZHhkQlRUbXF4dGwxUERTRDdaeHkzZTVpSTFBak00c2RSQlZaNlJQNmpaNlM2eU1WYXdld1d0U1p5OU5iYUdGRDFWU2VaQVJHQnRwUGdLck9hSlBwZWZ4eGl3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3f24fe1c959d3b",
+     "date": "2026-12-15T16:46:00+00:00",
+     "titre": "ChatGPT Dots can now send emails on your behalf - 9to5Mac",
+     "neuf": "ChatGPT Dots peut désormais envoyer des e-mails directement pour le compte de l'utilisateur.",
+     "fil": "Nouvelles fonctionnalités d'envoi d'e-mails pour ChatGPT Dots",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44eWh3NmRMMjVwSXRHTHJTUGlkcjFINFI4dDR1UF95Wmg0aDZrQnZFMmp5R0JnWFJmUHUxcE94NUI0emxUZElQM3ZYZ0N6UHR3N0NVSXBxNXU3dWs4S3l1dmF3UDZiRnVmQldYNzFVVjN2NlJIZXZ6Skp4SQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "59cc25c5cf15a4",
+     "date": "2026-12-16T14:44:46+00:00",
+     "titre": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com",
+     "neuf": "Davantage de sites web accordent l'accès aux agents IA de ChatGPT pour l'exécution de tâches autonomes.",
+     "fil": "extension de l'accès aux sites web pour les agents ChatGPT",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-10",
+    "n": 7
+   }
+  },
+  {
+   "id": "h_1ceccf9960",
+   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
+   "resume": "Les avertissements formulés par Anthropic concernant la vulnérabilité de la cryptographie face à l'IA s'accompagnent de débats budgétaires au Congrès, de tensions avec les chercheurs sur les limites de chiffrement et de signalements sur une prétendue intervention de la NSA.",
+   "creee": "2026-12-04T01:04:57.242947+00:00",
+   "maj": "2026-12-16T14:09:10+00:00",
+   "episodes": [
+    {
+     "id": "97eeb16efc6f3b",
+     "date": "2026-12-02T08:00:00+00:00",
+     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
+     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
+     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "235f6f0c27caf8",
+     "date": "2026-12-03T04:07:00+00:00",
+     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
+     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
+     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1e3b90038dc1f",
+     "date": "2026-12-03T05:06:41+00:00",
+     "titre": "Quoting Matthew Prince",
+     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
+     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
+     "source": "Simon Willison",
+     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ca29ebd90d9c44",
+     "date": "2026-12-03T16:09:46+00:00",
+     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
+     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
+     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2cb629c09efe84",
+     "date": "2026-12-03T17:27:00+00:00",
+     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
+     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
+     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
+     "nb_sources": 5,
+     "primaire": false
+    },
+    {
+     "id": "cc6f995adf5da5",
+     "date": "2026-12-04T04:24:24+00:00",
+     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
+     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
+     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "819f28e69b8a52",
+     "date": "2026-12-05T09:00:00+00:00",
+     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
+     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
+     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "nb_sources": 11,
+     "primaire": false
+    },
+    {
+     "id": "f1b55ddcd34535",
+     "date": "2026-12-06T13:03:38+00:00",
+     "titre": "Coordination entre les États-Unis et les laboratoires d'IA face aux craintes sur le chiffrement",
+     "neuf": "Le gouvernement américain et les laboratoires d'IA se coordonnent publiquement pour apaiser les inquiétudes liées à l'impact de l'IA sur le chiffrement.",
+     "fil": "Coordination entre le gouvernement américain et les labos d'IA sur le chiffrement",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9009b699ed9c21",
+     "date": "2026-12-07T05:57:09+00:00",
+     "titre": "La NSA étudie des restrictions sur la cryptographie par IA",
+     "neuf": "La NSA envisage officiellement des restrictions sur les travaux de cryptographie propulsés par l'intelligence artificielle.",
+     "fil": "La NSA étudie des restrictions réglementaires sur la cryptographie par IA.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7c6e87c8ffebf5",
+     "date": "2026-12-07T18:28:21+00:00",
+     "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "neuf": "Un article analyse les problèmes de communication révélés par la récente alerte sur les menaces de l'IA envers la cryptographie.",
+     "fil": "Les discussions et polémiques autour de l'IA et de la cryptographie",
+     "source": "MIT Technology Review",
+     "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6ea8b45b2f3c6c",
+     "date": "2026-12-08T17:08:00+00:00",
+     "titre": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
+     "neuf": "La presse relaye les craintes de la NSA face aux menaces que fait peser l'IA sur les outils de sécurité numérique.",
+     "fil": "Inquiétudes de la NSA concernant l'impact de l'IA sur le chiffrement et la sécurité",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0abba199f1d5da",
+     "date": "2026-12-08T18:19:17+00:00",
+     "titre": "Anthropic interdit l'utilisation de Claude pour la recherche en cryptanalyse",
+     "neuf": "Anthropic met à jour sa politique pour proscrire la recherche en cryptanalyse via Claude.",
+     "fil": "Interdiction d'utiliser Claude pour la recherche en cryptanalyse",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "302d94af92e63f",
+     "date": "2026-12-08T18:29:31+00:00",
+     "titre": "AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com",
+     "neuf": "Bloomberg analyse l'impact déstabilisateur de l'IA sur la technologie protégeant les secrets mondiaux.",
+     "fil": "Débats sur les menaces de l'IA pour la cryptographie et les secrets mondiaux",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "13f3b25a2c122b",
+     "date": "2026-12-08T19:45:07+00:00",
+     "titre": "Anthropic interdit l'utilisation de Claude pour chercher des failles de chiffrement",
+     "neuf": "Anthropic renforce ses barrières techniques pour interdire l'utilisation de Claude dans des scénarios de piratage informatique.",
+     "fil": "Mesures de sécurité d'Anthropic pour empêcher le contournement des systèmes informatiques et le piratage par ses modèles Claude.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c4d12c020c937e",
+     "date": "2026-12-08T19:57:30+00:00",
+     "titre": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "neuf": "Des chercheurs critiquent publiquement les restrictions d'Anthropic sur l'usage des LLM en recherche cryptographique.",
+     "fil": "Débat public sur la restriction de l'usage des LLM en cryptographie",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "7c41da70feec3a",
+     "date": "2026-12-08T23:42:50+00:00",
+     "titre": "Anthropic forbids Claude from being used to conjure hostile math - The Register",
+     "neuf": "Nouvelles mesures d'Anthropic pour interdire à Claude de résoudre des problèmes mathématiques offensifs ou hostiles.",
+     "fil": "Restrictions imposées par Anthropic pour empêcher l'utilisation de Claude sur des mathématiques hostiles.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWEyaS1FMkJMYXYxUmduTXBJX1ZfS1V4Y2pIZmJ1bzQzN0ZpM2NIQWpsb0cyMi1sSmdRTmlhaTk0Mi1UVWt5ZmJKUzhPQUhDV1E5QnJld1pBdkNLZDlVbDRIakNuN1RfcVVsQU4wME45QjFQNGU4Zl8ydWl6bzBTeTZiajlRaktqcWwtNjlENTI4cFlpNGNBYmpQOVkyYjF2ZGsyLTc1YnhhS193STBaZ3FVRXNRdHVLbEFKZHFn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "08fcf6f3f9e574",
+     "date": "2026-12-09T07:20:08+00:00",
+     "titre": "Anthropic restreint l'accès à Claude face aux risques de piratage",
+     "neuf": "Anthropic restreint l'accès à Claude sur fond d'alertes sectorielles concernant les menaces en cybersécurité.",
+     "fil": "mesures de restriction d'Anthropic sur Claude face aux risques de piratage",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0U5bGdoeEZveHowcFFiVDl1LVZrakgwcXBrQUZ0SDBCUkdldkFmOTA4bnUwS0V6eTZNdHc3N0Zlc3ZtRU5tVVFvVFcya3NfMy1haGZDY29FN2JaREtWVUVTd3R0MEdOQzBNX285Nl9pY2tVd2hTOWgweHI2UGhKbmpENGR2a1RxOHdpcUxadF9sOGlneGlpV3NfRXdOeGtNaXdETzhPSTMxWUtaTEFLdVZpd1hYRE1lVWxMRXdsTmVFQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c6041eda8f0e72",
+     "date": "2026-12-09T20:08:15+00:00",
+     "titre": "Découverte d'Anthropic et course à la protection d'Internet",
+     "neuf": "Une découverte de sécurité réalisée par Anthropic déclenche une course pour protéger Internet selon le NYT.",
+     "fil": "Découverte critique d'Anthropic sur la sécurité d'Internet",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f483130d4a1ea2",
+     "date": "2026-12-10T01:48:27+00:00",
+     "titre": "Anthropic avertit le gouvernement américain sur la vulnérabilité de la cryptographie",
+     "neuf": "Anthropic prévient le gouvernement américain que la cryptographie sur les courbes elliptiques pourrait être compromise.",
+     "fil": "Avertissements d'Anthropic sur les vulnérabilités de la cryptographie.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFBPc0h0NWNYYU9nR3JvTGJLRHVkcW94ZktKVThIbXFYc3F4MDRKcEpNcnNEQTZ1b3BXa0x6Mk12MFlJdy1aSE9ZYjg0QjB5WTc0VExBemdpWl9YSjFBZWQ3c3RoeTVZSXlhOTJyTUEwRlB2dHRGWWRJS1owTTFZME54OThXVWh3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3f58f91cb201fc",
+     "date": "2026-12-15T22:01:51+00:00",
+     "titre": "Implication supposée de la NSA chez OpenAI et Anthropic",
+     "neuf": "Un article de presse rapporte une prétendue intervention de la NSA auprès d'OpenAI et d'Anthropic dans le contexte des débats sur la cryptographie.",
+     "fil": "Implication supposée de la NSA chez OpenAI et Anthropic autour du chiffrement",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVnlFeUlYbUpNdk10Wlh1cDlCbmpuZWhyNnF4NE55Nlg4b0g4ZWpPQmhIb1dxclM5enY5bVhoUVFNYXFUVzlXc19td1hTR3Y0SUdUZWw0TXE3RTdVdHFBaHo3RTRfdVI1eW1CWThtZGNaTld4RVNrRWU5T1ZKMkk2X1pFV3RlUnB2NmFWamd3R1FoVkRsdlE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "468217ba099a24",
+     "date": "2026-12-16T14:09:10+00:00",
+     "titre": "AI Labs’ Encryption Limits Rile Researchers Trying to Secure Web - Bloomberg.com",
+     "neuf": "Les restrictions de chiffrement des laboratoires d'IA soulèvent de nouvelles tensions avec les chercheurs en sécurité web.",
+     "fil": "limites du chiffrement imposées par les laboratoires d'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkNjdkwyRURYR0d5N3NJVkJkYXFjTFYxZlU3UWRiMDYwT0Mydk5ZMDM5T3ZhNGdvUnF4MS16RmtxRlMtTTE0UFMxQ1lBVnZ4aWQtbDNhdkJVXzlZWjNIZmwzMTg1M0pCZ1E5NUxNbU10dHhyYVJZUzlSNWhDak9aTzhHTVgzNGE4TFM3aHh2aU1nMWpVNngwYWdKemI3M2ZKdzNxVHZqTHJIaVpNbWRnRjhkWnM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-09",
+    "n": 14
+   }
+  },
+  {
+   "id": "h_5de020e85b",
+   "titre": "Application et sanctions de l'AI Act européen",
+   "resume": "L'Union européenne précise l'application de l'AI Act – dont l'échéance pour l'IA à haut risque est reportée à fin 2027 et qui impose l'identification claire des chatbots –, tandis que le Data Act commence à impacter concrètement les offres d'abonnements d'IA générative.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-16T13:30:25+00:00",
+   "episodes": [
+    {
+     "id": "634535b9265419",
+     "date": "2026-10-09T14:00:41+00:00",
+     "titre": "L'AI Act de l'Union européenne face au défi de la conformité des entreprises",
+     "neuf": "L'Union européenne met en œuvre l'AI Act face au défi de la mise en conformité des entreprises.",
+     "fil": "Application et conformité sous l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaW9pV3NTMEs3QllXanlWNGc5TE5MM3BhSEZBSGh4VEcxRl9INENtM01pNWcxYWhWSXMzNnd1RlBKbWc1NFAteUN5N192TklMZGxvMWUzNEhsRGVSTkcyWUhWZzNjZHVGOWpJSC1wSkVZXzIzQWRHYmR3aTJyeGppampUT0JhdGpKS2lGT3Q1TUVfbVJJWmtiVkZwcmZSMzZzTTZPR0hCWWladjc5eDY2STkyd0FoZzU0c0E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5dbd7821822f22",
+     "date": "2026-10-10T22:05:13+00:00",
+     "titre": "L'Union européenne se prépare à réguler l'IA avec l'AI Act",
+     "neuf": "Rappel de la mise en place imminente de l'AI Act comme premier grand règlement mondial.",
+     "fil": "Mise en œuvre et application de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd1lVYkpES2RkbTVDUlJORTY0MG9tRy1sVVFpYUpoN2VxcXd4clQxNmFVVFF1STFJN1BmV091bURqT21CTllVOURuVUpZeGQtcENSUm9iUW9XdDJjN2dRZk1aTVFNUWl3VDRValZXTkh1N0dyNkI4Tl9xT2hDeVM5MjE5alJiMkJNSHBXRkp5RUhPejlRc09vTy1SMmZaQnpPRV83alczano0LTdZTkRGdkFuRFZZSEtTMGstQ2lyUS03a2tCTTBhVzMwMkRFQ05mRmx3Y1dfUVVUN2x3TmJLZk9jRTJzYTNSSGtSLXpLVDI2dw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7b53088c1ad47d",
+     "date": "2026-10-15T22:39:08+00:00",
+     "titre": "AI Act : les enquêtes pourraient prolonger les délais de sanction",
+     "neuf": "Les enquêtes du Bureau de l'IA pourraient prolonger le délai de prescription des sanctions de 5 à 10 ans.",
+     "fil": "Sanctions et enquêtes sous l'AI Act",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/ai-act-les-enquetes-pourraient-prolonger-le-delai-de-sanction/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "bd7357ab84c89f",
+     "date": "2026-10-16T10:25:18+00:00",
+     "titre": "L'Union européenne dévoile les règles de sanction pour l'AI Act",
+     "neuf": "La Commission européenne détaille l'application concrète des sanctions pour les modèles d'IA générative.",
+     "fil": "Règles de sanction de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVkZKdkNmWm1tQ0FEMWJCMDdnMlh6OUhDWk1ub3ByOHY2WDZxaHhTbl9PTEszODg4VVJUNVNsQnQ0MGdyUWVBd1Z2alVTQ1g1RXVIOFVwanVmQ0d5YTZlOFhFaWhnX1F5dF9QSlQ5RTlyMS04YVRETWNob0ktcTMwU0RYVnBqRTBfeWc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3115f2832e6b35",
+     "date": "2026-10-19T00:00:00+00:00",
+     "titre": "Entrée en vigueur de l'AI Act et fin du shadow IA",
+     "neuf": "L'AI Act entre officiellement en vigueur, marquant la fin de la tolérance pour le « shadow IA » au sein des entreprises en Europe.",
+     "fil": "même application et entrée en vigueur de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPendzelR2MFhHU21YSTE2dlBHQjlxbkhsMDlQSjlfUlVyYi1XdWVPZVpweHM0ZGx1LVJuazFzMGJiQ3hQdVJ4VjFiMXNDUHdyLXZ0YU5nZ0JJSV9RSTJ5d3N1cF9RWF80ZTlNUHBLajU2cDRGZ1JLS19QOTVLZ21kTURuaEI0QldxV2p6N3NUNmUzM21HVk1yaGNHbUNQZjNwWkRKUTR6XzFnT01CTllnMw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "cdfb1ae21529bf",
+     "date": "2026-10-19T09:17:11+00:00",
+     "titre": "AI Act : la gouvernance des agents IA pose question pour les entreprises",
+     "neuf": "Les entreprises s'interrogent sur le temps restant pour préparer la gouvernance de leurs agents face aux exigences de l'AI Act.",
+     "fil": "même application de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMEhMWTVTUHZXR1NKS3AzX3dYaGI0MnFBME1pTG1aS21HajdiTFRIMzhxbjNtcm44NFE2UmFXXzZ4R1h6VW14YW4wOGd2ZzAyMk1sekZUVF9mVG41cm0yTkRKZXRKZi1rcU1ENFJyaWs5ZmZLdkFyVzczbWFudG13SERvRUxhTExoNjVlcUwwREV0OTlQRmdVZXdha2JfNFBtZkhXcWtfUGZqUjFZb1NDZkRyU0dYTU9nUlI5TkRQYzZCbnpGNWN0XzhWQWVfR2x2U0haZzN4UG0zZnN4bm9QYlhEVUZVanZBbFZPYzQ1QQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7fd6735c2ab1df",
+     "date": "2026-10-20T03:06:52+00:00",
+     "titre": "L'Union européenne sonde OpenAI et Anthropic dans le cadre de l'AI Act",
+     "neuf": "L'Union européenne cible OpenAI et Anthropic dans le cadre de sondages liés à l'AI Act, avec un risque d'amende.",
+     "fil": "même application de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LZU9MZ2xjbXhrNkxZSkFRd0E0QU1KMEtwalFMNWxPaWluSmZPRjNqM09rVGNzWF9yZ1ctV1ZHbk53cWdDVm4xQU5iUFNxTW0zN2k1TW1RWXdFcHVGSWxSRTBlWjlEMUNwazVXd0hyYUc0NzBP?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "e412135ad51278",
+     "date": "2026-10-20T12:30:00+00:00",
+     "titre": "Agents IA : la nouvelle responsabilité des vendeurs face à l'UE",
+     "neuf": "La directive européenne assimile les logiciels et SaaS d'IA à des produits, engageant la responsabilité stricte de leurs vendeurs.",
+     "fil": "même cadre réglementaire européen sur l'IA",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/agents-ia-ce-que-la-directive-europeenne-fera-payer-aux-entreprises-qui-les-vendent/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "eba26d23de0f62",
+     "date": "2026-10-22T12:16:00+00:00",
+     "titre": "AI Act : publication de la première norme harmonisée sur le système qualité",
+     "neuf": "Publication de la première norme harmonisée (EN 18286) couvrant le système qualité des fournisseurs à haut risque.",
+     "fil": "application de l'AI Act",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/ai-act-la-premiere-norme-harmonisee-ne-couvre-que-le-systeme-qualite/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "74085a9efe5c78",
+     "date": "2026-10-23T12:45:00+00:00",
+     "titre": "Entrée en vigueur de l'AI Act et accompagnement des entreprises dans le Var",
+     "neuf": "L'AI Act entre formellement en vigueur, entraînant la mise en place d'un accompagnement local des entreprises pour assurer leur conformité.",
+     "fil": "même mise en application et en conformité avec l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXR3TkJaLTVDLU5CcVlGZldXY3hUNnlLQVBKMk1FMDh6bF82NVN4dXoxRzNUTFNPYVd6X3RseUw5RVVFNUc4NjdNZkhzMWJlUmFSbDJwLS1TeWwzRzdFbU1ZaHBnY2RuM01GMzl6aGtVaXpBVDNiQXlkb01vYkRoUmxNZURKX0s4OVhUMThaRlVHZGVUcFFObXRObG53LWpxN0RYUE5leVFxbkk2Q1dvck0zVVp2Q2N1RXFROVljYXVyQ29ubk00?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d8516b9a59ac0d",
+     "date": "2026-10-24T12:43:32+00:00",
+     "titre": "L'UE fixe les sanctions de l'AI Act pour les modèles d'IA généraux",
+     "neuf": "L'Union européenne précise les montants des amendes maximales pour les modèles d'IA à large diffusion.",
+     "fil": "même application et sanctions de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVDhvYTFtUXBzTi1RdUV5bHVBUUZCSlFwSjd3dnBabzlCaUVKLWk2WjNaUkw3TkRzanNVU25aOXhTbUo0MmQzOHFIMmZWcEg5VDFtaGNVSXlFTG9MclVHOElmVDlMejk0MWU4MW44NG5KYXZ4X1M1YTVjdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bd3b68c4ad3d19",
+     "date": "2026-10-26T03:08:22+00:00",
+     "titre": "Application de l'AI Act de l'UE et seuil de calcul pour le fine-tuning",
+     "neuf": "L'Union européenne précise les seuils de calcul applicables au fine-tuning dans le cadre de l'AI Act.",
+     "fil": "application de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTmlZdDRQdmVybVQwN3d4X0JNbkRWblQ3azEwN05ZNGJFaG11MzhNekk0aW5OSThLY1ZuTEVSU2dETE54dzJULUZBZ0xfb1pNcDgweTlkamcwVS0zdEd3RVBISFVJU0xRclVJaFdUa2NBXzFCbmJwd2hma2pjZUpQWHFpWFA2a29lcElF?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "19706a622a8409",
+     "date": "2026-10-28T08:05:19+00:00",
+     "titre": "L'incertitude des entreprises face aux obligations de formation de l'AI Act",
+     "neuf": "L'application de l'AI Act crée l'incertitude chez les entreprises en raison d'un manque de précisions textuelles sur les obligations de formation.",
+     "fil": "Même application et mise en œuvre de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuLVBXU3JjdWdJY0REY05QOW9KQXhjbE9KTzBxdVdUeDM3V2tFaE1YSU9hS1kxc3hPMGE0c3E5dkswblRSMk1sVC1Mdl91RUVEdzdTSEZrRXZLdWF5SGd6eWx0bWxoYzhQaUZ0bnc0ZzJELW8zRmdfd1pROA?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "3c36dafe3a3a4a",
+     "date": "2026-10-30T09:57:37+00:00",
+     "titre": "Impact de l'AI Act européen sur la responsabilité des départements RH",
+     "neuf": "Précision de l'impact réglementaire et de la responsabilité spécifique introduite pour les professionnels des ressources humaines.",
+     "fil": "application de l'AI Act européen aux départements RH",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1hoZFNPVUpIbXVmNkp2YnNxTzE0Q0tKN0owQ3pmRWtZWjJZdGxvLUNwczNwRW8wVVp4TGJTN3lYaVU5bmJOeEpLdFNZSUstcURBOUZUQmNVRFBhVE5jcDkzbENFU0ItSFpiWFVzcnNNZXE5dTlNazE1cldrOHJfNE5mZDdVRm9mTEgtNVRTaXpLbDg2R1pfejJfcVo5QUkxSjd6SW9GejluNC1NakVEUlRaQklFd2hiNTZibE9yYXpoai01eGQ2eWZn?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "3aa6bc0186ff01",
+     "date": "2026-11-02T21:03:06+00:00",
+     "titre": "Obligations de filigrane pour les textes de Claude sous l'AI Act",
+     "neuf": "Un éclairage est apporté sur l'application des obligations de filigrane de l'AI Act aux textes générés par Claude.",
+     "fil": "Mêmes obligations de l'AI Act appliquées aux textes de Claude d'Anthropic",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2poS2psc1NkTzBkT0VPUnhBSWpCS1VSbEp1QTdIYVJOd0o5b0htcWNMUlFzemJmYVllb0hYVkxkTVJfYjdURVh0TWxFb2dkU2g1YldmWmNqeHZtWTFOY2Y5eGFtS3FwSGJfTzJJa2c0SUxoQXFwMzMzZFhGZEFnZ0xhdnA2ZGR2SFk0eGFfQWUxYlZEdXU3Z0gwb0NyRUE?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "7bd5bef6431a6e",
+     "date": "2026-11-05T14:17:16+00:00",
+     "titre": "Obligations de signalement des incidents graves sous l'AI Act",
+     "neuf": "L'UE précise les obligations de signalement des incidents graves pour les fournisseurs et déployeurs d'IA.",
+     "fil": "même cadre réglementaire de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wTnBoRGtPSG45b1VRMExfRzBQMmNobzRld3dnakNaWndLZjM3WjB3bUJuTDdCUm9fdnVfUEM0R1FuMk9vZGFwMlVCVks5SkdENDFYa05QeWVoQjJSZk02X1E2cEEyRFFrSUh5SEFRZEFLMTg?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "70eac8ab1c8116",
+     "date": "2026-11-13T08:04:08+00:00",
+     "titre": "Application de l'article 50 de l'AI Act dans l'Union européenne",
+     "neuf": "L'accent est mis spécifiquement sur l'application de l'article 50 de l'AI Act régissant la transparence et les obligations de signalement.",
+     "fil": "même application de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ2dUV2xCZWZ6XzY0cFBPbnlBWnozTHBxamg1NDd0S2Z4QTZvbkRZLWpsOEdtU0xDQXJINDQtNW5Sa05fU2pUT29qWDI4X3FoNDY0Sjd5eGlFNF9XWVNjS1RNRU9iMlV5ZHZITFNzVjZxX2sxdTJrSEVfWm5vYWd2cWhNeXB3ODZzWERyM2JTb0ZDaVhFRUdrMV9JbnNsMXNoMFRxWWl1Ri1xd3l1THVSdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6e6816962d4750",
+     "date": "2026-11-13T14:43:32+00:00",
+     "titre": "AI Act article 4 réécrit : exigences pour les entreprises",
+     "neuf": "L'article 4 de l'AI Act est réécrit pour préciser les exigences de conformité des entreprises.",
+     "fil": "Réécriture de l'article 4 et application de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhjWVFjY1ZzOEkwc2cxcnpScURmX1c0VlBuQ2tpeGxybXBQdlBjMTdteTZiOENtNmg0X0djYXVGM1hXbU9RNFA3V3dJS1RXVnpQRTN4SE9XYzNJQjl2WDBaUGlweGl0dnZNb0ZFMlFieVpZdWxpV2xYeUF2LWFkY0hwQUxVZnF3blhyV2FzTk40Vmlob2h2RFpxS0otY1Ntb0t6R0R6RVZxVFliVGI1WFo5ZTgzeXJieHRNeWFIaE1ZRmZibldWTVNHSmxHSEpDOHNhOTYzZ2h1Zw?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "abc7ee823b8628",
+     "date": "2026-11-20T12:28:30+00:00",
+     "titre": "Conférence gratuite sur l'AI Act et le RGPD à Libramont",
+     "neuf": "Une conférence publique est organisée pour détailler l'application pratique de l'AI Act et du RGPD.",
+     "fil": "même cadre de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2I0Y1FuTnJkdmFGajBOQi1HU2FIU3RhWDc2akNiVFNfcjZqa2ozWHNPckFRT2k4eGZQRFlrTGtEUUIxRHVpZFM3TDVKcndtZXI1MC10N2pRVS1NT3FmLTVNaEp2WGU0Q1pydXR3V21fOHFEaFVLMXRqblg1bW1HbEZvWFk4T2VpQVNCZW5Xcm9xZ2pyX2Yyd0JoTFFkZVNNS1FjRzU2Nnh4bjg?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "4b632a0cb87ef1",
+     "date": "2026-11-23T09:44:56+00:00",
+     "titre": "Application de l'AI Act aux PME : ce qu'impose la régulation européenne",
+     "neuf": "L'Union européenne précise les obligations spécifiques que l'AI Act impose aux petites et moyennes entreprises (PME).",
+     "fil": "même application et régulation de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWXFTMjUwZkpCRGdNQWRHa295dHFLanAzcURsR293Q0l1bkVWakdHMlp5WmJELXZiU3dsVnl0OHpvNnpibm43UWRBT3p1cVJHd0hYY2NRVjRZakZPU280LXkzNEloNElKWGNnMDgzZU4zemlRdzNjaE5UUUp6NzJIUjZmUHFZczNrNDFrOGk5Wk9HTl8xdVFpZDI3dHBMeXFDRm5TTVFTQWREOHgyVnNaSV92M0pjUGRxb19FYkJ1bF83ZmwxWXVlZ2xFR0hVY3c?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "63a47de7ef0c84",
+     "date": "2026-11-25T11:00:00+00:00",
+     "titre": "Entrée en vigueur des règles de l'AI Act pour les RH en 2027",
+     "neuf": "L'UE précise la mise en application des dispositions de l'AI Act concernant les ressources humaines pour 2027.",
+     "fil": "Application concrète de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWtlTlUzZGYxejVBZk96YmYwUTN5YVIycUwtbHNWbHZOMzhST3ZWTFdNSmNnMlBKaVFmbV9rWmdJYzV2UWxCT1FJeHdoSzNWVnlrM294SE9uT0NreXZ0b09qWXA2ZFozNnl6NlZRSlltbkNGNjdGYUgzZlhKR0lkWW91dUp0bU5OSUpPaGFXbWVjNDlGVGo0Xzd3Wm1MSmF2YUJENDBvZnZSbVluUElZ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "28089ec343a09b",
+     "date": "2026-11-29T21:05:15+00:00",
+     "titre": "Application de l'AI Act de l'UE pour les PME nantaises",
+     "neuf": "L'AI Act impacte désormais les PME locales (comme à Nantes) qui doivent s'adapter aux obligations réglementaires actuelles et futures.",
+     "fil": "Application concrète des obligations de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VZzdtOGhMT3VWZUZJUEJQSmZZcGM1RTBRQjF6YUtkbm9Fa1R4SHZ0b3pOY2tQdUxwMzMyTUxXNVl0S0o3U1pHUXR2bUVTcjFUOUdpbnlCeENZTXN2V2lxTE4yaEVQRmxmZ3RzYWxCNmtzMDgyMUlwMnhMVQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d925415edd50f3",
+     "date": "2026-11-30T07:02:58+00:00",
+     "titre": "L'AI Act européen et la déstabilisation de la preuve",
+     "neuf": "Un article d'intelligence économique interroge la façon dont l'AI Act perturbe les notions de preuve juridique en Europe.",
+     "fil": "Analyse de l'impact réglementaire de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcnpONnFlWXBJSnJOa2VqMHZjYUxYWEg1a1puXzhLOTA2LWgyM1Z6SFQ2N0pvNjRxN21ieHdhdTRRd1NJOV8tQWE0RFJXVkRKM25lRENxTnJMOFVaeGxBYmwzdmtwNlo2S0h1aDhWTVo3bGZMV0pSZV9EWlhIcm93YTQ3emhpdnRDSUlxbU40TmtLSUlqZWVYM0ZCSmRGdzAxRFJGVUR3REphRGlEMS11LURVRG9sT3pxc0diZkVHNDRlNmpkR0VTQ1JLZzVoc0VDYzJRY1JMdno0MUE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7e94ed0f484be4",
+     "date": "2026-11-30T10:36:20+00:00",
+     "titre": "Impact de l'AI Act sur l'intelligence artificielle en gestion des effectifs",
+     "neuf": "L'Union européenne applique l'AI Act dans le domaine de la gestion des ressources humaines et des effectifs.",
+     "fil": "Mise en œuvre concrète de l'AI Act en gestion des effectifs",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONzFESGdGVW5MX1JPWnRDUmhiTnNNSW9KRmtUNFR4YUVyaHV0U25QRl9weHFjWWtrLVY2dVZsbFhYczdwTF93NmxZeVFUMFBYX3E4c2FISHJ1THF3bHJJQkFiWVdFRVdPOURqcEw2M2pLX2YzdmFVd1h3eGZfZ0hrLU80aFB3SE40M0tHQnp5TmRhMVkzX05JRmtoa2JLeFI2LTk5aUoyX2pvQXZBb1RIYkZOSHhwWlloN3VDQTdpQmc2Y0I2Y1BpblJzRGwzQVB2MWhKclpvVERPd2Y0aTRpMnlTMXBLNG1aYTRjOTJnWjJLNUNCWlBlaQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f8d439bab989c7",
+     "date": "2026-11-30T12:35:09+00:00",
+     "titre": "Comment réguler l'IA ? « Un régulateur financé par ceux qu'il contrôle pose une question de légitimité démocratique - Les Echos",
+     "neuf": "La question du financement d'un régulateur de l'IA par les acteurs qu'il contrôle est soulevée face à la mise en œuvre de la régulation.",
+     "fil": "Débats sur le modèle économique et la légitimité du régulateur dans le cadre de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQak5UNHcxZFMxMDR3Rm45UklyREJOM1JDTkQtM2V2MG5mSmp5WE9ZcFI3UWNjSi1KMEl0bmVESVJiaElJSmY5ang5d3FIVDA4eXNid2stX1ItZFJsV0w3amVDZ3BRQm1SUlY2Q2d0QWhJYk05cXNyTnVxQjFtRmFGR2NfVHZkaU5MRGltblAxM1JJbnpDa1NITHp6UUh0WE1CV25qUG9pMm5uQTdGd3N3UmRLM0FyZTY4SkVnQ1d0bDQyOF9FeC1zV00xeVVqNkt3WXVvcWxnVVdmRWJkYk1ZNFZpS1FkYXFfaHFLOUliYkNIUHc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5c42a138a08d15",
+     "date": "2026-11-30T14:18:00+00:00",
+     "titre": "Vous utilisez ChatGPT, Gemini ou Copilot : les règles changent dès ce mercredi en Europe - Les Numériques",
+     "neuf": "De nouvelles dispositions de l'AI Act entrent en vigueur pour les utilisateurs européens de services comme ChatGPT, Gemini ou Copilot.",
+     "fil": "Mise en œuvre des nouvelles règles de l'AI Act en Europe",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOUNUaEtZb0Y1N0U1MjhsZUxRT0RWbnllbTFkcmZaTzFZczVFSGdtTy16ejJzbkdFaXlrajU1cXBXQUg4OWVmRVZtVzJFcExuRWpiMlVoaEhBVVhLVElLei1IR0pmQ0pSaUtQb2xzek5Db3hoM1JzbktJa3hvTHRQcl9ZRVUzZ2FWTDN4YThKV0lZeHJMMUhzUWdwZC1uTFBWcEVmZnVSc3RNaGFxYUdnN0VJc012Y2ZleGVrdzl5RE5wNC1FX2FUalN4Vkg1bUVGckRkdHJkWFg2V2ZvZFQ4VzV4OUZTVW9reUl2OFY3a1RRNEM0LXR0alh0dEl4MHg0bGJRSg?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "e5fabd7111ef94",
+     "date": "2026-12-01T16:00:55+00:00",
+     "titre": "Application des obligations de marquage des contenus IA sous l'AI Act",
+     "neuf": "Les dispositions spécifiques de l'AI Act relatives au marquage des contenus générés par IA entrent officiellement en application.",
+     "fil": "Entrée en vigueur des obligations de marquage de l'AI Act en UE",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTltZUM2MV9LaTFWN2pTYVZPN2ZhZ2wxTHAxeExhLWhkX0YzTFJSWU1kZktJREd1Q2dhaWwzWlJTTzJjcldCd1M5Q3J2aGtiZHkzNmpudFhVMG9rS3Y4cXpBYU1USzlhSVh5dERYcEJmNktIWkhSQ0EtemxtZ3NMeXhNbzBtWUU5WkY3T211X1p3UjhJS3o4?oc=5",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "cf7f411b80bc00",
+     "date": "2026-12-01T23:11:00+00:00",
+     "titre": "Conformité des outils Aimie avec l'AI Act européen",
+     "neuf": "Les solutions Aimie se conforment aux exigences de l'AI Act de l'Union européenne.",
+     "fil": "Application de l'AI Act européen aux outils d'IA",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGZqaW9CTWRSTlg4M0sxUUlLcWx0b0ZsU1JYcDU1aDdIZnRDOGkxREd1bG1IeHNVMXNXZGk3VElfUUtocHZRM3pwcmdUazA4T2VuZmRXMm9LYnY2Z3lZOUxTaUFjeTFEZnJJc0l2UW9FcDI4RjBMNmdrYlBxN21vdkZSRXBjVGRPSk5WWm4ydmc4WHdxNlE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "296f2521e182b3",
+     "date": "2026-12-02T07:00:00+00:00",
+     "titre": "L'AI Act franchit une nouvelle étape avec de nouvelles interdictions",
+     "neuf": "L'AI Act franchit un nouveau cap avec l'interdiction formelle des deepfakes sexualisés et l'imposition d'un marquage obligatoire.",
+     "fil": "Nouvelles étapes et interdictions dans l'application de l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOV0Y5Z3NoVnNUN2JMVHQtWHhEbEdXUUdDajJjVk5zaXNrRkFpUVF3RDFWclBRMXV5Tmp6NTgtTGZYcnRpeklLS2xMejdJYlRrLVRfTjFoYXRxSjhSWUxiSjdMWE1Xd1ZLanlOc01kTGxvZi15QXg1dng5bHpPTGJUSnVBU19VeVItWjBnOU94d0g3VkxBN3dqcDBaNjQwUGtGMXdKdG1kT3Z4c2FpRUpmR1Q5LWg5ZzdpZnRwd3VHbW5jbzF6WmpzSWdGZ3dHcFhsenhfQ3lHX1lzelEtSF9OWGNjdjFrUVBUVjZ1WEZKUFhzY2JxV0hRNmtJRFBTbzR6YjFCWVZaSnRKS1VybWpaN2xpTHNiZDgyY3hHQWtiZnlxUQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6cf6d8b78d7183",
+     "date": "2026-12-02T10:25:29+00:00",
+     "titre": "AI Act européen : Sidetrade intègre la conformité dans sa responsabilité d’entreprise - RSE Magazine",
+     "neuf": "Les entreprises continuent d'intégrer concrètement les exigences de conformité de l'AI Act dans leurs pratiques RSE.",
+     "fil": "Mise en conformité avec l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wRDJvejZsaXh1WlF1ak5QekxISnVxLXJSZnZlTFo1eVg0bExqcWRlV0FQSlJtWmhuM3BZSVhWdW1RdmdEakNPdFlYekdEV3BYN3UwWnhVSHV0OENQeC1iM2NTYmc5VkZ5U2dCZzJCLTZwZk01TUczbkVMV0U3bGc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5cf57cec51ad7b",
+     "date": "2026-12-03T08:30:00+00:00",
+     "titre": "Obligation de marquage des contenus IA pour ChatGPT, Gemini et Claude sous l'AI Act",
+     "neuf": "L'AI Act impose concrètement aux principaux acteurs, dont ChatGPT, Gemini et Claude, de marquer explicitement leurs contenus générés.",
+     "fil": "application de l'AI Act et obligation de marquage des contenus IA",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJLVldrQXF6TXU1TmMtdHYyZ1JmWHFtekoxdTFIMGRKVnhKV0xsbWhqT0NVdjNJbWQySUNkeUpkVVYyMmdRQ0kzREJDRzUtOFZlenh4Ujc4c3RFQ1pWOGd1LWF1VFFzel82TC1qc1lzaDlVNUtQMm1Qb2JxQkJ4c0gzVjJyb0Q0Ty1Cb0dlVUhvX01fcW81M011NWpqS2I5SjI1WVc5Tk9KSHBNbkJYZUtVWGtRemM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "80270d7a8a3b3a",
+     "date": "2026-12-03T10:50:29+00:00",
+     "titre": "AI Act et IA clinique : les critères du haut risque - NeoTeo",
+     "neuf": "L'AI Act précise ses critères pour les applications cliniques classées à haut risque.",
+     "fil": "Même application concrète et critères de l'AI Act européen.",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYTRtbk52eldpNUQwT194S25DTWdueHNIeW44QVQ1bm1kaE9pR0hQTU9DdDFCaGdiQ2twSlJiRmNUVE8tQ05OMXNsUnVCalBYZ0dnVkRKeV9aRl9CMTgzTk5YN0wtTTdBeXFWVjR3R3d3TVBUcmZJczZqUEQ3bTBCSw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ce8bea84ca23f5",
+     "date": "2026-12-08T14:09:37+00:00",
+     "titre": "Règlement IA européen : le point sur OpenAI et Anthropic",
+     "neuf": "Un point sur l'application concrète de l'AI Act européen est dressé spécifiquement pour les entreprises OpenAI et Anthropic.",
+     "fil": "Application et conformité au règlement européen sur l'IA (AI Act) pour OpenAI et Anthropic",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VlUkVoRm05LTNBRlBkX2xSYlJ4T215ZmJOOFBKRGJmRmFZdFh5bVpuOTh5SmxyMWZnbUdSOW5UWGpnN1JSdFFjS0VWUGxoVkRFa3J3VkpFQm55TnNNUDhkVUQ4UDVuQ2hoODVmVFlNd2lvVnViT2lBMUZTUWRBUHY3SllZd2NvWm5qeDU4Z25kZHdwVG1zX0Z4TEJwb1Bfdk5GX3czUFRWbHpacGh3N0M2NnVLeUE?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "885db795a007ff",
+     "date": "2026-12-09T14:25:00+00:00",
+     "titre": "Fuite de données biométriques : ce que le RGPD et l’AI Act interdisent aux moteurs de reconnaissance faciale - Juriguide",
+     "neuf": "Publication de directives juridiques sur l'interdiction par l'AI Act et le RGPD des fuites de données biométriques par les moteurs de reconnaissance faciale.",
+     "fil": "Rappel des interdictions de l'AI Act et du RGPD sur les données biométriques",
+     "source": "IA et surveillance (FR)",
+     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTY5bUp6c3lZak0xcHVuZE14b1Z6eUNOcmEyRW5FTUhxaEVIMDFUMmZ0TDZYU1lHbmY1MTVWWm45ajBPdDRhTE9mVlZZRkVxU3lLVzd0REszRG9vbEc3dXV0V0VoX3dNYjF1TE9QRG16bGRwc3VkZUFTVnJsOWZSZEpPQUFzb3dNTE4wS05xTWN1ZVE4X3ZZTw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0eafd86f93cf3c",
+     "date": "2026-12-10T06:14:59+00:00",
+     "titre": "L'UE précise le cadre et le calendrier de l'AI Act pour 2027",
+     "neuf": "L'Union européenne précise le cadre d'application et le calendrier officiel de l'AI Act avec des obligations prévues pour 2027.",
+     "fil": "Calendrier et application de l'AI Act en Europe",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUxJTkFiVk9PYnd1YmpHTk9ZNHQ0Y19jWTZOMjZzUW50b0FEbDcwZWcwWnM5S3BTYTVvcHlITU45N1J5bGl1VVVtM1VvRmtkNTBMcFJjemlkd3BrVkJXV0tSbU0tRFBoWTM5Y2FGZE45dVhxTzhkZUtHYXN2U1NpVTVGNHVXbGhZMUpxaVpiMHYwa2I3Rm82WXJtcTFBd28?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bb078c3217fb7e",
+     "date": "2026-12-10T07:25:04+00:00",
+     "titre": "AI Act : l’AI Omnibus reporte certaines échéances",
+     "neuf": "Un mécanisme nommé AI Omnibus vient reporter certaines échéances initialement prévues par l'AI Act européen.",
+     "fil": "Ajustements réglementaires de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR25VOUQyYThVUEpzcE4xMlZSTTBOclVFMER3M2JsRE13dXFvNGJERzV3X2tXSW03RFB4U3Q2SXRNMUZ0dWZqdE02WEZOT2otVkZnTmpEQ1JtNzNaQ3lpQTM4czdlSW01MURUbGV1X293S0JhYkV6X0s5dElESi1SSVRXcGQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "babd93e710349e",
+     "date": "2026-12-10T09:51:00+00:00",
+     "titre": "L'échéance de l'AI Act de l'UE et le risque du shadow AI",
+     "neuf": "Un article analyse l'échéance du 2 décembre 2026 de l'AI Act et les risques liés à l'utilisation non autorisée d'outils d'IA.",
+     "fil": "Échéances de l'AI Act et risque de shadow AI en entreprise",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPazdQendOZTc0bVZBei1LeHU2eGlERks2a1lzUFptM0lXMTVveEZhZ1N1QjFuTGxyRDRfd1l0MTlFbDZOdEFfNmZaT0FLSXlhMHFVdmZiazAwYlZWMy1CNzVwaE5GNUx0VFFkSWlzSHE2N2pxVFF6Q2phY0dycHVjYUk5Nm5yZkwzQWxrb1RWbVlEa2I1aERoN1BRYXd3aHFPSWtlU19JYkxLVEJGU21GWnFoRQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "13197a4142859a",
+     "date": "2026-12-11T08:00:00+00:00",
+     "titre": "Encadrement du licenciement automatisé par l'UE via l'AI Act et le RGPD",
+     "neuf": "L'UE précise l'encadrement des pratiques de licenciement automatisé via l'AI Act et le RGPD.",
+     "fil": "Application des réglementations européennes (AI Act)",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVBObXFDbFo2MFI2WURCd3VoMzMyYUQza3JBMExoaWxydWowZHFXN3h4MEoyb21iaXlWNEhPa0M0TVQ0NWNtTkVzVThhR2ZMN2tVUlZlUExKSy1EV2I1ak5uOUg1TzJnUkFwbjl2czhDZEpQazU1ZE5nNWgxODdwREE4dzl6UEt1dGJ0OTZmR1RoX2oy?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6d9eb9f33aa24c",
+     "date": "2026-12-11T12:38:00+00:00",
+     "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic",
+     "neuf": "La Commission européenne s'apprête à lancer des procédures formelles sous l'AI Act suite à des incidents estivaux.",
+     "fil": "Procédures de l'AI Act contre OpenAI et Anthropic",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ffb13b915ac273",
+     "date": "2026-12-11T15:46:40+00:00",
+     "titre": "Entrée en vigueur des nouvelles dispositions de l'AI Act dans l'UE",
+     "neuf": "Entrée en vigueur de nouvelles dispositions de l'AI Act début décembre 2026.",
+     "fil": "Application et nouvelles échéances de l'AI Act européen",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnZPdndZVWFwZy1uamo1bGU2cDRLNlpFX1lGSm9ocDZFcVc4aFFaSFpXbVFSaHFzNGhqYTkzdFpIV09yWDB6a09vR2VBVlpkOUxDRThFdDdWQ2NDeG4tWWtIdVM1NV9xMjJUVlR0V1BhenkycHptZVIzZ3ctZEFwdTNZUG5EUQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "06b361848b338d",
+     "date": "2026-12-14T06:40:00+00:00",
+     "titre": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
+     "neuf": "Le Data Act s'applique aux abonnements d'IA générative et interdit les frais de changement de fournisseur dès janvier 2027.",
+     "fil": "Même application du Data Act européen aux services d'IA",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "02bd4f65e9b58b",
+     "date": "2026-12-14T08:26:44+00:00",
+     "titre": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent - lefilia.fr",
+     "neuf": "Confirmation que Mistral AI applique le Data Act à ses produits tandis que les contrats d'OpenAI et d'Anthropic l'ignorent.",
+     "fil": "Même application du Data Act par Mistral AI par rapport aux concurrents",
+     "source": "Mistral AI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "03c09630c91442",
+     "date": "2026-12-16T12:40:01+00:00",
+     "titre": "AI Act : l'Europe repousse l'échéance sur l'IA à haut risque à fin 2027 - Génération NT",
+     "neuf": "L'Union européenne repousse l'échéance de conformité à l'AI Act pour l'IA à haut risque à fin 2027.",
+     "fil": "report de l'échéance de l'AI Act européen pour l'IA à haut risque",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVF4WVhiX3dQMjRUbVV2ZW1PWElSZFJUQ0hRMGE5MUpvWHh3My01b0lNMlJxTzF1Q2FvM0hCcjdEUndnQnRfeVBWSXhJUjVNZHhNT2p1NGVxQWdEc0tQd1gzRTh5b0R4TFJmUjlndnJnZ29Dd3JvNU1JUmZXUjdBamZaMDlqcnhwYlQxOERyTHEzczVRM1BRTlVBelNsa2l5V090bVF3MNIBrAFBVV95cUxOWVRJZS1DMGJ2aTRobEtwTjVrazBSanl6c0h6T1VJeHdfeUVod0JrREh5Mmo5OU1HVWJlLUdEa2hLaFBWX2pZMEhWS2RScGpkNEhNWThGYUhGTnQ1dlRKb0ZFVkZhbWRHWW52Q2JWZ0xtcUxsRE1vVHFZZVo3ZU55dFJPazgxN29TZmx5QlhXbUVTUUZ2NHVoNm5ZeTh5NmU4SjZMY0pDRVVEMGdu?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7a1cf4776ff5c4",
+     "date": "2026-12-16T13:30:25+00:00",
+     "titre": "Votre chatbot doit dire qu’il est une IA : ce que l’AI Act change concrètement pour le service client - GBV Dillenburg",
+     "neuf": "L'application concrète de l'AI Act impose aux services clients d'informer explicitement les utilisateurs qu'ils interagissent avec une IA.",
+     "fil": "précisions sur l'obligation d'identification des chatbots sous l'AI Act",
+     "source": "Régulation européenne",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3lTZHAwb0Z1M1l4YjFISmhzT3RkN0xlNHV4VG9xS1ZRT2VzcFJVaEo2YmVSSFNqSURwUDdTLUNoV05yNXp6QW1SeUtyY3ZLdWpZekhQd21xN0JaZ3B3M0FQRGVrWjMwZ1E1VmhzQ3VMUmVhVlJrNmVxcjUzWFFkaHI5dE1TSW1EVVlnTkJjOE9pc2g5Ny1fbldSalNPMzBLMmlMVmE2NkxEZ0xPNDBsZ1VRWUEyR09BazRCZV9lZmhfa1It?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai",
+    "ue",
+    "anthropic"
+   ],
+   "audit": {
+    "le": "2026-12-10",
+    "n": 33
+   }
+  },
+  {
+   "id": "h_cf4dd9c401",
+   "titre": "Des États américains intentent des poursuites contre OpenAI",
+   "resume": "OpenAI et d'autres laboratoires font face à une offensive judiciaire coordonnée et élargie de procureurs généraux d'États américains pour des manquements à la sécurité et pour demander l'arrêt du développement des IA de pointe.",
+   "creee": "2026-10-21T08:48:34.440401+00:00",
+   "maj": "2026-12-16T13:21:01+00:00",
+   "episodes": [
+    {
+     "id": "6d73c7f8c35ea2",
+     "date": "2026-10-20T18:15:59+00:00",
+     "titre": "Des États américains intentent des poursuites contre OpenAI",
+     "neuf": "",
+     "fil": "les poursuites judiciaires intentées par des États américains contre OpenAI",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzlJb1RCQXhXaWpJR1BwalZOSlhBZXZBel93Vm5hU3pOTm9qbWpBMmxYN0hpLTR3TWY4NmM3enBVV09HdGZ2Smo4T202TDNDeUhlak1aVG9LelhwMXFOR3J4dTdYTWMzWkVEZkdDQU1Fa3M0dko3QUlRbHo5TnliTzR0d1JyNGQ4cU9ZZGs5NmVBMHhOS3o0UzB3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c3c6d44083d68a",
+     "date": "2026-10-27T18:17:46+00:00",
+     "titre": "Huit États américains attaquent OpenAI en justice pour manquements à la sécurité",
+     "neuf": "Huit procureurs généraux d'États américains unissent leurs forces pour intenter un procès coordonné contre OpenAI sur ses manquements à la sécurité.",
+     "fil": "mêmes poursuites intentées par des États américains contre OpenAI",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMERDdm9zVkVyS3F6LVVSd2U1V3ZESHI5dHpSYUlrb1plSnVNaGxhRGJtQjZEWkM2cExhdVFkSVBESDg0MmJhWGhxWEh6cUp0OWJoVzk0QTdYcFlqWDk4Nm5CQWpTTkxCbi0xck1IaUFqMExXaC1kZzVoZ1FGRElDOTBmbk1VY21iT0k5U0ROWEVLbXZiM0NoNTByUG9pY2tKVlpDWkZYYjJmRnFubzhPUC1xSFhtWmNiMHBtaGNGdzNWTldaNkJ1SkdEQjcwcGVvNU1iVFF3LTR0dmpuN3h3MVRqNWVLamk3MHloV2htSkluT012MEV4b1lfSXVfc3V4MV9uNDR4Qkp1WDh5bkZzYUZscE5ZQmxUQWlIZ1Jhc3pSOWszVzU2eWZiOE55SEd5YmNXYzl6RmNBbUxzUDN4UnktQ25zcnJYTm5rV2ZTcVUtS0t6SFk0SXY4VW1fcGs4ZmM3SnFB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7c849e9715bb58",
+     "date": "2026-12-16T12:25:32+00:00",
+     "titre": "Quatre États américains poursuivent OpenAI et d'autres géants de l'IA pour des raisons de sécurité",
+     "neuf": "Quatre États américains élargissent les poursuites judiciaires en justice en ciblant OpenAI, Anthropic et d'autres géants sur la sécurité.",
+     "fil": "nouvelle plainte coordonnée de procureurs d'États américains contre les labos d'IA",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "153dc1203ac8c4",
+     "date": "2026-12-16T13:21:01+00:00",
+     "titre": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
+     "neuf": "Des États intentent une action en justice commune pour exiger l'arrêt du développement des IA de pointe.",
+     "fil": "action en justice conjointe d'États américains contre OpenAI et d'autres laboratoires",
+     "source": "OpenAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai"
+   ]
+  },
+  {
+   "id": "h_5c1baf3986",
+   "titre": "DeepSeek-V4.1-Flash : variantes et optimisations locales",
+   "resume": "Le modèle DeepSeek-V4.1-Flash connaît une adoption record auprès des développeurs, portée par la disponibilité de versions optimisées et quantifiées en GGUF par Unsloth, des déclinaisons communautaires non censurées sur Hugging Face, et une accélération de ses appels d'outils pour les agents.",
+   "creee": "2026-11-02T06:02:03.821744+00:00",
+   "maj": "2026-12-16T11:26:17+00:00",
+   "episodes": [
+    {
+     "id": "d341a872238907",
+     "date": "2026-10-17T20:36:06+00:00",
+     "titre": "En tendance sur Hugging Face : unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+     "neuf": "Publication d'une version GGUF par unsloth sur Hugging Face.",
+     "fil": "Même modèle DeepSeek-V4.1-Flash",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "ca594778808892",
+     "date": "2026-10-23T08:59:53+00:00",
+     "titre": "Modèle DeepSeek-V4.1-Flash-1017-obliterated en tendance sur Hugging Face",
+     "neuf": "Publication d'une variante désinhibée ('obliterated') réduisant drastiquement les refus.",
+     "fil": "versions désinhibées du modèle DeepSeek-V4.1-Flash",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "52a2b32d19c6a5",
+     "date": "2026-10-28T04:48:45+00:00",
+     "titre": "DeepSeek-V4.1-Flash non censuré disponible avec quantification GSQ-RCO",
+     "neuf": "Le modèle massif de 763 milliards de paramètres devient exécutable sur un unique GPU de 12 Go grâce à GSQ-RCO.",
+     "fil": "optimisations d'exécution pour DeepSeek-V4.1-Flash",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "0d035075447f75",
+     "date": "2026-10-30T17:37:02+00:00",
+     "titre": "En tendance sur Hugging Face : nvidia/DeepSeek-V4.1-Flash-1017-NVFP4",
+     "neuf": "Publication de la variante quantifiée NVFP4 par NVIDIA sur Hugging Face.",
+     "fil": "même modèle DeepSeek-V4.1-Flash",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "899f26e6ac1ca7",
+     "date": "2026-11-02T00:44:53+00:00",
+     "titre": "Exécuter DeepSeek V4.1 en local sur un PC de joueur grâce à une optimisation",
+     "neuf": "Un correctif de l'outil Strata permet d'accélérer significativement les sessions agent de DeepSeek V4.1 sur un PC de joueur.",
+     "fil": "optimisation et exécution locale de DeepSeek V4.1",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xljdnj/sorry_sam_my_quite_terrible_home_dram_is_at_100/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a3670189853916",
+     "date": "2026-11-02T13:52:10+00:00",
+     "titre": "DeepSeek-V4.1-Flash Coder : un modèle géant compressé à 1 bit par paramètre",
+     "neuf": "Compression extrême à 1 bit du modèle DeepSeek-V4.1-Flash Coder.",
+     "fil": "même modèle DeepSeek-V4.1-Flash",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "b25ad0a589ea6d",
+     "date": "2026-11-05T18:23:22+00:00",
+     "titre": "DeepSeek-V4.1-Flash-1017 on one RTX 3090: Big updates to the Delta Inference Engine v0.93. Same 41 tok/s at 192GB/IQ2 at better quality, usable from 64 GB RAM, first token ~40% sooner, new Unsloth quants at full speed, EXL3, basic multi-GPU, public CI and more",
+     "neuf": "Mise à jour majeure du Delta Inference Engine (v0.93) pour DeepSeek-V4.1-Flash permettant une exécution optimisée sur du matériel grand public.",
+     "fil": "même modèle DeepSeek-V4.1-Flash",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xoq4vq/deepseekv41flash1017_on_one_rtx_3090_big_updates/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9f0be859208ee0",
+     "date": "2026-12-12T15:40:56+00:00",
+     "titre": "Sortie de DeepSeek-V4.1-Flash-1214, nouveau modèle multimodal en tête sur Hugging Face",
+     "neuf": "Sortie de DeepSeek-V4.1-Flash-1214, un nouveau modèle multimodal en tête sur Hugging Face.",
+     "fil": "Même modèle DeepSeek-V4.1-Flash",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "5255e69f2e3c13",
+     "date": "2026-12-14T12:56:12+00:00",
+     "titre": "En tendance sur Hugging Face : OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+     "neuf": "Publication d'une version non censurée de DeepSeek-V4.1-Flash-1214 sur Hugging Face par OpenUncensored.",
+     "fil": "Variante non censurée du modèle DeepSeek-V4.1-Flash-1214 sur Hugging Face",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "ad8fa5980fb102",
+     "date": "2026-12-14T13:00:05+00:00",
+     "titre": "DeepSeek-V4.1-Flash-1214-GGUF : version optimisée par Unsloth",
+     "neuf": "Disponibilité de la version GGUF optimisée par Unsloth pour DeepSeek-V4.1-Flash-1214.",
+     "fil": "Version quantisée GGUF du modèle DeepSeek-V4.1-Flash-1214 optimisée par Unsloth",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "ce1d93e23bcd54",
+     "date": "2026-12-15T10:33:26+00:00",
+     "titre": "DeepSeek V4.1 Flash breaks records as developers rush in - Cybernews",
+     "neuf": "DeepSeek-V4.1-Flash bat des records d'utilisation et attire massivement les développeurs.",
+     "fil": "Popularité et adoption record de DeepSeek-V4.1-Flash par les développeurs",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81TnVlZTVzT3NsYW9EY3RRS1RiZWJENnliUHdKQzhBTmFMbVh2UlpON3VVWmhlaHVGY2psYTRvNDJGMTBKVkJqM2VUeExDUEUycHh1UnBSR3JZaFZLdVhKNjVnUE5RSG1LLVVRbUFLaUlEbktnVU1JSC1n?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "98445bcf3f8380",
+     "date": "2026-12-15T22:18:52+00:00",
+     "titre": "Unsloth DeepSeek-V4.1-Flash-1214 + New Menu",
+     "neuf": "Unsloth intègre le support d'inférence rapide pour DeepSeek-V4.1-Flash-1214 avec déchargement MoE et engramme automatique.",
+     "fil": "Support de DeepSeek-V4.1-Flash-1214 par Unsloth",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "8b8303f582dfcb",
+     "date": "2026-12-16T11:26:17+00:00",
+     "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+     "neuf": "DeepSeek accélère les appels d'outils et boucle plus rapidement les tâches d'agents sur la version V4.1-Flash à prix inchangé.",
+     "fil": "accélération et appels d'outils pour DeepSeek-V4.1-Flash",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "deepseek",
+    "nvidia"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 7
+   }
+  },
   {
    "id": "h_16baf84ddd",
    "titre": "Mise à jour v2.11.0 du SDK Anthropic",
@@ -552,156 +1649,6 @@
    }
   },
   {
-   "id": "h_5c1baf3986",
-   "titre": "DeepSeek-V4.1-Flash : variantes et optimisations locales",
-   "resume": "Le modèle DeepSeek-V4.1-Flash connaît une adoption record auprès des développeurs, portée par la disponibilité de versions optimisées et quantifiées en GGUF par Unsloth, ainsi que des déclinaisons communautaires non censurées sur Hugging Face.",
-   "creee": "2026-11-02T06:02:03.821744+00:00",
-   "maj": "2026-12-15T22:18:52+00:00",
-   "episodes": [
-    {
-     "id": "d341a872238907",
-     "date": "2026-10-17T20:36:06+00:00",
-     "titre": "En tendance sur Hugging Face : unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
-     "neuf": "Publication d'une version GGUF par unsloth sur Hugging Face.",
-     "fil": "Même modèle DeepSeek-V4.1-Flash",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "ca594778808892",
-     "date": "2026-10-23T08:59:53+00:00",
-     "titre": "Modèle DeepSeek-V4.1-Flash-1017-obliterated en tendance sur Hugging Face",
-     "neuf": "Publication d'une variante désinhibée ('obliterated') réduisant drastiquement les refus.",
-     "fil": "versions désinhibées du modèle DeepSeek-V4.1-Flash",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "52a2b32d19c6a5",
-     "date": "2026-10-28T04:48:45+00:00",
-     "titre": "DeepSeek-V4.1-Flash non censuré disponible avec quantification GSQ-RCO",
-     "neuf": "Le modèle massif de 763 milliards de paramètres devient exécutable sur un unique GPU de 12 Go grâce à GSQ-RCO.",
-     "fil": "optimisations d'exécution pour DeepSeek-V4.1-Flash",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "0d035075447f75",
-     "date": "2026-10-30T17:37:02+00:00",
-     "titre": "En tendance sur Hugging Face : nvidia/DeepSeek-V4.1-Flash-1017-NVFP4",
-     "neuf": "Publication de la variante quantifiée NVFP4 par NVIDIA sur Hugging Face.",
-     "fil": "même modèle DeepSeek-V4.1-Flash",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "899f26e6ac1ca7",
-     "date": "2026-11-02T00:44:53+00:00",
-     "titre": "Exécuter DeepSeek V4.1 en local sur un PC de joueur grâce à une optimisation",
-     "neuf": "Un correctif de l'outil Strata permet d'accélérer significativement les sessions agent de DeepSeek V4.1 sur un PC de joueur.",
-     "fil": "optimisation et exécution locale de DeepSeek V4.1",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xljdnj/sorry_sam_my_quite_terrible_home_dram_is_at_100/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a3670189853916",
-     "date": "2026-11-02T13:52:10+00:00",
-     "titre": "DeepSeek-V4.1-Flash Coder : un modèle géant compressé à 1 bit par paramètre",
-     "neuf": "Compression extrême à 1 bit du modèle DeepSeek-V4.1-Flash Coder.",
-     "fil": "même modèle DeepSeek-V4.1-Flash",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "b25ad0a589ea6d",
-     "date": "2026-11-05T18:23:22+00:00",
-     "titre": "DeepSeek-V4.1-Flash-1017 on one RTX 3090: Big updates to the Delta Inference Engine v0.93. Same 41 tok/s at 192GB/IQ2 at better quality, usable from 64 GB RAM, first token ~40% sooner, new Unsloth quants at full speed, EXL3, basic multi-GPU, public CI and more",
-     "neuf": "Mise à jour majeure du Delta Inference Engine (v0.93) pour DeepSeek-V4.1-Flash permettant une exécution optimisée sur du matériel grand public.",
-     "fil": "même modèle DeepSeek-V4.1-Flash",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xoq4vq/deepseekv41flash1017_on_one_rtx_3090_big_updates/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9f0be859208ee0",
-     "date": "2026-12-12T15:40:56+00:00",
-     "titre": "Sortie de DeepSeek-V4.1-Flash-1214, nouveau modèle multimodal en tête sur Hugging Face",
-     "neuf": "Sortie de DeepSeek-V4.1-Flash-1214, un nouveau modèle multimodal en tête sur Hugging Face.",
-     "fil": "Même modèle DeepSeek-V4.1-Flash",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "5255e69f2e3c13",
-     "date": "2026-12-14T12:56:12+00:00",
-     "titre": "En tendance sur Hugging Face : OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-     "neuf": "Publication d'une version non censurée de DeepSeek-V4.1-Flash-1214 sur Hugging Face par OpenUncensored.",
-     "fil": "Variante non censurée du modèle DeepSeek-V4.1-Flash-1214 sur Hugging Face",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "ad8fa5980fb102",
-     "date": "2026-12-14T13:00:05+00:00",
-     "titre": "DeepSeek-V4.1-Flash-1214-GGUF : version optimisée par Unsloth",
-     "neuf": "Disponibilité de la version GGUF optimisée par Unsloth pour DeepSeek-V4.1-Flash-1214.",
-     "fil": "Version quantisée GGUF du modèle DeepSeek-V4.1-Flash-1214 optimisée par Unsloth",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "ce1d93e23bcd54",
-     "date": "2026-12-15T10:33:26+00:00",
-     "titre": "DeepSeek V4.1 Flash breaks records as developers rush in - Cybernews",
-     "neuf": "DeepSeek-V4.1-Flash bat des records d'utilisation et attire massivement les développeurs.",
-     "fil": "Popularité et adoption record de DeepSeek-V4.1-Flash par les développeurs",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81TnVlZTVzT3NsYW9EY3RRS1RiZWJENnliUHdKQzhBTmFMbVh2UlpON3VVWmhlaHVGY2psYTRvNDJGMTBKVkJqM2VUeExDUEUycHh1UnBSR3JZaFZLdVhKNjVnUE5RSG1LLVVRbUFLaUlEbktnVU1JSC1n?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "98445bcf3f8380",
-     "date": "2026-12-15T22:18:52+00:00",
-     "titre": "Unsloth DeepSeek-V4.1-Flash-1214 + New Menu",
-     "neuf": "Unsloth intègre le support d'inférence rapide pour DeepSeek-V4.1-Flash-1214 avec déchargement MoE et engramme automatique.",
-     "fil": "Support de DeepSeek-V4.1-Flash-1214 par Unsloth",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "deepseek",
-    "nvidia"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 7
-   }
-  },
-  {
    "id": "h_c19e07022d",
    "titre": "Mises à jour et versions de Codex CLI",
    "resume": "Codex CLI poursuit son développement avec la publication de la version 0.178.0 par OpenAI, intégrant par défaut le modèle GPT-6.3 Astra pour les nouveaux chats.",
@@ -800,244 +1747,10 @@
    "statut": "active",
    "societes": [
     "openai"
-   ]
-  },
-  {
-   "id": "h_1ceccf9960",
-   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
-   "resume": "Les avertissements formulés par Anthropic concernant la vulnérabilité de la cryptographie face à l'IA s'accompagnent de débats budgétaires au Congrès et de signalements sur une prétendue intervention de la NSA.",
-   "creee": "2026-12-04T01:04:57.242947+00:00",
-   "maj": "2026-12-15T22:01:51+00:00",
-   "episodes": [
-    {
-     "id": "97eeb16efc6f3b",
-     "date": "2026-12-02T08:00:00+00:00",
-     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
-     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
-     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "235f6f0c27caf8",
-     "date": "2026-12-03T04:07:00+00:00",
-     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
-     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
-     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1e3b90038dc1f",
-     "date": "2026-12-03T05:06:41+00:00",
-     "titre": "Quoting Matthew Prince",
-     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
-     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
-     "source": "Simon Willison",
-     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ca29ebd90d9c44",
-     "date": "2026-12-03T16:09:46+00:00",
-     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
-     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
-     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2cb629c09efe84",
-     "date": "2026-12-03T17:27:00+00:00",
-     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
-     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
-     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
-     "nb_sources": 5,
-     "primaire": false
-    },
-    {
-     "id": "cc6f995adf5da5",
-     "date": "2026-12-04T04:24:24+00:00",
-     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
-     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
-     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "819f28e69b8a52",
-     "date": "2026-12-05T09:00:00+00:00",
-     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
-     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
-     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "nb_sources": 11,
-     "primaire": false
-    },
-    {
-     "id": "f1b55ddcd34535",
-     "date": "2026-12-06T13:03:38+00:00",
-     "titre": "Coordination entre les États-Unis et les laboratoires d'IA face aux craintes sur le chiffrement",
-     "neuf": "Le gouvernement américain et les laboratoires d'IA se coordonnent publiquement pour apaiser les inquiétudes liées à l'impact de l'IA sur le chiffrement.",
-     "fil": "Coordination entre le gouvernement américain et les labos d'IA sur le chiffrement",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9009b699ed9c21",
-     "date": "2026-12-07T05:57:09+00:00",
-     "titre": "La NSA étudie des restrictions sur la cryptographie par IA",
-     "neuf": "La NSA envisage officiellement des restrictions sur les travaux de cryptographie propulsés par l'intelligence artificielle.",
-     "fil": "La NSA étudie des restrictions réglementaires sur la cryptographie par IA.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7c6e87c8ffebf5",
-     "date": "2026-12-07T18:28:21+00:00",
-     "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-     "neuf": "Un article analyse les problèmes de communication révélés par la récente alerte sur les menaces de l'IA envers la cryptographie.",
-     "fil": "Les discussions et polémiques autour de l'IA et de la cryptographie",
-     "source": "MIT Technology Review",
-     "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6ea8b45b2f3c6c",
-     "date": "2026-12-08T17:08:00+00:00",
-     "titre": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
-     "neuf": "La presse relaye les craintes de la NSA face aux menaces que fait peser l'IA sur les outils de sécurité numérique.",
-     "fil": "Inquiétudes de la NSA concernant l'impact de l'IA sur le chiffrement et la sécurité",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0abba199f1d5da",
-     "date": "2026-12-08T18:19:17+00:00",
-     "titre": "Anthropic interdit l'utilisation de Claude pour la recherche en cryptanalyse",
-     "neuf": "Anthropic met à jour sa politique pour proscrire la recherche en cryptanalyse via Claude.",
-     "fil": "Interdiction d'utiliser Claude pour la recherche en cryptanalyse",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "302d94af92e63f",
-     "date": "2026-12-08T18:29:31+00:00",
-     "titre": "AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com",
-     "neuf": "Bloomberg analyse l'impact déstabilisateur de l'IA sur la technologie protégeant les secrets mondiaux.",
-     "fil": "Débats sur les menaces de l'IA pour la cryptographie et les secrets mondiaux",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "13f3b25a2c122b",
-     "date": "2026-12-08T19:45:07+00:00",
-     "titre": "Anthropic interdit l'utilisation de Claude pour chercher des failles de chiffrement",
-     "neuf": "Anthropic renforce ses barrières techniques pour interdire l'utilisation de Claude dans des scénarios de piratage informatique.",
-     "fil": "Mesures de sécurité d'Anthropic pour empêcher le contournement des systèmes informatiques et le piratage par ses modèles Claude.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c4d12c020c937e",
-     "date": "2026-12-08T19:57:30+00:00",
-     "titre": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-     "neuf": "Des chercheurs critiquent publiquement les restrictions d'Anthropic sur l'usage des LLM en recherche cryptographique.",
-     "fil": "Débat public sur la restriction de l'usage des LLM en cryptographie",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "7c41da70feec3a",
-     "date": "2026-12-08T23:42:50+00:00",
-     "titre": "Anthropic forbids Claude from being used to conjure hostile math - The Register",
-     "neuf": "Nouvelles mesures d'Anthropic pour interdire à Claude de résoudre des problèmes mathématiques offensifs ou hostiles.",
-     "fil": "Restrictions imposées par Anthropic pour empêcher l'utilisation de Claude sur des mathématiques hostiles.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWEyaS1FMkJMYXYxUmduTXBJX1ZfS1V4Y2pIZmJ1bzQzN0ZpM2NIQWpsb0cyMi1sSmdRTmlhaTk0Mi1UVWt5ZmJKUzhPQUhDV1E5QnJld1pBdkNLZDlVbDRIakNuN1RfcVVsQU4wME45QjFQNGU4Zl8ydWl6bzBTeTZiajlRaktqcWwtNjlENTI4cFlpNGNBYmpQOVkyYjF2ZGsyLTc1YnhhS193STBaZ3FVRXNRdHVLbEFKZHFn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "08fcf6f3f9e574",
-     "date": "2026-12-09T07:20:08+00:00",
-     "titre": "Anthropic restreint l'accès à Claude face aux risques de piratage",
-     "neuf": "Anthropic restreint l'accès à Claude sur fond d'alertes sectorielles concernant les menaces en cybersécurité.",
-     "fil": "mesures de restriction d'Anthropic sur Claude face aux risques de piratage",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0U5bGdoeEZveHowcFFiVDl1LVZrakgwcXBrQUZ0SDBCUkdldkFmOTA4bnUwS0V6eTZNdHc3N0Zlc3ZtRU5tVVFvVFcya3NfMy1haGZDY29FN2JaREtWVUVTd3R0MEdOQzBNX285Nl9pY2tVd2hTOWgweHI2UGhKbmpENGR2a1RxOHdpcUxadF9sOGlneGlpV3NfRXdOeGtNaXdETzhPSTMxWUtaTEFLdVZpd1hYRE1lVWxMRXdsTmVFQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c6041eda8f0e72",
-     "date": "2026-12-09T20:08:15+00:00",
-     "titre": "Découverte d'Anthropic et course à la protection d'Internet",
-     "neuf": "Une découverte de sécurité réalisée par Anthropic déclenche une course pour protéger Internet selon le NYT.",
-     "fil": "Découverte critique d'Anthropic sur la sécurité d'Internet",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f483130d4a1ea2",
-     "date": "2026-12-10T01:48:27+00:00",
-     "titre": "Anthropic avertit le gouvernement américain sur la vulnérabilité de la cryptographie",
-     "neuf": "Anthropic prévient le gouvernement américain que la cryptographie sur les courbes elliptiques pourrait être compromise.",
-     "fil": "Avertissements d'Anthropic sur les vulnérabilités de la cryptographie.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFBPc0h0NWNYYU9nR3JvTGJLRHVkcW94ZktKVThIbXFYc3F4MDRKcEpNcnNEQTZ1b3BXa0x6Mk12MFlJdy1aSE9ZYjg0QjB5WTc0VExBemdpWl9YSjFBZWQ3c3RoeTVZSXlhOTJyTUEwRlB2dHRGWWRJS1owTTFZME54OThXVWh3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3f58f91cb201fc",
-     "date": "2026-12-15T22:01:51+00:00",
-     "titre": "Implication supposée de la NSA chez OpenAI et Anthropic",
-     "neuf": "Un article de presse rapporte une prétendue intervention de la NSA auprès d'OpenAI et d'Anthropic dans le contexte des débats sur la cryptographie.",
-     "fil": "Implication supposée de la NSA chez OpenAI et Anthropic autour du chiffrement",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVnlFeUlYbUpNdk10Wlh1cDlCbmpuZWhyNnF4NE55Nlg4b0g4ZWpPQmhIb1dxclM5enY5bVhoUVFNYXFUVzlXc19td1hTR3Y0SUdUZWw0TXE3RTdVdHFBaHo3RTRfdVI1eW1CWThtZGNaTld4RVNrRWU5T1ZKMkk2X1pFV3RlUnB2NmFWamd3R1FoVkRsdlE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "openai"
    ],
    "audit": {
-    "le": "2026-12-09",
-    "n": 14
+    "le": "2026-12-16",
+    "n": 8
    }
   },
   {
@@ -2905,7 +3618,12 @@
    "societes": [
     "anthropic",
     "nvidia"
-   ]
+   ],
+   "audit": {
+    "le": "2026-12-16",
+    "n": 8,
+    "echec": true
+   }
   },
   {
    "id": "h_1a2c8be21b",
@@ -2965,482 +3683,6 @@
    "societes": [
     "google"
    ]
-  },
-  {
-   "id": "h_caeda961bb",
-   "titre": "Déploiement et démocratisation de l'agent OpenAI Dots",
-   "resume": "OpenAI déploie activement les fonctionnalités de son agent ChatGPT Dots, incluant l'envoi d'e-mails et de nouveaux tests d'appels téléphoniques sortants, tout en prévoyant des limitations d'utilisation à venir.",
-   "creee": "2026-12-02T21:37:58.119678+00:00",
-   "maj": "2026-12-15T16:46:00+00:00",
-   "episodes": [
-    {
-     "id": "472e764eb88a46",
-     "date": "2026-12-02T00:00:00+00:00",
-     "titre": "OpenAI déploie son assistant proactif Dots pour les abonnés Plus",
-     "neuf": "L'assistant proactif Dots est désormais accessible à l'échelle mondiale pour tous les abonnés ChatGPT Plus.",
-     "fil": "Même déploiement mondial de l'assistant Dots pour les abonnés Plus",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "a7ba952ed867e5",
-     "date": "2026-12-02T01:05:00+00:00",
-     "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-     "neuf": "L'agent Dots et ChatGPT étendent leurs intégrations d'entreprise grâce à un partenariat avec Salesforce.",
-     "fil": "Intégration des workflows Salesforce dans l'agent Dots et ChatGPT",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/expanding-our-salesforce-partnership",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "0497202c14d617",
-     "date": "2026-12-02T14:30:00+00:00",
-     "titre": "OpenAI just dropped the cost of Dots by $80 a month",
-     "neuf": "OpenAI rend ses agents Dots accessibles dès le forfait ChatGPT Plus à 20 dollars par mois, baissant considérablement le coût initial.",
-     "fil": "Baisse de prix et élargissement de l'accès aux agents OpenAI Dots",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "fa9d6df69c2fbf",
-     "date": "2026-12-02T14:30:00+00:00",
-     "titre": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share - Business Insider",
-     "neuf": "ChatGPT atteint 100 millions d'utilisateurs payants tout en étendant l'accès à son agent Dots.",
-     "fil": "même expansion de l'agent Dots d'OpenAI et stratégie commerciale",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1hERXZfY0FJTFNaU2U4cTZDTWNqbzIzMHdwYmt6ZlVsc0RaZEI4QnB5Uk85V1p1c2tuUzdvWG82SWRfOGp0bk9LSjVYWnBzUWpTbzdwbk81VTFibUVfazhQXzFhMW5YM05oSnd0aG1FN09xZFlQV0Z4VHNsa2l6Yw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e4000a8892dca3",
-     "date": "2026-12-02T14:30:17+00:00",
-     "titre": "OpenAI étend le déploiement de son agent persistant Dots",
-     "neuf": "OpenAI élargit l'accès à son nouvel agent autonome et permanent baptisé Dots.",
-     "fil": "Élargissement du déploiement de l'agent persistant Dots",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8bb2a58043e378",
-     "date": "2026-12-02T16:48:29+00:00",
-     "titre": "ChatGPT Brings Redesigned App to iPhone Duo, Expands 'Dots' Access - MacRumors",
-     "neuf": "ChatGPT déploie une application redessinée sur iPhone tout en élargissant l'accès à l'agent Dots.",
-     "fil": "Mise à jour de l'application iOS ChatGPT et déploiement élargi de Dots",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXlEUG1LMllzNUZEaTItSzFuSm5MWEpjT0w0dFo4VjkzRlp3dUFSUFJQVjI5UWZ5YlljWHRSS0R0RXc2RGE3b0tkTmdnbWpyQnhRZk5MT3kxV0hXNkVJeks5VUpaT0xRZFVzMk50Y3NPdU50ZkVEeXRaR1RER3JPcVJrVzVTRTA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "0f8c415c8a3e7f",
-     "date": "2026-12-08T22:15:00+00:00",
-     "titre": "OpenAI lance les adresses e-mail Dotmail pour ChatGPT Dots",
-     "neuf": "OpenAI complète l'intégration de ChatGPT Dots avec des adresses e-mail dédiées.",
-     "fil": "Introduction des adresses e-mail Dotmail pour ChatGPT Dots",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjdoLXFXVnJZOW1SSXdRckNzRUxjb3Q0NU51ZXlkOEpna2VnbVltM09yM1ljS0hjQkpvRVM5ME1oSWVKc08tR1ZnRFJqWVVJZlVMM2NIc1RzbXdBRE1keEs2UVZPdS1uQzNnWGpBZGZYaGEzWV9KdWNhekZXZlpNUnE0aDliWkpjYUdqTWloVW9JUUxjRFRyeXYyVGFIeW0zOTh6MkV3UlFrN29YUVF1N1NR?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "12dca839106594",
-     "date": "2026-12-10T13:25:31+00:00",
-     "titre": "OpenAI is testing outbound phone calls for its ChatGPT AI agent, Dots - Quartz",
-     "neuf": "OpenAI teste des appels téléphoniques sortants pour son agent IA Dots.",
-     "fil": "les nouvelles fonctionnalités et tests de l'agent ChatGPT Dots",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GT1JWNkYzY05KTGFJMmZ4RW5JZ2lCZ3NMZHhkQlRUbXF4dGwxUERTRDdaeHkzZTVpSTFBak00c2RSQlZaNlJQNmpaNlM2eU1WYXdld1d0U1p5OU5iYUdGRDFWU2VaQVJHQnRwUGdLck9hSlBwZWZ4eGl3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3f24fe1c959d3b",
-     "date": "2026-12-15T16:46:00+00:00",
-     "titre": "ChatGPT Dots can now send emails on your behalf - 9to5Mac",
-     "neuf": "ChatGPT Dots peut désormais envoyer des e-mails directement pour le compte de l'utilisateur.",
-     "fil": "Nouvelles fonctionnalités d'envoi d'e-mails pour ChatGPT Dots",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44eWh3NmRMMjVwSXRHTHJTUGlkcjFINFI4dDR1UF95Wmg0aDZrQnZFMmp5R0JnWFJmUHUxcE94NUI0emxUZElQM3ZYZ0N6UHR3N0NVSXBxNXU3dWs4S3l1dmF3UDZiRnVmQldYNzFVVjN2NlJIZXZ6Skp4SQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-10",
-    "n": 7
-   }
-  },
-  {
-   "id": "h_673e2591a4",
-   "titre": "Saisie de serveurs à puces IA en Malaisie",
-   "resume": "Nvidia suspend directement ses livraisons de plusieurs puces d'IA vers la Chine, y compris celles respectant initialement les seuils réglementaires, dans un contexte de pressions géopolitiques accrues.",
-   "creee": "2026-10-28T16:59:03.629060+00:00",
-   "maj": "2026-12-15T15:11:14+00:00",
-   "episodes": [
-    {
-     "id": "5d3712455705a1",
-     "date": "2026-10-28T10:16:04+00:00",
-     "titre": "Saisie de serveurs équipés de puces IA avancées en Malaisie",
-     "neuf": "Les autorités malaisiennes saisissent des serveurs équipés de puces IA dans le cadre de soupçons de violation des contrôles à l'export.",
-     "fil": "Saisie de serveurs à puces IA en Malaisie",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTWNocVNCQmJfUnhoQ1FfdGhEc2VjenVDMGpUUDY2SnJRX3JVZmFiMUhVbDVXbTZEUHZiZS1ZbGxaUXlJeWNXMWJDWW9xVnotaEczSHF6NjlNcVpvODkzVkFxd1ZBdm83eVRSM3QyenZ4Z0RPS3VhZm0tMDlpbE5ITjhDdmVnOW9vcmdXbF9VR1J5NGk1UzVDTDZ6cVU0YVNVUnUtYXZUclNnRW9aV0dCUndReHB3MVd0clhXWktIYVdmbTVoejU5NnQzRVZhMEZPU2xCNENIZm0zSDlzVG5RLUx1WjMyUGNRa0lweGFZNDVLZ0hxa2x4aWpBaHg1UQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6dc152733a60f2",
-     "date": "2026-10-28T11:12:35+00:00",
-     "titre": "Saisie de serveurs équipés de puces IA en Malaisie pour violation suspectée des contrôles à l'export",
-     "neuf": "Confirmation officielle de la saisie de serveurs contenant des puces avancées soupçonnées d'infraction aux contrôles.",
-     "fil": "même saisie de serveurs en Malaisie",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeU80bXl0NnNNS0JRUU91NUJIdFB6dDRrZlY1TXQzYUo3S1hfRG5oS3hpWk5qOHVxaWptQUZMaHBwUm5sdV9hLUNmRDFqUGhGS2FvbHdLeXRGUmhlb0R2TkloTU5wM2hxRWxGWWZFQ292MklNY3ZiZXBBa3BNN0VobVdxSjVRVzdNYTBJWWhYM2hOQTgyejJ0VUI5ZzY0WU5rQ2pUUE9YeUdvU2ZueHRaRWJDak95R1dBMDZZOEkyN0tVWG9BYmJ3TzhMRHVLQk9OMWYxYVhveUs?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5913af8889b950",
-     "date": "2026-11-03T12:04:32+00:00",
-     "titre": "Contournement des sanctions sur les puces IA grâce à une faille d'exportation",
-     "neuf": "Des contrebandiers exploitent une faille en associant de la mémoire HBM interdite à des processeurs non sanctionnés pour l'acheminer vers la Chine.",
-     "fil": "Même problématique de contournement des contrôles à l'exportation de puces",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNczB1bmd3Umc1VkpITE9hR0cybF9uMTNvT01RcWVodndZRlZpUS1TTTBDOEs2WlFWMGo5OC1UR2szQ3VENE1fbHFSYW9mdG52R3RwSVFfNjNRM2F0MGtIWFVWMzdpWndQYzg0OWNyV3l2NnV6SFNzNmVPOTVnYWxEZUFQRlZIbEdXbXBZNlpOTVBzVS1HSWhHaEVNcklmX2Vza3VZQ25KbU1KZzVKbS1INjZMN2Z5MEtCTmctT1hSVjhtYU0zdnhBcDNsQ1FmRkZWX2lDUjIya2RCdXFjR0J3V2JWdVFCMHZSbjlnSno5RDBkdnItOFFKTkVUNmhzU0tNY2ZFLXNGWkY5LU93VnROZFZqQi1sdldaN29zRExpN20xbnRUMjlnM216ZGtDaUsyWFVfY1pzY2N1eEFOMXlvWTNOUWNtTlNNa1R4WU1nYlpPcVFlZ0ZWZC13S2NHYnc1Ym5R?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "73be1ddc7ff24f",
-     "date": "2026-11-07T15:43:45+00:00",
-     "titre": "Des puces IA Nvidia vendues à une société écran en Chine",
-     "neuf": "De nouvelles inquiétudes émergent concernant la vente de puces H200 à des sociétés écrans en Chine.",
-     "fil": "même problématique de contournement des sanctions sur les puces Nvidia en Chine",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "558ebe3dde7ced",
-     "date": "2026-11-12T10:34:25+00:00",
-     "titre": "L'industrie indienne se prépare à de nouveaux contrôles américains sur les puces IA de Nvidia",
-     "neuf": "L'industrie indienne se prépare à un durcissement des restrictions américaines sur les puces Nvidia.",
-     "fil": "Contrôles à l'exportation des puces Nvidia en Asie et en Inde",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQczNZX3poeEhrVVhieW9hTEVIZGtMQ2ZnMURDSmk4MTR6NVJ4cXo2Qm4zM1VxYUNCRnhhazRqSjlTT18tNlpZRVNGeS1hNEl4elduWG1xUFZfRm1XU2dvU1lIT1FlS2F0UWIxazZYMXh5ZXkxT3lMNzA2RzF6MjdlZlMyZTRvWXlQVENjZWdhdURYdzZZMjZhWmUtLUlTbWxjUDF3a2huUWVKM0g1VGlwWXFFc012Q3FtUnhlTDhydHpfbUJpakFBRGFXX05JcktoOFRSWGF5STbSAd4BQVVfeXFMUDFVSmtTOXRHd1J5bHk2OHFrYjJmU0diQTFmQ0ZXSHZDcmg0dDJtcXR3bWJDaDUwUlBEZWZ1czkzTWNab2NidzgyR0JLWkpfY0s1R1RyM1FtNWRUaFlDdEN4OU1NNW9MUjJlanJHemJJdXJGc0VsSzZJQXpGTkxwMmdVXy1peEJzMWh5LXQ0TktSMEVEWV93MzQ4S1VXVmpibUcycDByaDZ3aEdfemdfZWdLTUFCMkZZMlpCYnZYa1NYOGNPTUh4STNfVV9Ha09TVzhseXppWFhHVVpYeEZR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "07356858caea4d",
-     "date": "2026-11-12T20:16:24+00:00",
-     "titre": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-     "neuf": "Nvidia confirme en privé la faisabilité technique de la traçabilité de ses puces pour lutter contre la contrebande.",
-     "fil": "traçabilité et mesures anti-contrebande des puces Nvidia",
-     "source": "MIT Technology Review",
-     "lien": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "67ee5c9bf4dc6b",
-     "date": "2026-11-13T11:41:28+00:00",
-     "titre": "Contrebande massive de puces Nvidia vers la Chine malgré les interdictions",
-     "neuf": "Des analyses estiment que plus d'un gigawatt de puces interdites a transité en contrebande vers la Chine, possiblement lié au départ de Jensen Huang.",
-     "fil": "même contrebande de puces Nvidia vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTnZjMWVmYmRRZ0diQWlCRldvNW04aXdkXzlTRUhmeVdRVnozWXZnTDZ2R3RRSi10Q1pLZXhGOHc4TWt0MUhEeHRqcURqUXZYUi1uVlJCT281Z2lvU0JsNlBjeTNsMFBId2M0MFJvMnZ0V21HRnF4NlZ0TWxmQWhHQ0R5S01tcWoxdWtlVTl6SUlscFk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1f22722b8d4500",
-     "date": "2026-11-16T12:53:34+00:00",
-     "titre": "Sen. Cantwell said Lutnick failed to stop U.S. AI chip exports to China - Quartz",
-     "neuf": "Le débat politique s'intensifie autour de la responsabilité des responsables fédéraux dans les exportations de puces vers la Chine.",
-     "fil": "mêmes contrôles et exportations de puces IA vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sMDNZNERaUmVGNlVFYlVaMjlfSGkyY254LWdtWlNFRWJkWkx5YzlUdmFOU0RsOHJGMXljNm40a1dYZ1hEb1ZtV1ZkR2s5WlZScWEzSXJPaUtOZDZJTTBidkhlUWtvYnZxbVlkQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "177b5c7f1c3808",
-     "date": "2026-11-17T07:07:35+00:00",
-     "titre": "Nvidia met en garde ses clients contre les risques juridiques liés à l'accès de la Chine à l'IA",
-     "neuf": "Nvidia met officiellement en garde ses clients contre les risques juridiques liés à l'accès de la Chine à l'IA dans le contexte des restrictions.",
-     "fil": "même gestion des risques liés à l'accès de la Chine aux puces et contrôles",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvLUltN01zNnhQWHVEUWlEbWJoUXcyVjFlRUF0SU90cXZwU2FoT1J2NnNZTGthUjZOX1ozbHBaUnB3QVc2bl9LNHFEMDRiUXZJVEktNjRBUG81M0dpSzRKbFl5cjdNaXhGeHVIVDNDV2dITFVhZlBpME1n0gF_QVVfeXFMT3ZEaUU4Z1VBUm44S2Y3MmwyRlpsUjYyejJRTFlyMnU5aklRa3pGQW41MkRHb3RqTzh5a0l0dE9MbzdSeFpTRWlBajFvRllpa0VnX3RXUDJIR0tjUE1NOGsyazJRbEc1RGcyZmt5cGdwUUxjZXFYb252N2dUU1VWRQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ace84ac9d78938",
-     "date": "2026-11-17T10:51:32+00:00",
-     "titre": "Nvidia crée un comité de contrôle des exportations suite aux restrictions sur les puces",
-     "neuf": "Nvidia met en place un comité de surveillance des exportations au sein de son conseil d'administration.",
-     "fil": "même réponse organisationnelle de Nvidia face aux contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWxyajYtdjVkUkVrcGYzOVFNc0wzclpPdXZvZHIyUnEwU2VzNkF6ZENhZ3Y2aWMwaW9BQUF2RG1uVng2Tk5JR2wwZUJXcTRjVlRFbS1FUzhOYWZENnczaUN1WEtBVVlRTUZuTGtSbzhaUHh1ZDBvbGgyZGN2Y0QxbUxzR2tYOFR5WlQ3bXNWVGpQYlFZNG1jaGcyMzNieG14Z0x3cVNtcFJJd21lcWVsMQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1632fb5fec801c",
-     "date": "2026-11-17T14:05:30+00:00",
-     "titre": "Nvidia’s first big move after Jensen Huang’s exit targets national security",
-     "neuf": "Nvidia officialise la création d'un comité de surveillance de la sécurité nationale et de la conformité.",
-     "fil": "même comité de contrôle des exportations de Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "be7ec6140c98af",
-     "date": "2026-11-26T01:18:08+00:00",
-     "titre": "Contournement des restrictions à l'exportation des puces IA de NVIDIA vers la Chine",
-     "neuf": "Analyse des méthodes de contournement permettant à la Chine d'accéder aux puces NVIDIA malgré les interdictions.",
-     "fil": "mêmes enjeux de contrebande et de contournement des restrictions sur les puces NVIDIA vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYU1WaDlXcWVRUnlSd2xGa3hhWFFZVjRiblp0MG1LTmdQc2JmVzhfYlVZczNqSUFtREYzbmFyWEJBaTA3eG5ydmdsRVFHaVNyM2pzcTJubWgtVzNidUVMdDQ4Vi1tVmJCTEJUckk2a1VFYVFELTRxYVhHOFdLRUUyQzcwS1JtT2pBWDdkNEJBOWlLc29fSWxLRF9nRnBjMFVhOGFuY1d0MjJzWC13MjJwRFk5UHBpeWx3R3htMGlCdDE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1e06ae43870e89",
-     "date": "2026-11-26T10:59:10+00:00",
-     "titre": "Nvidia suspend ses livraisons de serveurs IA en Asie du Sud-Est face aux contrôles américains",
-     "neuf": "Nvidia suspend directement ses livraisons de serveurs IA dans quatre pays d'Asie du Sud-Est face au tournant réglementaire américain.",
-     "fil": "même durcissement des contrôles à l'exportation des puces et serveurs Nvidia en Asie",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dMNG5nSXB6aWtwVVpJSTc5SU5ST0l3MjZkdUtVOGhHalBMaGFBaWVHT1UxM3dLTXd3QlhmaW5iV2dxQ0N6R1F3R3Zwd0p2cjQzajM5NUVuRDhnallFMHpGa1VObVZvb0pfaWRlX3ZuQTF5RVYxOWV1ZzRZQ0IybVlUZWIwM0xOb2RnRWh4MWF1a1BmMzRXNEdSaUl6dw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7bc2a845ffdbb0",
-     "date": "2026-11-26T18:00:00+00:00",
-     "titre": "Des clients californiens de puces Nvidia contournent les contrôles à l'exportation",
-     "neuf": "Des entreprises écrans basées en Californie sont identifiées comme des intermédiaires éludant les restrictions pour des intérêts chinois.",
-     "fil": "même contournement des contrôles à l'exportation de puces Nvidia",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMnZuLWtQbHUzczNDS29VTDBUcTltQjdzQ0ZpMFZhOWtfWV9DbTZvNWFGVTk0Z0NCYVNyU3NPY0tORGlzTjhBejh3N3dBbEpkSkdULUVWM1ktcU81N2ZhZ0MtWnRsNG9PLTdLT0hlcFQyV3I4US04NEp0d2NSRGpURlZZMGRYTmlaYXZzTlFfN1JYcDgzV1hkb1FDN3VnWDAxLUxOb3hVVVNaSi10V2tqbFN3dnlBOVZjLU0yTFVHRktZbFFxRy1Bbm9JcnBOam12R0NhX0M4RGlNTVV6cWhxMDNLRl9mRXVCYzhwYnRfS3JMdTI3a0NfXzBDTWtZYV9pMm1YWXRRTGs?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "94305b427e5aac",
-     "date": "2026-11-26T20:03:54+00:00",
-     "titre": "Nvidia suspend ses livraisons de puces en Asie du Sud-Est",
-     "neuf": "Nvidia gèle concrètement ses livraisons de serveurs en Asie du Sud-Est suite au durcissement des restrictions.",
-     "fil": "mêmes suspensions de livraisons de serveurs par Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2ac11e675cd6e1",
-     "date": "2026-11-27T21:52:00+00:00",
-     "titre": "Débat sur l'efficacité des contrôles américains à l'exportation des puces Nvidia",
-     "neuf": "Un article critique du Wall Street Journal relance le débat sur l'inefficacité perçue des contrôles américains à l'exportation des puces Nvidia.",
-     "fil": "Débat sur l'efficacité des contrôles à l'exportation des puces Nvidia",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXdpX0ZyQWtaQVpUaDUzZ29JRWF6QV9odVlReExLZ1ZjLUw4by1ubnhabmx4c3pOU0J5aC16U3hyRFB4eURpeUgtOVpHWUZZYjNnSjdUcmxVWnlrTWlfaFhoanl2MEUtdUZFdDhpYlBiYkJxTDBGMndxNDdXN2xZWWtmOGthUXhrR20tc0RHZnY3QQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8e35b9970987cf",
-     "date": "2026-11-30T14:22:07+00:00",
-     "titre": "Nvidia renforce sa conformité en matière de sécurité nationale et d'exportation",
-     "neuf": "Nvidia prévoit d'étendre ses activités internes de conformité en matière de sécurité nationale et d'exportation.",
-     "fil": "Renforcement des mesures de conformité de Nvidia face aux contrôles à l'export",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTFKMlZDRGZLLUMxZWc3ZnBSUFNIX2pkenFISjlaVVlnQXRfVC0xMWlPZENPeldIRlNhTk5rM1BQTnNsZlQzSlo2RGRoYmM4YW5yQmVYNWE2cGc5RW1rbmNMSUl6OG5MckhiSU1mZEdvamJ5NElvTS1SQVRJYi1OekNQQ0l0ZmU2SkEwb2JzZF9naVpRbEZhUTFPc0tHVTRZS3hjTw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5061806588bf27",
-     "date": "2026-11-30T15:03:11+00:00",
-     "titre": "Nvidia durcit sa conformité face aux contrôles des exportations d'IA",
-     "neuf": "Nvidia renforce sa gouvernance pour bloquer l'accès aux pays sous embargo à ses puces avancées.",
-     "fil": "Durcissement de la conformité de Nvidia face aux contrôles des exportations",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5ef5a78ad39079",
-     "date": "2026-11-30T15:45:19+00:00",
-     "titre": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-     "neuf": "Gigabyte confirme que les serveurs Nvidia retrouvés liés à la Chine avaient été initialement expédiés vers un client malaisien.",
-     "fil": "Clarification sur la destination des serveurs Nvidia saisis en Malaisie",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "164bc5eb0ed19a",
-     "date": "2026-11-30T16:14:27+00:00",
-     "titre": "Nvidia restreint ses ventes de puces et Anthropic réclame des contrôles",
-     "neuf": "Nvidia impose de nouvelles restrictions aux acheteurs étrangers pendant qu'Anthropic réclame des contrôles accrus.",
-     "fil": "Combinaison des restrictions de ventes de puces de Nvidia et des appels d'Anthropic",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJqemhJZmU5M3BDNW0zTGFONmdWaVNraHh3T0o4bzhETUl4Wng4NTJ0Z2ZqeFZReUVfQjRYWHdIelBnX2I4ZDZnQUt0ZFFUZ0drLU1rVWh3a19keFdNTE5SbDE5Q2JpV1hrQ3JKNWZocGQzVTNRbG9ZMGJ2ZWE5dVhKWjVQZnJ0eVM3dkhkblpfS3VvN2RBWGxOaWt6YXhCYU1IQmdBZDdZWkRJamcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bed6adc593b156",
-     "date": "2026-11-30T16:15:45+00:00",
-     "titre": "Nvidia tightens chip controls with new hires and tracking requirements",
-     "neuf": "Nvidia collabore officiellement avec le Congrès et l'administration pour lutter contre la contrebande et le détournement.",
-     "fil": "Renforcement des contrôles de puces par Nvidia avec de nouvelles embauches et le suivi",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c70ff492768599",
-     "date": "2026-12-01T16:12:56+00:00",
-     "titre": "NVIDIA : la demande d'IA dépasse l'offre malgré les contrôles à l'export",
-     "neuf": "NVIDIA indique que sa demande dépasse l'offre malgré les restrictions à l'export.",
-     "fil": "État de la demande et des contrôles à l'exportation pour NVIDIA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU1Q5ZW9XT3BaLVhIZE9aZk9mZXJaRld5czRXVWNWNjRiU2RCaGJIMnB5XzZhcDIybUNRV3EyRkRZbGx2ZmhqY1U2aXhpOEQzQUhoeTUxVlM0MEIzUnBlMVFkNU1DekY0VV9DYXdwZzZ2anRNOTFSVzdfaGZ2QU5lVXZyVFpCUW5oSVlIR01uaTg0WUo5MGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e0a8254d34c05f",
-     "date": "2026-12-02T17:12:22+00:00",
-     "titre": "Échec des contrôles américains à l'exportation des puces IA de Nvidia",
-     "neuf": "Un rapport pointe l'échec des mécanismes de contrôle américain sur les exportations de puces Nvidia.",
-     "fil": "mêmes défaillances et questions autour des contrôles des puces Nvidia",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelhuejVHVzFRWkNqYU5LWjc1bnJiWUZKTUc3aWFzWUlsV01DTWt2eU5yWFdQbl9tZnYyazJaU1BtcDdDVjdsQzdxbXhrUVFkcHNrdEQ2R0lqMzdiYU85VmZYTlk3aEY2WmN4anIwLTNfOWgxV0xsNDFVMDhNbDdUblQ0alB1eTlTZHZPVkZ6c25TTmdyNHFWaA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f87e4b79323764",
-     "date": "2026-12-03T16:40:08+00:00",
-     "titre": "Nvidia s'explique sur le blocage des puces de Megaspeed",
-     "neuf": "Nvidia détaille le blocage des livraisons à Megaspeed en raison d'un refus d'inspection sur fond de trafic vers la Chine.",
-     "fil": "Coupure des livraisons de puces par Nvidia à Megaspeed",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "dd2c7da6bb0e7f",
-     "date": "2026-12-08T15:47:40+00:00",
-     "titre": "Nvidia keeps finding out about chip diversion from journalists",
-     "neuf": "Il est souligné que de nombreux cadres supérieurs ont découvert les problèmes de détournement de puces de Megaspeed à travers la presse.",
-     "fil": "Révélations et constats sur la contrebande et le détournement de puces Nvidia",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ff8d7327501c96",
-     "date": "2026-12-08T17:00:38+00:00",
-     "titre": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-     "neuf": "Le DOJ inculpe formellement trois individus pour violation de la loi sur le contrôle des exportations et contrebande de puces Nvidia vers Megaspeed.",
-     "fil": "Poursuites judiciaires et inculpations liées au trafic de puces Nvidia vers Megaspeed",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "04cb133b9507c3",
-     "date": "2026-12-09T23:51:00+00:00",
-     "titre": "Nvidia anticipe de potentielles amendes pour non-conformité aux contrôles des exportations",
-     "neuf": "Nvidia s'attend à verser des amendes pour non-conformité aux réglementations d'exportation suite à des livraisons vers Taïwan.",
-     "fil": "Nvidia anticipe de potentielles amendes liées aux contrôles des exportations et à des livraisons.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0s3bkhkbkZaQ2dXNFNlbzhSckN6S3BicWZfOTVrZUl3VVZmQ1h5RVFqVmFfeFFrLUNSelZKZ3RkRE52dzlHcjJsS25wQndMdENhQXB1SVA2UWZpeEVRZW1JSFc2cGRJSGJRN25Wd2lyVXRUUjlDZVdRYU5TNkJtNnhZSXZUTTg1dEsyTkhLRFg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0ee3e590876f02",
-     "date": "2026-12-10T02:51:00+00:00",
-     "titre": "Nvidia Quietly Rewrites China Warnings as Chip Smuggling Draws Scrutiny - Newsweek",
-     "neuf": "Nvidia ajuste discrètement ses avertissements concernant la Chine dans ses documents face aux enquêtes croissantes sur la contrebande de puces.",
-     "fil": "Nvidia révise ses avertissements sur la Chine face aux enquêtes de contrebande",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcW1LeUZyU2ZScUUxZ0hzU3B1emVaUjFfRFllbVVMZ2lPcnhDdnhCZ0pGWUZaWnh0YTZIYUVranM0MVJIc0dCUEJCREEtNXByMkYwWXFPSUR4U0F3djFWUnR3dWhzckNPMnNmRG5aWElCZWVIRHE0WThHVkt2aFNNMG85eVRkY1RqWFVaSUwwTnAwbTNveFRmLXVKWXN6TkljbjR4TVU3Wm4?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3f5c229eee0487",
-     "date": "2026-12-10T03:00:00+00:00",
-     "titre": "Des entreprises chinoises tenteraient d'accéder aux puces Nvidia aux États-Unis",
-     "neuf": "Des entreprises chinoises chercheraient à contourner les restrictions en accédant directement à des puces Nvidia hébergées sur le sol américain.",
-     "fil": "Tentatives d'entreprises chinoises d'accéder aux puces Nvidia aux États-Unis",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "dd26f3822822dc",
-     "date": "2026-12-15T05:26:24+00:00",
-     "titre": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters - CNBC",
-     "neuf": "Nvidia interrompt l'envoi de plusieurs puces d'IA vers la Chine, même celles respectant les seuils réglementaires américains.",
-     "fil": "Suspension des expéditions de puces d'IA par Nvidia vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "809a3077f821aa",
-     "date": "2026-12-15T15:11:14+00:00",
-     "titre": "Nvidia reportedly pauses AI chip shipments to China",
-     "neuf": "Nvidia suspend de son propre chef des expéditions de plusieurs puces d'IA vers la Chine malgré l'autorisation technique des lois actuelles.",
-     "fil": "Suspension et contrôles des exportations de puces Nvidia vers la Chine",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "nvidia",
-    "anthropic"
-   ],
-   "audit": {
-    "le": "2026-11-30",
-    "n": 15,
-    "echec": true
-   }
   },
   {
    "id": "h_27b5489481",
@@ -4056,6 +4298,211 @@
    ]
   },
   {
+   "id": "h_673e2591a4",
+   "titre": "Saisie de serveurs à puces IA en Malaisie",
+   "resume": "Nvidia suspend directement ses livraisons de plusieurs puces d'IA vers la Chine, y compris celles respectant initialement les seuils réglementaires, dans un contexte de pressions géopolitiques accrues.",
+   "creee": "2026-10-28T16:59:03.629060+00:00",
+   "maj": "2026-12-15T05:09:00+00:00",
+   "episodes": [
+    {
+     "id": "5d3712455705a1",
+     "date": "2026-10-28T10:16:04+00:00",
+     "titre": "Saisie de serveurs équipés de puces IA avancées en Malaisie",
+     "neuf": "Les autorités malaisiennes saisissent des serveurs équipés de puces IA dans le cadre de soupçons de violation des contrôles à l'export.",
+     "fil": "Saisie de serveurs à puces IA en Malaisie",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTWNocVNCQmJfUnhoQ1FfdGhEc2VjenVDMGpUUDY2SnJRX3JVZmFiMUhVbDVXbTZEUHZiZS1ZbGxaUXlJeWNXMWJDWW9xVnotaEczSHF6NjlNcVpvODkzVkFxd1ZBdm83eVRSM3QyenZ4Z0RPS3VhZm0tMDlpbE5ITjhDdmVnOW9vcmdXbF9VR1J5NGk1UzVDTDZ6cVU0YVNVUnUtYXZUclNnRW9aV0dCUndReHB3MVd0clhXWktIYVdmbTVoejU5NnQzRVZhMEZPU2xCNENIZm0zSDlzVG5RLUx1WjMyUGNRa0lweGFZNDVLZ0hxa2x4aWpBaHg1UQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6dc152733a60f2",
+     "date": "2026-10-28T11:12:35+00:00",
+     "titre": "Saisie de serveurs équipés de puces IA en Malaisie pour violation suspectée des contrôles à l'export",
+     "neuf": "Confirmation officielle de la saisie de serveurs contenant des puces avancées soupçonnées d'infraction aux contrôles.",
+     "fil": "même saisie de serveurs en Malaisie",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeU80bXl0NnNNS0JRUU91NUJIdFB6dDRrZlY1TXQzYUo3S1hfRG5oS3hpWk5qOHVxaWptQUZMaHBwUm5sdV9hLUNmRDFqUGhGS2FvbHdLeXRGUmhlb0R2TkloTU5wM2hxRWxGWWZFQ292MklNY3ZiZXBBa3BNN0VobVdxSjVRVzdNYTBJWWhYM2hOQTgyejJ0VUI5ZzY0WU5rQ2pUUE9YeUdvU2ZueHRaRWJDak95R1dBMDZZOEkyN0tVWG9BYmJ3TzhMRHVLQk9OMWYxYVhveUs?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5913af8889b950",
+     "date": "2026-11-03T12:04:32+00:00",
+     "titre": "Contournement des sanctions sur les puces IA grâce à une faille d'exportation",
+     "neuf": "Des contrebandiers exploitent une faille en associant de la mémoire HBM interdite à des processeurs non sanctionnés pour l'acheminer vers la Chine.",
+     "fil": "Même problématique de contournement des contrôles à l'exportation de puces",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNczB1bmd3Umc1VkpITE9hR0cybF9uMTNvT01RcWVodndZRlZpUS1TTTBDOEs2WlFWMGo5OC1UR2szQ3VENE1fbHFSYW9mdG52R3RwSVFfNjNRM2F0MGtIWFVWMzdpWndQYzg0OWNyV3l2NnV6SFNzNmVPOTVnYWxEZUFQRlZIbEdXbXBZNlpOTVBzVS1HSWhHaEVNcklmX2Vza3VZQ25KbU1KZzVKbS1INjZMN2Z5MEtCTmctT1hSVjhtYU0zdnhBcDNsQ1FmRkZWX2lDUjIya2RCdXFjR0J3V2JWdVFCMHZSbjlnSno5RDBkdnItOFFKTkVUNmhzU0tNY2ZFLXNGWkY5LU93VnROZFZqQi1sdldaN29zRExpN20xbnRUMjlnM216ZGtDaUsyWFVfY1pzY2N1eEFOMXlvWTNOUWNtTlNNa1R4WU1nYlpPcVFlZ0ZWZC13S2NHYnc1Ym5R?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "73be1ddc7ff24f",
+     "date": "2026-11-07T15:43:45+00:00",
+     "titre": "Des puces IA Nvidia vendues à une société écran en Chine",
+     "neuf": "De nouvelles inquiétudes émergent concernant la vente de puces H200 à des sociétés écrans en Chine.",
+     "fil": "même problématique de contournement des sanctions sur les puces Nvidia en Chine",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "07356858caea4d",
+     "date": "2026-11-12T20:16:24+00:00",
+     "titre": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
+     "neuf": "Nvidia confirme en privé la faisabilité technique de la traçabilité de ses puces pour lutter contre la contrebande.",
+     "fil": "traçabilité et mesures anti-contrebande des puces Nvidia",
+     "source": "MIT Technology Review",
+     "lien": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "177b5c7f1c3808",
+     "date": "2026-11-17T07:07:35+00:00",
+     "titre": "Nvidia met en garde ses clients contre les risques juridiques liés à l'accès de la Chine à l'IA",
+     "neuf": "Nvidia met officiellement en garde ses clients contre les risques juridiques liés à l'accès de la Chine à l'IA dans le contexte des restrictions.",
+     "fil": "même gestion des risques liés à l'accès de la Chine aux puces et contrôles",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvLUltN01zNnhQWHVEUWlEbWJoUXcyVjFlRUF0SU90cXZwU2FoT1J2NnNZTGthUjZOX1ozbHBaUnB3QVc2bl9LNHFEMDRiUXZJVEktNjRBUG81M0dpSzRKbFl5cjdNaXhGeHVIVDNDV2dITFVhZlBpME1n0gF_QVVfeXFMT3ZEaUU4Z1VBUm44S2Y3MmwyRlpsUjYyejJRTFlyMnU5aklRa3pGQW41MkRHb3RqTzh5a0l0dE9MbzdSeFpTRWlBajFvRllpa0VnX3RXUDJIR0tjUE1NOGsyazJRbEc1RGcyZmt5cGdwUUxjZXFYb252N2dUU1VWRQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ace84ac9d78938",
+     "date": "2026-11-17T10:51:32+00:00",
+     "titre": "Nvidia crée un comité de contrôle des exportations suite aux restrictions sur les puces",
+     "neuf": "Nvidia met en place un comité de surveillance des exportations au sein de son conseil d'administration.",
+     "fil": "même réponse organisationnelle de Nvidia face aux contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWxyajYtdjVkUkVrcGYzOVFNc0wzclpPdXZvZHIyUnEwU2VzNkF6ZENhZ3Y2aWMwaW9BQUF2RG1uVng2Tk5JR2wwZUJXcTRjVlRFbS1FUzhOYWZENnczaUN1WEtBVVlRTUZuTGtSbzhaUHh1ZDBvbGgyZGN2Y0QxbUxzR2tYOFR5WlQ3bXNWVGpQYlFZNG1jaGcyMzNieG14Z0x3cVNtcFJJd21lcWVsMQ?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "1e06ae43870e89",
+     "date": "2026-11-26T10:59:10+00:00",
+     "titre": "Nvidia suspend ses livraisons de serveurs IA en Asie du Sud-Est face aux contrôles américains",
+     "neuf": "Nvidia suspend directement ses livraisons de serveurs IA dans quatre pays d'Asie du Sud-Est face au tournant réglementaire américain.",
+     "fil": "même durcissement des contrôles à l'exportation des puces et serveurs Nvidia en Asie",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dMNG5nSXB6aWtwVVpJSTc5SU5ST0l3MjZkdUtVOGhHalBMaGFBaWVHT1UxM3dLTXd3QlhmaW5iV2dxQ0N6R1F3R3Zwd0p2cjQzajM5NUVuRDhnallFMHpGa1VObVZvb0pfaWRlX3ZuQTF5RVYxOWV1ZzRZQ0IybVlUZWIwM0xOb2RnRWh4MWF1a1BmMzRXNEdSaUl6dw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "2ac11e675cd6e1",
+     "date": "2026-11-27T21:52:00+00:00",
+     "titre": "Débat sur l'efficacité des contrôles américains à l'exportation des puces Nvidia",
+     "neuf": "Un article critique du Wall Street Journal relance le débat sur l'inefficacité perçue des contrôles américains à l'exportation des puces Nvidia.",
+     "fil": "Débat sur l'efficacité des contrôles à l'exportation des puces Nvidia",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXdpX0ZyQWtaQVpUaDUzZ29JRWF6QV9odVlReExLZ1ZjLUw4by1ubnhabmx4c3pOU0J5aC16U3hyRFB4eURpeUgtOVpHWUZZYjNnSjdUcmxVWnlrTWlfaFhoanl2MEUtdUZFdDhpYlBiYkJxTDBGMndxNDdXN2xZWWtmOGthUXhrR20tc0RHZnY3QQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8e35b9970987cf",
+     "date": "2026-11-30T14:22:07+00:00",
+     "titre": "Nvidia renforce sa conformité en matière de sécurité nationale et d'exportation",
+     "neuf": "Nvidia prévoit d'étendre ses activités internes de conformité en matière de sécurité nationale et d'exportation.",
+     "fil": "Renforcement des mesures de conformité de Nvidia face aux contrôles à l'export",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTFKMlZDRGZLLUMxZWc3ZnBSUFNIX2pkenFISjlaVVlnQXRfVC0xMWlPZENPeldIRlNhTk5rM1BQTnNsZlQzSlo2RGRoYmM4YW5yQmVYNWE2cGc5RW1rbmNMSUl6OG5MckhiSU1mZEdvamJ5NElvTS1SQVRJYi1OekNQQ0l0ZmU2SkEwb2JzZF9naVpRbEZhUTFPc0tHVTRZS3hjTw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "5ef5a78ad39079",
+     "date": "2026-11-30T15:45:19+00:00",
+     "titre": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+     "neuf": "Gigabyte confirme que les serveurs Nvidia retrouvés liés à la Chine avaient été initialement expédiés vers un client malaisien.",
+     "fil": "Clarification sur la destination des serveurs Nvidia saisis en Malaisie",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "bed6adc593b156",
+     "date": "2026-11-30T16:15:45+00:00",
+     "titre": "Nvidia tightens chip controls with new hires and tracking requirements",
+     "neuf": "Nvidia collabore officiellement avec le Congrès et l'administration pour lutter contre la contrebande et le détournement.",
+     "fil": "Renforcement des contrôles de puces par Nvidia avec de nouvelles embauches et le suivi",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "f87e4b79323764",
+     "date": "2026-12-03T16:40:08+00:00",
+     "titre": "Nvidia s'explique sur le blocage des puces de Megaspeed",
+     "neuf": "Nvidia détaille le blocage des livraisons à Megaspeed en raison d'un refus d'inspection sur fond de trafic vers la Chine.",
+     "fil": "Coupure des livraisons de puces par Nvidia à Megaspeed",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ff8d7327501c96",
+     "date": "2026-12-08T17:00:38+00:00",
+     "titre": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "neuf": "Le DOJ inculpe formellement trois individus pour violation de la loi sur le contrôle des exportations et contrebande de puces Nvidia vers Megaspeed.",
+     "fil": "Poursuites judiciaires et inculpations liées au trafic de puces Nvidia vers Megaspeed",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "04cb133b9507c3",
+     "date": "2026-12-09T23:51:00+00:00",
+     "titre": "Nvidia anticipe de potentielles amendes pour non-conformité aux contrôles des exportations",
+     "neuf": "Nvidia s'attend à verser des amendes pour non-conformité aux réglementations d'exportation suite à des livraisons vers Taïwan.",
+     "fil": "Nvidia anticipe de potentielles amendes liées aux contrôles des exportations et à des livraisons.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0s3bkhkbkZaQ2dXNFNlbzhSckN6S3BicWZfOTVrZUl3VVZmQ1h5RVFqVmFfeFFrLUNSelZKZ3RkRE52dzlHcjJsS25wQndMdENhQXB1SVA2UWZpeEVRZW1JSFc2cGRJSGJRN25Wd2lyVXRUUjlDZVdRYU5TNkJtNnhZSXZUTTg1dEsyTkhLRFg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0ee3e590876f02",
+     "date": "2026-12-10T02:51:00+00:00",
+     "titre": "Nvidia Quietly Rewrites China Warnings as Chip Smuggling Draws Scrutiny - Newsweek",
+     "neuf": "Nvidia ajuste discrètement ses avertissements concernant la Chine dans ses documents face aux enquêtes croissantes sur la contrebande de puces.",
+     "fil": "Nvidia révise ses avertissements sur la Chine face aux enquêtes de contrebande",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcW1LeUZyU2ZScUUxZ0hzU3B1emVaUjFfRFllbVVMZ2lPcnhDdnhCZ0pGWUZaWnh0YTZIYUVranM0MVJIc0dCUEJCREEtNXByMkYwWXFPSUR4U0F3djFWUnR3dWhzckNPMnNmRG5aWElCZWVIRHE0WThHVkt2aFNNMG85eVRkY1RqWFVaSUwwTnAwbTNveFRmLXVKWXN6TkljbjR4TVU3Wm4?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e5d6fbac0c7926",
+     "date": "2026-12-15T05:09:00+00:00",
+     "titre": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
+     "neuf": "Nvidia interrompt l'envoi de plusieurs puces d'IA vers la Chine, même celles respectant les seuils réglementaires américains.",
+     "fil": "Suspension des expéditions de puces d'IA par Nvidia vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "nvidia",
+    "anthropic"
+   ],
+   "audit": {
+    "le": "2026-12-16",
+    "n": 17
+   }
+  },
+  {
    "id": "h_ec5f31ed2e",
    "titre": "Le New York Times poursuit SpaceXAI pour l'entraînement de Grok",
    "resume": "SpaceX et xAI font face à des procédures judiciaires massives et consolidées au niveau fédéral, incluant désormais des plaintes liées à la génération d'images d'abus sexuels par l'outil Grok.",
@@ -4655,7 +5102,7 @@
      "fil": "Analyse de la redéfinition de l'utilisation des ordinateurs par Skydive",
      "source": "OpenAI (actus)",
      "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGw1YUx6eHFkYnhUbGYyckJnblVxVDBScDRHanYzODQydXVtQ25aRWN6U3NRb2pEVHo4RWl6dlk0RThicGRlc2hZTnJyUGtBQnV2UTNJUVdMdTI1eEtpclVQY3FuV3BXQzloaGVyTGJpZmdmMXhCMGhjQ2xKZEgwelhZc1JqdmM?oc=5",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     }
    ],
@@ -5063,487 +5510,6 @@
    "audit": {
     "le": "2026-12-01",
     "n": 11
-   }
-  },
-  {
-   "id": "h_5de020e85b",
-   "titre": "Application et sanctions de l'AI Act européen",
-   "resume": "L'Union européenne précise l'application de l'AI Act et de ses exigences, tandis que le Data Act commence à impacter concrètement les offres d'abonnements d'IA générative avec des exigences de portabilité déjà adoptées par certains acteurs comme Mistral AI.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-14T08:26:44+00:00",
-   "episodes": [
-    {
-     "id": "634535b9265419",
-     "date": "2026-10-09T14:00:41+00:00",
-     "titre": "L'AI Act de l'Union européenne face au défi de la conformité des entreprises",
-     "neuf": "L'Union européenne met en œuvre l'AI Act face au défi de la mise en conformité des entreprises.",
-     "fil": "Application et conformité sous l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaW9pV3NTMEs3QllXanlWNGc5TE5MM3BhSEZBSGh4VEcxRl9INENtM01pNWcxYWhWSXMzNnd1RlBKbWc1NFAteUN5N192TklMZGxvMWUzNEhsRGVSTkcyWUhWZzNjZHVGOWpJSC1wSkVZXzIzQWRHYmR3aTJyeGppampUT0JhdGpKS2lGT3Q1TUVfbVJJWmtiVkZwcmZSMzZzTTZPR0hCWWladjc5eDY2STkyd0FoZzU0c0E?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5dbd7821822f22",
-     "date": "2026-10-10T22:05:13+00:00",
-     "titre": "L'Union européenne se prépare à réguler l'IA avec l'AI Act",
-     "neuf": "Rappel de la mise en place imminente de l'AI Act comme premier grand règlement mondial.",
-     "fil": "Mise en œuvre et application de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd1lVYkpES2RkbTVDUlJORTY0MG9tRy1sVVFpYUpoN2VxcXd4clQxNmFVVFF1STFJN1BmV091bURqT21CTllVOURuVUpZeGQtcENSUm9iUW9XdDJjN2dRZk1aTVFNUWl3VDRValZXTkh1N0dyNkI4Tl9xT2hDeVM5MjE5alJiMkJNSHBXRkp5RUhPejlRc09vTy1SMmZaQnpPRV83alczano0LTdZTkRGdkFuRFZZSEtTMGstQ2lyUS03a2tCTTBhVzMwMkRFQ05mRmx3Y1dfUVVUN2x3TmJLZk9jRTJzYTNSSGtSLXpLVDI2dw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7b53088c1ad47d",
-     "date": "2026-10-15T22:39:08+00:00",
-     "titre": "AI Act : les enquêtes pourraient prolonger les délais de sanction",
-     "neuf": "Les enquêtes du Bureau de l'IA pourraient prolonger le délai de prescription des sanctions de 5 à 10 ans.",
-     "fil": "Sanctions et enquêtes sous l'AI Act",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/ai-act-les-enquetes-pourraient-prolonger-le-delai-de-sanction/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "bd7357ab84c89f",
-     "date": "2026-10-16T10:25:18+00:00",
-     "titre": "L'Union européenne dévoile les règles de sanction pour l'AI Act",
-     "neuf": "La Commission européenne détaille l'application concrète des sanctions pour les modèles d'IA générative.",
-     "fil": "Règles de sanction de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVkZKdkNmWm1tQ0FEMWJCMDdnMlh6OUhDWk1ub3ByOHY2WDZxaHhTbl9PTEszODg4VVJUNVNsQnQ0MGdyUWVBd1Z2alVTQ1g1RXVIOFVwanVmQ0d5YTZlOFhFaWhnX1F5dF9QSlQ5RTlyMS04YVRETWNob0ktcTMwU0RYVnBqRTBfeWc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3115f2832e6b35",
-     "date": "2026-10-19T00:00:00+00:00",
-     "titre": "Entrée en vigueur de l'AI Act et fin du shadow IA",
-     "neuf": "L'AI Act entre officiellement en vigueur, marquant la fin de la tolérance pour le « shadow IA » au sein des entreprises en Europe.",
-     "fil": "même application et entrée en vigueur de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPendzelR2MFhHU21YSTE2dlBHQjlxbkhsMDlQSjlfUlVyYi1XdWVPZVpweHM0ZGx1LVJuazFzMGJiQ3hQdVJ4VjFiMXNDUHdyLXZ0YU5nZ0JJSV9RSTJ5d3N1cF9RWF80ZTlNUHBLajU2cDRGZ1JLS19QOTVLZ21kTURuaEI0QldxV2p6N3NUNmUzM21HVk1yaGNHbUNQZjNwWkRKUTR6XzFnT01CTllnMw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "cdfb1ae21529bf",
-     "date": "2026-10-19T09:17:11+00:00",
-     "titre": "AI Act : la gouvernance des agents IA pose question pour les entreprises",
-     "neuf": "Les entreprises s'interrogent sur le temps restant pour préparer la gouvernance de leurs agents face aux exigences de l'AI Act.",
-     "fil": "même application de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMEhMWTVTUHZXR1NKS3AzX3dYaGI0MnFBME1pTG1aS21HajdiTFRIMzhxbjNtcm44NFE2UmFXXzZ4R1h6VW14YW4wOGd2ZzAyMk1sekZUVF9mVG41cm0yTkRKZXRKZi1rcU1ENFJyaWs5ZmZLdkFyVzczbWFudG13SERvRUxhTExoNjVlcUwwREV0OTlQRmdVZXdha2JfNFBtZkhXcWtfUGZqUjFZb1NDZkRyU0dYTU9nUlI5TkRQYzZCbnpGNWN0XzhWQWVfR2x2U0haZzN4UG0zZnN4bm9QYlhEVUZVanZBbFZPYzQ1QQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7fd6735c2ab1df",
-     "date": "2026-10-20T03:06:52+00:00",
-     "titre": "L'Union européenne sonde OpenAI et Anthropic dans le cadre de l'AI Act",
-     "neuf": "L'Union européenne cible OpenAI et Anthropic dans le cadre de sondages liés à l'AI Act, avec un risque d'amende.",
-     "fil": "même application de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LZU9MZ2xjbXhrNkxZSkFRd0E0QU1KMEtwalFMNWxPaWluSmZPRjNqM09rVGNzWF9yZ1ctV1ZHbk53cWdDVm4xQU5iUFNxTW0zN2k1TW1RWXdFcHVGSWxSRTBlWjlEMUNwazVXd0hyYUc0NzBP?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "e412135ad51278",
-     "date": "2026-10-20T12:30:00+00:00",
-     "titre": "Agents IA : la nouvelle responsabilité des vendeurs face à l'UE",
-     "neuf": "La directive européenne assimile les logiciels et SaaS d'IA à des produits, engageant la responsabilité stricte de leurs vendeurs.",
-     "fil": "même cadre réglementaire européen sur l'IA",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/agents-ia-ce-que-la-directive-europeenne-fera-payer-aux-entreprises-qui-les-vendent/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "eba26d23de0f62",
-     "date": "2026-10-22T12:16:00+00:00",
-     "titre": "AI Act : publication de la première norme harmonisée sur le système qualité",
-     "neuf": "Publication de la première norme harmonisée (EN 18286) couvrant le système qualité des fournisseurs à haut risque.",
-     "fil": "application de l'AI Act",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/ai-act-la-premiere-norme-harmonisee-ne-couvre-que-le-systeme-qualite/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "74085a9efe5c78",
-     "date": "2026-10-23T12:45:00+00:00",
-     "titre": "Entrée en vigueur de l'AI Act et accompagnement des entreprises dans le Var",
-     "neuf": "L'AI Act entre formellement en vigueur, entraînant la mise en place d'un accompagnement local des entreprises pour assurer leur conformité.",
-     "fil": "même mise en application et en conformité avec l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXR3TkJaLTVDLU5CcVlGZldXY3hUNnlLQVBKMk1FMDh6bF82NVN4dXoxRzNUTFNPYVd6X3RseUw5RVVFNUc4NjdNZkhzMWJlUmFSbDJwLS1TeWwzRzdFbU1ZaHBnY2RuM01GMzl6aGtVaXpBVDNiQXlkb01vYkRoUmxNZURKX0s4OVhUMThaRlVHZGVUcFFObXRObG53LWpxN0RYUE5leVFxbkk2Q1dvck0zVVp2Q2N1RXFROVljYXVyQ29ubk00?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d8516b9a59ac0d",
-     "date": "2026-10-24T12:43:32+00:00",
-     "titre": "L'UE fixe les sanctions de l'AI Act pour les modèles d'IA généraux",
-     "neuf": "L'Union européenne précise les montants des amendes maximales pour les modèles d'IA à large diffusion.",
-     "fil": "même application et sanctions de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVDhvYTFtUXBzTi1RdUV5bHVBUUZCSlFwSjd3dnBabzlCaUVKLWk2WjNaUkw3TkRzanNVU25aOXhTbUo0MmQzOHFIMmZWcEg5VDFtaGNVSXlFTG9MclVHOElmVDlMejk0MWU4MW44NG5KYXZ4X1M1YTVjdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bd3b68c4ad3d19",
-     "date": "2026-10-26T03:08:22+00:00",
-     "titre": "Application de l'AI Act de l'UE et seuil de calcul pour le fine-tuning",
-     "neuf": "L'Union européenne précise les seuils de calcul applicables au fine-tuning dans le cadre de l'AI Act.",
-     "fil": "application de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTmlZdDRQdmVybVQwN3d4X0JNbkRWblQ3azEwN05ZNGJFaG11MzhNekk0aW5OSThLY1ZuTEVSU2dETE54dzJULUZBZ0xfb1pNcDgweTlkamcwVS0zdEd3RVBISFVJU0xRclVJaFdUa2NBXzFCbmJwd2hma2pjZUpQWHFpWFA2a29lcElF?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "19706a622a8409",
-     "date": "2026-10-28T08:05:19+00:00",
-     "titre": "L'incertitude des entreprises face aux obligations de formation de l'AI Act",
-     "neuf": "L'application de l'AI Act crée l'incertitude chez les entreprises en raison d'un manque de précisions textuelles sur les obligations de formation.",
-     "fil": "Même application et mise en œuvre de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuLVBXU3JjdWdJY0REY05QOW9KQXhjbE9KTzBxdVdUeDM3V2tFaE1YSU9hS1kxc3hPMGE0c3E5dkswblRSMk1sVC1Mdl91RUVEdzdTSEZrRXZLdWF5SGd6eWx0bWxoYzhQaUZ0bnc0ZzJELW8zRmdfd1pROA?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "3c36dafe3a3a4a",
-     "date": "2026-10-30T09:57:37+00:00",
-     "titre": "Impact de l'AI Act européen sur la responsabilité des départements RH",
-     "neuf": "Précision de l'impact réglementaire et de la responsabilité spécifique introduite pour les professionnels des ressources humaines.",
-     "fil": "application de l'AI Act européen aux départements RH",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1hoZFNPVUpIbXVmNkp2YnNxTzE0Q0tKN0owQ3pmRWtZWjJZdGxvLUNwczNwRW8wVVp4TGJTN3lYaVU5bmJOeEpLdFNZSUstcURBOUZUQmNVRFBhVE5jcDkzbENFU0ItSFpiWFVzcnNNZXE5dTlNazE1cldrOHJfNE5mZDdVRm9mTEgtNVRTaXpLbDg2R1pfejJfcVo5QUkxSjd6SW9GejluNC1NakVEUlRaQklFd2hiNTZibE9yYXpoai01eGQ2eWZn?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "3aa6bc0186ff01",
-     "date": "2026-11-02T21:03:06+00:00",
-     "titre": "Obligations de filigrane pour les textes de Claude sous l'AI Act",
-     "neuf": "Un éclairage est apporté sur l'application des obligations de filigrane de l'AI Act aux textes générés par Claude.",
-     "fil": "Mêmes obligations de l'AI Act appliquées aux textes de Claude d'Anthropic",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2poS2psc1NkTzBkT0VPUnhBSWpCS1VSbEp1QTdIYVJOd0o5b0htcWNMUlFzemJmYVllb0hYVkxkTVJfYjdURVh0TWxFb2dkU2g1YldmWmNqeHZtWTFOY2Y5eGFtS3FwSGJfTzJJa2c0SUxoQXFwMzMzZFhGZEFnZ0xhdnA2ZGR2SFk0eGFfQWUxYlZEdXU3Z0gwb0NyRUE?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "7bd5bef6431a6e",
-     "date": "2026-11-05T14:17:16+00:00",
-     "titre": "Obligations de signalement des incidents graves sous l'AI Act",
-     "neuf": "L'UE précise les obligations de signalement des incidents graves pour les fournisseurs et déployeurs d'IA.",
-     "fil": "même cadre réglementaire de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wTnBoRGtPSG45b1VRMExfRzBQMmNobzRld3dnakNaWndLZjM3WjB3bUJuTDdCUm9fdnVfUEM0R1FuMk9vZGFwMlVCVks5SkdENDFYa05QeWVoQjJSZk02X1E2cEEyRFFrSUh5SEFRZEFLMTg?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "70eac8ab1c8116",
-     "date": "2026-11-13T08:04:08+00:00",
-     "titre": "Application de l'article 50 de l'AI Act dans l'Union européenne",
-     "neuf": "L'accent est mis spécifiquement sur l'application de l'article 50 de l'AI Act régissant la transparence et les obligations de signalement.",
-     "fil": "même application de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ2dUV2xCZWZ6XzY0cFBPbnlBWnozTHBxamg1NDd0S2Z4QTZvbkRZLWpsOEdtU0xDQXJINDQtNW5Sa05fU2pUT29qWDI4X3FoNDY0Sjd5eGlFNF9XWVNjS1RNRU9iMlV5ZHZITFNzVjZxX2sxdTJrSEVfWm5vYWd2cWhNeXB3ODZzWERyM2JTb0ZDaVhFRUdrMV9JbnNsMXNoMFRxWWl1Ri1xd3l1THVSdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6e6816962d4750",
-     "date": "2026-11-13T14:43:32+00:00",
-     "titre": "AI Act article 4 réécrit : exigences pour les entreprises",
-     "neuf": "L'article 4 de l'AI Act est réécrit pour préciser les exigences de conformité des entreprises.",
-     "fil": "Réécriture de l'article 4 et application de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhjWVFjY1ZzOEkwc2cxcnpScURmX1c0VlBuQ2tpeGxybXBQdlBjMTdteTZiOENtNmg0X0djYXVGM1hXbU9RNFA3V3dJS1RXVnpQRTN4SE9XYzNJQjl2WDBaUGlweGl0dnZNb0ZFMlFieVpZdWxpV2xYeUF2LWFkY0hwQUxVZnF3blhyV2FzTk40Vmlob2h2RFpxS0otY1Ntb0t6R0R6RVZxVFliVGI1WFo5ZTgzeXJieHRNeWFIaE1ZRmZibldWTVNHSmxHSEpDOHNhOTYzZ2h1Zw?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "abc7ee823b8628",
-     "date": "2026-11-20T12:28:30+00:00",
-     "titre": "Conférence gratuite sur l'AI Act et le RGPD à Libramont",
-     "neuf": "Une conférence publique est organisée pour détailler l'application pratique de l'AI Act et du RGPD.",
-     "fil": "même cadre de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2I0Y1FuTnJkdmFGajBOQi1HU2FIU3RhWDc2akNiVFNfcjZqa2ozWHNPckFRT2k4eGZQRFlrTGtEUUIxRHVpZFM3TDVKcndtZXI1MC10N2pRVS1NT3FmLTVNaEp2WGU0Q1pydXR3V21fOHFEaFVLMXRqblg1bW1HbEZvWFk4T2VpQVNCZW5Xcm9xZ2pyX2Yyd0JoTFFkZVNNS1FjRzU2Nnh4bjg?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "4b632a0cb87ef1",
-     "date": "2026-11-23T09:44:56+00:00",
-     "titre": "Application de l'AI Act aux PME : ce qu'impose la régulation européenne",
-     "neuf": "L'Union européenne précise les obligations spécifiques que l'AI Act impose aux petites et moyennes entreprises (PME).",
-     "fil": "même application et régulation de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWXFTMjUwZkpCRGdNQWRHa295dHFLanAzcURsR293Q0l1bkVWakdHMlp5WmJELXZiU3dsVnl0OHpvNnpibm43UWRBT3p1cVJHd0hYY2NRVjRZakZPU280LXkzNEloNElKWGNnMDgzZU4zemlRdzNjaE5UUUp6NzJIUjZmUHFZczNrNDFrOGk5Wk9HTl8xdVFpZDI3dHBMeXFDRm5TTVFTQWREOHgyVnNaSV92M0pjUGRxb19FYkJ1bF83ZmwxWXVlZ2xFR0hVY3c?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "63a47de7ef0c84",
-     "date": "2026-11-25T11:00:00+00:00",
-     "titre": "Entrée en vigueur des règles de l'AI Act pour les RH en 2027",
-     "neuf": "L'UE précise la mise en application des dispositions de l'AI Act concernant les ressources humaines pour 2027.",
-     "fil": "Application concrète de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWtlTlUzZGYxejVBZk96YmYwUTN5YVIycUwtbHNWbHZOMzhST3ZWTFdNSmNnMlBKaVFmbV9rWmdJYzV2UWxCT1FJeHdoSzNWVnlrM294SE9uT0NreXZ0b09qWXA2ZFozNnl6NlZRSlltbkNGNjdGYUgzZlhKR0lkWW91dUp0bU5OSUpPaGFXbWVjNDlGVGo0Xzd3Wm1MSmF2YUJENDBvZnZSbVluUElZ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "28089ec343a09b",
-     "date": "2026-11-29T21:05:15+00:00",
-     "titre": "Application de l'AI Act de l'UE pour les PME nantaises",
-     "neuf": "L'AI Act impacte désormais les PME locales (comme à Nantes) qui doivent s'adapter aux obligations réglementaires actuelles et futures.",
-     "fil": "Application concrète des obligations de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VZzdtOGhMT3VWZUZJUEJQSmZZcGM1RTBRQjF6YUtkbm9Fa1R4SHZ0b3pOY2tQdUxwMzMyTUxXNVl0S0o3U1pHUXR2bUVTcjFUOUdpbnlCeENZTXN2V2lxTE4yaEVQRmxmZ3RzYWxCNmtzMDgyMUlwMnhMVQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d925415edd50f3",
-     "date": "2026-11-30T07:02:58+00:00",
-     "titre": "L'AI Act européen et la déstabilisation de la preuve",
-     "neuf": "Un article d'intelligence économique interroge la façon dont l'AI Act perturbe les notions de preuve juridique en Europe.",
-     "fil": "Analyse de l'impact réglementaire de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcnpONnFlWXBJSnJOa2VqMHZjYUxYWEg1a1puXzhLOTA2LWgyM1Z6SFQ2N0pvNjRxN21ieHdhdTRRd1NJOV8tQWE0RFJXVkRKM25lRENxTnJMOFVaeGxBYmwzdmtwNlo2S0h1aDhWTVo3bGZMV0pSZV9EWlhIcm93YTQ3emhpdnRDSUlxbU40TmtLSUlqZWVYM0ZCSmRGdzAxRFJGVUR3REphRGlEMS11LURVRG9sT3pxc0diZkVHNDRlNmpkR0VTQ1JLZzVoc0VDYzJRY1JMdno0MUE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7e94ed0f484be4",
-     "date": "2026-11-30T10:36:20+00:00",
-     "titre": "Impact de l'AI Act sur l'intelligence artificielle en gestion des effectifs",
-     "neuf": "L'Union européenne applique l'AI Act dans le domaine de la gestion des ressources humaines et des effectifs.",
-     "fil": "Mise en œuvre concrète de l'AI Act en gestion des effectifs",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONzFESGdGVW5MX1JPWnRDUmhiTnNNSW9KRmtUNFR4YUVyaHV0U25QRl9weHFjWWtrLVY2dVZsbFhYczdwTF93NmxZeVFUMFBYX3E4c2FISHJ1THF3bHJJQkFiWVdFRVdPOURqcEw2M2pLX2YzdmFVd1h3eGZfZ0hrLU80aFB3SE40M0tHQnp5TmRhMVkzX05JRmtoa2JLeFI2LTk5aUoyX2pvQXZBb1RIYkZOSHhwWlloN3VDQTdpQmc2Y0I2Y1BpblJzRGwzQVB2MWhKclpvVERPd2Y0aTRpMnlTMXBLNG1aYTRjOTJnWjJLNUNCWlBlaQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f8d439bab989c7",
-     "date": "2026-11-30T12:35:09+00:00",
-     "titre": "Comment réguler l'IA ? « Un régulateur financé par ceux qu'il contrôle pose une question de légitimité démocratique - Les Echos",
-     "neuf": "La question du financement d'un régulateur de l'IA par les acteurs qu'il contrôle est soulevée face à la mise en œuvre de la régulation.",
-     "fil": "Débats sur le modèle économique et la légitimité du régulateur dans le cadre de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQak5UNHcxZFMxMDR3Rm45UklyREJOM1JDTkQtM2V2MG5mSmp5WE9ZcFI3UWNjSi1KMEl0bmVESVJiaElJSmY5ang5d3FIVDA4eXNid2stX1ItZFJsV0w3amVDZ3BRQm1SUlY2Q2d0QWhJYk05cXNyTnVxQjFtRmFGR2NfVHZkaU5MRGltblAxM1JJbnpDa1NITHp6UUh0WE1CV25qUG9pMm5uQTdGd3N3UmRLM0FyZTY4SkVnQ1d0bDQyOF9FeC1zV00xeVVqNkt3WXVvcWxnVVdmRWJkYk1ZNFZpS1FkYXFfaHFLOUliYkNIUHc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5c42a138a08d15",
-     "date": "2026-11-30T14:18:00+00:00",
-     "titre": "Vous utilisez ChatGPT, Gemini ou Copilot : les règles changent dès ce mercredi en Europe - Les Numériques",
-     "neuf": "De nouvelles dispositions de l'AI Act entrent en vigueur pour les utilisateurs européens de services comme ChatGPT, Gemini ou Copilot.",
-     "fil": "Mise en œuvre des nouvelles règles de l'AI Act en Europe",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOUNUaEtZb0Y1N0U1MjhsZUxRT0RWbnllbTFkcmZaTzFZczVFSGdtTy16ejJzbkdFaXlrajU1cXBXQUg4OWVmRVZtVzJFcExuRWpiMlVoaEhBVVhLVElLei1IR0pmQ0pSaUtQb2xzek5Db3hoM1JzbktJa3hvTHRQcl9ZRVUzZ2FWTDN4YThKV0lZeHJMMUhzUWdwZC1uTFBWcEVmZnVSc3RNaGFxYUdnN0VJc012Y2ZleGVrdzl5RE5wNC1FX2FUalN4Vkg1bUVGckRkdHJkWFg2V2ZvZFQ4VzV4OUZTVW9reUl2OFY3a1RRNEM0LXR0alh0dEl4MHg0bGJRSg?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "e5fabd7111ef94",
-     "date": "2026-12-01T16:00:55+00:00",
-     "titre": "Application des obligations de marquage des contenus IA sous l'AI Act",
-     "neuf": "Les dispositions spécifiques de l'AI Act relatives au marquage des contenus générés par IA entrent officiellement en application.",
-     "fil": "Entrée en vigueur des obligations de marquage de l'AI Act en UE",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTltZUM2MV9LaTFWN2pTYVZPN2ZhZ2wxTHAxeExhLWhkX0YzTFJSWU1kZktJREd1Q2dhaWwzWlJTTzJjcldCd1M5Q3J2aGtiZHkzNmpudFhVMG9rS3Y4cXpBYU1USzlhSVh5dERYcEJmNktIWkhSQ0EtemxtZ3NMeXhNbzBtWUU5WkY3T211X1p3UjhJS3o4?oc=5",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "cf7f411b80bc00",
-     "date": "2026-12-01T23:11:00+00:00",
-     "titre": "Conformité des outils Aimie avec l'AI Act européen",
-     "neuf": "Les solutions Aimie se conforment aux exigences de l'AI Act de l'Union européenne.",
-     "fil": "Application de l'AI Act européen aux outils d'IA",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGZqaW9CTWRSTlg4M0sxUUlLcWx0b0ZsU1JYcDU1aDdIZnRDOGkxREd1bG1IeHNVMXNXZGk3VElfUUtocHZRM3pwcmdUazA4T2VuZmRXMm9LYnY2Z3lZOUxTaUFjeTFEZnJJc0l2UW9FcDI4RjBMNmdrYlBxN21vdkZSRXBjVGRPSk5WWm4ydmc4WHdxNlE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "296f2521e182b3",
-     "date": "2026-12-02T07:00:00+00:00",
-     "titre": "L'AI Act franchit une nouvelle étape avec de nouvelles interdictions",
-     "neuf": "L'AI Act franchit un nouveau cap avec l'interdiction formelle des deepfakes sexualisés et l'imposition d'un marquage obligatoire.",
-     "fil": "Nouvelles étapes et interdictions dans l'application de l'AI Act",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOV0Y5Z3NoVnNUN2JMVHQtWHhEbEdXUUdDajJjVk5zaXNrRkFpUVF3RDFWclBRMXV5Tmp6NTgtTGZYcnRpeklLS2xMejdJYlRrLVRfTjFoYXRxSjhSWUxiSjdMWE1Xd1ZLanlOc01kTGxvZi15QXg1dng5bHpPTGJUSnVBU19VeVItWjBnOU94d0g3VkxBN3dqcDBaNjQwUGtGMXdKdG1kT3Z4c2FpRUpmR1Q5LWg5ZzdpZnRwd3VHbW5jbzF6WmpzSWdGZ3dHcFhsenhfQ3lHX1lzelEtSF9OWGNjdjFrUVBUVjZ1WEZKUFhzY2JxV0hRNmtJRFBTbzR6YjFCWVZaSnRKS1VybWpaN2xpTHNiZDgyY3hHQWtiZnlxUQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6cf6d8b78d7183",
-     "date": "2026-12-02T10:25:29+00:00",
-     "titre": "AI Act européen : Sidetrade intègre la conformité dans sa responsabilité d’entreprise - RSE Magazine",
-     "neuf": "Les entreprises continuent d'intégrer concrètement les exigences de conformité de l'AI Act dans leurs pratiques RSE.",
-     "fil": "Mise en conformité avec l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wRDJvejZsaXh1WlF1ak5QekxISnVxLXJSZnZlTFo1eVg0bExqcWRlV0FQSlJtWmhuM3BZSVhWdW1RdmdEakNPdFlYekdEV3BYN3UwWnhVSHV0OENQeC1iM2NTYmc5VkZ5U2dCZzJCLTZwZk01TUczbkVMV0U3bGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5cf57cec51ad7b",
-     "date": "2026-12-03T08:30:00+00:00",
-     "titre": "Obligation de marquage des contenus IA pour ChatGPT, Gemini et Claude sous l'AI Act",
-     "neuf": "L'AI Act impose concrètement aux principaux acteurs, dont ChatGPT, Gemini et Claude, de marquer explicitement leurs contenus générés.",
-     "fil": "application de l'AI Act et obligation de marquage des contenus IA",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJLVldrQXF6TXU1TmMtdHYyZ1JmWHFtekoxdTFIMGRKVnhKV0xsbWhqT0NVdjNJbWQySUNkeUpkVVYyMmdRQ0kzREJDRzUtOFZlenh4Ujc4c3RFQ1pWOGd1LWF1VFFzel82TC1qc1lzaDlVNUtQMm1Qb2JxQkJ4c0gzVjJyb0Q0Ty1Cb0dlVUhvX01fcW81M011NWpqS2I5SjI1WVc5Tk9KSHBNbkJYZUtVWGtRemM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "80270d7a8a3b3a",
-     "date": "2026-12-03T10:50:29+00:00",
-     "titre": "AI Act et IA clinique : les critères du haut risque - NeoTeo",
-     "neuf": "L'AI Act précise ses critères pour les applications cliniques classées à haut risque.",
-     "fil": "Même application concrète et critères de l'AI Act européen.",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYTRtbk52eldpNUQwT194S25DTWdueHNIeW44QVQ1bm1kaE9pR0hQTU9DdDFCaGdiQ2twSlJiRmNUVE8tQ05OMXNsUnVCalBYZ0dnVkRKeV9aRl9CMTgzTk5YN0wtTTdBeXFWVjR3R3d3TVBUcmZJczZqUEQ3bTBCSw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ce8bea84ca23f5",
-     "date": "2026-12-08T14:09:37+00:00",
-     "titre": "Règlement IA européen : le point sur OpenAI et Anthropic",
-     "neuf": "Un point sur l'application concrète de l'AI Act européen est dressé spécifiquement pour les entreprises OpenAI et Anthropic.",
-     "fil": "Application et conformité au règlement européen sur l'IA (AI Act) pour OpenAI et Anthropic",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VlUkVoRm05LTNBRlBkX2xSYlJ4T215ZmJOOFBKRGJmRmFZdFh5bVpuOTh5SmxyMWZnbUdSOW5UWGpnN1JSdFFjS0VWUGxoVkRFa3J3VkpFQm55TnNNUDhkVUQ4UDVuQ2hoODVmVFlNd2lvVnViT2lBMUZTUWRBUHY3SllZd2NvWm5qeDU4Z25kZHdwVG1zX0Z4TEJwb1Bfdk5GX3czUFRWbHpacGh3N0M2NnVLeUE?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "885db795a007ff",
-     "date": "2026-12-09T14:25:00+00:00",
-     "titre": "Fuite de données biométriques : ce que le RGPD et l’AI Act interdisent aux moteurs de reconnaissance faciale - Juriguide",
-     "neuf": "Publication de directives juridiques sur l'interdiction par l'AI Act et le RGPD des fuites de données biométriques par les moteurs de reconnaissance faciale.",
-     "fil": "Rappel des interdictions de l'AI Act et du RGPD sur les données biométriques",
-     "source": "IA et surveillance (FR)",
-     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTY5bUp6c3lZak0xcHVuZE14b1Z6eUNOcmEyRW5FTUhxaEVIMDFUMmZ0TDZYU1lHbmY1MTVWWm45ajBPdDRhTE9mVlZZRkVxU3lLVzd0REszRG9vbEc3dXV0V0VoX3dNYjF1TE9QRG16bGRwc3VkZUFTVnJsOWZSZEpPQUFzb3dNTE4wS05xTWN1ZVE4X3ZZTw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0eafd86f93cf3c",
-     "date": "2026-12-10T06:14:59+00:00",
-     "titre": "L'UE précise le cadre et le calendrier de l'AI Act pour 2027",
-     "neuf": "L'Union européenne précise le cadre d'application et le calendrier officiel de l'AI Act avec des obligations prévues pour 2027.",
-     "fil": "Calendrier et application de l'AI Act en Europe",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUxJTkFiVk9PYnd1YmpHTk9ZNHQ0Y19jWTZOMjZzUW50b0FEbDcwZWcwWnM5S3BTYTVvcHlITU45N1J5bGl1VVVtM1VvRmtkNTBMcFJjemlkd3BrVkJXV0tSbU0tRFBoWTM5Y2FGZE45dVhxTzhkZUtHYXN2U1NpVTVGNHVXbGhZMUpxaVpiMHYwa2I3Rm82WXJtcTFBd28?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bb078c3217fb7e",
-     "date": "2026-12-10T07:25:04+00:00",
-     "titre": "AI Act : l’AI Omnibus reporte certaines échéances",
-     "neuf": "Un mécanisme nommé AI Omnibus vient reporter certaines échéances initialement prévues par l'AI Act européen.",
-     "fil": "Ajustements réglementaires de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR25VOUQyYThVUEpzcE4xMlZSTTBOclVFMER3M2JsRE13dXFvNGJERzV3X2tXSW03RFB4U3Q2SXRNMUZ0dWZqdE02WEZOT2otVkZnTmpEQ1JtNzNaQ3lpQTM4czdlSW01MURUbGV1X293S0JhYkV6X0s5dElESi1SSVRXcGQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "babd93e710349e",
-     "date": "2026-12-10T09:51:00+00:00",
-     "titre": "L'échéance de l'AI Act de l'UE et le risque du shadow AI",
-     "neuf": "Un article analyse l'échéance du 2 décembre 2026 de l'AI Act et les risques liés à l'utilisation non autorisée d'outils d'IA.",
-     "fil": "Échéances de l'AI Act et risque de shadow AI en entreprise",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPazdQendOZTc0bVZBei1LeHU2eGlERks2a1lzUFptM0lXMTVveEZhZ1N1QjFuTGxyRDRfd1l0MTlFbDZOdEFfNmZaT0FLSXlhMHFVdmZiazAwYlZWMy1CNzVwaE5GNUx0VFFkSWlzSHE2N2pxVFF6Q2phY0dycHVjYUk5Nm5yZkwzQWxrb1RWbVlEa2I1aERoN1BRYXd3aHFPSWtlU19JYkxLVEJGU21GWnFoRQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "13197a4142859a",
-     "date": "2026-12-11T08:00:00+00:00",
-     "titre": "Encadrement du licenciement automatisé par l'UE via l'AI Act et le RGPD",
-     "neuf": "L'UE précise l'encadrement des pratiques de licenciement automatisé via l'AI Act et le RGPD.",
-     "fil": "Application des réglementations européennes (AI Act)",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVBObXFDbFo2MFI2WURCd3VoMzMyYUQza3JBMExoaWxydWowZHFXN3h4MEoyb21iaXlWNEhPa0M0TVQ0NWNtTkVzVThhR2ZMN2tVUlZlUExKSy1EV2I1ak5uOUg1TzJnUkFwbjl2czhDZEpQazU1ZE5nNWgxODdwREE4dzl6UEt1dGJ0OTZmR1RoX2oy?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6d9eb9f33aa24c",
-     "date": "2026-12-11T12:38:00+00:00",
-     "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic",
-     "neuf": "La Commission européenne s'apprête à lancer des procédures formelles sous l'AI Act suite à des incidents estivaux.",
-     "fil": "Procédures de l'AI Act contre OpenAI et Anthropic",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ffb13b915ac273",
-     "date": "2026-12-11T15:46:40+00:00",
-     "titre": "Entrée en vigueur des nouvelles dispositions de l'AI Act dans l'UE",
-     "neuf": "Entrée en vigueur de nouvelles dispositions de l'AI Act début décembre 2026.",
-     "fil": "Application et nouvelles échéances de l'AI Act européen",
-     "source": "Régulation européenne",
-     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnZPdndZVWFwZy1uamo1bGU2cDRLNlpFX1lGSm9ocDZFcVc4aFFaSFpXbVFSaHFzNGhqYTkzdFpIV09yWDB6a09vR2VBVlpkOUxDRThFdDdWQ2NDeG4tWWtIdVM1NV9xMjJUVlR0V1BhenkycHptZVIzZ3ctZEFwdTNZUG5EUQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "06b361848b338d",
-     "date": "2026-12-14T06:40:00+00:00",
-     "titre": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
-     "neuf": "Le Data Act s'applique aux abonnements d'IA générative et interdit les frais de changement de fournisseur dès janvier 2027.",
-     "fil": "Même application du Data Act européen aux services d'IA",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "02bd4f65e9b58b",
-     "date": "2026-12-14T08:26:44+00:00",
-     "titre": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent - lefilia.fr",
-     "neuf": "Confirmation que Mistral AI applique le Data Act à ses produits tandis que les contrats d'OpenAI et d'Anthropic l'ignorent.",
-     "fil": "Même application du Data Act par Mistral AI par rapport aux concurrents",
-     "source": "Mistral AI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "openai",
-    "ue",
-    "anthropic"
-   ],
-   "audit": {
-    "le": "2026-12-10",
-    "n": 33
    }
   },
   {
@@ -9789,7 +9755,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "spacexai"
    ]
@@ -14145,41 +14111,6 @@
    "statut": "en sommeil",
    "societes": [
     "anthropic"
-   ]
-  },
-  {
-   "id": "h_cf4dd9c401",
-   "titre": "Des États américains intentent des poursuites contre OpenAI",
-   "resume": "OpenAI fait face à une offensive judiciaire coordonnée de procureurs généraux d'États américains pour des manquements à la sécurité de ChatGPT.",
-   "creee": "2026-10-21T08:48:34.440401+00:00",
-   "maj": "2026-10-27T18:17:46+00:00",
-   "episodes": [
-    {
-     "id": "6d73c7f8c35ea2",
-     "date": "2026-10-20T18:15:59+00:00",
-     "titre": "Des États américains intentent des poursuites contre OpenAI",
-     "neuf": "",
-     "fil": "les poursuites judiciaires intentées par des États américains contre OpenAI",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzlJb1RCQXhXaWpJR1BwalZOSlhBZXZBel93Vm5hU3pOTm9qbWpBMmxYN0hpLTR3TWY4NmM3enBVV09HdGZ2Smo4T202TDNDeUhlak1aVG9LelhwMXFOR3J4dTdYTWMzWkVEZkdDQU1Fa3M0dko3QUlRbHo5TnliTzR0d1JyNGQ4cU9ZZGs5NmVBMHhOS3o0UzB3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c3c6d44083d68a",
-     "date": "2026-10-27T18:17:46+00:00",
-     "titre": "Huit États américains attaquent OpenAI en justice pour manquements à la sécurité",
-     "neuf": "Huit procureurs généraux d'États américains unissent leurs forces pour intenter un procès coordonné contre OpenAI sur ses manquements à la sécurité.",
-     "fil": "mêmes poursuites intentées par des États américains contre OpenAI",
-     "source": "OpenAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMERDdm9zVkVyS3F6LVVSd2U1V3ZESHI5dHpSYUlrb1plSnVNaGxhRGJtQjZEWkM2cExhdVFkSVBESDg0MmJhWGhxWEh6cUp0OWJoVzk0QTdYcFlqWDk4Nm5CQWpTTkxCbi0xck1IaUFqMExXaC1kZzVoZ1FGRElDOTBmbk1VY21iT0k5U0ROWEVLbXZiM0NoNTByUG9pY2tKVlpDWkZYYjJmRnFubzhPUC1xSFhtWmNiMHBtaGNGdzNWTldaNkJ1SkdEQjcwcGVvNU1iVFF3LTR0dmpuN3h3MVRqNWVLamk3MHloV2htSkluT012MEV4b1lfSXVfc3V4MV9uNDR4Qkp1WDh5bkZzYUZscE5ZQmxUQWlIZ1Jhc3pSOWszVzU2eWZiOE55SEd5YmNXYzl6RmNBbUxzUDN4UnktQ25zcnJYTm5rV2ZTcVUtS0t6SFk0SXY4VW1fcGs4ZmM3SnFB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "en sommeil",
-   "societes": [
-    "openai"
    ]
   },
   {

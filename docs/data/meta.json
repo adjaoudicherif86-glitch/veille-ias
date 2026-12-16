@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T03:44:01.655571+00:00",
+ "maj": "2026-12-16T15:23:35.874735+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,7 +29,6 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
-  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -59,12 +58,16 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
+   "nom": "Hacker News (IA, 100+ pts)",
+   "erreur": "502 Server Error: Bad Gateway for url: https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100"
+  },
+  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1909,
- "analyses": 843,
+ "total": 1929,
+ "analyses": 835,
  "brief": {
   "titre": "Agents autonomes, nouveaux modèles et contrôle en temps réel",
   "texte": "L'actualité de l'intelligence artificielle est marquée par une accélération spectaculaire des capacités des agents et des modèles de pointe. OpenAI dévoile Skydive, permettant à ChatGPT de voir et contrôler un Mac en temps réel, tandis que Google DeepMind renforce ses capacités décisionnelles et musicales avec Gemini Decision 2 et Lyria 4. Du côté de l'open source et des infrastructures, Nvidia lance son premier modèle de décision aux poids ouverts et Unsloth intègre DeepSeek-V4.1-Flash. Enfin, les développeurs profitent de mises à jour majeures sur les API de Claude et OpenAI pour sécuriser et tracer leurs déploiements.",
