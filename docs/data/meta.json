@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T05:06:59.997780+00:00",
+ "maj": "2026-12-16T03:44:01.655571+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,40 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1868,
- "analyses": 869,
+ "total": 1909,
+ "analyses": 843,
  "brief": {
-  "titre": "Agents autonomes, contrôle d'écran et levées records",
-  "texte": "L'actualité de l'intelligence artificielle est marquée par l'émergence des agents autonomes et le contrôle direct des ordinateurs. OpenAI frappe fort avec Skydive, permettant à ChatGPT de voir et piloter votre Mac en temps réel, tandis que Google déploie ses nouveaux agents Gemini à l'international. Côté recherche et sécurité, la CNIL et l'ANSSI lancent PANAME pour tester la mémorisation des IA, alors qu'Anthropic admet ignorer le fonctionnement interne exact de ses modèles tout en poursuivant ses publications. Enfin, l'écosystème financier bouge avec une valorisation de Perplexity qui atteint 35 milliards de dollars avec le soutien de Nvidia.",
+  "titre": "Agents autonomes, nouveaux modèles et contrôle en temps réel",
+  "texte": "L'actualité de l'intelligence artificielle est marquée par une accélération spectaculaire des capacités des agents et des modèles de pointe. OpenAI dévoile Skydive, permettant à ChatGPT de voir et contrôler un Mac en temps réel, tandis que Google DeepMind renforce ses capacités décisionnelles et musicales avec Gemini Decision 2 et Lyria 4. Du côté de l'open source et des infrastructures, Nvidia lance son premier modèle de décision aux poids ouverts et Unsloth intègre DeepSeek-V4.1-Flash. Enfin, les développeurs profitent de mises à jour majeures sur les API de Claude et OpenAI pour sécuriser et tracer leurs déploiements.",
   "a_tester": [
-   "Tester l'API des plugins Claude désormais sortie de bêta pour optimiser vos coûts",
-   "Explorer les nouveaux agents Gemini pour automatiser vos tâches quotidiennes",
-   "Suivre l'actualité des outils de contrôle d'écran pour anticiper les usages productifs"
+   "Tester le contrôle en temps réel de votre poste de travail avec les nouvelles interfaces type Skydive.",
+   "Explorer les nouveautés des API Claude pour améliorer le traçage et la sécurité de vos agents.",
+   "Intégrer les derniers modèles de décision et optimiser vos flux de recherche scientifique avec Gemini."
   ]
  },
  "top5": {
-  "maj": "2026-12-15T05:06:59.997780+00:00",
+  "maj": "2026-12-16T03:44:01.655571+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "L'arrivée de GPT-6.3 Astra via l'API apporte des capacités majeures d'analyse vidéo et de traitement audio direct sans transcription, redéfinissant les standards pour le développement d'applications multimodales.",
-    "a_faire": "Tester l'intégration de l'audio direct et de l'analyse vidéo via les API Responses et Chat Completions."
+    "pourquoi": "Sortie majeure d'OpenAI avec GPT-6.3 Astra, introduisant l'analyse vidéo, le raisonnement persistant et l'audio natif via l'API.",
+    "a_faire": "Tester l'API Réponses et Chat Completions avec GPT-6.3 Astra pour intégrer ses nouvelles capacités multimodales dans vos flux de développement."
    },
    {
     "id": "250fe17bbcbb98",
-    "pourquoi": "Skydive marque une avancée importante vers les agents autonomes capables de manipuler directement un système d'exploitation d'ordinateur en temps réel via des instructions vocales ou textuelles.",
-    "a_faire": "Surveiller les retours d'utilisateurs sur cet outil et évaluer les implications en matière de productivité et de sécurité."
+    "pourquoi": "Skydive d'OpenAI permet à ChatGPT d'observer et de contrôler un Mac en temps réel, ouvrant de nouvelles perspectives d'automatisation des tâches.",
+    "a_faire": "Surveiller les retours d'utilisation et tester l'outil pour automatiser des workflows complexes sur macOS."
    },
    {
     "id": "9f0be859208ee0",
-    "pourquoi": "DeepSeek-V4.1-Flash-1214 s'impose immédiatement en tête des tendances sur Hugging Face, illustrant la progression rapide des modèles multimodaux ouverts performants.",
-    "a_faire": "Télécharger et tester ce nouveau modèle multimodal pour évaluer son rapport performance/vitesse par rapport aux solutions propriétaires."
+    "pourquoi": "DeepSeek-V4.1-Flash-1214 s'impose en tête sur Hugging Face avec des performances multimodales de pointe.",
+    "a_faire": "Évaluer les performances de ce nouveau modèle sur vos cas d'usage multimodaux (image-texte)."
    },
    {
-    "id": "9aa38cb079e499",
-    "pourquoi": "Le moteur Magnitude permet de faire tourner de grands modèles sur du matériel modeste en combinant VRAM, RAM et SSD, abaissant significativement les barrières matérielles pour l'inférence locale.",
-    "a_faire": "Tester le moteur Magnitude sur votre configuration matérielle pour exécuter un modèle nécessitant habituellement une VRAM plus importante."
-   },
-   {
-    "id": "aeb5431a872fa4",
-    "pourquoi": "La CNIL et l'ANSSI publient PANAME pour auditer la mémorisation des IA, un enjeu réglementaire et de conformité critique pour les entreprises utilisant des modèles entraînés sur des données sensibles.",
-    "a_faire": "Lire la documentation de l'outil PANAME pour comprendre comment tester les risques de fuite de données par mémorisation sur vos modèles."
+    "id": "55b1cb68fa1c9a",
+    "pourquoi": "Les nouvelles fonctionnalités de l'API Claude (traçage étendu, agents managés et serveurs MCP) renforcent la gouvernance des applications d'IA.",
+    "a_faire": "Lire la documentation technique de mise à jour pour auditer la traçage et la sécurité de vos agents Claude actuels."
    }
   ]
  }
