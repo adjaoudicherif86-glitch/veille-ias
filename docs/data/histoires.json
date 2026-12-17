@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T05:51:43.830904+00:00",
+ "maj": "2026-12-17T15:04:30.191321+00:00",
  "regles": 2,
  "histoires": [
   {
@@ -3073,7 +3073,12 @@
    "statut": "active",
    "societes": [
     "openai"
-   ]
+   ],
+   "audit": {
+    "le": "2026-12-17",
+    "n": 8,
+    "echec": true
+   }
   },
   {
    "id": "h_7364c62ef1",
@@ -9943,7 +9948,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "anthropic"
    ]
@@ -9967,7 +9972,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "google"
    ]
@@ -9991,7 +9996,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": []
   },
   {
@@ -10013,7 +10018,7 @@
      "primaire": true
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "google"
    ]
@@ -10081,7 +10086,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "anthropic"
    ]

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T05:51:43.831109+00:00",
+ "maj": "2026-12-17T15:04:30.191481+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -23,11 +23,13 @@
   "NVIDIA",
   "Hugging Face",
   "Anthropic (actus)",
+  "Mistral AI (actus)",
   "Meta Llama (actus)",
   "MIT Technology Review",
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
+  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -53,61 +55,53 @@
    "erreur": "page vide ou générée en JavaScript"
   },
   {
-   "nom": "Mistral AI (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Mistral+AI%22&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
    "nom": "VentureBeat IA",
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
-  },
-  {
-   "nom": "Hacker News (IA, 100+ pts)",
-   "erreur": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100 (Caused by ConnectTime"
   },
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1958,
- "analyses": 849,
+ "total": 1973,
+ "analyses": 833,
  "brief": {
-  "titre": "Amazon, Google et l'Open Source accélèrent la cadence",
-  "texte": "Le paysage de l'IA est marqué aujourd'hui par des lancements majeurs, entre géants de la tech et modèles ouverts. Amazon frappe fort avec Amazon Ergo, un modèle ouvert massif de 1,1 000 milliards de paramètres. Google se positionne sur tous les fronts avec Gemini Titanium pour la cybersécurité, Lyria 4 pour la musique et de nouvelles déclinaisons Gemini Live. Côté écosystème, Unsloth intègre DeepSeek-V4.1-Flash et le modèle ternaire Loyal 6GB bouscule l'IA locale. Enfin, les régulateurs continuent de resserrer la vis avec des poursuites judiciaires aux États-Unis contre OpenAI.",
+  "titre": "Gemini Titanium, Amazon Ergo et poussée vers la robotique",
+  "texte": "L'actualité de l'IA est marquée par d'importantes annonces de modèles spécialisés, à l'image du lancement de Gemini Titanium par Google DeepMind pour la cybersécurité et du modèle ouvert Amazon Ergo. Google muscle aussi ses offres avec Gemini Live et fait face à de nouvelles régulations, tout comme OpenAI qui subit des poursuites judiciaires aux États-Unis. Parallèlement, le projet OpenAI Skydive relance les perspectives d'application de l'IA dans la robotique. Enfin, l'écosystème open-source progresse avec les nouvelles optimisations d'Unsloth.",
   "a_tester": [
-   "Tester les capacités de Gemini Titanium pour vos audits de cybersécurité",
-   "Explorer l'optimisation d'Unsloth avec DeepSeek-V4.1-Flash sur votre infrastructure",
-   "Évaluer le modèle Loyal 6GB pour du déploiement d'IA locale"
+   "Tester les capacités du nouveau modèle Gemini Titanium pour vos besoins en cybersécurité.",
+   "Explorer les optimisations de la dernière mise à jour d'Unsloth pour vos entraînements de modèles.",
+   "Suivre les évolutions autour d'OpenAI Skydive et des usages robotiques."
   ]
  },
  "top5": {
-  "maj": "2026-12-16T23:02:59.600827+00:00",
+  "maj": "2026-12-17T15:04:30.191481+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "L'arrivée de GPT-6.3 Astra via l'API marque une avancée majeure avec l'intégration native de l'analyse vidéo et du traitement audio direct sans transcription.",
-    "a_faire": "Tester l'API Chat Completions / Responses avec vos flux audio et vidéo pour évaluer les gains de performance."
+    "pourquoi": "OpenAI déploie GPT-6.3 Astra via son API avec analyse vidéo et traitement audio direct, marquant une avancée majeure pour les applications multimodales.",
+    "a_faire": "Tester l'intégration de l'API Responses et Chat Completions avec les nouveaux flux audio et vidéo."
    },
    {
     "id": "250fe17bbcbb98",
-    "pourquoi": "Skydive d'OpenAI introduit un contrôle direct et en temps réel de l'interface Mac par ChatGPT, ouvrant la voie à l'automatisation avancée de tâches sur poste de travail.",
-    "a_faire": "Surveiller les retours d'utilisateurs sur cet outil de contrôle d'ordinateur pour anticiper les cas d'usage en entreprise."
+    "pourquoi": "Skydive d'OpenAI permet à ChatGPT de voir et de contrôler un Mac en temps réel, ouvrant une nouvelle ère pour l'automatisation des tâches de bureau.",
+    "a_faire": "Surveiller les retours d'utilisateurs sur les risques de sécurité et les cas d'usage productifs de cet agent autonome."
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre dans la cour des très grands modèles ouverts avec Ergo (1,1 000 milliards de paramètres), modifiant le paysage des LLM open-weight pour les acteurs du cloud.",
-    "a_faire": "Lire la documentation technique d'Amazon Ergo pour évaluer sa pertinence dans une démarche d'hébergement interne."
+    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo (1,1 000 milliards de paramètres), offrant une nouvelle alternative pour le cloud.",
+    "a_faire": "Examiner la documentation technique et les benchmarks de performance d'Amazon Ergo pour comparer avec les offres existantes."
+   },
+   {
+    "id": "d475ccd61a368a",
+    "pourquoi": "Google lance Titanium, un modèle spécialisé en cybersécurité ayant déjà prouvé son efficacité sur des vulnérabilités zero-day, changeant la donne pour l'audit.",
+    "a_faire": "Veiller aux modalités d'accès pour les équipes de sécurité et tester ses capacités de détection de failles."
    },
    {
     "id": "65f327356e0e10",
-    "pourquoi": "Le modèle 'Loyal 6GB' utilise des poids ternaires pour compresser un modèle de 27B à seulement 6 Go, rendant l'IA locale beaucoup plus accessible sur du matériel standard.",
-    "a_faire": "Télécharger et tester ce modèle ternaire sur une configuration locale pour mesurer la préservation des performances."
-   },
-   {
-    "id": "9f0be859208ee0",
-    "pourquoi": "La sortie de DeepSeek-V4.1-Flash-1214 s'impose immédiatement en tête des tendances sur Hugging Face grâce à ses performances multimodales accrues.",
-    "a_faire": "Tester le modèle DeepSeek-V4.1-Flash-1214 sur Hugging Face pour vos cas d'usage multimodaux (image-texte)."
+    "pourquoi": "Le modèle 'Loyal 6GB' (27B) utilise des poids ternaires pour tenir sur 6 Go tout en conservant de grandes performances, facilitant l'IA locale.",
+    "a_faire": "Télécharger et tester ce modèle ternaire sur une configuration matérielle locale modeste."
    }
   ]
  }
