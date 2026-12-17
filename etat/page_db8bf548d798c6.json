@@ -1,6 +1,6 @@
 {
  "url": "https://platform.claude.com/docs/en/release-notes/overview",
- "maj": "2026-12-16T23:02:59.593664+00:00",
+ "maj": "2026-12-17T05:51:43.822608+00:00",
  "lignes": [
   "Release notes",
   "Claude Platform release notes",
@@ -14,6 +14,7 @@
   "- API tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
   "- API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction.",
   "- We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io, run cargo add anthropic. You can authenticate with an API key, Workload Identity Federation, or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.",
+  "- The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report.",
   "December 15, 2026",
   "- The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes.",
   "- API tracing is now available on Claude Models on Google Cloud (Anthropic managed). With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and the API exports spans for your requests to it. See OpenTelemetry tracing for the Claude API.",
@@ -43,6 +44,7 @@
   "December 4, 2026",
   "- File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.",
   "December 3, 2026",
+  "- The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins.",
   "- The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt. See Poll for sessions with new activity.",
   "- We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic.",
   "December 1, 2026",

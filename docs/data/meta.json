@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T23:02:59.600827+00:00",
+ "maj": "2026-12-17T05:51:43.831109+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -23,13 +23,11 @@
   "NVIDIA",
   "Hugging Face",
   "Anthropic (actus)",
-  "Mistral AI (actus)",
   "Meta Llama (actus)",
   "MIT Technology Review",
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
-  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -55,23 +53,31 @@
    "erreur": "page vide ou générée en JavaScript"
   },
   {
+   "nom": "Mistral AI (actus)",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Mistral+AI%22&hl=fr&gl=FR&ceid=FR:fr"
+  },
+  {
    "nom": "VentureBeat IA",
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+  },
+  {
+   "nom": "Hacker News (IA, 100+ pts)",
+   "erreur": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100 (Caused by ConnectTime"
   },
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1950,
- "analyses": 833,
+ "total": 1958,
+ "analyses": 849,
  "brief": {
-  "titre": "Modèles massifs, IA open source et cybersécurité au premier plan",
-  "texte": "L'actualité est marquée par des annonces d'envergure, entre l'arrivée du modèle ouvert Amazon Ergo et l'offensive de Google sur la cybersécurité avec Titanium et Gemini Titanium. Les chercheurs bénéficient de nouvelles avancées avec Gemini 4 et Lyria 4 pour la musique, tandis que l'IA locale progresse grâce à Unsloth et Loyal 6GB. Côté robotique, OpenAI relance les discussions avec Skydive, malgré des poursuites judiciaires de plusieurs États américains et des mesures de contrôle dans les écoles.",
+  "titre": "Amazon, Google et l'Open Source accélèrent la cadence",
+  "texte": "Le paysage de l'IA est marqué aujourd'hui par des lancements majeurs, entre géants de la tech et modèles ouverts. Amazon frappe fort avec Amazon Ergo, un modèle ouvert massif de 1,1 000 milliards de paramètres. Google se positionne sur tous les fronts avec Gemini Titanium pour la cybersécurité, Lyria 4 pour la musique et de nouvelles déclinaisons Gemini Live. Côté écosystème, Unsloth intègre DeepSeek-V4.1-Flash et le modèle ternaire Loyal 6GB bouscule l'IA locale. Enfin, les régulateurs continuent de resserrer la vis avec des poursuites judiciaires aux États-Unis contre OpenAI.",
   "a_tester": [
-   "Tester les performances du nouveau modèle ouvert Amazon Ergo",
-   "Explorer l'intégration de DeepSeek-V4.1-Flash avec Unsloth pour l'IA locale",
-   "Examiner les options de désactivation de l'IA de recherche pour les environnements scolaires"
+   "Tester les capacités de Gemini Titanium pour vos audits de cybersécurité",
+   "Explorer l'optimisation d'Unsloth avec DeepSeek-V4.1-Flash sur votre infrastructure",
+   "Évaluer le modèle Loyal 6GB pour du déploiement d'IA locale"
   ]
  },
  "top5": {
