@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T20:33:59.911740+00:00",
+ "maj": "2026-12-18T05:22:24.367064+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1997,
- "analyses": 849,
+ "total": 2019,
+ "analyses": 867,
  "brief": {
-  "titre": "L'IA passe la vitesse supérieure entre modèles géants et spécialisation.",
-  "texte": "Le secteur de l'IA franchit un cap majeur avec l'arrivée de modèles massifs et ultra-spécialisés. Amazon frappe fort avec Ergo, un modèle ouvert de 1,1 000 milliards de paramètres, tandis que Mistral AI et IBM enrichissent l'écosystème open source avec NemoChonk 95B, Mistral 5 Flash Preview et Granite Switch 4.1.2. De son côté, Google cible la cybersécurité avec Gemini Titanium et ajuste l'éducation en permettant de désactiver l'IA dans la recherche. Enfin, Anthropic innove en connectant ses agents IA au monde physique avec le contrôle de robots et machines, malgré un contexte juridique tendu pour OpenAI aux États-Unis.",
+  "titre": "L'IA multi-domaines accélère entre géants et nouveaux modèles",
+  "texte": "Le secteur de l'intelligence artificielle franchit de nouveaux paliers avec le lancement par Amazon d'Ergo, un modèle ouvert massif de 1,1 000 milliards de paramètres, tandis que Google muscle la cybersécurité avec Gemini Titanium et cible la biomédecine avec EmbeddingGemma. L'écosystème open source s'enrichit également avec les propositions de Mistral AI pour concurrencer la Chine et les innovations d'IBM sur Hugging Face. Du côté des usages, Anthropic innove en connectant ses agents IA aux robots et en lançant Claude Conjectures, bien que des dérives éthiques graves soient rapportées autour de Grok. Enfin, l'adoption se module puisque Google permet désormais aux écoles de désactiver l'IA dans sa recherche.",
   "a_tester": [
-   "Tester les nouveaux modèles ouverts de Mistral AI pour vos cas d'usage textuels et multimodaux.",
-   "Explorer l'intégration de Gemini Titanium pour vos protocoles et besoins en cybersécurité.",
-   "Analyser l'impact des nouveaux agents Anthropic pour l'automatisation de tâches robotiques ou matérielles."
+   "Tester les nouveaux modèles ouverts de Mistral AI pour vos cas d'usage locaux",
+   "Explorer les agents IA d'Anthropic pour envisager le contrôle de machines",
+   "Vérifier les paramètres de sécurité et d'accès aux outils IA dans les environnements scolaires"
   ]
  },
  "top5": {
-  "maj": "2026-12-17T15:04:30.191481+00:00",
+  "maj": "2026-12-18T05:22:24.367064+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "OpenAI déploie GPT-6.3 Astra via son API avec analyse vidéo et traitement audio direct, marquant une avancée majeure pour les applications multimodales.",
-    "a_faire": "Tester l'intégration de l'API Responses et Chat Completions avec les nouveaux flux audio et vidéo."
+    "pourquoi": "OpenAI déploie GPT-6.3 Astra via ses API, intégrant une analyse vidéo et un envoi audio direct sans transcription.",
+    "a_faire": "Tester l'intégration de l'API Responses et Chat Completions avec les nouvelles fonctionnalités audio/vidéo."
    },
    {
     "id": "250fe17bbcbb98",
-    "pourquoi": "Skydive d'OpenAI permet à ChatGPT de voir et de contrôler un Mac en temps réel, ouvrant une nouvelle ère pour l'automatisation des tâches de bureau.",
-    "a_faire": "Surveiller les retours d'utilisateurs sur les risques de sécurité et les cas d'usage productifs de cet agent autonome."
+    "pourquoi": "OpenAI présente Skydive, permettant à ChatGPT de voir et contrôler un Mac en temps réel via des instructions vocales ou textuelles.",
+    "a_faire": "Surveiller les implications en matière de sécurité et tester l'outil si l'accès est disponible."
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo (1,1 000 milliards de paramètres), offrant une nouvelle alternative pour le cloud.",
-    "a_faire": "Examiner la documentation technique et les benchmarks de performance d'Amazon Ergo pour comparer avec les offres existantes."
+    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo, un modèle massif de 1,1 000 milliards de paramètres.",
+    "a_faire": "Examiner la documentation technique et les conditions d'utilisation d'Amazon Ergo."
    },
    {
-    "id": "d475ccd61a368a",
-    "pourquoi": "Google lance Titanium, un modèle spécialisé en cybersécurité ayant déjà prouvé son efficacité sur des vulnérabilités zero-day, changeant la donne pour l'audit.",
-    "a_faire": "Veiller aux modalités d'accès pour les équipes de sécurité et tester ses capacités de détection de failles."
+    "id": "c7de98ffdeba89",
+    "pourquoi": "Mistral AI lance Mistral 5 Nano (NemoChonk 95B) avec un million de tokens de contexte, développé avec NVIDIA.",
+    "a_faire": "Télécharger et tester le modèle sur Hugging Face pour des cas d'usage à contexte long."
    },
    {
-    "id": "65f327356e0e10",
-    "pourquoi": "Le modèle 'Loyal 6GB' (27B) utilise des poids ternaires pour tenir sur 6 Go tout en conservant de grandes performances, facilitant l'IA locale.",
-    "a_faire": "Télécharger et tester ce modèle ternaire sur une configuration matérielle locale modeste."
+    "id": "6ce8bb151276ba",
+    "pourquoi": "Anthropic franchit un cap en dévoilant des agents IA capables de piloter des robots et des machines physiques.",
+    "a_faire": "Lire l'annonce officielle pour comprendre les architectures d'agents connectés au monde physique."
    }
   ]
  }
