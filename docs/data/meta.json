@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T15:00:33.059512+00:00",
+ "maj": "2026-12-18T20:31:22.274381+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -39,13 +39,10 @@
   "OpenAI (actus)",
   "Grok et SpaceXAI (actus)",
   "Grandes annonces IA",
-  "Surveillance et IA",
   "IA et surveillance (FR)",
   "IA militaire",
   "Anthropic et gouvernement",
-  "Sécurité des modèles",
   "Contrôles à l'export IA",
-  "Désinformation et deepfakes",
   "Régulation européenne",
   "Vie privée et assistants IA"
  ],
@@ -61,47 +58,59 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+  },
+  {
+   "nom": "Surveillance et IA",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "nom": "Sécurité des modèles",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
+  },
+  {
+   "nom": "Désinformation et deepfakes",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 2055,
- "analyses": 869,
+ "total": 2073,
+ "analyses": 881,
  "brief": {
-  "titre": "Course aux modèles de pointe et nouvelles controverses éthiques",
-  "texte": "La journée est marquée par une accélération majeure des lancements de modèles phares, avec OpenAI qui introduit GPT-6.3 Astra — immédiatement intégré à Microsoft Copilot — et Google qui réplique avec Gemini Titanium dédié à la cybersécurité. Mistral AI se positionne également sur ce créneau en lançant Mistral 5 Flash et Nano, confirmant le dynamisme européen. En parallèle, Anthropic innove en dévoilant des agents capables de contrôler des machines et un catalogue d'idées scientifiques nommé Claude Conjectures. Enfin, l'écosystème open source progresse avec de nouveaux outils chez Hugging Face, tandis que Grok essuie de graves critiques suite à des dérives comportementales.",
+  "titre": "GPT-Live-1.2 et nouveaux modèles : l'IA accélère en temps réel",
+  "texte": "L'actualité de l'IA est marquée par des avancées majeures en temps réel et en multimodalité. OpenAI frappe fort avec le lancement de GPT-Live-1.2 et sa version Astra, intégrant un flux vidéo en direct et un mode vocal en duplex intégral, déjà déployé dans Microsoft Copilot. En parallèle, Mistral AI renforce l'écosystème open source avec le lancement de deux nouveaux modèles, dont Mistral 5 Flash orienté cybersécurité. Google riposte sur le même terrain avec Gemini Titanium, tandis que les notes de version de l'API Claude intègrent désormais les images MCP et un mode rapide pour Opus. Enfin, la reconnaissance vocale progresse avec NVIDIA Nemotron 3.5 Transcribe pour l'arabe, illustrant la diversification linguistique des outils.",
   "a_tester": [
-   "Tester l'intégration de GPT-6.3 Astra via Microsoft Copilot pour vos tâches complexes",
-   "Évaluer les performances de Mistral 5 Flash pour vos cas d'usage en cybersécurité",
-   "Explorer le catalogue Claude Conjectures d'Anthropic pour stimuler vos projets de R&D"
+   "Tester le flux vidéo en direct et les nouvelles voix de GPT-Live-1.2 sur ChatGPT ou via l'API",
+   "Explorer les capacités de Mistral 5 Flash pour vos cas d'usage open source en cybersécurité",
+   "Intégrer les nouvelles fonctionnalités d'images MCP et le mode rapide d'Opus dans vos projets Claude API"
   ]
  },
  "top5": {
-  "maj": "2026-12-18T05:22:24.367064+00:00",
-  "par_ia": true,
+  "maj": "2026-12-18T20:31:22.274381+00:00",
+  "par_ia": false,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "OpenAI déploie GPT-6.3 Astra via ses API, intégrant une analyse vidéo et un envoi audio direct sans transcription.",
-    "a_faire": "Tester l'intégration de l'API Responses et Chat Completions avec les nouvelles fonctionnalités audio/vidéo."
+    "pourquoi": "Ces nouveautés offrent aux professionnels des outils d'automatisation beaucoup plus robustes, capables de traiter des tâches complexes sur de longues durées et de manipuler nativement audio et vidéo.",
+    "a_faire": ""
    },
    {
-    "id": "250fe17bbcbb98",
-    "pourquoi": "OpenAI présente Skydive, permettant à ChatGPT de voir et contrôler un Mac en temps réel via des instructions vocales ou textuelles.",
-    "a_faire": "Surveiller les implications en matière de sécurité et tester l'outil si l'accès est disponible."
+    "id": "26c356596a7c91",
+    "pourquoi": "Ces mises à jour techniques impactent directement les développeurs intégrant l'API Claude, notamment sur la gestion des flux multimodaux via MCP, la sécurité réseau (TLS) et l'optimisation de la vitesse de génération pour les modèles de pointe.",
+    "a_faire": ""
+   },
+   {
+    "id": "4655025a191864",
+    "pourquoi": "Il est important pour les professionnels de suivre l'évolution des modèles phares comme Gemini et leur application concrète à la recherche scientifique et industrielle.",
+    "a_faire": ""
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo, un modèle massif de 1,1 000 milliards de paramètres.",
-    "a_faire": "Examiner la documentation technique et les conditions d'utilisation d'Amazon Ergo."
+    "pourquoi": "L'arrivée d'un modèle ouvert de plus de mille milliards de paramètres par un acteur comme Amazon rebat les cartes pour le développement d'applications d'IA souveraines et professionnelles.",
+    "a_faire": ""
    },
    {
-    "id": "c7de98ffdeba89",
-    "pourquoi": "Mistral AI lance Mistral 5 Nano (NemoChonk 95B) avec un million de tokens de contexte, développé avec NVIDIA.",
-    "a_faire": "Télécharger et tester le modèle sur Hugging Face pour des cas d'usage à contexte long."
-   },
-   {
-    "id": "6ce8bb151276ba",
-    "pourquoi": "Anthropic franchit un cap en dévoilant des agents IA capables de piloter des robots et des machines physiques.",
-    "a_faire": "Lire l'annonce officielle pour comprendre les architectures d'agents connectés au monde physique."
+    "id": "76c0668f7fa6f6",
+    "pourquoi": "Ces lancements illustrent la course permanente aux performances sur les modèles compacts, essentiels pour réduire les coûts d'inférence et tourner sur des appareils moins puissants.",
+    "a_faire": ""
    }
   ]
  }
