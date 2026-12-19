@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T05:11:36.917017+00:00",
+ "maj": "2026-12-19T14:10:27.781819+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,15 +63,15 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2087,
- "analyses": 891,
+ "total": 2085,
+ "analyses": 904,
  "brief": {
-  "titre": "Déferlante de nouveautés : OpenAI, Mistral et Claude font bouger l'IA",
-  "texte": "OpenAI frappe fort aujourd'hui en lançant GPT-6.3 Astra et GPT-Live-1.2, introduisant le chat vidéo en direct et le duplex intégral, tout en enrichissant son API de nouvelles options. Du côté de la concurrence européenne, Mistral AI riposte avec le lancement de Mistral 5 Nano et Flash, des modèles ouverts taillés pour les agents et la cybersécurité. Pendant ce temps, Anthropic met à jour l'API de Claude avec le support des images MCP et un mode rapide pour Opus. Enfin, l'écosystème s'élargit avec l'arrivée de GPT-6.3 Astra dans Microsoft Copilot et l'intégration de la reconnaissance vocale arabe via NVIDIA Nemotron sur Hugging Face.",
+  "titre": "Déferlante de modèles multimodaux et temps réel",
+  "texte": "OpenAI redéfinit l'interaction avec le lancement de GPT-Live-1.2 et GPT-6.3 Astra, introduisant le chat vidéo en direct et le duplex intégral. Côté open source, Mistral AI frappe fort avec Mistral 5 Nano et Flash, ce dernier s'imposant en cybersécurité, tandis que Meta dévoile le multimodal Muse Glimmer 1.5. Anthropic enrichit quant à lui son API avec les images MCP et un mode rapide pour Opus, confirmant l'accélération des capacités multimodales et en temps réel. Enfin, l'écosystème progresse avec de nouveaux outils sur Hugging Face et des mises à jour d'API chez OpenAI.",
   "a_tester": [
-   "Tester le nouveau mode vidéo en direct et les voix de GPT-Live-1.2",
-   "Explorer les performances des modèles Mistral 5 Nano et Flash pour vos agents",
-   "Intégrer les images MCP et le mode rapide d'Opus dans vos flux API Claude"
+   "Tester les nouvelles capacités vidéo en duplex intégral de GPT-Live-1.2 via l'API",
+   "Évaluer les performances de Mistral 5 Flash pour vos cas d'usage agents",
+   "Explorer le modèle open-weight Meta Muse Glimmer 1.5 sur Hugging Face"
   ]
  },
  "top5": {
