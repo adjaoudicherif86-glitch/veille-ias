@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T14:10:27.781819+00:00",
+ "maj": "2026-12-19T19:49:58.790024+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2085,
- "analyses": 904,
+ "total": 2091,
+ "analyses": 923,
  "brief": {
-  "titre": "Déferlante de modèles multimodaux et temps réel",
-  "texte": "OpenAI redéfinit l'interaction avec le lancement de GPT-Live-1.2 et GPT-6.3 Astra, introduisant le chat vidéo en direct et le duplex intégral. Côté open source, Mistral AI frappe fort avec Mistral 5 Nano et Flash, ce dernier s'imposant en cybersécurité, tandis que Meta dévoile le multimodal Muse Glimmer 1.5. Anthropic enrichit quant à lui son API avec les images MCP et un mode rapide pour Opus, confirmant l'accélération des capacités multimodales et en temps réel. Enfin, l'écosystème progresse avec de nouveaux outils sur Hugging Face et des mises à jour d'API chez OpenAI.",
+  "titre": "Duplex vidéo, nouveaux modèles Mistral et avancées agentiques",
+  "texte": "L'actualité de l'IA est marquée par des avancées majeures en matière de multimodalité en temps réel et de modèles optimisés pour les agents. OpenAI frappe fort en introduisant GPT-Live-1.2 et GPT-6.3 Astra, intégrant le chat vidéo en duplex intégral, également déployé dans Microsoft Copilot. Du côté des acteurs européens et open-weight, Mistral AI muscle son offre avec Mistral 5 Nano et Flash, tandis que Meta lance le modèle multimodal Muse Glimmer 1.5, relayé par Hugging Face et Unsloth. Enfin, les notes de version des API d'OpenAI et de Claude enrichissent les possibilités techniques avec de nouvelles fonctionnalités de gestion, d'images MCP et de certificats TLS.",
   "a_tester": [
-   "Tester les nouvelles capacités vidéo en duplex intégral de GPT-Live-1.2 via l'API",
-   "Évaluer les performances de Mistral 5 Flash pour vos cas d'usage agents",
-   "Explorer le modèle open-weight Meta Muse Glimmer 1.5 sur Hugging Face"
+   "Tester les capacités du chat vidéo en direct de GPT-Live-1.2 / GPT-6.3 Astra",
+   "Intégrer Mistral 5 Nano ou Flash dans vos architectures d'agents",
+   "Explorer le modèle open-weight Meta Muse Glimmer 1.5 via Unsloth ou Hugging Face"
   ]
  },
  "top5": {
-  "maj": "2026-12-19T05:11:36.917017+00:00",
+  "maj": "2026-12-19T19:49:58.790024+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "65d7053b36bba5",
-    "pourquoi": "OpenAI déploie GPT-6.3 Astra avec analyse vidéo et traitement audio direct via l'API, marquant une évolution majeure pour le développement d'applications multimodales.",
-    "a_faire": "Tester l'intégration de l'API Chat Completions et des Responses pour vos cas d'usage multimodaux."
-   },
-   {
     "id": "3aeade938fbaf2",
-    "pourquoi": "Le lancement de GPT-Live-1.2 apporte une véritable interaction en duplex intégral avec la vidéo, transformant l'expérience utilisateur en temps réel.",
-    "a_faire": "Explorer les nouvelles capacités de vision en direct pour identifier des cas d'usage métiers."
+    "pourquoi": "OpenAI déploie GPT-Live-1.2, permettant une interaction vocale et visuelle en duplex intégral avec gestion directe par l'API.",
+    "a_faire": "Tester l'intégration de l'entrée vidéo en direct via l'API pour vos applications conversationnelles."
    },
    {
-    "id": "fdcecab615ce4b",
-    "pourquoi": "Mistral AI lance Mistral 5 Nano et Flash en open weight avec Nvidia, offrant des performances optimisées qui réduisent drastiquement les coûts d'inférence pour les agents.",
-    "a_faire": "Télécharger et tester ces nouveaux modèles pour vos déploiements locaux ou agents autonomes."
+    "id": "5e1dc9ad1f7db4",
+    "pourquoi": "Google lance Gemini Titanium, un modèle spécialisé en cybersécurité ayant déjà identifié des failles critiques à grande vitesse.",
+    "a_faire": "Surveiller les retours d'utilisation de Gemini Titanium pour l'audit et la sécurisation de vos infrastructures."
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo (1,1 000 milliards de paramètres), modifiant le paysage des modèles open-weight massifs.",
-    "a_faire": "Surveiller les benchmarks et la disponibilité de l'infrastructure pour ce modèle."
+    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo et ses 1,1 000 milliards de paramètres.",
+    "a_faire": "Évaluer la pertinence et les coûts d'hébergement d'Amazon Ergo pour vos cas d'usage avancés nécessitant l'open weight."
    },
    {
-    "id": "774232d6b2f4a9",
-    "pourquoi": "Anthropic finance à hauteur de 100 millions de dollars la validation en laboratoire de découvertes biologiques générées par ses agents IA, illustrant le passage de l'IA générative à l'action scientifique concrète.",
-    "a_faire": "Lire l'appel à projets pour comprendre comment les agents structurent les hypothèses de recherche."
+    "id": "fdcecab615ce4b",
+    "pourquoi": "Mistral AI lance Mistral 5 Nano et Flash en partenariat avec Nvidia pour réduire drastiquement les coûts d'inférence des agents.",
+    "a_faire": "Tester ces nouveaux modèles open weight pour optimiser les performances et réduire les coûts de vos agents IA."
+   },
+   {
+    "id": "26c356596a7c91",
+    "pourquoi": "Anthropic met à jour l'API Claude avec la réception d'images MCP et un mode rapide pour Opus, améliorant l'efficacité des agents.",
+    "a_faire": "Mettre à jour vos intégrations API pour tester le Fast Mode sur Opus et la réception d'images MCP."
    }
   ]
  }
