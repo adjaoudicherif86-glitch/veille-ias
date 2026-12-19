@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T20:31:22.274381+00:00",
+ "maj": "2026-12-19T05:11:36.917017+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -39,10 +39,13 @@
   "OpenAI (actus)",
   "Grok et SpaceXAI (actus)",
   "Grandes annonces IA",
+  "Surveillance et IA",
   "IA et surveillance (FR)",
   "IA militaire",
   "Anthropic et gouvernement",
+  "Sécurité des modèles",
   "Contrôles à l'export IA",
+  "Désinformation et deepfakes",
   "Régulation européenne",
   "Vie privée et assistants IA"
  ],
@@ -58,59 +61,47 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  },
-  {
-   "nom": "Surveillance et IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Sécurité des modèles",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
-  },
-  {
-   "nom": "Désinformation et deepfakes",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 2073,
- "analyses": 881,
+ "total": 2087,
+ "analyses": 891,
  "brief": {
-  "titre": "GPT-Live-1.2 et nouveaux modèles : l'IA accélère en temps réel",
-  "texte": "L'actualité de l'IA est marquée par des avancées majeures en temps réel et en multimodalité. OpenAI frappe fort avec le lancement de GPT-Live-1.2 et sa version Astra, intégrant un flux vidéo en direct et un mode vocal en duplex intégral, déjà déployé dans Microsoft Copilot. En parallèle, Mistral AI renforce l'écosystème open source avec le lancement de deux nouveaux modèles, dont Mistral 5 Flash orienté cybersécurité. Google riposte sur le même terrain avec Gemini Titanium, tandis que les notes de version de l'API Claude intègrent désormais les images MCP et un mode rapide pour Opus. Enfin, la reconnaissance vocale progresse avec NVIDIA Nemotron 3.5 Transcribe pour l'arabe, illustrant la diversification linguistique des outils.",
+  "titre": "Déferlante de nouveautés : OpenAI, Mistral et Claude font bouger l'IA",
+  "texte": "OpenAI frappe fort aujourd'hui en lançant GPT-6.3 Astra et GPT-Live-1.2, introduisant le chat vidéo en direct et le duplex intégral, tout en enrichissant son API de nouvelles options. Du côté de la concurrence européenne, Mistral AI riposte avec le lancement de Mistral 5 Nano et Flash, des modèles ouverts taillés pour les agents et la cybersécurité. Pendant ce temps, Anthropic met à jour l'API de Claude avec le support des images MCP et un mode rapide pour Opus. Enfin, l'écosystème s'élargit avec l'arrivée de GPT-6.3 Astra dans Microsoft Copilot et l'intégration de la reconnaissance vocale arabe via NVIDIA Nemotron sur Hugging Face.",
   "a_tester": [
-   "Tester le flux vidéo en direct et les nouvelles voix de GPT-Live-1.2 sur ChatGPT ou via l'API",
-   "Explorer les capacités de Mistral 5 Flash pour vos cas d'usage open source en cybersécurité",
-   "Intégrer les nouvelles fonctionnalités d'images MCP et le mode rapide d'Opus dans vos projets Claude API"
+   "Tester le nouveau mode vidéo en direct et les voix de GPT-Live-1.2",
+   "Explorer les performances des modèles Mistral 5 Nano et Flash pour vos agents",
+   "Intégrer les images MCP et le mode rapide d'Opus dans vos flux API Claude"
   ]
  },
  "top5": {
-  "maj": "2026-12-18T20:31:22.274381+00:00",
-  "par_ia": false,
+  "maj": "2026-12-19T05:11:36.917017+00:00",
+  "par_ia": true,
   "items": [
    {
     "id": "65d7053b36bba5",
-    "pourquoi": "Ces nouveautés offrent aux professionnels des outils d'automatisation beaucoup plus robustes, capables de traiter des tâches complexes sur de longues durées et de manipuler nativement audio et vidéo.",
-    "a_faire": ""
+    "pourquoi": "OpenAI déploie GPT-6.3 Astra avec analyse vidéo et traitement audio direct via l'API, marquant une évolution majeure pour le développement d'applications multimodales.",
+    "a_faire": "Tester l'intégration de l'API Chat Completions et des Responses pour vos cas d'usage multimodaux."
    },
    {
-    "id": "26c356596a7c91",
-    "pourquoi": "Ces mises à jour techniques impactent directement les développeurs intégrant l'API Claude, notamment sur la gestion des flux multimodaux via MCP, la sécurité réseau (TLS) et l'optimisation de la vitesse de génération pour les modèles de pointe.",
-    "a_faire": ""
+    "id": "3aeade938fbaf2",
+    "pourquoi": "Le lancement de GPT-Live-1.2 apporte une véritable interaction en duplex intégral avec la vidéo, transformant l'expérience utilisateur en temps réel.",
+    "a_faire": "Explorer les nouvelles capacités de vision en direct pour identifier des cas d'usage métiers."
    },
    {
-    "id": "4655025a191864",
-    "pourquoi": "Il est important pour les professionnels de suivre l'évolution des modèles phares comme Gemini et leur application concrète à la recherche scientifique et industrielle.",
-    "a_faire": ""
+    "id": "fdcecab615ce4b",
+    "pourquoi": "Mistral AI lance Mistral 5 Nano et Flash en open weight avec Nvidia, offrant des performances optimisées qui réduisent drastiquement les coûts d'inférence pour les agents.",
+    "a_faire": "Télécharger et tester ces nouveaux modèles pour vos déploiements locaux ou agents autonomes."
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "L'arrivée d'un modèle ouvert de plus de mille milliards de paramètres par un acteur comme Amazon rebat les cartes pour le développement d'applications d'IA souveraines et professionnelles.",
-    "a_faire": ""
+    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo (1,1 000 milliards de paramètres), modifiant le paysage des modèles open-weight massifs.",
+    "a_faire": "Surveiller les benchmarks et la disponibilité de l'infrastructure pour ce modèle."
    },
    {
-    "id": "76c0668f7fa6f6",
-    "pourquoi": "Ces lancements illustrent la course permanente aux performances sur les modèles compacts, essentiels pour réduire les coûts d'inférence et tourner sur des appareils moins puissants.",
-    "a_faire": ""
+    "id": "774232d6b2f4a9",
+    "pourquoi": "Anthropic finance à hauteur de 100 millions de dollars la validation en laboratoire de découvertes biologiques générées par ses agents IA, illustrant le passage de l'IA générative à l'action scientifique concrète.",
+    "a_faire": "Lire l'appel à projets pour comprendre comment les agents structurent les hypothèses de recherche."
    }
   ]
  }
