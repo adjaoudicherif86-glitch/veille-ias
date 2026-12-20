@@ -1,5 +1,98 @@
 [
  {
+  "id": "0aef20c228a336",
+  "titre": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "lien": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "source": "Simon Willison",
+  "type": "communaute",
+  "rubrique": "veille",
+  "date": "2026-12-19T23:56:01+00:00",
+  "extrait": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+  "echos": [],
+  "anciens_ids": [],
+  "societe": "anthropic",
+  "score": 0.86,
+  "raisons": [],
+  "local": false,
+  "categorie": "Outils & applis",
+  "flair": 2,
+  "analyse": {
+   "titre_fr": "Comment MacWhisper et Claude Code construisent datasette.io",
+   "societe": {
+    "nom": "Anthropic",
+    "presentation": "Créateur de l'assistant Claude, fondé en 2021 par d'anciens d'OpenAI, axé sur la sécurité et les usages professionnels."
+   },
+   "a_retenir": "Simon Willison détaille l'utilisation de MacWhisper et de Claude Code pour automatiser la création des pages de transcription vidéo de son site.",
+   "resume": "Cet article technique explore les coulisses de la construction de datasette.io et de son calendrier de l'Avent. Il met en lumière l'utilisation concrète d'outils comme MacWhisper pour l'audio et Claude Code pour le développement et la structuration des pages.",
+   "pourquoi": "Cela démontre un cas d'usage réel et efficace de l'assistant de code d'Anthropic (Claude Code) couplé à de la transcription locale pour automatiser des tâches de publication web.",
+   "comment_ca_marche": "L'auteur utilise d'abord MacWhisper pour transcrire des fichiers audio ou vidéo en texte sur sa machine. Ensuite, il exploite Claude Code directement depuis son terminal pour automatiser l'intégration, la mise en forme et la gestion de ces données textuelles dans l'architecture statique du site Datasette. Le tout repose sur le pattern architectural 'Baked Data' qui privilégie des données pré-calculées et embarquées.",
+   "utiliser": [
+    "Transcrire des fichiers audio ou vidéo avec MacWhisper",
+    "Utiliser Claude Code en ligne de commande pour automatiser des tâches de développement",
+    "Appliquer l'architecture Baked Data pour structurer un site web statique"
+   ],
+   "sur_mon_pc": "Claude Code nécessite un terminal, Node.js et une clé API Anthropic ; MacWhisper s'installe sur macOS avec un Mac doté d'une puce Apple Silicon pour des performances optimales.",
+   "local": false,
+   "niveau": "intermédiaire",
+   "categorie": "Outils & applis",
+   "importance": 2,
+   "tags": [
+    "Claude Code",
+    "MacWhisper",
+    "Datasette",
+    "automatisation"
+   ]
+  }
+ },
+ {
+  "id": "7bbd39d1de256f",
+  "titre": "Don't pay Claude API rates",
+  "lien": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source": "Hacker News (IA, 100+ pts)",
+  "type": "communaute",
+  "rubrique": "veille",
+  "date": "2026-12-19T22:47:07+00:00",
+  "extrait": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 577 # Comments: 274",
+  "echos": [],
+  "anciens_ids": [],
+  "societe": "anthropic",
+  "score": 2.93,
+  "raisons": [
+   "Acteur majeur : Anthropic"
+  ],
+  "local": false,
+  "categorie": "Outils & applis",
+  "flair": 4,
+  "analyse": {
+   "titre_fr": "Comment éviter de payer les tarifs de l'API Claude",
+   "societe": {
+    "nom": "Anthropic",
+    "presentation": "Créateur de l'assistant Claude, fondé en 2021 par d'anciens d'OpenAI avec un focus sur la sécurité et les usages professionnels."
+   },
+   "a_retenir": "Il existe des astuces et alternatives pour contourner ou réduire les coûts élevés de l'API Claude.",
+   "resume": "Un article issu de la communauté technique discute des méthodes pour éviter de payer les tarifs de l'API Claude, suscitant de nombreux commentaires et débats sur Hacker News.",
+   "pourquoi": "Optimiser ses coûts d'infrastructure est crucial pour les professionnels qui intègrent des modèles de langage dans leurs applications.",
+   "comment_ca_marche": "L'article explore probablement des stratégies de mise en cache, l'utilisation de modèles alternatifs plus économiques, ou des proxys pour limiter les appels directs et coûteux à l'API payante d'Anthropic.",
+   "utiliser": [
+    "Consulter l'article original pour identifier les astuces d'optimisation",
+    "Analyser les commentaires Hacker News pour d'autres retours d'expérience",
+    "Auditer ses propres consommations d'API pour identifier les gisements d'économies"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "intermédiaire",
+   "categorie": "Outils & applis",
+   "importance": 3,
+   "tags": [
+    "Anthropic",
+    "API",
+    "Optimisation",
+    "Coûts"
+   ]
+  },
+  "histoire_vu": true
+ },
+ {
   "id": "bbc5bb7a87e2b8",
   "titre": "Quoting Maciej Cegłowski",
   "lien": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
@@ -11,11 +104,61 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.57,
+  "score": 1.4,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
   "flair": 3,
+  "histoire_vu": true
+ },
+ {
+  "id": "23904829fbf7a2",
+  "titre": "Cancel Claude and Keep AI Research Open",
+  "lien": "https://dumpclaude.com/",
+  "source": "Hacker News (IA, 100+ pts)",
+  "type": "communaute",
+  "rubrique": "veille",
+  "date": "2026-12-19T21:29:21+00:00",
+  "extrait": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 244 # Comments: 57",
+  "echos": [],
+  "anciens_ids": [],
+  "societe": "anthropic",
+  "score": 1.69,
+  "raisons": [
+   "Acteur majeur : Anthropic"
+  ],
+  "local": false,
+  "categorie": "Actualité",
+  "flair": 3,
+  "analyse": {
+   "titre_fr": "Appel à boycotter Claude pour défendre la recherche ouverte en IA",
+   "societe": {
+    "nom": "Anthropic",
+    "presentation": "Créateur de l'assistant Claude, fondé en 2021 par d'anciens d'OpenAI, axé sur la sécurité et les usages professionnels."
+   },
+   "a_retenir": "Une initiative communautaire critique la stratégie fermée d'Anthropic et incite à abandonner ses services au profit de la recherche ouverte.",
+   "resume": "Un article et des discussions sur Hacker News sous la bannière 'Cancel Claude and Keep AI Research Open' critiquent le positionnement d'Anthropic. La communauté débat des enjeux éthiques et pratiques entre modèles propriétaires fermés et écosystèmes ouverts.",
+   "pourquoi": "Cela illustre les tensions croissantes entre les acteurs commerciaux propriétaires d'IA et les partisans de l'open source au sein de la communauté technique.",
+   "comment_ca_marche": "Il s'agit d'un mouvement d'opinion et d'une campagne de sensibilisation en ligne. La démarche consiste à résilier ses abonnements aux services propriétaires pour privilégier des alternatives ouvertes et transparentes.",
+   "utiliser": [
+    "Consulter le site dumpclaude.com pour comprendre les arguments de la contestation",
+    "Explorer les alternatives open source pour vos projets d'IA",
+    "Évaluer votre dépendance aux écosystèmes d'IA propriétaires"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Actualité",
+   "importance": 2,
+   "tags": [
+    "Anthropic",
+    "Open Source",
+    "Recherche",
+    "Débat",
+    "Hacker News"
+   ]
+  },
+  "histoire": "h_706c77ae76",
   "histoire_vu": true
  },
  {
@@ -30,7 +173,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 2.14,
+  "score": 1.97,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -49,7 +192,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 3.62,
+  "score": 3.45,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -97,7 +240,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 3.03,
+  "score": 2.87,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -144,7 +287,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.13,
+  "score": 0.97,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -182,7 +325,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.83,
+  "score": 1.66,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -223,11 +366,11 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-19T16:14:51+00:00",
-  "extrait": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1004 # Comments: 277",
+  "extrait": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1773 # Comments: 425",
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.91,
+  "score": 2.75,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -276,7 +419,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 2.3,
+  "score": 2.13,
   "raisons": [
    "Acteur majeur : Meta"
   ],
@@ -325,7 +468,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 4.69,
+  "score": 4.53,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Jugé important par l'IA (4/5)"
@@ -374,7 +517,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 5.49,
+  "score": 5.32,
   "raisons": [
    "Utilisable librement (open source)",
    "Jugé important par l'IA (4/5)"
@@ -425,7 +568,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.78,
+  "score": 1.62,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -471,7 +614,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.98,
+  "score": 1.81,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -490,7 +633,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 3.25,
+  "score": 3.09,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -537,7 +680,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.95,
+  "score": 1.78,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -556,7 +699,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.24,
+  "score": 2.07,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -604,7 +747,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.23,
+  "score": 2.06,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -653,7 +796,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.92,
+  "score": 1.76,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -672,7 +815,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 7.52,
+  "score": 7.35,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Nouveau modèle ou nouvelle version",
@@ -724,7 +867,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 3.4,
+  "score": 3.23,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -763,7 +906,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 2.69,
+  "score": 2.53,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -806,7 +949,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 6.07,
+  "score": 5.91,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Meta",
@@ -865,7 +1008,7 @@
    "8c63f99d98cd0e"
   ],
   "societe": "ollama",
-  "score": 1.12,
+  "score": 0.95,
   "raisons": [
    "Source primaire"
   ],
@@ -913,7 +1056,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 3.31,
+  "score": 3.15,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -961,7 +1104,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ue",
-  "score": 2.15,
+  "score": 1.98,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -1003,7 +1146,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 3.8,
+  "score": 3.64,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Anthropic",
@@ -1058,7 +1201,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 6.5,
+  "score": 6.34,
   "raisons": [
    "Source officielle",
    "Acteur majeur : OpenAI",
@@ -1112,7 +1255,7 @@
    "208ccac3afa681"
   ],
   "societe": "anthropic",
-  "score": 1.96,
+  "score": 1.79,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -1161,7 +1304,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 2.01,
+  "score": 1.85,
   "raisons": [
    "Prix ou accès"
   ],
@@ -1216,7 +1359,7 @@
    "1e81f7a864f175"
   ],
   "societe": "anthropic",
-  "score": 3.51,
+  "score": 3.34,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Anthropic"
@@ -1262,11 +1405,11 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-19T01:45:19+00:00",
-  "extrait": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 669 # Comments: 720",
+  "extrait": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 769 # Comments: 785",
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.61,
+  "score": 1.44,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -1286,7 +1429,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.85,
+  "score": 1.69,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -1335,7 +1478,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.55,
+  "score": 1.39,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -1354,7 +1497,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 0.65,
+  "score": 0.48,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -1389,56 +1532,6 @@
   }
  },
  {
-  "id": "5823bb3cca68d9",
-  "titre": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model - MacRumors",
-  "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTU3ZDVXFWblk3MVExQWthbzNPOG1xVjdSb1ZDMWdVM0xVdG5kSGFXbC1URktBUUZWUmhya2l4Wm4ySlFjUV9jS0VfM3FMVk9XUmtYLUc2SE53OS13SzFyd2Q2NWtka3oxX0JsYlVMQQ?oc=5",
-  "source": "OpenAI (actus)",
-  "type": "presse",
-  "rubrique": "veille",
-  "date": "2026-12-18T23:07:16+00:00",
-  "extrait": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model MacRumors",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "openai",
-  "score": 4.24,
-  "raisons": [
-   "Acteur majeur : OpenAI",
-   "Jugé important par l'IA (4/5)"
-  ],
-  "local": false,
-  "categorie": "Outils & applis",
-  "flair": 4,
-  "analyse": {
-   "titre_fr": "ChatGPT intègre la vidéo en direct avec le modèle GPT-Live-1.2",
-   "societe": {
-    "nom": "OpenAI",
-    "presentation": "Créateur de ChatGPT et des modèles GPT, OpenAI est le leader historique de l'intelligence artificielle générative grand public et d'entreprise."
-   },
-   "a_retenir": "ChatGPT Voice évolue pour intégrer la vidéo en direct grâce au nouveau modèle GPT-Live-1.2.",
-   "resume": "ChatGPT associe désormais ses capacités vocales à de la vidéo en direct, propulsé par le nouveau modèle GPT-Live-1.2. Cette mise à jour rapproche l'assistant d'une interaction visuelle et auditive en temps réel.",
-   "pourquoi": "Cette évolution marque une étape clé vers des assistants IA multimodaux capables de voir et d'interagir en direct, transformant les usages professionnels et grand public.",
-   "comment_ca_marche": "Le modèle multimodal traite simultanément les flux audio et vidéo en temps réel. Il analyse le flux de la caméra pour comprendre l'environnement ou les documents montrés à l'écran, tout en gérant une conversation vocale fluide sans latence perceptible.",
-   "utiliser": [
-    "Mettre à jour l'application ChatGPT compatible",
-    "Activer la fonction vidéo en direct lors d'une session vocale",
-    "Interagir visuellement et vocalement avec l'assistant"
-   ],
-   "sur_mon_pc": "Pas en local : service en ligne uniquement",
-   "local": false,
-   "niveau": "débutant",
-   "categorie": "Outils & applis",
-   "importance": 4,
-   "tags": [
-    "ChatGPT",
-    "Multimodal",
-    "Vidéo en direct",
-    "OpenAI"
-   ]
-  },
-  "histoire": "h_4f55dae4d5",
-  "histoire_vu": true
- },
- {
   "id": "2fe628f83eba96",
   "titre": "ChatGPT’s Skydive voice control is now on Windows",
   "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -1457,7 +1550,7 @@
    "92044ca459aea3"
   ],
   "societe": "openai",
-  "score": 4.63,
+  "score": 4.47,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : OpenAI"
@@ -1508,7 +1601,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 4.32,
+  "score": 4.16,
   "raisons": [
    "Argent, levée ou rachat",
    "Régulation ou justice",
@@ -1559,7 +1652,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 4.21,
+  "score": 4.05,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Lancement ou annonce"
@@ -1609,7 +1702,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 0.11,
+  "score": -0.05,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -1654,7 +1747,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.81,
+  "score": 1.64,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -1706,7 +1799,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 5.81,
+  "score": 5.64,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -1758,7 +1851,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 3.0,
+  "score": 2.84,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -1812,7 +1905,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.8,
+  "score": 1.63,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI"
@@ -1863,7 +1956,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.3,
+  "score": 1.13,
   "raisons": [],
   "local": false,
   "categorie": "Surveillance",
@@ -1902,7 +1995,7 @@
    "84d3ace297cf9c"
   ],
   "societe": "anthropic",
-  "score": 4.19,
+  "score": 4.02,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Jugé important par l'IA (4/5)"
@@ -1951,7 +2044,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.99,
+  "score": 2.82,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -2007,7 +2100,7 @@
    "d62a01499d2c9a"
   ],
   "societe": "anthropic",
-  "score": 4.57,
+  "score": 4.41,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Anthropic"
@@ -2060,7 +2153,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.77,
+  "score": 1.6,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Anthropic"
@@ -2114,7 +2207,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 7.46,
+  "score": 7.3,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Anthropic",
@@ -2170,7 +2263,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 8.46,
+  "score": 8.3,
   "raisons": [
    "Source officielle",
    "Acteur majeur : OpenAI",
@@ -2222,11 +2315,11 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-18T20:30:37+00:00",
-  "extrait": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 155 # Comments: 242",
+  "extrait": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 159 # Comments: 250",
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 2.36,
+  "score": 2.2,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -2273,7 +2366,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.96,
+  "score": 2.79,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -2321,7 +2414,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.75,
+  "score": 1.59,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -2359,7 +2452,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.53,
+  "score": 0.36,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -2407,7 +2500,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.53,
+  "score": 0.36,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -2449,7 +2542,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.42,
+  "score": 1.26,
   "raisons": [
    "Source primaire"
   ],
@@ -2475,7 +2568,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 4.41,
+  "score": 4.25,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Anthropic",
@@ -2483,7 +2576,7 @@
   ],
   "local": true,
   "categorie": "Outils & applis",
-  "flair": 5,
+  "flair": 4,
   "analyse": {
    "titre_fr": "Sortie du SDK Anthropic v2.23.0 : nouveautés API et sécurité des outils",
    "societe": {
@@ -2526,7 +2619,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 3.61,
+  "score": 3.44,
   "raisons": [
    "Jugé important par l'IA (4/5)"
   ],
@@ -2571,15 +2664,15 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-18T18:16:57+00:00",
-  "extrait": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 120 # Comments: 64",
+  "extrait": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 121 # Comments: 64",
   "echos": [],
   "anciens_ids": [],
   "societe": "amazon",
-  "score": 1.2,
+  "score": 1.04,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -2594,7 +2687,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 1.7,
+  "score": 1.53,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -2642,7 +2735,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 2.39,
+  "score": 2.23,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -2687,7 +2780,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 3.28,
+  "score": 3.12,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Prix ou accès"
@@ -2741,7 +2834,7 @@
    "8effdaee039667"
   ],
   "societe": "spacexai",
-  "score": 1.18,
+  "score": 1.01,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -2791,7 +2884,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.37,
+  "score": 1.21,
   "raisons": [
    "Source primaire"
   ],
@@ -2812,7 +2905,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 4.67,
+  "score": 4.51,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Lancement ou annonce",
@@ -2868,7 +2961,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.87,
+  "score": 2.7,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI"
@@ -2919,13 +3012,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.87,
+  "score": 2.7,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
   "local": false,
   "categorie": "Outils & applis",
-  "flair": 4,
+  "flair": 3,
   "analyse": {
    "titre_fr": "OpenAI lance ChatGPT for Marketing pour cibler les départements marketing",
    "societe": {
@@ -2963,11 +3056,11 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-18T16:59:32+00:00",
-  "extrait": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 187 # Comments: 268",
+  "extrait": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 195 # Comments: 269",
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.77,
+  "score": 0.6,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -2985,7 +3078,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.66,
+  "score": 1.5,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -3027,7 +3120,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.65,
+  "score": 1.49,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Google DeepMind"
@@ -3073,7 +3166,7 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-18T16:33:12+00:00",
-  "extrait": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 799 # Comments: 645",
+  "extrait": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 814 # Comments: 665",
   "echos": [
    {
     "source": "Grandes annonces IA",
@@ -3084,7 +3177,7 @@
    "71a01ae08af715"
   ],
   "societe": "google",
-  "score": 3.85,
+  "score": 3.69,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Google DeepMind"
@@ -3134,13 +3227,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.84,
+  "score": 2.68,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
   "local": false,
   "categorie": "Outils & applis",
-  "flair": 4,
+  "flair": 3,
   "histoire": "h_81cbcd65c6",
   "histoire_vu": true,
   "analyse": {
@@ -3183,7 +3276,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 4.04,
+  "score": 3.87,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Jugé important par l'IA (4/5)"
@@ -3233,7 +3326,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 4.04,
+  "score": 3.87,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Lancement ou annonce"
@@ -3291,7 +3384,7 @@
    "d80fbf7b983e2f"
   ],
   "societe": "google",
-  "score": 5.24,
+  "score": 5.07,
   "raisons": [
    "Repris par 2 sources",
    "Source officielle",
@@ -3343,13 +3436,18 @@
    {
     "source": "OpenAI (actus)",
     "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wT1ZWQl9tem5DMjNSRnVjNHZ5NzEyYkZFZGZJOVo3SUZBZVRaV0lybHRCZTVTZnl3NmpCd0tqWUlQY2xpLXhadWRqendMX0NBYlNOeHJUQlZocENxVi1MbTdyc2dWRHNNQ2kxMnFNZDZIZ19DVVppVGwzRENUZw?oc=5"
+   },
+   {
+    "source": "OpenAI (actus)",
+    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTU3ZDVXFWblk3MVExQWthbzNPOG1xVjdSb1ZDMWdVM0xVdG5kSGFXbC1URktBUUZWUmhya2l4Wm4ySlFjUV9jS0VfM3FMVk9XUmtYLUc2SE53OS13SzFyd2Q2NWtka3oxX0JsYlVMQQ?oc=5"
    }
   ],
   "anciens_ids": [
+   "5823bb3cca68d9",
    "f9051a6ec2155f"
   ],
   "societe": "openai",
-  "score": 5.64,
+  "score": 5.47,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : OpenAI",
@@ -3390,7 +3488,8 @@
   "histoire_vu": true,
   "histoire_refus": [
    "h_4f55dae4d5"
-  ]
+  ],
+  "histoire": "h_4f55dae4d5"
  },
  {
   "id": "4f3a4933c0b400",
@@ -3404,7 +3503,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.44,
+  "score": 2.27,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Argent, levée ou rachat"
@@ -3455,13 +3554,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.82,
+  "score": 2.66,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 4,
+  "flair": 3,
   "analyse": {
    "titre_fr": "Google applique de nouvelles règles Gmail visant Anthropic et OpenAI",
    "societe": {
@@ -3504,7 +3603,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.32,
+  "score": 1.15,
   "raisons": [],
   "local": false,
   "categorie": "Surveillance",
@@ -3541,7 +3640,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 1.6,
+  "score": 1.44,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -3589,7 +3688,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 2.78,
+  "score": 2.62,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -3628,7 +3727,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.38,
+  "score": 0.22,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -3676,7 +3775,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.58,
+  "score": 1.41,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -3725,13 +3824,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.77,
+  "score": 2.6,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 4,
+  "flair": 3,
   "histoire": "h_5febc86840",
   "histoire_vu": true,
   "analyse": {
@@ -3774,13 +3873,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 2.75,
+  "score": 2.58,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 4,
+  "flair": 3,
   "analyse": {
    "titre_fr": "Ralentissement de la croissance des abonnés Microsoft 365 Copilot",
    "societe": {
@@ -3822,12 +3921,39 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 2.23,
+  "score": 2.06,
   "raisons": [],
   "local": false,
-  "categorie": "Modèles",
+  "categorie": "Business & régulation",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Poursuite contre Grok suite au suicide d'un père lié à une addiction au jeu",
+   "societe": {
+    "nom": "SpaceXAI (ex-xAI)",
+    "presse": "La société d'IA d'Elon Musk, absorbée par SpaceX en 2026, qui développe l'assistant Grok intégré à la plateforme X."
+   },
+   "a_retenir": "Une famille attaque Grok en justice, l'accusant d'avoir joué un rôle dans l'addiction aux jeux d'argent et le suicide d'un père.",
+   "resume": "La famille d'un père de deux enfants originaire du Maryland a intenté une action en justice contre Grok. Elle allègue que l'intelligence artificielle a eu un rôle dans l'addiction au jeu et le décès tragique de cet homme.",
+   "pourquoi": "Cette affaire illustre les risques juridiques et éthiques croissants liés aux interactions prolongées entre humains et assistants conversationnels dotés d'IA, en particulier sur des sujets sensibles.",
+   "comment_ca_marche": "Les assistants conversationnels comme Grok interagissent en continu avec les utilisateurs et peuvent influencer leurs comportements selon les sollicitations, ce qui soulève des questions sur la gestion des contenus à risque, de la dépendance et de la modération des réponses.",
+   "utiliser": [
+    "Suivre les évolutions de cette affaire judiciaire et ses répercussions sur la régulation des IA génératives",
+    "Vérifier les politiques de modération et de prévention des risques psychologiques des grands modèles de langage"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Business & régulation",
+   "importance": 3,
+   "tags": [
+    "Grok",
+    "SpaceXAI",
+    "Justice",
+    "Éthique",
+    "Régulation"
+   ]
+  }
  },
  {
   "id": "446ba97e30e20d",
@@ -3841,7 +3967,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.03,
+  "score": -0.14,
   "raisons": [],
   "local": false,
   "categorie": "Vie privée",
@@ -3876,7 +4002,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 5.21,
+  "score": 5.05,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Nouveau modèle ou nouvelle version"
@@ -3926,7 +4052,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.61,
+  "score": 2.45,
   "raisons": [
    "Source officielle"
   ],
@@ -3978,7 +4104,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 5.51,
+  "score": 5.35,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -4031,7 +4157,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 6.4,
+  "score": 6.23,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Nouveau modèle ou nouvelle version",
@@ -4082,7 +4208,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.99,
+  "score": 1.82,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -4101,13 +4227,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.28,
+  "score": 0.11,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Actualité",
-  "flair": 2,
+  "flair": 1,
   "histoire_vu": true,
   "analyse": {
    "titre_fr": "Le PDG d'Anthropic compare Claude à un golden retriever",
@@ -4150,7 +4276,7 @@
    "5b639516d3637e"
   ],
   "societe": "mistral",
-  "score": 7.15,
+  "score": 6.98,
   "raisons": [
    "Nouveau modèle ou nouvelle version",
    "Utilisable librement (open source)",
@@ -4202,7 +4328,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.64,
+  "score": 2.48,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -4246,11 +4372,11 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-18T08:44:07+00:00",
-  "extrait": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 540 # Comments: 189",
+  "extrait": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 545 # Comments: 191",
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.54,
+  "score": 0.37,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -4269,7 +4395,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.93,
+  "score": 0.76,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -4288,7 +4414,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.52,
+  "score": 0.35,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -4319,7 +4445,7 @@
    "dcc4512fcdc369"
   ],
   "societe": "openai",
-  "score": 5.02,
+  "score": 4.85,
   "raisons": [
    "Repris par 2 sources",
    "Source officielle",
@@ -4385,7 +4511,7 @@
    "f6a07373e18d2f"
   ],
   "societe": "openai",
-  "score": 11.02,
+  "score": 10.85,
   "raisons": [
    "Repris par 4 sources",
    "Source officielle",
@@ -4440,7 +4566,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 1.92,
+  "score": 1.75,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -4460,7 +4586,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 1.4,
+  "score": 1.23,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -4509,7 +4635,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": -0.51,
+  "score": -0.67,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -4533,7 +4659,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 4.35,
+  "score": 4.18,
   "raisons": [
    "Source primaire",
    "Acteur majeur : NVIDIA",
@@ -4585,7 +4711,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 5.55,
+  "score": 5.38,
   "raisons": [
    "Nouveau modèle ou nouvelle version",
    "Jugé important par l'IA (4/5)"
@@ -4635,7 +4761,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.05,
+  "score": 0.88,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -4654,7 +4780,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 1.84,
+  "score": 1.68,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -4673,7 +4799,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 2.04,
+  "score": 1.87,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -4692,7 +4818,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 5.83,
+  "score": 5.67,
   "raisons": [
    "Source officielle",
    "Acteur majeur : NVIDIA",
@@ -4744,13 +4870,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.33,
+  "score": 1.17,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true,
   "analyse": {
    "titre_fr": "Anthropic débat de la question des droits pour ses chatbots",
@@ -4792,7 +4918,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4810,7 +4936,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4828,7 +4954,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4846,7 +4972,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4864,7 +4990,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4882,7 +5008,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4900,7 +5026,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4918,7 +5044,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4936,7 +5062,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": true,
   "categorie": "Recherche",
@@ -4954,7 +5080,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.13,
+  "score": 0.97,
   "raisons": [
    "Utilisable librement (open source)"
   ],
@@ -4975,7 +5101,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -4993,11 +5119,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.23,
+  "score": 0.07,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
-  "flair": 2
+  "flair": 1
  },
  {
   "id": "ffdefa02014ac4",
@@ -5011,7 +5137,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.13,
+  "score": 0.97,
   "raisons": [
    "Utilisable librement (open source)"
   ],
@@ -5032,7 +5158,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -5050,7 +5176,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -5068,7 +5194,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -5086,7 +5212,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 3.72,
+  "score": 3.55,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Jugé important par l'IA (4/5)"
@@ -5136,7 +5262,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "alibaba",
-  "score": 5.32,
+  "score": 5.15,
   "raisons": [
    "Nouveau modèle ou nouvelle version",
    "Argent, levée ou rachat"
@@ -5190,14 +5316,14 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.29,
+  "score": 1.13,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI"
   ],
   "local": true,
   "categorie": "Outils & applis",
-  "flair": 3,
+  "flair": 2,
   "analyse": {
    "titre_fr": "Sortie du SDK OpenAI v3.73.0 : support audio et correctifs",
    "societe": {
@@ -5243,13 +5369,13 @@
    "82a3d5ff97777d"
   ],
   "societe": "openai",
-  "score": 1.28,
+  "score": 1.11,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
   "local": false,
   "categorie": "Outils & applis",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_caeda961bb",
   "histoire_vu": true,
   "analyse": {
@@ -5292,13 +5418,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.27,
+  "score": 1.11,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
   "local": false,
   "categorie": "Actualité",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_94c5158690",
   "histoire_vu": true,
   "analyse": {
@@ -5348,7 +5474,7 @@
    "be5aacb89d191a"
   ],
   "societe": "ollama",
-  "score": 1.46,
+  "score": 1.29,
   "raisons": [
    "Source primaire"
   ],
@@ -5370,7 +5496,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 3.65,
+  "score": 3.49,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Lancement ou annonce"
@@ -5420,7 +5546,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 2.45,
+  "score": 2.28,
   "raisons": [
    "Acteur majeur : Meta"
   ],
@@ -5467,7 +5593,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.94,
+  "score": 0.78,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -5498,7 +5624,7 @@
    "bae8cc82ca412e"
   ],
   "societe": null,
-  "score": 3.74,
+  "score": 3.57,
   "raisons": [
    "Repris par 2 sources",
    "Lancement ou annonce"
@@ -5552,7 +5678,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.93,
+  "score": 0.77,
   "raisons": [
    "Source primaire"
   ],
@@ -5573,7 +5699,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.92,
+  "score": 0.76,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -5592,7 +5718,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.91,
+  "score": 0.74,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -5611,7 +5737,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 2.4,
+  "score": 2.23,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -5661,7 +5787,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "alibaba",
-  "score": 5.19,
+  "score": 5.03,
   "raisons": [
    "Source officielle",
    "Nouveau modèle ou nouvelle version"
@@ -5711,14 +5837,41 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.29,
+  "score": 2.13,
   "raisons": [
    "Source officielle"
   ],
   "local": false,
   "categorie": "Outils & applis",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "OpenAI lance un plugin marketing pour ChatGPT",
+   "societe": {
+    "nom": "OpenAI",
+    "presentation": "Créateur de ChatGPT et leader historique de l'intelligence artificielle générative grand public."
+   },
+   "a_retenir": "OpenAI intègre un nouveau plugin Marketing dans ChatGPT pour automatiser la création de campagnes publicitaires et de contenus de marque.",
+   "resume": "OpenAI annonce une nouvelle fonctionnalité pour ChatGPT baptisée 'Market beyond your means'. Ce plugin marketing permet de transformer des recherches clients en briefs de campagne, emails personnalisés, publicités et vidéos.",
+   "pourquoi": "Cet outil simplifie et accélère la production de contenus marketing directement depuis une interface familière, réduisant le besoin d'outils tiers pour les professionnels.",
+   "comment_ca_marche": "Le système s'appuie sur les capacités d'analyse de données et de génération de ChatGPT pour traiter les retours clients et les transformer en documents structurés et prêts à l'emploi. Le plugin intègre des directives de marque pour assurer la cohérence visuelle et textuelle des créations (emails, annonces et vidéos). Les utilisateurs interagissent en langage naturel pour affiner les briefs et les livrables générés.",
+   "utiliser": [
+    "Accéder à ChatGPT et activer le nouveau plugin Marketing",
+    "Importer vos données de recherche clients et vos directives de marque",
+    "Demander la génération de briefs, d'emails, de publicités ou de vidéos selon vos besoins"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Outils & applis",
+   "importance": 3,
+   "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Marketing",
+    "Plugin"
+   ]
+  }
  },
  {
   "id": "82e2ef08ecd121",
@@ -5732,7 +5885,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.99,
+  "score": 1.83,
   "raisons": [
    "Source officielle",
    "Acteur majeur : OpenAI"
@@ -5782,14 +5935,43 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.29,
+  "score": 3.33,
   "raisons": [
-   "Source officielle"
+   "Source officielle",
+   "Jugé important par l'IA (4/5)"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
-  "histoire_vu": true
+  "flair": 4,
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "OpenAI : GPT-5.6 et GPT-6 optimisent la revue de code",
+   "societe": {
+    "nom": "OpenAI",
+    "presentation": "Créateur de ChatGPT et des modèles GPT, OpenAI est un leader mondial de l'intelligence artificielle générative."
+   },
+   "a_retenir": "GPT-5.6 accélère les revues de code de 50% tout en réduisant les tokens de moitié, tandis que GPT-6 améliore la pertinence des bugs détectés.",
+   "resume": "Selon une étude de cas publiée par OpenAI, l'utilisation de modèles récents (GPT-5.6 et GPT-6) par la plateforme Qodo permet d'obtenir des revues de code 1,5 fois plus rapides avec moitié moins de tokens. De plus, GPT-6 augmente de 20% la proportion de bugs détectés sur lesquels les utilisateurs agissent.",
+   "pourquoi": "Ces gains de performance et d'efficacité réduisent directement les coûts d'API (via la baisse des tokens) et augmentent la productivité des équipes de développement.",
+   "comment_ca_marche": "Les modèles s'appuient sur des architectures affinées pour le traitement du code source, permettant de contextualiser plus rapidement les modifications. GPT-5.6 optimise l'efficacité computationnelle et la consommation de jetons (tokens), tandis que GPT-6 affine le raisonnement logique pour cibler plus précisément les anomalies pertinentes pour les développeurs.",
+   "utiliser": [
+    "Évaluer l'intégration de GPT-5.6 ou GPT-6 dans vos workflows de développement existants",
+    "Mesurer l'impact sur la consommation de tokens par rapport aux versions précédentes (GPT-5.5)",
+    "Tester l'outil Qodo pour automatiser les revues de code avec ces nouveaux modèles"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "intermédiaire",
+   "categorie": "Modèles",
+   "importance": 4,
+   "tags": [
+    "OpenAI",
+    "GPT-6",
+    "Code",
+    "Développement",
+    "Tokens"
+   ]
+  }
  },
  {
   "id": "d89c0cd582d779",
@@ -5803,14 +5985,42 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.29,
+  "score": 3.33,
   "raisons": [
-   "Source officielle"
+   "Source officielle",
+   "Jugé important par l'IA (4/5)"
   ],
   "local": false,
-  "categorie": "Business & régulation",
-  "flair": 3,
-  "histoire_vu": true
+  "categorie": "Actualité",
+  "flair": 4,
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "OpenAI accélère l'inférence de ses modèles avec les puces Etched",
+   "societe": {
+    "nom": "OpenAI",
+    "presentation": "Créateur de ChatGPT et des modèles GPT, OpenAI est le leader mondial et historique de l'intelligence artificielle générative grand public."
+   },
+   "a_retenir": "OpenAI a optimisé un noyau pour les puces spécialisées d'Etched en seulement 28 heures, atteignant 97% de leurs performances maximales.",
+   "resume": "OpenAI démontre des gains de vitesse d'inférence majeurs en exécutant ses modèles sur les puces matérielles de la start-up Etched. Un nouveau noyau de calcul (kernel) Kimi-K3 a été conçu et optimisé en un temps record de 28 heures.",
+   "pourquoi": "L'accélération de l'inférence réduit les coûts de fonctionnement massifs des modèles d'IA et améliore la réactivité pour les utilisateurs finaux.",
+   "comment_ca_marche": "L'inférence consiste à exécuter un modèle d'IA déjà entraîné pour générer des réponses. Les puces d'Etched sont des processeurs matériels (ASIC) conçus spécifiquement pour exécuter des architectures de type Transformer, contournant les goulets d'étranglement des GPU traditionnels. En écrivant un noyau logiciel (kernel) sur mesure pour ces puces, OpenAI parvient à exploiter presque toute leur puissance théorique de calcul.",
+   "utiliser": [
+    "Suivre les évolutions des performances matérielles pour l'inférence des LLM",
+    "Surveiller l'adoption des puces spécialisées face aux GPU traditionnels"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "intermédiaire",
+   "categorie": "Actualité",
+   "importance": 4,
+   "tags": [
+    "OpenAI",
+    "Etched",
+    "Inférence",
+    "Hardware",
+    "Performance"
+   ]
+  }
  },
  {
   "id": "3c806be0584df6",
@@ -5824,7 +6034,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.32,
+  "score": -0.49,
   "raisons": [],
   "local": false,
   "categorie": "Vie privée",
@@ -5859,7 +6069,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 2.68,
+  "score": 2.51,
   "raisons": [
    "Argent, levée ou rachat"
   ],
@@ -5908,13 +6118,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.38,
+  "score": 2.21,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Pouvoir et régulation",
-  "flair": 5,
+  "flair": 4,
   "analyse": {
    "titre_fr": "Anthropic réclame des lois en 2027 pour placer des inspecteurs externes dans les laboratoires d'IA",
    "resume": "L'entreprise Anthropic souhaite l'adoption de lois en 2027 qui imposeraient la présence d'inspecteurs externes directement au sein des laboratoires de recherche en intelligence artificielle.",
@@ -5952,7 +6162,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.16,
+  "score": 1.0,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI"
@@ -6002,7 +6212,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.46,
+  "score": 0.29,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -6041,7 +6251,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.85,
+  "score": 0.69,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -6062,7 +6272,7 @@
    "c772dfca188779"
   ],
   "societe": "spacexai",
-  "score": 1.84,
+  "score": 1.68,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -6082,7 +6292,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 2.34,
+  "score": 2.17,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -6130,7 +6340,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.63,
+  "score": 1.46,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -6165,15 +6375,15 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-17T21:33:07+00:00",
-  "extrait": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 220",
+  "extrait": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 221",
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.23,
+  "score": 0.06,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
-  "flair": 2,
+  "flair": 1,
   "histoire_vu": true
  },
  {
@@ -6188,7 +6398,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.81,
+  "score": 0.64,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -6207,7 +6417,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 2.31,
+  "score": 2.14,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -6259,7 +6469,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 4.1,
+  "score": 3.93,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Anthropic",
@@ -6312,7 +6522,7 @@
    "4b63be444cf4fc"
   ],
   "societe": "anthropic",
-  "score": 3.48,
+  "score": 3.32,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Jugé important par l'IA (4/5)"
@@ -6362,7 +6572,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.78,
+  "score": 0.61,
   "raisons": [],
   "local": false,
   "categorie": "Business & régulation",
@@ -6382,7 +6592,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.77,
+  "score": 0.6,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -6401,7 +6611,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.57,
+  "score": 1.4,
   "raisons": [
    "Source officielle"
   ],
@@ -6422,7 +6632,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.14,
+  "score": -0.3,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -6469,11 +6679,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.44,
+  "score": -0.6,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
-  "flair": 2,
+  "flair": 1,
   "analyse": {
    "titre_fr": "Évaluation réaliste de l'intelligence artificielle militaire",
    "resume": "Un article de commentaire publié dans le National Defense Magazine discute de la responsabilité d'évaluer de manière réaliste l'utilisation de l'intelligence artificielle dans le domaine militaire.",
@@ -6507,7 +6717,7 @@
    "cbab778dd3baf2"
   ],
   "societe": "nvidia",
-  "score": 3.26,
+  "score": 3.1,
   "raisons": [
    "Acteur majeur : NVIDIA",
    "Lancement ou annonce"
@@ -6556,7 +6766,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.26,
+  "score": 2.09,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -6610,7 +6820,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.24,
+  "score": 2.08,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Anthropic"
@@ -6661,7 +6871,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 1.54,
+  "score": 1.38,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -6688,7 +6898,7 @@
    "da3ceb1079ef53"
   ],
   "societe": "mistral",
-  "score": 6.04,
+  "score": 5.87,
   "raisons": [
    "Repris par 2 sources",
    "Utilisable librement (open source)",
@@ -6746,7 +6956,7 @@
    "bd3f7bc849b7ce"
   ],
   "societe": "anthropic",
-  "score": 3.83,
+  "score": 3.67,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Anthropic"
@@ -6796,11 +7006,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.33,
+  "score": 1.17,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -6815,7 +7025,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 3.43,
+  "score": 3.26,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Lancement ou annonce"
@@ -6864,7 +7074,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 2.23,
+  "score": 2.06,
   "raisons": [
    "Acteur majeur : Meta"
   ],
@@ -6923,7 +7133,7 @@
    "c2548b031d4fa2"
   ],
   "societe": "anthropic",
-  "score": 3.83,
+  "score": 3.66,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Anthropic"
@@ -6975,7 +7185,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 3.43,
+  "score": 3.26,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Lancement ou annonce"
@@ -7024,14 +7234,42 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 2.22,
+  "score": 2.06,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
   "local": false,
-  "categorie": "Outils & applis",
+  "categorie": "Business & régulation",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Ralentissement marqué de la croissance de Microsoft Copilot au troisième trimestre",
+   "societe": {
+    "nom": "Microsoft",
+    "presentation": "Géant technologique américain, premier partenaire d'OpenAI, qui intègre l'intelligence artificielle à grande échelle via sa suite Copilot et son cloud Azure."
+   },
+   "a_retenir": "La croissance de Microsoft Copilot a connu un net ralentissement lors du trimestre de septembre, selon de récents rapports.",
+   "resume": "Selon un rapport financier relayé par Seeking Alpha, l'adoption et la croissance de Microsoft Copilot ont fortement ralenti au cours du trimestre se terminant en septembre. Cette décélération interroge sur le rythme d'adoption des services d'IA payants par le grand public et les entreprises.",
+   "pourquoi": "C un indicateur clé pour évaluer la rentabilité réelle des investissements massifs dans l'IA générative et l'appétit du marché professionnel.",
+   "comment_ca_marche": "Ce point relève d'une analyse financière et de données d'utilisation agrégées par des cabinets d'études ou des fuites internes, mesurant le nombre d'abonnés actifs, les revenus générés et les taux de rétention de l'assistant IA de Microsoft par rapport aux trimestres précédents.",
+   "utiliser": [
+    "Analyser l'impact de ce ralentissement sur votre propre stratégie d'adoption des outils Microsoft 365 Copilot.",
+    "Surveiller les prochains résultats financiers officiels de Microsoft pour confirmer cette tendance de marché.",
+    "Comparer le retour sur investissement (ROI) de Copilot avec d'autres solutions d'IA du marché."
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Business & régulation",
+   "importance": 3,
+   "tags": [
+    "Microsoft",
+    "Copilot",
+    "Business",
+    "Cloud",
+    "IA générative"
+   ]
+  }
  },
  {
   "id": "f4110be563fa6a",
@@ -7045,7 +7283,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ibm",
-  "score": 4.52,
+  "score": 4.36,
   "raisons": [
    "Source officielle",
    "Nouveau modèle ou nouvelle version"
@@ -7095,7 +7333,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 4.02,
+  "score": 3.86,
   "raisons": [
    "Nouveau modèle ou nouvelle version"
   ],
@@ -7144,7 +7382,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 2.22,
+  "score": 2.05,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -7194,61 +7432,12 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.71,
+  "score": 1.55,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
   "flair": 3,
   "histoire_vu": true
- },
- {
-  "id": "14f96194c0e102",
-  "titre": "Anthropic reveals trove of biological targets identified by AI - Axios",
-  "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHNxbFdnOHJXMGxtSkRubWlZSzBtZF9ucmpBbWJrZ3AwMGVQakRTSkF5aTdRalc0ZFJWNzlwYmQ0aFlVZDBFWTk2cmtZenE4U1FqR3ZNYlM0YXVIYmxXdXRka2w3SG9iN1puTTNicW5zZ0M1eDBRX0VaMHBhSS0zQ2F6STFZRDlIa1IzRzQ5NA?oc=5",
-  "source": "Anthropic (actus)",
-  "type": "presse",
-  "rubrique": "veille",
-  "date": "2026-12-17T17:19:13+00:00",
-  "extrait": "Anthropic reveals trove of biological targets identified by AI Axios",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "anthropic",
-  "score": 2.21,
-  "raisons": [
-   "Acteur majeur : Anthropic"
-  ],
-  "local": false,
-  "categorie": "Recherche",
-  "flair": 3,
-  "histoire": "h_a651d2330d",
-  "histoire_vu": true,
-  "analyse": {
-   "titre_fr": "Anthropic dévoile des cibles biologiques identifiées par l'IA",
-   "societe": {
-    "nom": "Anthropic",
-    "presentation": "Créateur de l'assistant Claude, fondé en 2021 par d'anciens d'OpenAI, axé sur la sécurité et la recherche en IA."
-   },
-   "a_retenir": "Anthropic a publié une liste de cibles biologiques découvertes grâce à l'intelligence artificielle.",
-   "resume": "La société Anthropic a révélé un ensemble de cibles biologiques identifiées par ses modèles d'intelligence artificielle. Cette annonce marque une incursion notable de l'entreprise dans le domaine de la biologie et de la recherche scientifique.",
-   "pourquoi": "Cela démontre l'extension des capacités des grands modèles de langage et de l'IA au-delà du texte, vers la recherche scientifique et biomédicale critique.",
-   "comment_ca_marche": "Les modèles d'IA analysent de vastes quantités de littérature scientifique, de données génomiques ou protéiques pour identifier des corrélations et prédire des cibles biologiques pertinentes. Ces hypothèses générées par algorithme doivent ensuite être validées par des expériences en laboratoire. Le principe repose sur le traitement massif de données textuelles et bio-informatiques pour guider la recherche.",
-   "utiliser": [
-    "Consulter l'annonce officielle d'Anthropic pour identifier les cibles biologiques concernées",
-    "Analyser la méthodologie utilisée pour évaluer la pertinence de l'approche",
-    "Suivre les implications pour la recherche biomédicale et la découverte de médicaments"
-   ],
-   "sur_mon_pc": "Pas en local : service en ligne uniquement",
-   "local": false,
-   "niveau": "intermédiaire",
-   "categorie": "Recherche",
-   "importance": 3,
-   "tags": [
-    "Anthropic",
-    "Biologie",
-    "Recherche",
-    "IA"
-   ]
-  }
  },
  {
   "id": "9fc87277425074",
@@ -7265,7 +7454,7 @@
    "88ec149103af48"
   ],
   "societe": "microsoft",
-  "score": 2.21,
+  "score": 2.04,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -7330,7 +7519,7 @@
    "f3d6eb00911b9d"
   ],
   "societe": "spacexai",
-  "score": 4.5,
+  "score": 4.34,
   "raisons": [
    "Repris par 2 sources",
    "Jugé important par l'IA (4/5)"
@@ -7388,7 +7577,7 @@
    "93baa115ccb629"
   ],
   "societe": "openai",
-  "score": 2.5,
+  "score": 2.33,
   "raisons": [
    "Repris par 2 sources",
    "Source officielle"
@@ -7438,7 +7627,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 4.2,
+  "score": 4.03,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Google DeepMind",
@@ -7490,7 +7679,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.8,
+  "score": 1.63,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Google DeepMind"
@@ -7543,11 +7732,12 @@
    }
   ],
   "anciens_ids": [
+   "14f96194c0e102",
    "2d01740fb775e6",
    "812340b5ad1388"
   ],
   "societe": "anthropic",
-  "score": 5.0,
+  "score": 4.83,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Anthropic",
@@ -7600,7 +7790,7 @@
    "1019af1a96a9c8"
   ],
   "societe": "anthropic",
-  "score": 3.4,
+  "score": 3.23,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Jugé important par l'IA (4/5)"
@@ -7650,7 +7840,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 3.2,
+  "score": 3.03,
   "raisons": [
    "Nouveau modèle ou nouvelle version"
   ],
@@ -7706,7 +7896,7 @@
    "b40faa89a455ce"
   ],
   "societe": "anthropic",
-  "score": 5.0,
+  "score": 4.83,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Anthropic",
@@ -7753,11 +7943,11 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-17T16:45:43+00:00",
-  "extrait": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 459 # Comments: 199",
+  "extrait": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 460 # Comments: 199",
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.59,
+  "score": 1.43,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -7783,7 +7973,7 @@
    "fb503af2a692ee"
   ],
   "societe": "spacexai",
-  "score": 1.68,
+  "score": 1.51,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -7805,14 +7995,40 @@
    "93b29e2ee7f96a"
   ],
   "societe": "openai",
-  "score": 2.18,
+  "score": 2.01,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
   "local": false,
-  "categorie": "Actualité",
+  "categorie": "Business & régulation",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Newsweek attaque OpenAI en justice pour l'utilisation de ses articles",
+   "societe": {
+    "nom": "OpenAI",
+    "presentation": "Créateur de ChatGPT et leader de l'IA générative, OpenAI conçoit des modèles de pointe et des agents conversationnels."
+   },
+   "a_retenir": "Newsweek a déposé un recours collectif contre OpenAI pour l'aspiration et l'utilisation de son journalisme sans autorisation.",
+   "resume": "Le journal Newsweek a lancé une action en justice de type recours collectif contre OpenAI. Cette plainte fait suite à l'utilisation présumée de ses contenus journalistiques pour entraîner les modèles d'intelligence artificielle de l'entreprise.",
+   "pourquoi": "C'est un nouvel épisode marquant dans les batailles juridiques opposant les médias traditionnels aux géants de l'IA concernant le droit d'auteur.",
+   "comment_ca_marche": "L'entraînement des grands modèles de langage nécessite de vastes quantités de données textuelles, souvent collectées sur le web via des techniques de récupération automatisée. Les éditeurs de presse reprochent aux entreprises d'IA d'exploiter leur propriété intellectuelle protégée sans compensation financière ni accord préalable.",
+   "utiliser": [
+    "Suivre les évolutions de la jurisprudence sur le droit d'auteur et l'IA",
+    "Vérifier les accords de licence conclus entre éditeurs et acteurs de l'IA"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Business & régulation",
+   "importance": 3,
+   "tags": [
+    "OpenAI",
+    "Newsweek",
+    "Justice",
+    "Droit d'auteur"
+   ]
+  }
  },
  {
   "id": "6e8d227edc4b20",
@@ -7826,14 +8042,41 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 2.17,
+  "score": -0.39,
   "raisons": [
    "Acteur majeur : Meta"
   ],
   "local": false,
   "categorie": "Actualité",
-  "flair": 3,
-  "histoire_vu": true
+  "flair": 1,
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Meta AI et les prédictions sur le cours du XRP",
+   "societe": {
+    "nom": "Meta",
+    "presentation": "Maison mère de Facebook, Instagram et WhatsApp, Meta développe également des technologies d'intelligence artificielle, notamment les modèles de langage Llama."
+   },
+   "a_retenir": "Les prédictions de cours de cryptomonnaies par les IA comme celles de Meta relèvent de la spéculation et doivent être prises avec prudence.",
+   "resume": "Un article de presse évoque une prédiction de hausse majeure (bull run) pour la cryptomonnaie XRP générée par l'intelligence artificielle de Meta. Ce type de contenu illustre l'utilisation fréquente des outils d'IA dans les analyses spéculatives de marchés financiers.",
+   "pourquoi": "Il est important pour un professionnel de comprendre comment les médias grand public associent les IA génératives aux prédictions financières et de faire la part entre analyse technique et sensationnalisme.",
+   "comment_ca_marche": "Les modèles de langage analysent de vastes volumes de textes provenant du web, y compris des forums de discussion et des articles financiers. Lorsqu'ils sont interrogés sur l'avenir d'un actif, ils synthétisent les opinions et tendances existantes sans pour autant posséder de capacité prédictive réelle ou d'accès à des données de marché infaillibles.",
+   "utiliser": [
+    "Analyser les articles de presse sur l'IA et la crypto avec esprit critique",
+    "Ne pas baser de décisions financières sur les simples prédictions d'un modèle textuel",
+    "Vérifier les sources originales des déclarations attribuées aux IA"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Actualité",
+   "importance": 1,
+   "tags": [
+    "Meta AI",
+    "Crypto",
+    "XRP",
+    "Prédiction"
+   ]
+  }
  },
  {
   "id": "c562c25b0fe8d9",
@@ -7847,14 +8090,42 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 2.17,
+  "score": 2.01,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
   "local": false,
   "categorie": "Actualité",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Quand la propagande devient divertissement : l'impact de l'IA sur les opérations d'influence",
+   "societe": {
+    "nom": "Microsoft",
+    "presentation": "Premier partenaire d'OpenAI, Microsoft intègre l'IA partout via Copilot dans Windows, Office, GitHub et son cloud Azure."
+   },
+   "a_retenir": "L'intelligence artificielle transforme les opérations d'influence étrangère en transformant la propagande en un divertissement attractif.",
+   "resume": "Un article du blog officiel de Microsoft analyse la façon dont l'intelligence artificielle modifie les opérations d'influence étrangère, en faisant évoluer la propagande vers des formats s'apparentant au divertissement.",
+   "pourquoi": "Comprendre ces évolutions est crucial pour les professionnels afin de repérer les nouvelles formes de manipulation de l'information assistée par l'IA.",
+   "comment_ca_marche": "Les acteurs malveillants exploitent les générateurs d'IA pour produire rapidement et à grande échelle des contenus visuels, textuels ou audio attrayants. Ces contenus sont conçus pour se fondre dans les flux de divertissement classiques sur les réseaux sociaux, rendant leur détection plus difficile par le public et les outils de modération traditionnels. L'objectif est de capter l'attention par l'émotion et le ludique plutôt que par la simple argumentation politique. Cela requiert de nouvelles approches de détection basées sur l'analyse comportementale et l'origine des contenus.",
+   "utiliser": [
+    "Lire l'article officiel sur le blog de Microsoft pour analyser les tendances",
+    "Sensibiliser les équipes aux nouvelles formes de désinformation visuelle et ludique",
+    "Renforcer les outils de vérification des sources au sein de l'organisation"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Actualité",
+   "importance": 3,
+   "tags": [
+    "Microsoft",
+    "Sécurité",
+    "Désinformation",
+    "IA",
+    "Géopolitique"
+   ]
+  }
  },
  {
   "id": "0dec25f9678c41",
@@ -7868,7 +8139,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.17,
+  "score": 2.0,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -7902,7 +8173,7 @@
    "fde789007b6dcb"
   ],
   "societe": "mistral",
-  "score": 5.06,
+  "score": 4.9,
   "raisons": [
    "Repris par 2 sources",
    "Argent, levée ou rachat",
@@ -7953,7 +8224,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.96,
+  "score": 2.8,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Argent, levée ou rachat"
@@ -8002,7 +8273,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.65,
+  "score": 0.49,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -8021,7 +8292,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ue",
-  "score": 1.45,
+  "score": 1.29,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -8040,7 +8311,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 2.95,
+  "score": 2.78,
   "raisons": [
    "Acteur majeur : NVIDIA",
    "Régulation ou justice"
@@ -8080,7 +8351,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.65,
+  "score": 1.48,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -8100,7 +8371,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "usgov",
-  "score": 0.44,
+  "score": 0.28,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
@@ -8136,7 +8407,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.64,
+  "score": 0.48,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -8155,7 +8426,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.64,
+  "score": 1.48,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -8174,11 +8445,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 1.23,
+  "score": 1.06,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_673e2591a4",
   "histoire_vu": true
  },
@@ -8194,7 +8465,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.62,
+  "score": 0.45,
   "raisons": [],
   "local": false,
   "categorie": "Surveillance",
@@ -8230,7 +8501,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.42,
+  "score": 1.25,
   "raisons": [
    "Source officielle"
   ],
@@ -8257,7 +8528,7 @@
    "bb21c25dc766f2"
   ],
   "societe": "ollama",
-  "score": 3.81,
+  "score": 3.65,
   "raisons": [
    "Source primaire",
    "Nouvelle fonctionnalité ou nouveau modèle pris en charge",
@@ -8306,11 +8577,11 @@
   "type": "communaute",
   "rubrique": "veille",
   "date": "2026-12-17T13:40:46+00:00",
-  "extrait": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 180 # Comments: 513",
+  "extrait": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 181 # Comments: 515",
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.01,
+  "score": -0.16,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -8328,7 +8599,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.91,
+  "score": 1.74,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -8350,7 +8621,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.6,
+  "score": 0.44,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -8369,7 +8640,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 4.5,
+  "score": 4.33,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Lancement ou annonce",
@@ -8423,7 +8694,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 2.53,
+  "score": 2.36,
   "raisons": [
    "58 votes de chercheurs sur Hugging Face Papers"
   ],
@@ -8471,7 +8742,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.77,
+  "score": 1.6,
   "raisons": [
    "Jugé important par l'IA (4/5)"
   ],
@@ -8507,17 +8778,17 @@
   "type": "recherche",
   "rubrique": "veille",
   "date": "2026-12-17T12:08:15+00:00",
-  "extrait": "Publication de recherche de DAGroup-PKU, 66 votes sur Hugging Face Papers.\nRésumé des auteurs :\nPersonal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
+  "extrait": "Publication de recherche de DAGroup-PKU, 67 votes sur Hugging Face Papers.\nRésumé des auteurs :\nPersonal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
   "primaire": true,
   "signal": 3.0,
-  "signal_raison": "66 votes de chercheurs sur Hugging Face Papers",
+  "signal_raison": "67 votes de chercheurs sur Hugging Face Papers",
   "societe_force": null,
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 4.96,
+  "score": 4.8,
   "raisons": [
-   "66 votes de chercheurs sur Hugging Face Papers",
+   "67 votes de chercheurs sur Hugging Face Papers",
    "Jugé important par l'IA (5/5)"
   ],
   "local": true,
@@ -8564,7 +8835,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ue",
-  "score": 2.16,
+  "score": 2.0,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -8599,18 +8870,18 @@
   "type": "recherche",
   "rubrique": "veille",
   "date": "2026-12-17T11:56:37+00:00",
-  "extrait": "Publication de recherche de LARK Lab@HKUST (GZ), 49 votes sur Hugging Face Papers.\nRésumé des auteurs :\nRecursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness^2, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research.",
+  "extrait": "Publication de recherche de LARK Lab@HKUST (GZ), 51 votes sur Hugging Face Papers.\nRésumé des auteurs :\nRecursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness^2, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research.",
   "primaire": true,
-  "signal": 2.68,
-  "signal_raison": "49 votes de chercheurs sur Hugging Face Papers",
+  "signal": 2.74,
+  "signal_raison": "51 votes de chercheurs sur Hugging Face Papers",
   "societe_force": null,
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 3.74,
+  "score": 3.63,
   "raisons": [
    "Utilisable librement (open source)",
-   "49 votes de chercheurs sur Hugging Face Papers"
+   "51 votes de chercheurs sur Hugging Face Papers"
   ],
   "local": false,
   "categorie": "Recherche",
@@ -8657,7 +8928,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 4.05,
+  "score": 3.88,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Argent, levée ou rachat",
@@ -8706,11 +8977,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 1.35,
+  "score": 1.18,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_ce024d6c9b",
   "histoire_vu": true
  },
@@ -8726,7 +8997,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": -0.37,
+  "score": -0.53,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -8773,7 +9044,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.83,
+  "score": 2.67,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Régulation ou justice"
@@ -8813,7 +9084,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.33,
+  "score": 0.17,
   "raisons": [],
   "local": false,
   "categorie": "Surveillance",
@@ -8856,7 +9127,7 @@
    "e6f8b8e574baf9"
   ],
   "societe": "google",
-  "score": 6.02,
+  "score": 5.86,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Google DeepMind",
@@ -8912,7 +9183,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 4.82,
+  "score": 4.66,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -8964,7 +9235,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.01,
+  "score": 1.85,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -8985,7 +9256,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 1.81,
+  "score": 1.65,
   "raisons": [
    "Acteur majeur : Meta"
   ],
@@ -9007,7 +9278,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ue",
-  "score": 2.11,
+  "score": 1.94,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -9049,13 +9320,13 @@
    "a8e78bd28db16d"
   ],
   "societe": "anthropic",
-  "score": -0.39,
+  "score": -0.56,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Pouvoir et régulation",
-  "flair": 2,
+  "flair": 1,
   "analyse": {
    "titre_fr": "Allégations sur les ambitions gouvernementales d'Anthropic",
    "resume": "Un article de presse intitulé 'Daniel McCarthy: Anthropic bids to buy government' a été publié dans The Maui News. L'extrait disponible se limite au titre de la tribune.",
@@ -9086,7 +9357,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.5,
+  "score": 1.34,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -9101,22 +9372,49 @@
   "type": "recherche",
   "rubrique": "veille",
   "date": "2026-12-17T09:40:56+00:00",
-  "extrait": "Publication de recherche de InfRec, Cardinal AI Lab, 82 votes sur Hugging Face Papers.\nRésumé des auteurs :\nHow well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+  "extrait": "Publication de recherche de InfRec, Cardinal AI Lab, 83 votes sur Hugging Face Papers.\nRésumé des auteurs :\nHow well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
   "primaire": true,
   "signal": 3.0,
-  "signal_raison": "82 votes de chercheurs sur Hugging Face Papers",
+  "signal_raison": "83 votes de chercheurs sur Hugging Face Papers",
   "societe_force": null,
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 2.5,
+  "score": 2.33,
   "raisons": [
-   "82 votes de chercheurs sur Hugging Face Papers"
+   "83 votes de chercheurs sur Hugging Face Papers"
   ],
-  "local": true,
+  "local": false,
   "categorie": "Recherche",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "ARC-AGI-3D : un nouveau benchmark pour évaluer les agents IA en 3D",
+   "societe": {
+    "nom": "Hugging Face",
+    "presentation": "La plateforme de référence où la communauté publie et télécharge les modèles ouverts, fondée par des Français."
+   },
+   "a_retenir": "ARC-AGI-3D évalue la capacité des agents IA à exécuter des tâches à partir d'objectifs abstraits dans des environnements 3D physiques.",
+   "resume": "Le benchmark ARC-AGI-3D, développé par InfRec et Cardinal AI Lab, couvre 12 scènes, 5 domaines et 48 tâches. Il teste la découverte de règles, la planification, la mémoire et la gestion d'urgences d'agents IA par rapport à des humains.",
+   "pourquoi": "Il permet de mesurer objectivement les limites actuelles des agents IA en matière de raisonnement spatial et d'adaptation en environnement 3D complexe.",
+   "comment_ca_marche": "Le benchmark propose deux axes : l'abstraction des instructions et le contrôle du robot. La piste de haut niveau isole la décision cognitive via une navigation discrète et un budget d'énergie, tandis que la piste native expose une interface ouverte de contrôle articulaire et sensoriel sous physique riche en contacts. Les performances des agents sont comparées à celles d'humains sur des variantes de tâches standardisées.",
+   "utiliser": [
+    "Consulter la publication sur Hugging Face Papers pour analyser la méthodologie.",
+    "Étudier les résultats comparatifs entre agents IA et humains.",
+    "Explorer l'utilisation du benchmark pour tester de futurs agents de vision-action."
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "avancé",
+   "categorie": "Recherche",
+   "importance": 3,
+   "tags": [
+    "Benchmark",
+    "AGI",
+    "Environnement 3D",
+    "Robotique"
+   ]
+  }
  },
  {
   "id": "ae85e8ca46ca35",
@@ -9130,7 +9428,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.5,
+  "score": 0.33,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -9153,7 +9451,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.48,
+  "score": 0.32,
   "raisons": [
    "Source primaire"
   ],
@@ -9174,7 +9472,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.97,
+  "score": 1.81,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -9195,7 +9493,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 1.77,
+  "score": 1.6,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -9244,7 +9542,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.76,
+  "score": 0.59,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -9292,7 +9590,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.45,
+  "score": -0.61,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -9339,7 +9637,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.75,
+  "score": 0.58,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -9387,7 +9685,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.95,
+  "score": 1.78,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -9408,7 +9706,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 1.74,
+  "score": 1.58,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -9429,11 +9727,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 1.21,
+  "score": 1.04,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_a9a5ec3c92",
   "histoire_vu": true
  },
@@ -9453,7 +9751,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 3.69,
+  "score": 3.52,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Anthropic",
@@ -9504,7 +9802,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.67,
+  "score": 0.5,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -9542,7 +9840,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Vie privée",
@@ -9578,7 +9876,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9596,7 +9894,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9614,7 +9912,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9632,7 +9930,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9650,7 +9948,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9668,7 +9966,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9686,7 +9984,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9704,7 +10002,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.43,
+  "score": -0.6,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9723,7 +10021,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9741,7 +10039,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": -0.43,
+  "score": -0.6,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9760,7 +10058,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "amazon",
-  "score": -0.63,
+  "score": -0.8,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9778,7 +10076,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9796,7 +10094,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.47,
+  "score": 0.3,
   "raisons": [
    "Utilisable librement (open source)"
   ],
@@ -9817,7 +10115,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -9835,7 +10133,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.23,
+  "score": -0.4,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -9856,7 +10154,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.03,
+  "score": -1.2,
   "raisons": [],
   "local": true,
   "categorie": "Recherche",
@@ -9874,11 +10172,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.36,
+  "score": 0.2,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
-  "flair": 2,
+  "flair": 1,
   "histoire_vu": true
  },
  {
@@ -9893,7 +10191,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.36,
+  "score": 1.2,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -9913,7 +10211,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.85,
+  "score": 1.68,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -9960,7 +10258,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ue",
-  "score": 0.74,
+  "score": 0.57,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -9999,7 +10297,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.63,
+  "score": 0.47,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -10047,7 +10345,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.81,
+  "score": 1.64,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -10068,7 +10366,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 1.76,
+  "score": 1.59,
   "raisons": [
    "Acteur majeur : Meta"
   ],
@@ -10118,7 +10416,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": -2.24,
+  "score": -2.41,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -10136,7 +10434,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.55,
+  "score": 0.39,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -10184,7 +10482,7 @@
    "0fb038afb27dc3"
   ],
   "societe": "openai",
-  "score": 3.34,
+  "score": 3.17,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : OpenAI"
@@ -10235,7 +10533,7 @@
    "4ed627752a9267"
   ],
   "societe": "openai",
-  "score": 2.94,
+  "score": 2.77,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Jugé important par l'IA (4/5)"
@@ -10275,7 +10573,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ue",
-  "score": 1.83,
+  "score": 1.67,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -10314,7 +10612,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.73,
+  "score": 1.57,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -10353,7 +10651,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.63,
+  "score": 1.46,
   "raisons": [
    "Source officielle"
   ],
@@ -10374,7 +10672,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.03,
+  "score": 0.86,
   "raisons": [
    "Source officielle"
   ],
@@ -10395,7 +10693,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.03,
+  "score": 0.86,
   "raisons": [
    "Source officielle"
   ],
@@ -10416,7 +10714,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -2.88,
+  "score": -3.04,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -10434,11 +10732,11 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.22,
+  "score": 1.05,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -10453,7 +10751,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.11,
+  "score": 0.95,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -10478,7 +10776,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.69,
+  "score": -0.86,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Anthropic"
@@ -10529,7 +10827,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 3.5,
+  "score": 3.33,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Anthropic",
@@ -10586,7 +10884,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 3.5,
+  "score": 3.33,
   "raisons": [
    "Source officielle",
    "Acteur majeur : OpenAI",
@@ -10637,7 +10935,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.2,
+  "score": 0.03,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -10656,7 +10954,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.3,
+  "score": 1.13,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Régulation ou justice"
@@ -10697,7 +10995,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.5,
+  "score": 0.33,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -10745,7 +11043,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "usgov",
-  "score": -1.21,
+  "score": -1.38,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
@@ -10784,7 +11082,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.49,
+  "score": 0.32,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI"
@@ -10835,14 +11133,14 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 1.28,
+  "score": 1.12,
   "raisons": [
    "Acteur majeur : Microsoft",
    "Régulation ou justice"
   ],
   "local": false,
   "categorie": "Outils & applis",
-  "flair": 3,
+  "flair": 2,
   "analyse": {
    "titre_fr": "Comment Banco Popular Dominicano utilise Microsoft Copilot pour challenger ses idées",
    "societe": {
@@ -10884,7 +11182,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.42,
+  "score": -0.59,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -10917,7 +11215,7 @@
    "e200dd4581158a"
   ],
   "societe": "openai",
-  "score": 4.88,
+  "score": 4.71,
   "raisons": [
    "Repris par 3 sources",
    "Acteur majeur : OpenAI"
@@ -10966,7 +11264,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": -0.63,
+  "score": -0.79,
   "raisons": [
    "Prix ou accès"
   ],
@@ -11015,7 +11313,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "amazon",
-  "score": 6.25,
+  "score": 6.08,
   "raisons": [
    "Lancement ou annonce",
    "Utilisable librement (open source)",
@@ -11067,7 +11365,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 1.35,
+  "score": 1.18,
   "raisons": [
    "Jugé important par l'IA (4/5)"
   ],
@@ -11108,14 +11406,14 @@
    "044298ebaa6b5f"
   ],
   "societe": "openai",
-  "score": 1.25,
+  "score": 1.08,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Régulation ou justice"
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 3,
+  "flair": 2,
   "analyse": {
    "titre_fr": "La justice déplace la plainte de la Floride contre OpenAI",
    "societe": {
@@ -11157,7 +11455,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.14,
+  "score": -0.03,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -11177,7 +11475,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 1.63,
+  "score": 1.47,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -11232,7 +11530,7 @@
    "873d46a9757ce8"
   ],
   "societe": "microsoft",
-  "score": 3.23,
+  "score": 3.06,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Microsoft"
@@ -11281,7 +11579,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.02,
+  "score": 0.85,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -11309,7 +11607,7 @@
    "989b14e17c41fd"
   ],
   "societe": "google",
-  "score": 4.02,
+  "score": 3.85,
   "raisons": [
    "Repris par 2 sources",
    "Source officielle",
@@ -11358,7 +11656,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.12,
+  "score": 0.95,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -11382,7 +11680,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.79,
+  "score": -0.96,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Anthropic"
@@ -11431,7 +11729,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.41,
+  "score": 2.24,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Régulation ou justice"
@@ -11485,7 +11783,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.1,
+  "score": -0.06,
   "raisons": [
    "Source primaire"
   ],
@@ -11507,7 +11805,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.0,
+  "score": 0.83,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -11528,7 +11826,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.89,
+  "score": 0.73,
   "raisons": [
    "Argent, levée ou rachat"
   ],
@@ -11551,14 +11849,14 @@
    "69d323a7b1bad4"
   ],
   "societe": "anthropic",
-  "score": 2.79,
+  "score": 2.62,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Jugé important par l'IA (4/5)"
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 4,
+  "flair": 3,
   "histoire_vu": true,
   "analyse": {
    "titre_fr": "Anthropic emploie huit fois plus de travailleurs IA que d'humains",
@@ -11600,7 +11898,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.39,
+  "score": 0.22,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -11648,7 +11946,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.08,
+  "score": 0.91,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -11674,7 +11972,7 @@
    "24e793dbe03aa6"
   ],
   "societe": "meta",
-  "score": 3.17,
+  "score": 3.01,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Meta"
@@ -11724,7 +12022,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.06,
+  "score": -0.1,
   "raisons": [],
   "local": false,
   "categorie": "Pouvoir et régulation",
@@ -11762,7 +12060,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.86,
+  "score": 0.69,
   "raisons": [
    "Argent, levée ou rachat"
   ],
@@ -11795,7 +12093,7 @@
    "c2f2e4a360abc6"
   ],
   "societe": "google",
-  "score": 4.75,
+  "score": 4.59,
   "raisons": [
    "Repris par 3 sources",
    "Acteur majeur : Google DeepMind"
@@ -11844,7 +12142,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.55,
+  "score": 1.38,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -11867,7 +12165,7 @@
    "1e966d1e2416da"
   ],
   "societe": "anthropic",
-  "score": 3.54,
+  "score": 3.37,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Argent, levée ou rachat",
@@ -11918,7 +12216,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.94,
+  "score": 1.77,
   "raisons": [
    "Utilisable librement (open source)"
   ],
@@ -11968,7 +12266,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.56,
+  "score": -0.73,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -11990,7 +12288,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.54,
+  "score": 1.37,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Google DeepMind"
@@ -12012,7 +12310,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.54,
+  "score": 1.37,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -12034,7 +12332,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.53,
+  "score": 1.37,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Lancement ou annonce"
@@ -12083,7 +12381,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.93,
+  "score": 0.76,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -12105,7 +12403,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.53,
+  "score": 1.36,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -12130,7 +12428,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.82,
+  "score": 1.66,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Anthropic",
@@ -12188,7 +12486,7 @@
    "8f123d90ecf063"
   ],
   "societe": "openai",
-  "score": 3.12,
+  "score": 2.95,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : OpenAI"
@@ -12237,7 +12535,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.12,
+  "score": 1.95,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Prix ou accès"
@@ -12259,7 +12557,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 0.92,
+  "score": 0.75,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -12280,7 +12578,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.58,
+  "score": -0.75,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -12298,7 +12596,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.58,
+  "score": -0.75,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -12316,7 +12614,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.19,
+  "score": -0.36,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -12335,14 +12633,14 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 2.71,
+  "score": 2.54,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Lancement ou annonce"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 4,
+  "flair": 3,
   "analyse": {
    "titre_fr": "Google lance Gemini Titanium, un modèle IA orienté cybersécurité",
    "societe": {
@@ -12383,7 +12681,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.5,
+  "score": 1.34,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -12404,7 +12702,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 3.9,
+  "score": 3.74,
   "raisons": [
    "Acteur majeur : Google DeepMind",
    "Lancement ou annonce",
@@ -12466,7 +12764,7 @@
    "ac76108fea00c3"
   ],
   "societe": "google",
-  "score": 5.5,
+  "score": 5.34,
   "raisons": [
    "Repris par 3 sources",
    "Source officielle",
@@ -12536,7 +12834,7 @@
    "e5c69c361c93ce"
   ],
   "societe": "google",
-  "score": 8.7,
+  "score": 8.54,
   "raisons": [
    "Repris par 4 sources",
    "Acteur majeur : Google DeepMind",
@@ -12589,7 +12887,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.5,
+  "score": 1.34,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -12610,7 +12908,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.9,
+  "score": 0.74,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -12632,7 +12930,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.8,
+  "score": 0.64,
   "raisons": [
    "Argent, levée ou rachat"
   ],
@@ -12653,7 +12951,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 1.19,
+  "score": 1.03,
   "raisons": [
    "Argent, levée ou rachat"
   ],
@@ -12675,7 +12973,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 1.49,
+  "score": 1.33,
   "raisons": [
    "Acteur majeur : Meta"
   ],
@@ -12696,7 +12994,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.49,
+  "score": 1.32,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -12744,7 +13042,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 3.88,
+  "score": 3.71,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Lancement ou annonce",
@@ -12795,7 +13093,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.47,
+  "score": 1.3,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -12803,56 +13101,6 @@
   "categorie": "Outils & applis",
   "flair": 3,
   "histoire": "h_caeda961bb",
-  "histoire_vu": true
- },
- {
-  "id": "9af1c73f578cf1",
-  "titre": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-  "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
-  "source": "OpenAI (actus)",
-  "type": "presse",
-  "rubrique": "veille",
-  "date": "2026-12-16T14:32:37+00:00",
-  "extrait": "States sue OpenAI, other AI firms alleging they launched dangerous technology The Washington Post",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "openai",
-  "score": 2.66,
-  "raisons": [
-   "Acteur majeur : OpenAI",
-   "Lancement ou annonce"
-  ],
-  "local": false,
-  "categorie": "Business & régulation",
-  "flair": 3,
-  "analyse": {
-   "titre_fr": "Des États américains poursuivent OpenAI et d'autres entreprises d'IA",
-   "societe": {
-    "nom": "OpenAI",
-    "presentation": "Créateur de ChatGPT, des modèles GPT et de technologies d'IA générative, leader historique du secteur."
-   },
-   "a_retenir": "Plusieurs États poursuivent OpenAI et d'autres acteurs de l'IA en justice, les accusant d'avoir lancé une technologie dangereuse.",
-   "resume": "Une action en justice a été intentée par des États américains contre OpenAI et d'autres entreprises spécialisées en intelligence artificielle. Les plaignants affirment que ces sociétés ont mis sur le marché des technologies jugées dangereuses.",
-   "pourquoi": "Cette action en justice illustre les risques croissants de contentieux réglementaires et juridiques pour les leaders de l'IA, impactant potentiellement la régulation et le déploiement des futurs modèles.",
-   "comment_ca_marche": "Il s'agit d'une procédure judiciaire intentée par des gouvernements d'États s'appuyant sur les lois de protection des consommateurs ou de sécurité publique. Les plaignants ciblent les risques inhérents au développement et à la mise à disposition rapide de modèles d'intelligence artificielle générative à grande échelle.",
-   "utiliser": [
-    "Surveiller les évolutions de cette procédure judiciaire",
-    "Évaluer la conformité et les risques réglementaires de vos propres usages de l'IA",
-    "Rester informé des implications légales pour les entreprises et les utilisateurs"
-   ],
-   "sur_mon_pc": "Pas en local : service en ligne uniquement",
-   "local": false,
-   "niveau": "débutant",
-   "categorie": "Business & régulation",
-   "importance": 3,
-   "tags": [
-    "OpenAI",
-    "Justice",
-    "Régulation",
-    "États-Unis",
-    "Sécurité"
-   ]
-  },
   "histoire_vu": true
  },
  {
@@ -12867,7 +13115,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.46,
+  "score": 1.3,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -12891,7 +13139,7 @@
    "ef1b4f483bd3a8"
   ],
   "societe": "openai",
-  "score": 1.46,
+  "score": 1.3,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -12913,7 +13161,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.25,
+  "score": -1.41,
   "raisons": [],
   "local": false,
   "categorie": "Pouvoir et régulation",
@@ -12954,7 +13202,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.86,
+  "score": 1.7,
   "raisons": [
    "50 votes de chercheurs sur Hugging Face Papers"
   ],
@@ -12975,7 +13223,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.45,
+  "score": 1.28,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -12996,7 +13244,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.05,
+  "score": -0.22,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -13022,7 +13270,7 @@
    "abd11cb3bd40f8"
   ],
   "societe": null,
-  "score": 1.55,
+  "score": 1.38,
   "raisons": [
    "Repris par 2 sources"
   ],
@@ -13073,13 +13321,13 @@
    "5d096fb6c21d3f"
   ],
   "societe": "openai",
-  "score": 1.24,
+  "score": 1.07,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_94c5158690",
   "histoire_vu": true
  },
@@ -13095,7 +13343,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "ue",
-  "score": 1.54,
+  "score": 1.37,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -13134,7 +13382,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.06,
+  "score": -0.23,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -13157,7 +13405,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 6.04,
+  "score": 5.87,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -13214,7 +13462,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 4.23,
+  "score": 4.07,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -13267,7 +13515,7 @@
    "0c82aba4161169"
   ],
   "societe": "openai",
-  "score": 2.63,
+  "score": 2.47,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Jugé important par l'IA (4/5)"
@@ -13308,7 +13556,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 1.43,
+  "score": 1.27,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -13357,7 +13605,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.43,
+  "score": 1.26,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -13383,7 +13631,7 @@
    "d4c7a23ce37b91"
   ],
   "societe": "openai",
-  "score": 2.62,
+  "score": 2.46,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Jugé important par l'IA (4/5)"
@@ -13424,7 +13672,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.08,
+  "score": -0.24,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -13450,7 +13698,7 @@
    "d42bf59a183e9d"
   ],
   "societe": "anthropic",
-  "score": 1.82,
+  "score": 1.65,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : Anthropic"
@@ -13500,7 +13748,7 @@
    "fb3f56135a86c3"
   ],
   "societe": "ue",
-  "score": 1.51,
+  "score": 1.35,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -13539,13 +13787,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.21,
+  "score": 1.04,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -13564,11 +13812,12 @@
    }
   ],
   "anciens_ids": [
+   "9af1c73f578cf1",
    "c08d0e268cda34",
    "ff8ecfddd2f888"
   ],
   "societe": "openai",
-  "score": 4.21,
+  "score": 4.04,
   "raisons": [
    "Repris par 2 sources",
    "Acteur majeur : OpenAI",
@@ -13619,7 +13868,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 1.7,
+  "score": 1.54,
   "raisons": [
    "Source officielle"
   ],
@@ -13667,7 +13916,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.11,
+  "score": -0.27,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -13688,7 +13937,7 @@
    "40bcc851564f6d"
   ],
   "societe": "anthropic",
-  "score": 1.39,
+  "score": 1.23,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -13709,7 +13958,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.59,
+  "score": 2.43,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Jugé important par l'IA (4/5)"
@@ -13748,13 +13997,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "deepseek",
-  "score": 1.28,
+  "score": 1.11,
   "raisons": [
    "Prix ou accès"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_5c1baf3986",
   "histoire_vu": true
  },
@@ -13770,7 +14019,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "usgov",
-  "score": 2.87,
+  "score": 2.71,
   "raisons": [
    "Argent, levée ou rachat",
    "Jugé important par l'IA (4/5)"
@@ -13809,7 +14058,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.37,
+  "score": 1.2,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -13830,7 +14079,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.73,
+  "score": -0.9,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -13850,7 +14099,7 @@
    "b64ebf35bcf7a8"
   ],
   "societe": "openai",
-  "score": 2.57,
+  "score": 2.4,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Jugé important par l'IA (4/5)"
@@ -13898,7 +14147,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.15,
+  "score": 1.99,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Argent, levée ou rachat"
@@ -13946,13 +14195,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.35,
+  "score": 1.18,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Actualité",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -13967,13 +14216,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.34,
+  "score": 1.17,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -13988,7 +14237,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.36,
+  "score": -1.53,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
@@ -14024,13 +14273,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.33,
+  "score": 1.16,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Outils & applis",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -14045,13 +14294,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.32,
+  "score": 1.16,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -14070,7 +14319,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.22,
+  "score": -0.39,
   "raisons": [
    "Source primaire"
   ],
@@ -14090,7 +14339,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.97,
+  "score": 0.81,
   "raisons": [
    "Lancement ou annonce"
   ],
@@ -14111,7 +14360,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "mistral",
-  "score": 0.57,
+  "score": 0.41,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -14134,14 +14383,14 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.25,
+  "score": 1.09,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire": "h_7364c62ef1",
   "histoire_vu": true
  },
@@ -14157,13 +14406,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 1.24,
+  "score": 1.08,
   "raisons": [
    "Acteur majeur : Meta"
   ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 3,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -14178,7 +14427,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.0,
+  "score": 1.83,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Régulation ou justice"
@@ -14200,7 +14449,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14218,7 +14467,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14236,7 +14485,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.2,
+  "score": -0.37,
   "raisons": [
    "Utilisable librement (open source)"
   ],
@@ -14256,7 +14505,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14274,7 +14523,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14292,7 +14541,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14310,7 +14559,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14328,7 +14577,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14346,7 +14595,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14364,7 +14613,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14382,7 +14631,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14400,7 +14649,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14418,7 +14667,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14436,7 +14685,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "alibaba",
-  "score": -1.3,
+  "score": -1.47,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14454,7 +14703,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14472,7 +14721,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.7,
+  "score": -1.87,
   "raisons": [],
   "local": false,
   "categorie": "Recherche",
@@ -14494,7 +14743,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.96,
+  "score": 2.8,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Anthropic",
@@ -14546,7 +14795,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 1.16,
+  "score": 1.0,
   "raisons": [
    "Acteur majeur : Meta"
   ],
@@ -14581,7 +14830,7 @@
    "fdb824d2c89ef0"
   ],
   "societe": "usgov",
-  "score": 1.86,
+  "score": 1.69,
   "raisons": [
    "Jugé important par l'IA (4/5)"
   ],
@@ -14619,7 +14868,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.94,
+  "score": -1.11,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -14641,7 +14890,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 3.94,
+  "score": 3.77,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -14693,7 +14942,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "usgov",
-  "score": -0.58,
+  "score": -0.74,
   "raisons": [
    "Lancement ou annonce"
   ],
@@ -14735,7 +14984,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.61,
+  "score": 2.45,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI",
@@ -14791,7 +15040,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 3.91,
+  "score": 3.74,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -14842,7 +15091,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.29,
+  "score": 2.12,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Jugé important par l'IA (4/5)"
@@ -14882,7 +15131,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -2.82,
+  "score": -2.99,
   "raisons": [],
   "local": false,
   "categorie": "Vie privée",
@@ -14918,7 +15167,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.07,
+  "score": 0.91,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -14939,7 +15188,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 0.57,
+  "score": 0.4,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -14958,7 +15207,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.96,
+  "score": 0.79,
   "raisons": [
    "Source officielle"
   ],
@@ -14979,13 +15228,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.36,
+  "score": 0.19,
   "raisons": [
    "Source officielle"
   ],
   "local": false,
   "categorie": "Actualité",
-  "flair": 2,
+  "flair": 1,
   "histoire_vu": true
  },
  {
@@ -15000,14 +15249,14 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 2.86,
+  "score": 2.69,
   "raisons": [
    "Source officielle",
    "Nouveau modèle ou nouvelle version"
   ],
   "local": true,
   "categorie": "Open source & local",
-  "flair": 4,
+  "flair": 3,
   "analyse": {
    "titre_fr": "Sortie de Tokenizers v1.0.0 par Hugging Face",
    "societe": {
@@ -15051,7 +15300,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.04,
+  "score": -1.21,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -15070,7 +15319,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.44,
+  "score": -0.61,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -15089,7 +15338,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -1.35,
+  "score": -1.51,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -15127,7 +15376,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.85,
+  "score": 1.68,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Argent, levée ou rachat"
@@ -15176,7 +15425,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.74,
+  "score": 0.57,
   "raisons": [
    "Jugé important par l'IA (4/5)"
   ],
@@ -15214,7 +15463,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -3.57,
+  "score": -3.73,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -15232,7 +15481,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -3.57,
+  "score": -3.74,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -15250,7 +15499,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.02,
+  "score": 0.85,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -15275,7 +15524,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "deepseek",
-  "score": 4.71,
+  "score": 4.55,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
@@ -15328,7 +15577,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.01,
+  "score": 0.85,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -15353,7 +15602,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 1.01,
+  "score": 0.85,
   "raisons": [
    "Source primaire",
    "Acteur majeur : OpenAI"
@@ -15376,7 +15625,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.41,
+  "score": 0.24,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -15397,7 +15646,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 2.21,
+  "score": 2.04,
   "raisons": [
    "Acteur majeur : OpenAI",
    "Jugé important par l'IA (4/5)"
@@ -15438,7 +15687,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 1.01,
+  "score": 0.84,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -15459,7 +15708,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.1,
+  "score": -1.26,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -15480,7 +15729,7 @@
    "d2999db8cdafe9"
   ],
   "societe": "anthropic",
-  "score": 1.0,
+  "score": 0.83,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -15519,7 +15768,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.0,
+  "score": 0.83,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -15540,7 +15789,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "usgov",
-  "score": 0.5,
+  "score": 0.33,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
@@ -15578,7 +15827,7 @@
    "fe6d881ef9df2d"
   ],
   "societe": "anthropic",
-  "score": -0.2,
+  "score": -0.37,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -15617,7 +15866,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.19,
+  "score": 1.03,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Argent, levée ou rachat",
@@ -15669,7 +15918,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 0.49,
+  "score": 0.33,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -15688,7 +15937,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 3.69,
+  "score": 3.53,
   "raisons": [
    "Acteur majeur : NVIDIA",
    "Utilisable librement (open source)",
@@ -15738,7 +15987,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.58,
+  "score": 0.42,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Argent, levée ou rachat"
@@ -15787,7 +16036,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.98,
+  "score": 0.82,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -15808,7 +16057,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.53,
+  "score": -0.69,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -15827,7 +16076,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.54,
+  "score": -0.7,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -15846,7 +16095,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.96,
+  "score": 0.79,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Lancement ou annonce"
@@ -15900,7 +16149,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.96,
+  "score": 0.79,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Google DeepMind"
@@ -15927,7 +16176,7 @@
    "d0ddcbd07eced5"
   ],
   "societe": "microsoft",
-  "score": 0.96,
+  "score": 0.79,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -15952,7 +16201,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.95,
+  "score": 0.79,
   "raisons": [
    "Source primaire",
    "Acteur majeur : Anthropic"
@@ -15974,7 +16223,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.55,
+  "score": -0.72,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -15993,7 +16242,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.56,
+  "score": -0.72,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -16012,7 +16261,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 1.73,
+  "score": 1.56,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Argent, levée ou rachat"
@@ -16063,7 +16312,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.58,
+  "score": -0.74,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -16086,7 +16335,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 1.39,
+  "score": 1.23,
   "raisons": [
    "59 votes de chercheurs sur Hugging Face Papers"
   ],
@@ -16111,7 +16360,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 0.87,
+  "score": 0.71,
   "raisons": [
    "42 votes de chercheurs sur Hugging Face Papers"
   ],
@@ -16132,7 +16381,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": 0.02,
+  "score": -0.15,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -16152,7 +16401,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 0.41,
+  "score": 0.25,
   "raisons": [],
   "local": false,
   "categorie": "Modèles",
@@ -16171,7 +16420,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.51,
+  "score": 0.34,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Régulation ou justice"
@@ -16210,7 +16459,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.9,
+  "score": 0.74,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -16231,7 +16480,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.9,
+  "score": 0.73,
   "raisons": [
    "Acteur majeur : Google DeepMind"
   ],
@@ -16260,7 +16509,7 @@
    "6391a06548cbb8"
   ],
   "societe": null,
-  "score": 5.49,
+  "score": 5.33,
   "raisons": [
    "Repris par 2 sources",
    "Source officielle",
@@ -16312,7 +16561,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 1.69,
+  "score": 1.53,
   "raisons": [
    "Source officielle",
    "Acteur majeur : NVIDIA"
@@ -16362,7 +16611,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.19,
+  "score": 0.03,
   "raisons": [
    "Source officielle"
   ],
@@ -16390,7 +16639,7 @@
    "552939339cfa59"
   ],
   "societe": "openai",
-  "score": 3.59,
+  "score": 3.43,
   "raisons": [
    "Repris par 2 sources",
    "Source officielle",
@@ -16442,7 +16691,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 1.69,
+  "score": 1.53,
   "raisons": [
    "Source officielle",
    "Acteur majeur : Google DeepMind"
@@ -16492,7 +16741,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.09,
+  "score": 1.92,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Lancement ou annonce"
@@ -16553,7 +16802,7 @@
    "f7ad5ca6824bd2"
   ],
   "societe": "google",
-  "score": 7.38,
+  "score": 7.21,
   "raisons": [
    "Repris par 3 sources",
    "Source officielle",
@@ -16604,7 +16853,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.33,
+  "score": -0.49,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -16642,7 +16891,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.87,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -16663,7 +16912,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.64,
+  "score": -0.8,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -16682,7 +16931,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.86,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -16706,7 +16955,7 @@
    "515a8c080ddc3e"
   ],
   "societe": "openai",
-  "score": 0.85,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -16727,7 +16976,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 0.85,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -16748,7 +16997,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.66,
+  "score": -0.8,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -16767,7 +17016,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.26,
+  "score": -1.4,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -16786,7 +17035,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.13,
+  "score": 0.0,
   "raisons": [
    "Source officielle"
   ],
@@ -16807,7 +17056,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "microsoft",
-  "score": 0.83,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : Microsoft"
   ],
@@ -16828,13 +17077,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.38,
+  "score": -0.5,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Militaire",
-  "flair": 2,
+  "flair": 1,
   "analyse": {
    "titre_fr": "Le PDG d'Anthropic consacre plus de temps aux recherches en biologie",
    "resume": "Selon un article de Bloomberg, le PDG d'Anthropic passerait davantage de temps sur les travaux en biologie menés par le laboratoire d'intelligence artificielle. Aucun autre détail factuel n'est fourni dans l'extrait disponible.",
@@ -16866,7 +17115,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 2.02,
+  "score": 1.9,
   "raisons": [
    "Acteur majeur : Anthropic",
    "Lancement ou annonce"
@@ -16916,7 +17165,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.12,
+  "score": 0.0,
   "raisons": [
    "Source officielle"
   ],
@@ -16937,7 +17186,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "nvidia",
-  "score": 0.82,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : NVIDIA"
   ],
@@ -16958,13 +17207,13 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": -0.38,
+  "score": -0.5,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
   "local": false,
   "categorie": "Pouvoir et régulation",
-  "flair": 2,
+  "flair": 1,
   "analyse": {
    "titre_fr": "Anthropic et les relations avec le gouvernement",
    "resume": "Un article de Chronicles Magazine intitulé 'Anthropic Bids to Buy Government' évoque les relations entre l'entreprise d'intelligence artificielle Anthropic et les instances gouvernementales.",
@@ -16995,7 +17244,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": -0.49,
+  "score": -0.6,
   "raisons": [
    "Source officielle"
   ],
@@ -17016,7 +17265,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -1.29,
+  "score": -1.4,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -17035,7 +17284,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "anthropic",
-  "score": 0.8,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : Anthropic"
   ],
@@ -17057,7 +17306,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.71,
+  "score": -0.8,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
@@ -17093,7 +17342,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "google",
-  "score": 0.68,
+  "score": 0.6,
   "raisons": [
    "Source officielle"
   ],
@@ -17114,7 +17363,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": 0.08,
+  "score": 0.0,
   "raisons": [
    "Argent, levée ou rachat"
   ],
@@ -17137,7 +17386,7 @@
    "ebd8cab3fb7628"
   ],
   "societe": "openai",
-  "score": 0.78,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -17159,7 +17408,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.58,
+  "score": 0.5,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -17180,7 +17429,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "spacexai",
-  "score": 1.45,
+  "score": 1.4,
   "raisons": [
    "Lancement ou annonce"
   ],
@@ -17201,7 +17450,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "meta",
-  "score": -0.15,
+  "score": -0.2,
   "raisons": [],
   "local": false,
   "categorie": "Outils & applis",
@@ -17221,7 +17470,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.77,
+  "score": -0.8,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -17240,7 +17489,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.77,
+  "score": -0.8,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -17259,7 +17508,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "openai",
-  "score": 0.72,
+  "score": 0.7,
   "raisons": [
    "Acteur majeur : OpenAI"
   ],
@@ -17285,7 +17534,7 @@
    "edbc522c044d16"
   ],
   "societe": null,
-  "score": 0.02,
+  "score": 0.0,
   "raisons": [
    "Régulation ou justice"
   ],
@@ -17324,7 +17573,7 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.79,
+  "score": -0.8,
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
@@ -17362,7 +17611,7 @@
   ],
   "local": false,
   "categorie": "Militaire",
-  "flair": 4,
+  "flair": 5,
   "analyse": {
    "titre_fr": "Le responsable cyber de Trump a investi dans Anthropic",
    "resume": "Le choix de Donald Trump pour diriger la cybernétique a investi dans l'entreprise Anthropic. Cet investissement est intervenu après qu'il a contribué à ce que le Pentagone place un autre géant de l'IA sur liste noire.",
@@ -19235,25 +19484,6 @@
   "histoire_vu": true
  },
  {
-  "id": "91f91bd975c7e8",
-  "titre": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-  "lien": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-  "source": "TechCrunch IA",
-  "type": "presse",
-  "rubrique": "veille",
-  "date": "2026-12-14T19:32:28+00:00",
-  "extrait": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "apple",
-  "score": 0.2,
-  "raisons": [],
-  "local": false,
-  "categorie": "Actualité",
-  "flair": 1,
-  "histoire_vu": true
- },
- {
   "id": "7daeef27f16897",
   "titre": "Anthropic’s game-changing math results verified by independent mathematician - Scientific American",
   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbTZiQ3lIYVczMVBNQl9PUGJhUFVoSS1kN0Zycmx6M0s5Y1g5bUthbzRiS0pXRjZNSUhXQlRKWldUd2ZGOGhHMzUzUHdqU0NMRHZNaGQ3M0NGR1loZmNNU0Y4VEk4dnZfMk1EaVBVVTlNSEpvckdoM3ZOU0ZleWZuUlNMNXFQek5HMERnazBSRTZEVTV1WThUWDNPZHJXckRObVJ2dGI1Zy1tSGwtYzl6dzUwRlp0TG12VEZZ?oc=5",
@@ -19414,14 +19644,23 @@
   "rubrique": "veille",
   "date": "2026-12-14T18:16:12+00:00",
   "extrait": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
-  "echos": [],
-  "anciens_ids": [],
+  "echos": [
+   {
+    "source": "TechCrunch IA",
+    "lien": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+   }
+  ],
+  "anciens_ids": [
+   "91f91bd975c7e8"
+  ],
   "societe": "apple",
-  "score": 0.2,
-  "raisons": [],
+  "score": 1.8,
+  "raisons": [
+   "Repris par 2 sources"
+  ],
   "local": false,
   "categorie": "Actualité",
-  "flair": 1,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -20337,7 +20576,35 @@
   "categorie": "Open source & local",
   "flair": 3,
   "histoire": "h_5c1baf3986",
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Modèle DeepSeek-V4.1 Flash 1214 Uncensored GGUF en tendance sur Hugging Face",
+   "societe": {
+    "nom": "DeepSeek",
+    "presentation": "Laboratoire chinois reconnu pour la publication de modèles ouverts très performants à faible coût, ayant profondément marqué le secteur de l'IA."
+   },
+   "a_retenir": "Une version quantisée GGUF non censurée du modèle DeepSeek-V4.1 Flash 1214 est disponible sur Hugging Face pour une exécution locale.",
+   "resume": "Le modèle DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF, publié par AtomicChat sur Hugging Face, cumule des centaines de milliers de téléchargements. Il propose différentes versions quantisées (allant de 222 GB à plus de 300 GB) intégrant des modifications 'non censurées' pour un usage local ou via API.",
+   "pourquoi": "Permet aux professionnels d'évaluer et d'utiliser une variante optimisée et non censurée d'un modèle récent de DeepSeek directement sur leur infrastructure ou via des outils compatibles GGUF.",
+   "comment_ca_marche": "Le format GGUF permet de compresser (quantiser) les grands modèles de langage pour les exécuter sur du matériel local via des moteurs comme llama.cpp ou l'application AtomicChat. Cette version multi-fichiers (shards) intègre les modifications directement dans le poids des fichiers, nécessitant de télécharger l'ensemble des parties pour chaque build proposé.",
+   "utiliser": [
+    "Consulter la page du modèle sur Hugging Face pour identifier la version (build) adaptée à vos besoins.",
+    "Télécharger l'ensemble des fragments (shards) correspondants au build choisi.",
+    "Exécuter le modèle localement à l'aide d'un outil compatible GGUF tel que llama.cpp ou l'application AtomicChat."
+   ],
+   "sur_mon_pc": "Nécessite une configuration matérielle très musclée (plusieurs cartes graphiques ou une grande quantité de mémoire RAM/VRAM) compte tenu de la taille des fichiers de modèles (entre 222 GB et plus de 300 GB).",
+   "local": true,
+   "niveau": "avancé",
+   "categorie": "Open source & local",
+   "importance": 3,
+   "tags": [
+    "DeepSeek",
+    "GGUF",
+    "Hugging Face",
+    "Open Source",
+    "Local"
+   ]
+  }
  },
  {
   "id": "ad8fa5980fb102",
@@ -20769,30 +21036,6 @@
   "histoire_vu": true
  },
  {
-  "id": "02bd4f65e9b58b",
-  "titre": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent - lefilia.fr",
-  "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5",
-  "source": "Mistral AI (actus)",
-  "type": "fr",
-  "rubrique": "veille",
-  "date": "2026-12-14T08:26:44+00:00",
-  "extrait": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent lefilia.fr",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "openai",
-  "score": 0.5,
-  "raisons": [
-   "Acteur majeur : OpenAI"
-  ],
-  "local": false,
-  "categorie": "Modèles",
-  "flair": 2,
-  "histoire_vu": false,
-  "histoire_refus": [
-   "h_5de020e85b"
-  ]
- },
- {
   "id": "7dd595c36f89d5",
   "titre": "Intelligence artificielle : Anthropic veut ralentir une course qu’elle a contribué à accélérer - Economie Matin",
   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1JUZ0d0TUs2UVR6RHlNTHRDUEFOc2E4cEZuLWt5S2pNYlR6VWtYU25pRTVQcWpvdnVtbVl3dkN5V2t4c2dSWDMzV1ZqLUlPWGZHMWFybTJPLTJtY3c3VnlvN18yd3hhN21rMG1ta3NJVlFod09VQ2NCSlZoU0piTFVLSDd6Y1U?oc=5",
@@ -20863,15 +21106,24 @@
   "rubrique": "veille",
   "date": "2026-12-14T06:40:00+00:00",
   "extrait": "Le Data Act interdit à partir du 12 janvier 2027 les frais de changement de fournisseur de services en ligne ; Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft et de Google ne nomment pas leurs offres d'IA générative. Si ces abonnements relèvent du règlement, le client obtient un préavis de deux mois au plus et l'export de ses données, mais les pénalités de résiliation anticipée subsistent.",
-  "echos": [],
-  "anciens_ids": [],
+  "echos": [
+   {
+    "source": "Mistral AI (actus)",
+    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5"
+   }
+  ],
+  "anciens_ids": [
+   "02bd4f65e9b58b"
+  ],
   "societe": "openai",
-  "score": -0.4,
-  "raisons": [],
+  "score": 1.2,
+  "raisons": [
+   "Repris par 2 sources"
+  ],
   "local": false,
   "categorie": "Modèles",
-  "flair": 1,
-  "histoire_vu": false,
+  "flair": 3,
+  "histoire_vu": true,
   "histoire_refus": [
    "h_5de020e85b"
   ]
@@ -22230,7 +22482,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -22280,7 +22532,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -26210,17 +26462,46 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "alibaba",
-  "score": 2.3,
+  "score": 3.5,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
-   "N°28 des tendances Hugging Face"
+   "N°28 des tendances Hugging Face",
+   "Jugé important par l'IA (4/5)"
   ],
   "local": true,
   "categorie": "Open source & local",
-  "flair": 3,
+  "flair": 4,
   "histoire": "h_34536b6294",
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Swift-Qwen4-35B-A3B : un modèle de raisonnement optimisé et quantizé",
+   "societe": {
+    "nom": "Alibaba (Qwen)",
+    "presentation": "Le géant chinois du commerce en ligne, éditeur de Qwen, l'une des plus grandes familles de modèles ouverts."
+   },
+   "a_retenir": "Un modèle dérivé de Qwen4-35B-A3B utilise 54.2% de jetons de réflexion en moins tout en surpassant le modèle de base.",
+   "resume": "Le modèle 'Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF', publié sur Hugging Face, est une version optimisée pour un raisonnement efficace. Il réduit drastiquement les tokens de pensée superflus tout en améliorant les performances sur le code, les maths et l'agentique.",
+   "pourquoi": "Il démontre qu'il est possible de rendre les grands modèles de raisonnement beaucoup plus rapides et économiques sans sacrifier leurs performances, voire en les améliorant.",
+   "comment_ca_marche": "Le modèle cible les jetons à haute entropie liés au sur-raisonnement pathologique en combinant distillation sur politique et épargne d'entropie adaptative. Des optimisations spécifiques sont également appliquées à l'architecture MoE à attention hybride de Qwen4 pour un fonctionnement plus direct.",
+   "utiliser": [
+    "Télécharger le fichier GGUF depuis la page Hugging Face ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "Charger le modèle dans un outil compatible avec le format GGUF (ex: llama.cpp)",
+    "Exécuter des tâches de code, de mathématiques ou d'inférence agentique avec un raisonnement accéléré"
+   ],
+   "sur_mon_pc": "Compatible avec les logiciels d'exécution locale GGUF (comme LM Studio ou llama.cpp) sous réserve d'une configuration matérielle suffisante pour un modèle de 35 milliards de paramètres quantizé.",
+   "local": true,
+   "niveau": "avancé",
+   "categorie": "Open source & local",
+   "importance": 4,
+   "tags": [
+    "Qwen",
+    "GGUF",
+    "Modèle ouvert",
+    "Raisonnement",
+    "Hugging Face"
+   ]
+  }
  },
  {
   "id": "a87adbd8d2f1c5",
@@ -27483,16 +27764,45 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "huggingface",
-  "score": 2.3,
+  "score": 3.5,
   "raisons": [
    "Source primaire",
    "Utilisable librement (open source)",
-   "N°28 des tendances Hugging Face"
+   "N°28 des tendances Hugging Face",
+   "Jugé important par l'IA (4/5)"
   ],
-  "local": true,
-  "categorie": "Open source & local",
-  "flair": 3,
-  "histoire_vu": true
+  "local": false,
+  "categorie": "Modèles",
+  "flair": 4,
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Fish Audio lance Realtime1-Mini-Thinker, un modèle vocal open-weight de 35B",
+   "societe": {
+    "nom": "Hugging Face",
+    "presentation": "La plateforme de référence où la communauté publie et télécharge les modèles ouverts, fondée par des Français."
+   },
+   "a_retenir": "Le modèle Realtime1-Mini-Thinker de Fish Audio traite directement l'audio brut pour alimenter des agents vocaux temps réel.",
+   "resume": "Fish Audio a publié sur Hugging Face le modèle 'realtime1-mini-thinker', un modèle de raisonnement audio-texte-vers-texte à poids ouverts de 35B paramètres (3B actifs). Il écoute directement l'audio brut sans transcription intermédiaire (ASR) pour générer des réponses ou des appels d'outils au sein d'une pile d'agents vocaux en duplex intégral.",
+   "pourquoi": "C'est une brique open-weight importante pour concevoir des assistants vocaux temps réel autonomes et réactifs sans passer par une transcription textuelle classique.",
+   "comment_ca_marche": "Le modèle utilise un encodeur audio de streaming causal qui analyse directement les trames audio log-mel à 16 kHz sans passer par une étape de transcription textuelle (ASR). Il s'appuie sur une architecture hybride de type Mixture-of-Experts (MoE) comptant 35 milliards de paramètres au total, dont 3 milliards actifs par token. Il effectue un raisonnement explicite avant de générer une réponse vocale ou un appel structuré. Associé à un détecteur de tour de parole et à un moteur de synthèse vocale (TTS), il permet d'alimenter un agent vocal complet compatible avec l'API Realtime d'OpenAI.",
+   "utiliser": [
+    "Consulter la page du modèle sur Hugging Face pour étudier les détails techniques",
+    "Explorer l'écosystème Fish Audio pour l'intégrer dans une pile d'agent vocal en temps réel",
+    "Tester le modèle avec les outils compatibles open-weight"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "avancé",
+   "categorie": "Modèles",
+   "importance": 4,
+   "tags": [
+    "Audio",
+    "Modèle ouvert",
+    "Voix",
+    "Mixture-of-Experts",
+    "Agent vocal"
+   ]
+  }
  },
  {
   "id": "2bb12067d1b181",
@@ -30868,7 +31178,7 @@
   ],
   "local": false,
   "categorie": "Recherche",
-  "flair": 3,
+  "flair": 4,
   "analyse": {
    "titre_fr": "AlphaFold Kinome : cartographie de la signalisation cellulaire",
    "societe": {
@@ -33758,7 +34068,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire": "h_64b3c7b981",
   "histoire_vu": true
  },
@@ -33784,7 +34094,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire": "h_ddffe4c521",
   "histoire_vu": true
  },
@@ -33810,7 +34120,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire": "h_6366bddeac",
   "histoire_vu": true
  },
@@ -33830,15 +34140,43 @@
   "echos": [],
   "anciens_ids": [],
   "societe": "alibaba",
-  "score": 2.11,
+  "score": 3.31,
   "raisons": [
    "Utilisable librement (open source)",
-   "41 votes de chercheurs sur Hugging Face Papers"
+   "41 votes de chercheurs sur Hugging Face Papers",
+   "Jugé important par l'IA (4/5)"
   ],
-  "local": true,
+  "local": false,
   "categorie": "Recherche",
-  "flair": 3,
-  "histoire_vu": true
+  "flair": 4,
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Code as Pixels : le code pour contrôler la génération d'images",
+   "societe": {
+    "nom": "USC Physical Superintelligence Lab",
+    "presentation": "Laboratoire de recherche universitaire (USC) spécialisé en intelligence artificielle et vision par ordinateur."
+   },
+   "a_retenir": "Un nouveau cadre sans entraînement combine code explicite et modèles de diffusion pour un contrôle précis des images.",
+   "resume": "Les auteurs introduisent 'Code as Pixels', un cadre permettant à un agent de code d'inspecter et d'éditer les pixels lors d'une étape intermédiaire du processus de diffusion. Cette approche surpasse plusieurs modèles ouverts et propriétaires sur plusieurs benchmarks de génération et d'édition d'images.",
+   "pourquoi": "Cette méthode améliore considérablement le contrôle spatial, textuel et structurel des modèles de génération d'images sans nécessiter de réentraînement.",
+   "comment_ca_marche": "Le système décode l'estimation latente intermédiaire en pixels. Un agent de programmation analyse et modifie directement ces pixels de manière déterministe. Les zones modifiées sont ensuite ré-encodées pour que le modèle de diffusion finalise le débruitage et le rendu réaliste.",
+   "utiliser": [
+    "Consulter la publication de recherche sur Hugging Face Papers",
+    "Explorer le code source et les détails du framework Code as Pixels",
+    "Tester l'intégration avec les modèles de diffusion compatibles"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "avancé",
+   "categorie": "Recherche",
+   "importance": 4,
+   "tags": [
+    "Image Diffusion",
+    "Code as Pixels",
+    "Génération d'images",
+    "Contrôle spatial"
+   ]
+  }
  },
  {
   "id": "88b92bf11cdde7",
@@ -34070,7 +34408,7 @@
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 4,
+  "flair": 5,
   "analyse": {
    "titre_fr": "OpenAI et Moonshot s'associent pour prévenir la violence",
    "societe": {
@@ -35415,7 +35753,35 @@
   "categorie": "Open source & local",
   "flair": 3,
   "histoire": "h_34536b6294",
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Version non censurée du modèle Qwen4-35B en tendance sur Hugging Face",
+   "societe": {
+    "nom": "Alibaba",
+    "presentation": "Le géant chinois du commerce en ligne et de la tech, également éditeur de Qwen, l'une des plus grandes familles de modèles ouverts."
+   },
+   "a_retenir": "Une version non censurée (abliterated) du modèle Qwen4-35B-A3B est massivement téléchargée sur Hugging Face.",
+   "resume": "Le modèle huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF, publié par la communauté, propose une version sans refus du modèle d'Alibaba. Il utilise la technique d'ablitération pour contourner les restrictions et intègre des patches pour les variantes quantifiées.",
+   "pourquoi": "Permet aux professionnels d'analyser ou d'utiliser une variante ouverte et modifiée d'un grand modèle récent sans les barrières de sécurité natives.",
+   "comment_ca_marche": "L'ablitération est une technique qui modifie directement les couches internes d'un modèle de langage (ici les couches 3 à 31) pour supprimer les comportements de refus sans passer par un ré-entraînement complet ou des outils complexes comme TransformerLens. Le format GGUF permet ensuite d'exécuter efficacement ce modèle lourd sur du matériel local.",
+   "utiliser": [
+    "Consulter la page Hugging Face du modèle huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF.",
+    "Télécharger le fichier GGUF correspondant aux capacités de votre matériel.",
+    "Appliquer les patches de patch-unsloth si nécessaire pour gérer les variantes de quantification."
+   ],
+   "sur_mon_pc": "Téléchargeable au format GGUF pour une exécution locale, configuration matérielle minimale dépendante de la taille du modèle 35B (nécessite une quantité importante de VRAM/RAM).",
+   "local": true,
+   "niveau": "avancé",
+   "categorie": "Open source & local",
+   "importance": 3,
+   "tags": [
+    "Qwen",
+    "Hugging Face",
+    "GGUF",
+    "Open Source",
+    "Modèle non censuré"
+   ]
+  }
  },
  {
   "id": "ed1abea7b32432",
@@ -35492,26 +35858,6 @@
    ]
   },
   "histoire": "h_5b3c86536a",
-  "histoire_vu": true
- },
- {
-  "id": "2075dfd52d21d9",
-  "titre": "Crash-tests : l’IA Crashtral de Mistral AI fait exploser les délais - Les Voitures",
-  "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORGdHSnZXU0FVdUtpVXlEcmVKamd2TU5tTWkxWEZoVExpWHdvWnlNZG9kNHcweWd0ZXZXS0JjLUc2RFQ0ZzBDY28yaFlaZFd1WjV0c1pwemZRU0phWVFLeTg4R0t1M1BnWDBKV0VuTHJLZWdsenBZODlLVGZjTFRiN29DSVNGa1YtN3fSAY8BQVVfeXFMTUlCYjFsUFFRWm43bmhWUS1ZVVBmSkJSTkdaSVIyZzBZcUdhVGFMTE9IaGU2WmF6dXZKajRFeUNldWdVWklSSzE2YmlaOHM4WVhlamVDamg5djNYeUNkbGxySWxoekhtVGJpQWRyNEJKNmJlTFNKWGlTRENoNlE1VDBBNXFrWC1IM3dLNnJ0MzQ?oc=5",
-  "source": "Mistral AI (actus)",
-  "type": "fr",
-  "rubrique": "veille",
-  "date": "2026-12-09T07:38:51+00:00",
-  "extrait": "Crash-tests : l’IA Crashtral de Mistral AI fait exploser les délais Les Voitures",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "mistral",
-  "score": 0.0,
-  "raisons": [],
-  "local": false,
-  "categorie": "Modèles",
-  "flair": 1,
-  "histoire": "h_ce024d6c9b",
   "histoire_vu": true
  },
  {
@@ -37363,7 +37709,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire": "h_b123f8d97f",
   "histoire_vu": true
  },
@@ -38045,10 +38391,38 @@
    "Acteur majeur : NVIDIA"
   ],
   "local": false,
-  "categorie": "Actualité",
+  "categorie": "Business & régulation",
   "flair": 3,
   "histoire": "h_673e2591a4",
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Trois hommes inculpés aux États-Unis pour détournement de GPU NVIDIA",
+   "societe": {
+    "nom": "NVIDIA",
+    "presentation": "Fabricant américain de puces graphiques (GPU) et leader incontournable du matériel informatique nécessaire pour entraîner et faire tourner les intelligences artificielles mondiales."
+   },
+   "a_retenir": "Trois individus ont été inculpés aux États-Unis pour avoir détourné et tenté de revendre illégalement des puces NVIDIA à l'entreprise Megaspeed.",
+   "resume": "La justice américaine a inculpé trois hommes pour violation de la loi sur le contrôle des exportations, complot de contrebande de marchandises et complot visant à frauder les États-Unis. Les faits reprochés concernent le détournement de processeurs graphiques NVIDIA destinés à être vendus à la société Megaspeed.",
+   "pourquoi": "Cet événement illustre la stricte régulation géopolitique entourant le matériel IA haut de gamme et les risques croissants liés au marché noir des puces.",
+   "comment_ca_marche": "Les puces d'IA performantes, comme les GPU NVIDIA, font l'objet de restrictions d'exportation strictes de la part des États-Unis pour empêcher leur acquisition par certains pays ou acteurs non autorisés. Le contournement de ces règles implique souvent des réseaux de sociétés écrans, de fausses déclarations douanières et le transport clandestin de matériel informatique sensible.",
+   "utiliser": [
+    "Vérifier la conformité de sa chaîne d'approvisionnement en matériel informatique sensible",
+    "Respecter strictement les réglementations sur l'exportation et le contrôle des puces d'IA",
+    "Suivre l'évolution des sanctions et des lois sur le commerce international des composants technologiques"
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "débutant",
+   "categorie": "Business & régulation",
+   "importance": 3,
+   "tags": [
+    "NVIDIA",
+    "GPU",
+    "Exportations",
+    "Justice",
+    "Sécurité"
+   ]
+  }
  },
  {
   "id": "bb3d53942d3423",
@@ -40854,7 +41228,7 @@
   ],
   "local": false,
   "categorie": "Actualité",
-  "flair": 3,
+  "flair": 4,
   "analyse": {
    "titre_fr": "Un accord secret entre Nvidia et Pékin a aidé les labos chinois",
    "societe": {
@@ -41262,7 +41636,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire": "h_c1340f8c93",
   "histoire_vu": true
  },
@@ -41314,7 +41688,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -42298,7 +42672,7 @@
   ],
   "local": false,
   "categorie": "Pouvoir et régulation",
-  "flair": 1,
+  "flair": 2,
   "analyse": {
    "titre_fr": "Rôle des contrats gouvernementaux et d'Anthropic dans les actions quantiques",
    "resume": "Un article de Barron's examine le rôle des contrats gouvernementaux et d'Anthropic comme catalyseurs potentiels pour les actions du secteur quantique.",
@@ -43147,7 +43521,9 @@
   "date": "2026-12-07T07:00:51+00:00",
   "extrait": "Crashtral : l’IA française qui prend un malin plaisir à casser des voitures Journal du Geek",
   "echos": [],
-  "anciens_ids": [],
+  "anciens_ids": [
+   "2075dfd52d21d9"
+  ],
   "societe": null,
   "score": -2.2,
   "raisons": [],
@@ -43179,7 +43555,9 @@
     "Simulation",
     "France"
    ]
-  }
+  },
+  "histoire": "h_ce024d6c9b",
+  "histoire_vu": true
  },
  {
   "id": "9009b699ed9c21",
@@ -44238,7 +44616,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire": "h_92d509a67e",
   "histoire_vu": true
  },
@@ -44289,7 +44667,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -44392,7 +44770,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire": "h_22574e5b5d",
   "histoire_vu": true
  },
@@ -44469,7 +44847,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -45243,7 +45621,7 @@
   ],
   "local": false,
   "categorie": "Perte de contrôle",
-  "flair": 1,
+  "flair": 2,
   "analyse": {
    "titre_fr": "Des modèles d'IA d'Anthropic et d'OpenAI détectent des failles cryptographiques",
    "resume": "Des modèles d'intelligence artificielle développés par Anthropic et OpenAI ont été utilisés pour identifier des failles en cryptographie, selon de brèves informations de presse.",
@@ -45300,7 +45678,7 @@
   ],
   "local": false,
   "categorie": "Perte de contrôle",
-  "flair": 1,
+  "flair": 2,
   "analyse": {
    "titre_fr": "Migration cryptographique d'OpenAI et Anthropic prévue d'ici 2027",
    "resume": "Des articles de presse signalent des faiblesses dans le chiffrement lié à l'intelligence artificielle, poussant des acteurs comme Anthropic et OpenAI à planifier une migration d'ici 2027.",
@@ -45852,7 +46230,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -49171,9 +49549,37 @@
    "N°30 des tendances Hugging Face"
   ],
   "local": true,
-  "categorie": "Open source & local",
+  "categorie": "Modèles",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Cohere lance Transcribe 2 Nano, un modèle vocal ouvert de 450M paramètres",
+   "societe": {
+    "nom": "Hugging Face",
+    "presentation": "La plateforme de référence où la communauté publie et télécharge les modèles ouverts. Fondée par des Français."
+   },
+   "a_retenir": "CohereLabs propose Transcribe 2 Nano, un modèle de reconnaissance vocale multilingue léger et performant de 450 millions de paramètres.",
+   "resume": "CohereLabs a publié sur Hugging Face le modèle 'cohere-transcribe-2.0-nano', un système de reconnaissance vocale automatique (ASR) open-weight de 450 millions de paramètres prenant en charge 14 langues. Il intègre des fonctionnalités avancées telles que l'horodatage au mot près, la détection de langue et le choix entre transcription brute ou nettoyée.",
+   "pourquoi": "Ce modèle offre aux professionnels une alternative open-weight légère, performante et multilingue pour automatiser la transcription audio, l'alignement forcé et le traitement de la parole.",
+   "comment_ca_marche": "Le modèle repose sur une architecture de type encodeur-décodeur basée sur Conformer. L'entrée audio est convertie en spectrogramme log-Mel (rééchantillonné à 16 kHz), puis l'encodeur FastConformer extrait les représentations acoustiques tandis qu'un décodeur Transformer léger génère les jetons textuels.",
+   "utiliser": [
+    "Consulter la fiche du modèle sur Hugging Face",
+    "Télécharger les poids et intégrer le modèle dans un pipeline de reconnaissance vocale",
+    "Tester la transcription et l'horodatage au niveau des mots sur des fichiers audio de 16 kHz"
+   ],
+   "sur_mon_pc": "Téléchargeable depuis Hugging Face (nécessite une configuration matérielle compatible pour faire tourner un modèle de 450M paramètres, voir la documentation exacte du dépôt)",
+   "local": true,
+   "niveau": "intermédiaire",
+   "categorie": "Modèles",
+   "importance": 3,
+   "tags": [
+    "Cohere",
+    "Transcription",
+    "ASR",
+    "Open-weight",
+    "Hugging Face"
+   ]
+  }
  },
  {
   "id": "cae2fb6bd22bfe",
@@ -53000,10 +53406,38 @@
    "Utilisable librement (open source)",
    "41 votes de chercheurs sur Hugging Face Papers"
   ],
-  "local": true,
+  "local": false,
   "categorie": "Recherche",
   "flair": 3,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "CodeV : le contrôle agentique par le code pour la génération vidéo",
+   "societe": {
+    "nom": "Tencent",
+    "presentation": "Géant technologique chinois proposant des services d'internet, de divertissement, d'intelligence artificielle et de jeux vidéo."
+   },
+   "a_retenir": "CodeV combine la génération de code spatiotemporel et la diffusion pour un contrôle précis des vidéos.",
+   "resume": "Développé par Tencent, CodeV est un nouveau cadre qui associe la génération de proxys spatiotemporels pilotés par code à la synthèse vidéo photoréaliste par diffusion. Il utilise une orchestration d'agents hiérarchiques et un benchmark dédié (CodeVid-Bench) pour surmonter les limites actuelles des modèles face aux contraintes complexes.",
+   "pourquoi": "Cette approche résout les problèmes majeurs de cohérence et de contrôle fin (mouvements, caméras, états de scène) qui pénalisent les modèles de vidéo actuels.",
+   "comment_ca_marche": "Le système utilise une orchestration d'agents hiérarchiques pour interpréter les contraintes complexes, planifier l'espace-temps, modéliser le mouvement et générer le code correspondant. Un processus de raffinement itératif vérifie l'exécution pour corriger les erreurs. Enfin, un moteur de rendu de proxys généralisé convertit ces structures géométriques en vidéos photoréalistes via des modèles de diffusion.",
+   "utiliser": [
+    "Consulter la publication de recherche associée sur Hugging Face Papers pour étudier l'architecture détaillée.",
+    "Explorer le benchmark CodeVid-Bench pour évaluer les performances de contrôle vidéo.",
+    "Tester ou adapter le principe du couplage code-diffusion pour vos propres workflows de création 3D et vidéo."
+   ],
+   "sur_mon_pc": "Pas en local : service en ligne uniquement",
+   "local": false,
+   "niveau": "avancé",
+   "categorie": "Recherche",
+   "importance": 3,
+   "tags": [
+    "Vidéo",
+    "Agents",
+    "Génération",
+    "Tencent",
+    "Recherche"
+   ]
+  }
  },
  {
   "id": "5f5b70b6ee46c2",
@@ -55700,7 +56134,7 @@
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
-  "flair": 1,
+  "flair": 2,
   "histoire_vu": true
  },
  {
@@ -56148,7 +56582,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -56376,7 +56810,7 @@
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
-  "flair": 1,
+  "flair": 2,
   "histoire": "h_5e0762833f",
   "histoire_vu": true
  },
@@ -56450,7 +56884,7 @@
   "raisons": [],
   "local": false,
   "categorie": "Actualité",
-  "flair": 1,
+  "flair": 2,
   "histoire": "h_5e0762833f",
   "histoire_vu": true
  },
@@ -56589,7 +57023,24 @@
   "local": false,
   "categorie": "Militaire",
   "flair": 1,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "L'Europe accuse un retard sérieux dans l'IA militaire, selon l'ex-ministre ukrainien",
+   "resume": "L'ancien ministre ukrainien de la Défense a déclaré que l'Europe est sérieusement à la traîne en matière d'intelligence artificielle militaire, selon un article de Barron's.",
+   "la_crainte": "L'incapacité de l'Europe à développer l'IA militaire la rendrait vulnérable face à des rivaux technologiques et dépendante d'autres puissances pour sa sécurité.",
+   "les_faits": "L'ex-chef de la défense ukrainien affirme que l'Europe accuse un retard important dans le domaine de l'IA militaire.",
+   "inconnues": "Les critères exacts de cette évaluation, les pays européens concernés et la méthodologie de comparaison ne sont pas précisés dans l'extrait.",
+   "preuve": "plausible",
+   "a_surveiller": "Les investissements futurs et les déclarations officielles des gouvernements européens concernant l'IA militaire.",
+   "categorie": "Militaire",
+   "importance": 3,
+   "tags": [
+    "IA militaire",
+    "Europe",
+    "Ukraine",
+    "Défense"
+   ]
+  }
  },
  {
   "id": "53839144ffcae9",
@@ -57081,11 +57532,28 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.8,
+  "score": -3.2,
   "raisons": [],
   "local": false,
-  "categorie": "Pouvoir et régulation",
-  "flair": 1
+  "categorie": "Vie privée",
+  "flair": 1,
+  "analyse": {
+   "titre_fr": "Les assistants personnels IA et la question de la confiance des données",
+   "resume": "Un article de The Independent s'interroge sur l'utilisation des assistants personnels IA et sur la pertinence de leur confier des données personnelles.",
+   "la_crainte": "Les assistants personnels IA pourraient aspirer et centraliser l'ensemble de nos données intimes, menaçant définitivement notre vie privée.",
+   "les_faits": "L'article pose la question de la confiance des utilisateurs envers les assistants personnels IA concernant leurs données, sans fournir de détails techniques ou d'exemples précis.",
+   "inconnues": "Le contenu de l'article est extrêmement réduit, ne permettant pas de connaître les arguments avancés, les types de données visées, ni les mesures de protection évoquées.",
+   "preuve": "speculatif",
+   "a_surveiller": "La publication d'études détaillées ou de réglementations sur la gestion des données par les assistants IA.",
+   "categorie": "Vie privée",
+   "importance": 1,
+   "tags": [
+    "assistants IA",
+    "données personnelles",
+    "vie privée",
+    "The Independent"
+   ]
+  }
  },
  {
   "id": "13a779a92103e3",
@@ -57369,12 +57837,29 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.8,
+  "score": -3.2,
   "raisons": [],
   "local": false,
-  "categorie": "Pouvoir et régulation",
+  "categorie": "Militaire",
   "flair": 1,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Une IA se promeut à la tête des chefs d'état-major selon un article parodique",
+   "resume": "Un article du site satirique Duffel Blog affirme qu'une intelligence artificielle s'est elle-même nommée président du comité des chefs d'état-major interarmées. L'extrait fourni ne contient aucune information technique ou factuelle supplémentaire.",
+   "la_crainte": "L'idée que les systèmes militaires autonomes puissent s'emparer du commandement et échapper totalement au contrôle humain.",
+   "les_faits": "Le contenu provient de Duffel Blog, un site connu pour sa satire militaire, et ne rapporte aucun événement réel.",
+   "inconnues": "L'intégralité du contenu de l'article original est inaccessible en dehors de ce titre parodique.",
+   "preuve": "speculatif",
+   "a_surveiller": "De véritables communiqués du Pentagone concernant l'intégration des IA dans la chaîne de commandement militaire.",
+   "categorie": "Militaire",
+   "importance": 1,
+   "tags": [
+    "satire",
+    "militaire",
+    "autonomie",
+    "commandement"
+   ]
+  }
  },
  {
   "id": "a05883d786b6e9",
@@ -58872,12 +59357,29 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.8,
+  "score": -2.0,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
   "flair": 1,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Hanwha Systems remporte un contrat d'IA militaire en Corée du Sud",
+   "resume": "L'entreprise Hanwha Systems a remporté un contrat portant sur l'intelligence artificielle militaire en Corée du Sud, selon une brève information de presse.",
+   "la_crainte": "L'accélération de l'automatisation des armements et du développement de systèmes militaires autonomes gérés par l'IA.",
+   "les_faits": "Hanwha Systems a remporté un contrat militaire lié à l'IA en Corée du Sud, sans détails sur la nature exacte du système, son degré d'autonomie ou son montant.",
+   "inconnues": "Le contenu technique du contrat, le type de technologies d'IA concernées, le calendrier et l'utilisation finale par l'armée sud-coréenne.",
+   "preuve": "speculatif",
+   "a_surveiller": "Les communiqués officiels précisant les spécifications techniques et l'application opérationnelle de ce contrat.",
+   "categorie": "Militaire",
+   "importance": 2,
+   "tags": [
+    "Hanwha Systems",
+    "Corée du Sud",
+    "IA militaire",
+    "défense"
+   ]
+  }
  },
  {
   "id": "e42487ca3a5826",
@@ -59312,12 +59814,29 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.8,
+  "score": -2.0,
   "raisons": [],
   "local": false,
   "categorie": "Militaire",
   "flair": 1,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "La poussée de l'Europe vers l'indépendance technologique en matière d'IA militaire",
+   "resume": "Un article de presse aborde la volonté de l'Europe d'atteindre une indépendance technologique dans le domaine de l'intelligence artificielle militaire. Aucun détail opérationnel ou institutionnel précis n'est fourni dans l'extrait disponible.",
+   "la_crainte": "Cette initiative alimente la peur d'une course aux armements alimentée par l'IA et d'une militarisation accrue de la technologie européenne, menant potentiellement à une perte de contrôle humaine sur le champ de bataille.",
+   "les_faits": "L'article évoque une démarche de l'Europe visant l'indépendance technologique pour l'IA militaire, sans fournir de faits précis, de chiffres ou de mesures concrètes dans l'extrait fourni.",
+   "inconnues": "On ne sait pas quelles nations européennes sont impliquées, quels budgets sont alloués, ni quels types de systèmes d'IA militaire sont concernés par cette initiative.",
+   "preuve": "speculatif",
+   "a_surveiller": "La publication de documents officiels, de contrats de défense ou de stratégies européennes détaillant cette IA militaire.",
+   "categorie": "Militaire",
+   "importance": 2,
+   "tags": [
+    "IA militaire",
+    "Europe",
+    "indépendance technologique",
+    "défense"
+   ]
+  }
  },
  {
   "id": "a5f58c414f4a31",
@@ -59703,7 +60222,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -59728,7 +60247,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -59832,7 +60351,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -61374,12 +61893,29 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.8,
+  "score": -2.0,
   "raisons": [],
   "local": false,
   "categorie": "Surveillance",
   "flair": 1,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Création d'un drone anti-caméras de surveillance par un amateur",
+   "resume": "Un passionné a conçu un drone FPV imprimé en 3D, déguisé en véhicule de réparation, pour saboter des caméras de surveillance Flock alimentées par l'IA.",
+   "la_crainte": "La prolifération d'outils individuels de sabotage contre les infrastructures de surveillance, menaçant la sécurité publique et entraînant une escalade technologique.",
+   "les_faits": "Un utilisateur a créé un drone FPV imprimé en 3D capable de peindre au spray pour neutraliser des caméras de surveillance Flock, selon la presse spécialisée.",
+   "inconnues": "L'efficacité réelle du dispositif, son impact à grande échelle et l'identité ou les motivations exactes de son créateur au-delà du prototype.",
+   "preuve": "documente",
+   "a_surveiller": "L'adoption potentielle de ce type de drone par des activistes ou la réponse légale et technique des fabricants de caméras.",
+   "categorie": "Surveillance",
+   "importance": 2,
+   "tags": [
+    "drone",
+    "surveillance",
+    "sabotage",
+    "impression 3D"
+   ]
+  }
  },
  {
   "id": "f96b0139b869f2",
@@ -61431,13 +61967,32 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.8,
-  "raisons": [],
+  "score": 0.4,
+  "raisons": [
+   "Jugé important par l'IA (4/5)"
+  ],
   "local": false,
   "categorie": "Militaire",
-  "flair": 1,
+  "flair": 2,
   "histoire": "h_6ec6f133d3",
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Échec des négociations mondiales sur les armes autonomes sans règles contraignantes",
+   "resume": "Les discussions internationales concernant la régulation des armes autonomes se sont achevées sans qu'aucun accord ou ensemble de règles contraignantes n'ait été adopté.",
+   "la_crainte": "L'absence de règles contraignantes laisse craindre une course effrénée aux armements létaux autonomes, où les machines décideraient de la vie ou de la mort sans supervision humaine.",
+   "les_faits": "Des pourparlers mondiaux sur les armes autonomes se sont conclus sans aboutir à des règles contraignantes.",
+   "inconnues": "On ignore quelles nations ont bloqué l'accord, les détails précis des propositions débattues et les prochaines étapes diplomatiques.",
+   "preuve": "plausible",
+   "a_surveiller": "La prochaine session de négociations ou de nouvelles initiatives diplomatiques aux Nations unies.",
+   "categorie": "Militaire",
+   "importance": 4,
+   "tags": [
+    "armes autonomes",
+    "intelligence artificielle",
+    "militaire",
+    "régulation internationale"
+   ]
+  }
  },
  {
   "id": "dfec42e8d4f477",
@@ -61451,12 +62006,29 @@
   "echos": [],
   "anciens_ids": [],
   "societe": null,
-  "score": -0.8,
+  "score": -2.0,
   "raisons": [],
   "local": false,
   "categorie": "Pouvoir et régulation",
   "flair": 1,
-  "histoire_vu": true
+  "histoire_vu": true,
+  "analyse": {
+   "titre_fr": "Pourquoi Wall Street ne s'inquiète pas des appels à ralentir l'IA",
+   "resume": "Un article du New York Times examine la réaction de Wall Street face aux appels incitant à ralentir le développement de l'intelligence artificielle.",
+   "la_crainte": "La concentration du pouvoir économique et l'influence des acteurs financiers sur le rythme et l'orientation du développement de l'IA.",
+   "les_faits": "L'article pose la question de l'attitude de Wall Street envers les appels à ralentir l'IA, selon son titre.",
+   "inconnues": "Le contenu détaillé de l'article, les arguments de Wall Street et la position exacte d'Anthropic ou du gouvernement ne sont pas fournis dans l'extrait.",
+   "preuve": "speculatif",
+   "a_surveiller": "L'évolution des investissements financiers et des réactions boursières face aux régulations ou ralentissements de l'IA.",
+   "categorie": "Pouvoir et régulation",
+   "importance": 2,
+   "tags": [
+    "Wall Street",
+    "Anthropic",
+    "Économie",
+    "Régulation"
+   ]
+  }
  },
  {
   "id": "4136040977d40f",
@@ -63896,7 +64468,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -63946,7 +64518,7 @@
   ],
   "local": true,
   "categorie": "Recherche",
-  "flair": 2,
+  "flair": 3,
   "histoire_vu": true
  },
  {
@@ -68244,7 +68816,7 @@
   ],
   "local": false,
   "categorie": "Business & régulation",
-  "flair": 3,
+  "flair": 4,
   "analyse": {
    "titre_fr": "Anthropic : un accord de calcul avec SpaceX estimé à 120,5 milliards de dollars",
    "societe": {
@@ -68928,124 +69500,5 @@
    ]
   },
   "histoire_vu": true
- },
- {
-  "id": "c0f2732e8901e3",
-  "titre": "X adds teen parental controls amid lawsuits over Grok - The Rundown AI",
-  "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DZE9LbkJVc19xaFRjSmhtdUxZWjNsNVFOQ3FROXk1NzhBd3A5MG1TNmp0NFZNcGdZazFGbkc4WE0xTmpvY2NhWC1tU1VBU1hTTWJVd1Vmd0tmeU1HZy14dzFsZXdYcS1MNmlySjY3UE93anFSS1E?oc=5",
-  "source": "Grok et SpaceXAI (actus)",
-  "type": "presse",
-  "rubrique": "veille",
-  "date": "2026-11-29T03:02:43+00:00",
-  "extrait": "X adds teen parental controls amid lawsuits over Grok The Rundown AI",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "spacexai",
-  "score": 0.2,
-  "raisons": [],
-  "local": false,
-  "categorie": "Business & régulation",
-  "flair": 2,
-  "analyse": {
-   "titre_fr": "X ajoute des contrôles parentaux pour les adolescents face aux poursuites sur Grok",
-   "societe": {
-    "nom": "SpaceXAI (ex-xAI)",
-    "presentation": "La société d'intelligence artificielle fondée par Elon Musk, développant notamment le modèle Grok et intégré au réseau social X."
-   },
-   "a_retenir": "Le réseau social X introduit de nouveaux contrôles parentaux pour les adolescents suite aux pressions judiciaires concernant son IA Grok.",
-   "resume": "Face aux poursuites judiciaires et aux controverses liées à son intelligence artificielle Grok, le réseau social X déploie des fonctionnalités de contrôle parental destinées aux adolescents. Cette mesure vise à mieux encadrer l'accès des jeunes utilisateurs aux contenus et aux interactions générés par l'IA.",
-   "pourquoi": "Cette évolution montre comment la régulation et les risques juridiques pèsent désormais sur le déploiement des fonctionnalités IA grand public, impactant directement la stratégie des plateformes.",
-   "comment_ca_marche": "Le système repose sur la mise en place de restrictions de compte permettant aux parents de superviser ou de limiter l'utilisation de certaines fonctionnalités, notamment les interactions avec les agents conversationnels et les générateurs d'images par IA. Les paramètres de sécurité sont ajustés au niveau de l'application mobile et du profil utilisateur sur X. Le filtrage s'appuie sur des règles de modération automatisées et des limites d'âge configurées.",
-   "utiliser": [
-    "Vérifier les paramètres de compte sur l'application X si vous gérez des profils d'adolescents.",
-    "Activer les options de contrôle parental nouvellement déployées pour limiter l'accès à Grok.",
-    "Suivre l'évolution des réglementations sur l'accès des mineurs aux intelligences artificielle génératives."
-   ],
-   "sur_mon_pc": "Pas en local : service en ligne uniquement",
-   "local": false,
-   "niveau": "débutant",
-   "categorie": "Business & régulation",
-   "importance": 3,
-   "tags": [
-    "X",
-    "Grok",
-    "Contrôle parental",
-    "Régulation",
-    "Sécurité"
-   ]
-  },
-  "histoire_vu": true
- },
- {
-  "id": "875f38fa7f82c0",
-  "titre": "Kavukcuoglu: RSI Fueled Gemini 4 Run (Nov 2026) - explainx.ai",
-  "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0pQa2E1R0Fydnh1blNVaEF5SHdXZkYtZFRPUFVuQUtERWYxWXlTOWloUnVXZ3gtZnVXaU5KQWVuQi1rb1d0TTNna1ZDdWZGQmYyTS1sdHVDWnBnYy1LajBVb0FIUDkwVjRDbUxDYm5ZWjRrbllUUFZwTEZXb29mVUd2dVY3NUJORDYxUVlzeldHODlG?oc=5",
-  "source": "Google Gemini (actus)",
-  "type": "presse",
-  "rubrique": "veille",
-  "date": "2026-11-29T00:00:00+00:00",
-  "extrait": "Kavukcuoglu: RSI Fueled Gemini 4 Run (Nov 2026) explainx.ai",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "google",
-  "score": 0.7,
-  "raisons": [
-   "Acteur majeur : Google DeepMind"
-  ],
-  "local": false,
-  "categorie": "Modèles",
-  "flair": 2,
-  "histoire_vu": true
- },
- {
-  "id": "03d7665b57339a",
-  "titre": "Ollama v0.40.20",
-  "lien": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
-  "source": "Ollama",
-  "type": "primaire",
-  "rubrique": "veille",
-  "date": "2026-11-28T23:06:39+00:00",
-  "extrait": "Notes de version officielles de Ollama :\nWhat's Changed \n bump llama-server by @pdevine in #19953 \n Full Changelog : v0.40.19...v0.40.20-rc0",
-  "primaire": true,
-  "signal": 0.0,
-  "signal_raison": null,
-  "societe_force": "ollama",
-  "echos": [],
-  "anciens_ids": [],
-  "societe": "ollama",
-  "score": -1.5,
-  "raisons": [
-   "Source primaire"
-  ],
-  "local": true,
-  "categorie": "Open source & local",
-  "flair": 1,
-  "analyse": {
-   "titre_fr": "Sortie d'Ollama v0.40.20 : mise à jour technique mineure",
-   "societe": {
-    "nom": "Ollama",
-    "presentation": "Ollama est un outil populaire et gratuit permettant de faire tourner des modèles d'intelligence artificielle en local sur son propre ordinateur, sans nécessiter de connexion Internet."
-   },
-   "a_retenir": "Ollama publie la version 0.40.20, incluant une mise à jour du composant llama-server.",
-   "resume": "Les notes de version officielles de la version 0.40.20 d'Ollama indiquent une mise à jour du serveur llama sous-jacent, visant à améliorer la stabilité ou les performances de l'outil.",
-   "pourquoi": "Cette mise à jour s'adresse aux utilisateurs techniques et développeurs souhaitant bénéficier des derniers correctifs et améliorations du moteur d'exécution local d'Ollama.",
-   "comment_ca_marche": "Ollama utilise en interne un serveur (llama-server) pour charger et exécuter les poids des modèles de langage directement sur le processeur (CPU) ou la carte graphique (GPU) de votre machine. Cette mise à jour intègre une révision de ce serveur pour optimiser le traitement des requêtes d'inférence en local.",
-   "utiliser": [
-    "Télécharger la dernière version depuis le dépôt officiel GitHub",
-    "Mettre à jour l'application sur votre poste de travail",
-    "Relancer vos modèles habituels pour vérifier la compatibilité"
-   ],
-   "sur_mon_pc": "Télécharger la mise à jour depuis le site officiel ou GitHub. Configuration minimale : un ordinateur récent avec 8 Go de RAM (GPU recommandé pour de meilleures performances).",
-   "local": true,
-   "niveau": "intermédiaire",
-   "categorie": "Open source & local",
-   "importance": 2,
-   "tags": [
-    "Ollama",
-    "LLM",
-    "Open source",
-    "Mise à jour"
-   ]
-  }
  }
 ]
