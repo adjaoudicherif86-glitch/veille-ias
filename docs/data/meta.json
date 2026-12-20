@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T20:04:36.592255+00:00",
+ "maj": "2026-12-20T23:33:56.433629+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2092,
- "analyses": 986,
+ "total": 2094,
+ "analyses": 1001,
  "brief": {
-  "titre": "Gemini gratuit, percées mathématiques et nouveaux modèles agents",
-  "texte": "Google démocratise l'accès à une IA de pointe équivalente à Claude Opus 5.5 gratuitement sur Gemini tout en annonçant Gemini Helium pour accélérer les flux. En parallèle, OpenAI franchit une nouvelle étape en mathématiques et Mistral AI muscle son offre agents avec Mistral 5 Nano et Flash ainsi qu'un modèle de physique. Du côté d'Anthropic, l'actualité est marquée par un bond boursier et un nouveau langage pour vérifier le code généré. Enfin, l'écosystème open source continue d'innover avec Unsloth et l'agent Hermes, offrant de sérieuses alternatives face aux géants.",
+  "titre": "Journée bouillonnante : nouveaux modèles, langages IA et failles de sécurité",
+  "texte": "L'écosystème IA est en plein bouillonnement avec l'arrivée de modèles majeurs comme le Gemini gratuit équivalent à Claude Opus 5.5, et les nouvelles versions légères Mistral 5 Nano et Flash taillées pour les agents. Anthropic innove sur tous les fronts en lançant Rattle, un langage de programmation dédié au code généré par l'IA, tout en préparant son entrée remarquée au Nasdaq-100. Côté recherche, OpenAI franchit une nouvelle étape en mathématiques tandis que Google DeepMind dévoile Gemini Helium pour accélérer les flux. Néanmoins, la prudence reste de mise suite aux alertes de Microsoft sur les cyberattaques et à une fuite de données en direct sur les chats Gemini.",
   "a_tester": [
-   "Tester la nouvelle version gratuite de Gemini équivalente à Claude Opus 5.5",
-   "Explorer les nouveaux modèles Mistral 5 Nano et Flash pour vos agents",
-   "Expérimenter l'intégration d'Unsloth avec Meta Muse Glimmer 1.5"
+   "Tester les nouveaux modèles Mistral 5 Nano et Flash pour vos agents conversationnels",
+   "Explorer le nouveau langage Rattle d'Anthropic pour sécuriser et vérifier le code généré",
+   "Vérifier la configuration de vos outils Gemini suite à la faille de sécurité sur les titres de chats"
   ]
  },
  "top5": {
-  "maj": "2026-12-20T14:32:51.238289+00:00",
+  "maj": "2026-12-20T23:33:56.433629+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "250fe17bbcbb98",
-    "pourquoi": "Skydive d'OpenAI marque une rupture en permettant à une IA d'observer et de contrôler directement un système d'exploitation en temps réel, ouvrant la voie à l'automatisation avancée des postes de travail.",
-    "a_faire": "Surveiller les retours d'utilisateurs et les implications en matière de sécurité informatique avant tout déploiement interne."
+    "pourquoi": "Skydive d'OpenAI marque une avancée majeure en permettant à un agent d'observer et de contrôler un système d'exploitation en temps réel, ouvrant la voie à une automatisation bureautique ultra-poussée.",
+    "a_faire": "Surveiller les retours d'utilisateurs et tester l'outil dès son déploiement public pour évaluer son impact sur la productivité."
    },
    {
     "id": "3aeade938fbaf2",
-    "pourquoi": "GPT-Live-1.2 introduit la gestion de la vidéo en duplex intégral, permettant une interaction fluide, visuelle et vocale simultanée, ce qui change radicalement les usages des assistants conversationnels.",
-    "a_faire": "Tester l'application pratique de ce nouveau mode duplex sur des cas d'usage de support ou de collaboration visuelle."
+    "pourquoi": "GPT-Live-1.2 introduit la gestion de la vidéo en duplex intégral, changeant radicalement la nature des interactions vocales et visuelles en temps réel avec une IA.",
+    "a_faire": "Tester cette nouvelle interface pour identifier des cas d'usage concrets dans le support ou la formation."
    },
    {
     "id": "5e1dc9ad1f7db4",
-    "pourquoi": "Gemini Titanium de Google illustre l'efficacité croissante des IA spécialisées dans la détection ultra-rapide de failles critiques, transformant les pratiques de cybersécurité.",
-    "a_faire": "Évaluer l'intégration de ce type de modèle dans les processus d'audit de sécurité et de tests d'intrusion de l'organisation."
-   },
-   {
-    "id": "fdcecab615ce4b",
-    "pourquoi": "Le lancement de Mistral 5 Nano et Flash par Mistral AI en partenariat avec Nvidia propose des modèles open weight très performants et optimisés pour réduire les coûts d'inférence des agents.",
-    "a_faire": "Tester ces nouveaux modèles open weight pour le développement d'agents IA internes à moindre coût."
+    "pourquoi": "Gemini Titanium de Google illustre l'hyper-spécialisation des modèles pour des secteurs critiques comme la cybersécurité avec des résultats impressionnants sur la détection de failles.",
+    "a_faire": "Examiner l'intégration possible de ce type d'outil dans les processus de sécurité de votre organisation."
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "Avec Amazon Ergo, Amazon entre sur le marché des modèles open-weight massifs (1 100 milliards de paramètres), modifiant le paysage concurrentiel face aux acteurs fermés.",
-    "a_faire": "Surveiller les benchmarks et les conditions d'utilisation de ce modèle massif pour des déploiements cloud."
+    "pourquoi": "L'arrivée d'Amazon Ergo (1,1 000 milliards de paramètres) rebat les cartes sur le marché des très grands modèles ouverts pour concurrencer les acteurs historiques.",
+    "a_faire": "Lire la documentation technique pour comparer ses performances et son coût d'hébergement face aux solutions fermées."
+   },
+   {
+    "id": "76c0668f7fa6f6",
+    "pourquoi": "Les nouveaux modèles open-weight de Mistral AI confirment leur stratégie d'efficacité face à la concurrence internationale et chinoise.",
+    "a_faire": "Tester les nouveaux petits modèles open-weight pour des déploiements locaux et souverains."
    }
   ]
  }
