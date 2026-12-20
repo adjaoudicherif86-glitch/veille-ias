@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T04:59:39.143005+00:00",
+ "maj": "2026-12-20T14:32:51.238289+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -22,6 +22,9 @@
   "Google AI",
   "NVIDIA",
   "Hugging Face",
+  "Anthropic (actus)",
+  "Mistral AI (actus)",
+  "Meta Llama (actus)",
   "MIT Technology Review",
   "The Verge IA",
   "TechCrunch IA",
@@ -29,24 +32,27 @@
   "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
-  "ActuIA"
+  "ActuIA",
+  "IA en français (actus)",
+  "Microsoft Copilot (actus)",
+  "Google Gemini (actus)",
+  "OpenAI (actus)",
+  "Grok et SpaceXAI (actus)",
+  "Grandes annonces IA",
+  "Surveillance et IA",
+  "IA et surveillance (FR)",
+  "IA militaire",
+  "Anthropic et gouvernement",
+  "Sécurité des modèles",
+  "Contrôles à l'export IA",
+  "Désinformation et deepfakes",
+  "Régulation européenne",
+  "Vie privée et assistants IA"
  ],
  "sources_ko": [
   {
    "nom": "Notes de version Gemini (API)",
    "erreur": "page vide ou générée en JavaScript"
-  },
-  {
-   "nom": "Anthropic (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Anthropic+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Mistral AI (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Mistral+AI%22&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Meta Llama (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Meta%22+Llama+AI&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "nom": "VentureBeat IA",
@@ -55,107 +61,47 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  },
-  {
-   "nom": "IA en français (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+nouveau+mod%C3%A8le&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Microsoft Copilot (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Microsoft+Copilot+OR+%22Microsoft+AI%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Google Gemini (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Gemini+Google+OR+DeepMind&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "OpenAI (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+ChatGPT&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Grok et SpaceXAI (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Grok+OR+SpaceXAI&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Grandes annonces IA",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+model%22+launch+OR+release&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Surveillance et IA",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en-U"
-  },
-  {
-   "nom": "IA et surveillance (FR)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=intelligence+artificielle+surveillance+OR+reconnaissance+faciale&hl=fr&gl=FR"
-  },
-  {
-   "nom": "IA militaire",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+Pentagon+OR+%22autonomous+weapons%22+OR+%22military+AI%22&hl=en-US&gl=US&"
-  },
-  {
-   "nom": "Anthropic et gouvernement",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Anthropic+Pentagon+OR+Anthropic+court+OR+Anthropic+government&hl=en-US&gl=US"
-  },
-  {
-   "nom": "Sécurité des modèles",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
-  },
-  {
-   "nom": "Contrôles à l'export IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+%22export+controls%22&hl=en-US&gl=US&ceid=US:en-US"
-  },
-  {
-   "nom": "Désinformation et deepfakes",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en-"
-  },
-  {
-   "nom": "Régulation européenne",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+Act%22+OR+%22r%C3%A8glement+IA%22&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Vie privée et assistants IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+assistant+privacy+data&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 2079,
- "analyses": 966,
+ "total": 2097,
+ "analyses": 975,
  "brief": {
-  "titre": "Multimodalité en direct, nouveaux modèles et course aux agents",
-  "texte": "L'actualité de l'IA est marquée par une accélération majeure des capacités multimodales et en temps réel. OpenAI déploie le flux vidéo en direct avec GPT-Live-1.2 et le mode vocal Skydive sur Windows, tandis qu'Anthropic renforce la sécurité de ses API et introduit un langage de vérification du code. Côté open-weight et modèles compacts, Meta lance Muse Glimmer 1.5, Mistral positionne ses versions Nano et Flash pour les agents, et Google muscle son offre gratuite avec de nouvelles annonces. Enfin, la tension monte entre les impératifs de sécurité d'Anthropic et la pression financière de Wall Street.",
+  "titre": "Course aux performances entre géants : Gemini, OpenAI et Anthropic",
+  "texte": "Google démocratise l'accès à des modèles de pointe avec Gemini et le nouveau flux rapide Helium, tandis qu'OpenAI continue de progresser en mathématiques et met à jour ses API. De son côté, Anthropic innove en matière de sécurité et de vérification de code, malgré des restrictions de recherche. Les acteurs open source et alternatifs ne sont pas en reste, portés par les nouveautés de Mistral AI et Unsloth. Cette dynamique confirme l'accélération industrielle du secteur, marquée par l'intégration croissante des agents et l'optimisation des outils de développement.",
   "a_tester": [
-   "Tester les nouvelles voix et le flux vidéo en direct via GPT-Live-1.2 sur l'API OpenAI",
-   "Explorer les modèles compacts Mistral Nano et Flash pour vos cas d'usage d'agents",
-   "Intégrer les dernières mises à jour du SDK Anthropic v2.23.0 et ses options de sécurité"
+   "Tester la nouvelle IA gratuite équivalente à Claude Opus 5.5 sur Gemini",
+   "Explorer les dernières mises à jour des API OpenAI concernant les clés et les modèles o1",
+   "Intégrer les nouveaux modèles Mistral 5 Nano et Flash pour vos agents"
   ]
  },
  "top5": {
-  "maj": "2026-12-19T19:49:58.790024+00:00",
+  "maj": "2026-12-20T14:32:51.238289+00:00",
   "par_ia": true,
   "items": [
    {
+    "id": "250fe17bbcbb98",
+    "pourquoi": "Skydive d'OpenAI marque une rupture en permettant à une IA d'observer et de contrôler directement un système d'exploitation en temps réel, ouvrant la voie à l'automatisation avancée des postes de travail.",
+    "a_faire": "Surveiller les retours d'utilisateurs et les implications en matière de sécurité informatique avant tout déploiement interne."
+   },
+   {
     "id": "3aeade938fbaf2",
-    "pourquoi": "OpenAI déploie GPT-Live-1.2, permettant une interaction vocale et visuelle en duplex intégral avec gestion directe par l'API.",
-    "a_faire": "Tester l'intégration de l'entrée vidéo en direct via l'API pour vos applications conversationnelles."
+    "pourquoi": "GPT-Live-1.2 introduit la gestion de la vidéo en duplex intégral, permettant une interaction fluide, visuelle et vocale simultanée, ce qui change radicalement les usages des assistants conversationnels.",
+    "a_faire": "Tester l'application pratique de ce nouveau mode duplex sur des cas d'usage de support ou de collaboration visuelle."
    },
    {
     "id": "5e1dc9ad1f7db4",
-    "pourquoi": "Google lance Gemini Titanium, un modèle spécialisé en cybersécurité ayant déjà identifié des failles critiques à grande vitesse.",
-    "a_faire": "Surveiller les retours d'utilisation de Gemini Titanium pour l'audit et la sécurisation de vos infrastructures."
-   },
-   {
-    "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Amazon Ergo et ses 1,1 000 milliards de paramètres.",
-    "a_faire": "Évaluer la pertinence et les coûts d'hébergement d'Amazon Ergo pour vos cas d'usage avancés nécessitant l'open weight."
+    "pourquoi": "Gemini Titanium de Google illustre l'efficacité croissante des IA spécialisées dans la détection ultra-rapide de failles critiques, transformant les pratiques de cybersécurité.",
+    "a_faire": "Évaluer l'intégration de ce type de modèle dans les processus d'audit de sécurité et de tests d'intrusion de l'organisation."
    },
    {
     "id": "fdcecab615ce4b",
-    "pourquoi": "Mistral AI lance Mistral 5 Nano et Flash en partenariat avec Nvidia pour réduire drastiquement les coûts d'inférence des agents.",
-    "a_faire": "Tester ces nouveaux modèles open weight pour optimiser les performances et réduire les coûts de vos agents IA."
+    "pourquoi": "Le lancement de Mistral 5 Nano et Flash par Mistral AI en partenariat avec Nvidia propose des modèles open weight très performants et optimisés pour réduire les coûts d'inférence des agents.",
+    "a_faire": "Tester ces nouveaux modèles open weight pour le développement d'agents IA internes à moindre coût."
    },
    {
-    "id": "26c356596a7c91",
-    "pourquoi": "Anthropic met à jour l'API Claude avec la réception d'images MCP et un mode rapide pour Opus, améliorant l'efficacité des agents.",
-    "a_faire": "Mettre à jour vos intégrations API pour tester le Fast Mode sur Opus et la réception d'images MCP."
+    "id": "cf4bb5bd686394",
+    "pourquoi": "Avec Amazon Ergo, Amazon entre sur le marché des modèles open-weight massifs (1 100 milliards de paramètres), modifiant le paysage concurrentiel face aux acteurs fermés.",
+    "a_faire": "Surveiller les benchmarks et les conditions d'utilisation de ce modèle massif pour des déploiements cloud."
    }
   ]
  }
