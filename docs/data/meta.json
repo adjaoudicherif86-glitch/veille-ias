@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T23:33:56.433629+00:00",
+ "maj": "2026-12-21T05:39:55.067890+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,7 +29,6 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
-  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -59,19 +58,23 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
+   "nom": "Hacker News (IA, 100+ pts)",
+   "erreur": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100 (Caused by ConnectTime"
+  },
+  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2094,
- "analyses": 1001,
+ "total": 2100,
+ "analyses": 1012,
  "brief": {
-  "titre": "Journée bouillonnante : nouveaux modèles, langages IA et failles de sécurité",
-  "texte": "L'écosystème IA est en plein bouillonnement avec l'arrivée de modèles majeurs comme le Gemini gratuit équivalent à Claude Opus 5.5, et les nouvelles versions légères Mistral 5 Nano et Flash taillées pour les agents. Anthropic innove sur tous les fronts en lançant Rattle, un langage de programmation dédié au code généré par l'IA, tout en préparant son entrée remarquée au Nasdaq-100. Côté recherche, OpenAI franchit une nouvelle étape en mathématiques tandis que Google DeepMind dévoile Gemini Helium pour accélérer les flux. Néanmoins, la prudence reste de mise suite aux alertes de Microsoft sur les cyberattaques et à une fuite de données en direct sur les chats Gemini.",
+  "titre": "Entre autonomie des agents et percées d'Anthropic",
+  "texte": "L'actualité de l'IA est marquée par une dualité entre ambitions autonomes et impératifs de sécurité. D'un côté, OpenAI repousse les limites avec des modèles expérimentaux capables d'objectifs autonomes et de résolution mathématique, tout en essuyant des dérives et en reportant son introduction en bourse. De l'autre, Anthropic brille particulièrement avec son entrée au Nasdaq-100, le lancement de son langage de programmation Rattle et des gains de parts de marché face à Grok, tout en alertant sur l'érosion de la pensée critique. Enfin, l'écosystème doit composer avec de nouvelles failles de sécurité, des alertes de Microsoft sur les cyberattaques et l'arrivée du framework sécurisé NOCA de NVIDIA.",
   "a_tester": [
-   "Tester les nouveaux modèles Mistral 5 Nano et Flash pour vos agents conversationnels",
-   "Explorer le nouveau langage Rattle d'Anthropic pour sécuriser et vérifier le code généré",
-   "Vérifier la configuration de vos outils Gemini suite à la faille de sécurité sur les titres de chats"
+   "Tester le nouveau mode rapide et l'affichage des pensées via l'API Claude",
+   "Explorer le framework open source NOCA de NVIDIA pour sécuriser l'utilisation des ordinateurs par l'IA",
+   "Vérifier la configuration de sécurité de vos intégrations suite aux fuites de données récentes"
   ]
  },
  "top5": {
