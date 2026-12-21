@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-21T05:39:55.067645+00:00",
+ "maj": "2026-12-21T17:55:04.051165+00:00",
  "regles": 2,
  "histoires": [
   {
    "id": "h_16baf84ddd",
    "titre": "Mise à jour v2.11.0 du SDK Anthropic",
-   "resume": "Le SDK et l'API d'Anthropic évoluent avec des versions majeures intégrant de nouvelles options d'affichage des pensées, des modes rapides et des garde-fous de sécurité renforcés pour encadrer les usages de recherche.",
+   "resume": "Le SDK et l'API d'Anthropic s'enrichissent avec l'intégration de Claude Desktop et Claude CLI dans Unsloth, ainsi que des nouveautés sur l'Admin API permettant de suivre la formation des utilisateurs d'entreprises.",
    "creee": "2026-11-19T23:03:26.698196+00:00",
-   "maj": "2026-12-21T05:39:55.059404+00:00",
+   "maj": "2026-12-21T17:55:04.044137+00:00",
    "episodes": [
     {
      "id": "3fa84539955afe",
@@ -173,11 +173,34 @@
      "lien": "https://platform.claude.com/docs/en/release-notes/overview",
      "nb_sources": 1,
      "primaire": true
+    },
+    {
+     "id": "8120de89bf8b8f",
+     "date": "2026-12-21T13:57:06+00:00",
+     "titre": "Unsloth Compaction Improvements",
+     "neuf": "Unsloth ajoute le support pour connecter Claude Desktop et Claude CLI aux environnements locaux.",
+     "fil": "Intégration de Claude Desktop et Claude CLI dans Unsloth avec des améliorations de compaction",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "5a7c5e8d8d9edc",
+     "date": "2026-12-21T17:55:04.044137+00:00",
+     "titre": "Notes de version Claude (API) : - Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. ",
+     "neuf": "L'Admin API permet désormais de suivre la progression des membres aux cours Claude Academy.",
+     "fil": "Mise à jour de l'Admin API de Claude Enterprise",
+     "source": "Notes de version Claude (API)",
+     "lien": "https://platform.claude.com/docs/en/release-notes/overview",
+     "nb_sources": 1,
+     "primaire": true
     }
    ],
    "statut": "active",
    "societes": [
-    "anthropic"
+    "anthropic",
+    "ollama"
    ],
    "audit": {
     "le": "2026-12-13",
@@ -186,435 +209,11 @@
    }
   },
   {
-   "id": "h_1f30cbf0ee",
-   "titre": "Restructuration et coupes budgétaires dans l'équipe Grok de SpaceXAI",
-   "resume": "L'écosystème de développement autour de Grok et SpaceXAI voit ses dynamiques évoluer, confronté à l'émergence de procédures de migration et à une concurrence accrue de Claude au sein même des outils de SpaceX.",
-   "creee": "2026-11-13T19:42:43.585169+00:00",
-   "maj": "2026-12-21T05:32:37+00:00",
-   "episodes": [
-    {
-     "id": "896568efc1ae69",
-     "date": "2026-11-13T14:24:00+00:00",
-     "titre": "SpaceXSI said to fire nearly entire Grok Imagine team - Breakingthenews.net",
-     "neuf": "Des rumeurs font état du licenciement de presque toute l'équipe de l'unité vidéo Grok Imagine.",
-     "fil": "Licenciements dans l'équipe Grok Imagine de SpaceXAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUFId1hVT0d6cUNzNUUtdTBiQi1FYU1iNU9VVXphVmNVRFV2QnVxbWR3R0d0bzl0SEhPN0JkcWxWSzZKdUJ3bk1QTEl5MkcycWVrenRVSW9Fbm00Q3FoWkVVcDJ0UXpVWjdYNVo2d2tTZGNTb3k5UU1aTUpJdVprdEdlc2JnWHhJX0ZJWHE3ODJwMmI2eG9WdWphX3J4SXM?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "e6706fda52b897",
-     "date": "2026-11-13T15:05:52+00:00",
-     "titre": "SpaceX Cuts Grok Video Team: So Where Does Its $7.6B AI Business Get Its Money? - Yahoo Finance",
-     "neuf": "Les coupes dans l'équipe vidéo Grok interrogent sur le modèle économique de l'activité IA de SpaceX.",
-     "fil": "Impact financier des coupes dans l'équipe vidéo Grok de SpaceX",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFd6WlM1TjNOb1JLekszSV9xS2x1ZXF4QTJVOGp2VE9COGRnZ2paMVBHSm00bHF6d3RkdUxsMGMzT2UzT1NtOHZMb0tvbEhFN3R6cDZCTE0wTW9RS0wyaWNUd3hoZDUySy1iVk9TRHhjTnA0YmVQbjhQUlpBc0p3MDNOMjBWVWdoX0I3LU9ZT0Y0UWlaUEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "91e12b10cfff74",
-     "date": "2026-11-14T12:47:27+00:00",
-     "titre": "SpaceXAI cuts about 60 Grok Imagine staff to push coding tools and agents - Startup Fortune",
-     "neuf": "SpaceXAI supprime environ 60 postes dans l'équipe Grok Imagine pour réorienter ses efforts vers les outils et agents de codage.",
-     "fil": "même équipe Grok de SpaceXAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjA3LWd0RjhIRWo5R29iVW1oMmRkeHRQRmlMVkF2UlNMY0oyaUxyV2ZQYXk5eHY2NF96cWN6c1lvTEtnc2IwSkZ1M1VnM0ZfbnJ0bl96bzhlTlM3RmFqUjNnMTl6TVFuS0pfLUhDS2x1ck1UQ1Bkb2xhSUxjY0dmZG4yYU5GSXJxUnpUQVVuTXk3VkxoVU9tMWtWR3BYb1FVbVBr?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "392f634fb82e49",
-     "date": "2026-11-30T15:44:36+00:00",
-     "titre": "Elon Musk's companies are one big AI bet, but is Grok falling behind? - Yahoo Finance",
-     "neuf": "De nouvelles analyses questionnent le retard pris par Grok dans l'écosystème d'intelligence artificielle d'Elon Musk.",
-     "fil": "Interrogations sur le positionnement de Grok face à la stratégie globale de xAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0NFOVFMSjdZRE9rYm9US0o4Z2ZTMzJRdGZpbGhkOU1YQzJ2cmw2NW5DcmNNZ2ZVUldSYWIyV2hNbzJONXFUV1dSZFlDLXNUUnYwRDg5b2U2UUdfaHFmTF9zOVlocVFFdGZZZWxUeThoWEJtTFN3UzFsUU9WaGczU3F4eXFZU1lDZ09HMUxtaDctSWlxNjJ1UmI5WWIwbENRSldfaGxiM2FtNWg0d0o5MTJPdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "66c8ca0eb843ec",
-     "date": "2026-11-30T20:00:35+00:00",
-     "titre": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August - The Decoder",
-     "neuf": "SpaceXAI absorbe Cursor pour l'intégrer à Grok Build et retire la marque rachetée en août.",
-     "fil": "Intégration de Cursor dans Grok Build par SpaceXAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNG5KeFE1cFhkLS1iQV9NT29JWms1TDBhZ2kxdl9PRkFFakFadXRtSkhyakl6SE80MmI1aWxlNGJCMGtXQmpSdEtiLU1vLThLaU1DaWF2M3AxZWhZTVdKdWFRSjRCelg2R1p0LS1sb0l6TE83Y200ZGtMWlNxVnFaN2JlV3hGWFJaRGx1R09pdDJSZ0d3RUpQLWZyVkE2b3dKckY3Z1R2UmdpQ2NkTGctY1UteXIwNDg3OWc?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "5c6b225d0907d8",
-     "date": "2026-11-30T20:14:03+00:00",
-     "titre": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window - Unite.AI",
-     "neuf": "SpaceXAI unifie les environnements Cursor et Grok Build autour d'une interface commune pour les agents.",
-     "fil": "Unification de Cursor et Grok Build autour d'une nouvelle fenêtre d'agents",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRExONjZNQ1VkVmZid0haLTlvLXU0MU9CREdXbDlycE9HS2d1S2hsY01OekRaWFR5SHppRV9ncjhpRF9mWkJGNG9xaDA3WWhDaTM3ZEVrcWxzVUFtYXhmbnhPLTlscEowcW50YjVUWW55dU81VUlEUWVid052YzdPYXl1Y3hsUXItYmNDUDh1aks?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "5d0180cd55f5ee",
-     "date": "2026-11-30T21:09:51+00:00",
-     "titre": "SpaceX renames Cursor to Grok Build, opens rewritten agent interface in beta - Superpower Daily",
-     "neuf": "SpaceX formalise le renommage de Cursor en Grok Build en soulignant le rôle central des agents dans cette transition.",
-     "fil": "Même changement de nom de Cursor en Grok Build par SpaceX",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUEZGM1hobXJ5YWFYUURud3JTNEc0TjdFSnA1bE9QdDdjbFY2U19JbXlPekRsMDNkVnNBSmNFRFpuUXpoMDFnRGlBYjVxS2g2MXhGS1hPWnUzYklsYUU1aHd4WXRVLUE5Y2RBaUhvRkdFTXFwUUNvVVViUmNrcjBib2lBYjd2ampOdTVqUmRCUkdnUDRZYzdfQWdUc2tzSjg1QnlxQ25TT0NqVVNNaXc?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "84c55c0383d437",
-     "date": "2026-12-01T16:10:18+00:00",
-     "titre": "Quoting Josh Dunsterville",
-     "neuf": "L'outil Cursor est officiellement renommé Grok Build par SpaceXSI.",
-     "fil": "Renommage et évolution de Cursor en Grok Build par SpaceXSI",
-     "source": "Simon Willison",
-     "lien": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a18d67b126e029",
-     "date": "2026-12-03T00:04:00+00:00",
-     "titre": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
-     "neuf": "OpenAI revient finalement sur sa décision et maintient l'accès de Cursor Grok Build à ses modèles suite à un nouvel accord.",
-     "fil": "Retour sur la décision d'OpenAI concernant l'accès de Cursor Grok Build à ses modèles",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c3f4a4d6dd26ad",
-     "date": "2026-12-03T02:10:36+00:00",
-     "titre": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-     "neuf": "OpenAI annule sa coupure d'accès pour Cursor après un accord renouvelé avec SpaceX.",
-     "fil": "Nouvel accord entre OpenAI et SpaceX concernant Cursor",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f0879506e0ffd9",
-     "date": "2026-12-04T15:05:18+00:00",
-     "titre": "How Cursor became Grok Build at SpaceX and OpenAI reversed its cutoff, in a timeline - qz.com",
-     "neuf": "Une chronologie détaillée revient sur la transformation de Cursor en Grok Build chez SpaceX et sur la réversion de la coupure d'OpenAI.",
-     "fil": "Même chronologie sur Cursor devenu Grok Build chez SpaceX et le retournement d'OpenAI",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2dqT216cVVRdjViTzRtTlh2X21teDJSc2QyOXhvNUUxbnUxTExiS0s1S3k4ZnktY2dPQ1AzQUEyX0F0VFIxaV9qaTlpS0JlSnk5RlZqVUJkNzZtT3AxRkotNndiVExKTDYyT2JoMjI3R29nb1JTMElLRnNFN2o2V2VpeWwwQjktRFN3TjhYZGxSbndCRmlEZWw0RTM2a1E?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4608869f697f40",
-     "date": "2026-12-08T23:29:09+00:00",
-     "titre": "Grok Build CLI Migration From Cursor: 12 Steps, 75 Min - shattered.io",
-     "neuf": "Des guides détaillent la migration de Cursor vers Grok Build CLI.",
-     "fil": "Migration de Grok Build CLI depuis Cursor",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaG14Z2RHMlVhZHBBQnpiTEpYT2dzeHhSWVk0MkVXUDNPcXRqRGJER0prSlpwVzhNbDhsOUM5WDZJM19QbVdQX3A4ZUZTb2QyTWlodTZGVVY5V2JrZnEyMlFzYnBhNHhkSlBTUk9rcVJBVDh1dDFQOGx1VElWU1IyZm9nLXJ3YzZnUzFUQVFR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ec04343c6ec1b3",
-     "date": "2026-12-21T05:32:37+00:00",
-     "titre": "La part de Grok dans l'outil de code de SpaceX chute au profit de Claude",
-     "neuf": "La part de Grok dans l'outil de code de SpaceX recule au profit de Claude.",
-     "fil": "utilisation des outils de code et concurrence entre Grok et Claude chez SpaceX",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmhPc1h4cXB4a1dqcm1aNEMyN29tY2xoVTVFT2w5bTZ4Wk1LSjdsaGx6TmRvY3IzeEZSb0NjbmJ3Smk5eFU4dVZaUm9DaExtY1ZhdFZHTTN3Zmg4Y3JHTjM1N1ZHaE5Yc1pLOU1FbU5mbjZmcnJRYlhMaWFpckM0aTBOT2FsX1JZZ09scTIwVlBweEJLSkt0ajZNSHBNd3B2NW8xYmMzZ090RXlZME5TRQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "spacexai",
-    "openai",
-    "anthropic"
-   ],
-   "audit": {
-    "le": "2026-12-01",
-    "n": 6
-   }
-  },
-  {
-   "id": "h_27b5489481",
-   "titre": "Rupture entre le gouvernement américain et Anthropic",
-   "resume": "Dario Amodei et les dirigeants d'Anthropic multiplient les alertes sur l'intensité de l'année 2027 et l'érosion de la pensée critique humaine, tandis que l'entreprise prône paradoxalement un ralentissement du développement de l'IA malgré les paris de revenus colossaux formulés par Wall Street.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-21T04:44:00+00:00",
-   "episodes": [
-    {
-     "id": "a5d5379bc0d458",
-     "date": "2026-10-05T07:00:00+00:00",
-     "titre": "Le Pentagone cesse d'utiliser les outils d'Anthropic après une mise sur liste noire",
-     "neuf": "Le Pentagone cesse officiellement d'utiliser les outils d'Anthropic après sa mise sur liste noire.",
-     "fil": "même rupture des relations entre le Pentagone et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ILU5UbWc0NDdJSEowdm9PaE14Nkl1MjlpSEJ4djdRQUlhVWNocFAyMXpxN0pXOUZNQk1YQ3JiZnd5MVpGckNkLU5NU1FXTjZzS2EyWDU0RnB3N1U?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6369451ad30efe",
-     "date": "2026-10-14T00:50:00+00:00",
-     "titre": "Anthropic demande un réexamen de son classement comme risque de sécurité par le Pentagone",
-     "neuf": "Anthropic demande un réexamen judiciaire de sa désignation comme risque de sécurité nationale par le Pentagone.",
-     "fil": "même conflit juridique entre Anthropic et le Pentagone",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlUyMjJEVkZpNDJXTXQtc09tN1BTTFl5T2JoUjBpa29Ud0dCQUk5am9ndUxQbElNdjBSTHJMNExaaDRCa2hkdThOOE9aTGVpNmt3WEJmbU93dEIwSmlSMlNXRVBvME1rcDNKZ3lGYWpJY1VOVFVYeEItdXNDeFlMQzIyTGIzUG9ITmFtVUNBcnZhVVdMX0pfVS1wVEZfU3lqZ0ZrNHJZQ1RESVRfSHN6QjYyNkh2dVJ5elhwRkp3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "77a430eb2248cd",
-     "date": "2026-10-17T19:57:28+00:00",
-     "titre": "Donald Trump ordonne au gouvernement américain de rompre avec Anthropic",
-     "neuf": "Donald Trump ordonne de rompre les liens entre l'État et Anthropic, qualifié de risque pour la chaîne d'approvisionnement.",
-     "fil": "Rupture entre le gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazMyTEtZY2RWSjJJaC05T0Y2NDE4bG9NeF9od29uVmtubVYxQnVNOGFuY0hrNjM1bW0xRFVGUkJHbEJNSjJWVGc0YzA0TFZKcl9fRlM0YnVjcU55aXhDcTk1Nl9PYkhXWWZYUnVpMUx5XzNIVTBwR0VPUkxfMnltUEExbGE0alRYZXQtUzhJWDZrTTFqbm1EMW5LbTd1UGx0Z1JCejgxVU1BOWs30gGyAUFVX3lxTE45MVA4TGJmSW1LU1BrdW5MOFhVb1UwU0FDdTZwcnhiNUN5NlhHaW4wTjc5ZDFya2NRUEE0TjEtU21INHhORE5LRUxoeEhNYmo5YXBVcEtjWm1JOGdUaFVYMHV4RndneXVIZ2EwWEN0QjVzOHBRVFVJODR3MzJGSVlPM0RfZTJQWENuaGZHck1zMmZUd0tsOFc0bUpRRmdjUzFTYUFtZHJGUmoxel9oV2t2MXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9f283278fce48b",
-     "date": "2026-10-20T07:12:24+00:00",
-     "titre": "Ultimatum du Pentagone adressé à Anthropic concernant sa technologie d'IA",
-     "neuf": "Le Pentagone aurait adressé un ultimatum à Anthropic dans le cadre des tensions géopolitiques et sécuritaires en cours.",
-     "fil": "même conflit entre le gouvernement américain / Pentagone et Anthropic",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmk1c3RRZUVnenpEV3lQRUtudTdTV05mVXo4MWxRVW91UkJCVTB0dmo1dDRfQy13Z2hRSkJ5UXN4NlRscjhaTk5uOEhLcElBckVjd0F4Z0hkUHFYejYwWi1tUjM0Vm9DeE9JdjYxWldSbGVOWjhzcEFTNzMxUDNKNG1ic2VhM2ZDVDVsZE15M0JzNzByUTUzZU1yMEppbWvSAaQBQVVfeXFMUFp0N0lQZWF3MHlhZUlzQXl0Wnp1VWxkMnlHZnh1dUM2RENlSll1QU5MVE9keFNUbzJoczlLT1Z3Z09tdHRyT044MVNwTF90YlNXYkNlVGFsWHdNMmdjSkMxOVNpQ3ZZSTBIWU5KUk5YOXBmcElYdmVHWUhqQXlSX0RWaWdrUV82NmRDN1pYU19GckhjOERTb1FHWkJJalk3ODRDM08?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d417c130eeded4",
-     "date": "2026-10-20T23:12:13+00:00",
-     "titre": "Le département américain de la Santé s'apprête à attribuer un contrat direct à Anthropic",
-     "neuf": "Malgré les tensions, le département de la Santé s'apprête à attribuer un contrat direct à Anthropic avant une compétition plus large.",
-     "fil": "même relation gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUW41dkF1aFFTbHotcmJualhBVnlNWmhfY2oxMnpVNFYwTFlXa2MtWmp5N3BydWVDb2owRmliTVpSU3hiYVhVdF96TWtZSm1KQkUtWnlhRUVPWnhmWUlUSlpKYUtsUy1TZ3JHYXF3czc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d76be378318ff3",
-     "date": "2026-10-21T22:28:48+00:00",
-     "titre": "D'anciens responsables américains demandent au tribunal de réexaminer le litige entre Anthropic et le Pentagone",
-     "neuf": "D'anciens responsables demandent à la cour d'appel fédérale de réexaminer le dossier.",
-     "fil": "le litige entre Anthropic et le Pentagone",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazV1Y2dCb0s2SlJQSnh2TUdlcE1NQ01hSXVqWTVuSVNxc2lSY1c0eW1fSmZpYXM0MjNZWEFFZUUtYW4tSUNSLU8xOGxNbUNwcnVZOXl5bWc1VjlHeFFOX05aLVdZQTBwSGR6MjZSdU4zUVEzWU45YmhKQ3FOclNNRGt1VUpCc2s0?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8b92c82988b602",
-     "date": "2026-10-26T16:30:52+00:00",
-     "titre": "Appel du DOJ pour lever l'interdiction d'utilisation d'Anthropic",
-     "neuf": "Le Département de la justice fait appel pour contester l'interdiction d'utilisation d'Anthropic par les agences fédérales.",
-     "fil": "Même litige entre le gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkNjb2FLcGRnbnJTd0l6VjNEbmQ3c2Fyd0pwR0xSUTRSQnJ6b3kzckJqSDBtdXNNUlhPWlVhMFFVbjVBMW9CWjlhbVBnekxiY3M4NW9DaGZ5VDdCWk9aWWQxSGg5Q2E1QjV0WFhKZVBOUDFlQ092R25nUFh2UnlRYVdjb2UyTndZVzNOLXk5cURWeWE3MnJxckVwc0dSNjRoR1FKMV8xRzRSdkdkS0ctZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e4f2c5fb50a524",
-     "date": "2026-10-28T02:14:04+00:00",
-     "titre": "Anthropic élargit son contrat gouvernemental américain malgré un différend avec le Pentagone",
-     "neuf": "Anthropic étend son contrat gouvernemental avec une réduction de 40 % malgré le différend avec le Pentagone.",
-     "fil": "même relation tendue entre le gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2ZVOHlybkQ3YkRVTGtfTEVMTVB2YVRyTWUzeXZfd2lGbE1TZ0EtMzZndnVUclhoT0NGMHJXNndSWWJtUkprdHdjV3N5Wi1UYzFnUnJvWnN3aGpPYXcxYko1a1p4VkUwMlFfakRaR1ZPSFY1Q2hQYVNaX0JSd0h1cEVDTktNd3QwX2V2cnp3NHdybnVTaXA5XzNWUWMzaFJuUlY5Z3pITUZRMzlCQnJyWEs0VGJqc3V4U3V0TGx0ZWNVM2pF0gHKAUFVX3lxTE5WMVk0THVNdk85OUt3WVJnaUpqRERZS1JpY2JUdC1UcjRwdXVwQ3MzZllOeGI5XzdLMDVXSnh5ak1XQzBvQjJheUh0MXdRdUZYb0NUcjhONDFBdDBfUmI4dHBOeXp6a2paaDZ0OHFpdDBJQWNMN3RyNkhlSGFRdHZnVHRINDBYM19JTVdTVU9vMWxyeXJzMDNTOXFvbDRmamdhbGk2aXgxUHk2SWstclV1TGtVRmZqS3RlZDVocVU2TEtJVUxYU1VzVEE?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "1a10449f35f94f",
-     "date": "2026-12-02T19:02:58+00:00",
-     "titre": "Le Pentagone discute du rôle d'Anthropic et de l'IA dans la guerre",
-     "neuf": "Le Pentagone discute publiquement du rôle d'Anthropic et de l'IA dans la guerre.",
-     "fil": "Implication d'Anthropic et de l'IA dans les affaires militaires",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHUxMnNLZ0FGcnNTVHo1ZUFYRkJRMVFiWUNRRjdNY3RiVnRFLTVBbjBOT2lLVmR2Y2Q4M0drOXI1QWY2aGpqM3Z6elBseGhKSHhDSGR0MVg1eTlveV9xMkZOZmdKQWhiYUhEZVRyVDZWY2FqZExlSzkwN1pjdm9yYlZaUXpZOXBhSUh5b2NNTkdpUldIbXh6VjdpQksybUhVaGpkYVZXcUw1UQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7a3547761d477f",
-     "date": "2026-12-12T09:32:53+00:00",
-     "titre": "Accusation de capture réglementaire contre Anthropic par un ancien responsable américain",
-     "neuf": "David Sacks accuse Dario Amodei de 'capture réglementaire' de Washington.",
-     "fil": "Accusations politiques et réglementaires visant Dario Amodei et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ3BOaFRvNXdPVjJfUVZ2MlNUR05UOWUtdHVMNzZ2RTd6bkdkUUd2YU01WEp0S2JMOU9LdkN2cnhLR2Vic3daS1d2d0NydzA2cVhjYkxHdUIxQzJId0FGTnFGVlEyeGtBNEpqVUV1SkRIUTY5eXAxQ2hZMHIyZGpxLTd3TW11a3ZiZENqYzk0OVZfRWJfUm1uNzF3ZWl3bnpwb2JvU0RCUzBJZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "51b216215b07bb",
-     "date": "2026-12-13T10:15:00+00:00",
-     "titre": "Le PDG d'Anthropic critique ses rivaux lors d'une émission télévisée",
-     "neuf": "Dario Amodei prend ouvertement à partie ses rivaux lors de son intervention télévisée dans l'émission '60 Minutes'.",
-     "fil": "Critiques des concurrents par le PDG d'Anthropic sur une chaîne de télévision.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EbUx3Y1hqbGJBanRhNkpKNTkzRFlrTGhJa1RnSml0Rmkyb3hMWnJkekdmOUprNzdZVnYtN3lkeHNqYmloVHpfbEF1QXVlcGJPbG5qM0sxdlNKVFFfMmhVN3FHOTN0aFMwbHpVZDg2VmU3alpKTm9LdFZXbmpsZw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ad34f0adda828c",
-     "date": "2026-12-14T04:18:57+00:00",
-     "titre": "Le patron d'Anthropic avertit sur les risques de surveillance de masse par la Chine",
-     "neuf": "Dario Amodei émet un avertissement public concernant l'utilisation potentielle de l'IA par la Chine pour la surveillance de masse.",
-     "fil": "Avertissements géopolitiques de Dario Amodei",
-     "source": "Surveillance et IA",
-     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52Rkp4TWRHWXJRR0VORGFXTExxV3EwYUFkdzhCbTRobDhHSFBmWWY0Q29KUTM2dWh2UHI3TXNvM1NfRS1tb2pFZHRsanU4VXRycHRBZHBVY1RrblZ0WE8tZ0dacFZlLURKNHF0VjNfbDZ6TEttd0JBdVlB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7dd595c36f89d5",
-     "date": "2026-12-14T07:59:11+00:00",
-     "titre": "Intelligence artificielle : Anthropic veut ralentir une course qu’elle a contribué à accélérer - Economie Matin",
-     "neuf": "Rappels sur la volonté d'Anthropic de ralentir une course qu'elle a contribué à accélérer.",
-     "fil": "Même position d'Anthropic sur le ralentissement de la course à l'IA",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1JUZ0d0TUs2UVR6RHlNTHRDUEFOc2E4cEZuLWt5S2pNYlR6VWtYU25pRTVQcWpvdnVtbVl3dkN5V2t4c2dSWDMzV1ZqLUlPWGZHMWFybTJPLTJtY3c3VnlvN18yd3hhN21rMG1ta3NJVlFod09VQ2NCSlZoU0piTFVLSDd6Y1U?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "171328ad1af666",
-     "date": "2026-12-14T12:13:42+00:00",
-     "titre": "Anthropic boss says we need to slow AI ‘down to human speed’ - Yahoo Tech",
-     "neuf": "Dario Amodei appelle à ralentir le développement de l'IA pour l'aligner sur la vitesse humaine.",
-     "fil": "Dario Amodei plaide pour ralentir l'IA",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWm9Idmo2ajNuX3FVRnkxSXl1blA0LVRfNERtaThGWVZFTFh5RXdtRFVMd3ZhejhsQWNHaEx4V1JselJBX1NYRmU5WXYtdm82cXV2eWpMaWJkcXJvY0p6TTlWdGNWcjhXdGZFbGxsR25jalpLMEFDbzRZTER0Q1dhb1NidjNJVThjMjBTMA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1629856d9414ed",
-     "date": "2026-12-14T12:18:07+00:00",
-     "titre": "Dario Amodei juge le risque d'extinction par l'IA inférieur à 10%",
-     "neuf": "Dario Amodei évalue le risque d'extinction humaine par l'IA à moins de 10 % tout en soulignant son imprévisibilité.",
-     "fil": "Déclarations de Dario Amodei sur les risques existentiels",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOV045Q3ZWOEhRTG1lVnRqOXpsV28wbTlHTXlySW1SdlFRbUk4VWw4ZHpIb3FuMnJKMlZnRlVFbG9yYVdfMXQ4Wnl6bWdRZXEwVUE4RXZoMkY2aXVWVk9WWEhLbmRSdDdBV0d3d0RRWl90dVVlcWNYNzdDMWIxMlk1aG1mM2NkOVdIOVdOWkNLTEN1VGZ5NktQQWZPamN0X19LSWs5VVJWQVF4UGVYZ2JMYThndnRyVXlwY2ZCd3hYNnF5Mi1xYURSZHZrN3JrMzRaM2tSSWZkaGx3c2VuSHJfSmxFanZ2dnFnU1VobDh0QV9Da1ZtMXB0d0kxOHJyVmx3MGF1dkVEcXp5UUdHVVI2VVNGSmplbTNhSUh4Sko4cG1oNmlLWklCMS1mSENNZm1UNUlsc2EzSzY3bjM2TU54cllXVmY2SVVIaDNhWnVySXBMNVNRNkExbTlPXzc0UGVxeEQ5LVkwc2FPalNrbHdla09IYnlTS2NzdkpOYVZkZGh2a0w2TzVubGJlY1I0ZTZOWEEtbG1ERnRQeXdCVHh2ampkMTVFUC1NN3NLcElCRWhJeFV4VDFYT3dGYw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "617e19627ca563",
-     "date": "2026-12-14T19:36:00+00:00",
-     "titre": "Alerte d'Anthropic sur un risque d'échappement de l'IA",
-     "neuf": "Dario Amodei avertit à nouveau sur un effet boule de neige menant à une IA hors de contrôle.",
-     "fil": "Mises en garde de Dario Amodei sur les risques de perte de contrôle de l'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU09RRmtXZGprZTV6UXd0NGt2YmRsWXhlZkktcEtmRUN0RWNuS3VpeG5HcnpWajF5X3dCM2JpWXNoaWhjaVJ6bV9uT0phU3ByVDF5T3B0WXcxUDRDZmIxeWlHS1oxSmVnRFlJTFhmWGk3U3UwRGdtLW1tejVzT1RIWTVKRTdwSmVrUUx5LW12cVA3NVd4WkE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f5d30859d0b7db",
-     "date": "2026-12-15T14:35:27+00:00",
-     "titre": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios",
-     "neuf": "Dario Amodei avertit qu'une IA incontrôlée pourrait s'emparer d'Internet dès 2027.",
-     "fil": "Nouvelles alertes de Dario Amodei sur les risques d'échappement de l'IA",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b4394f41f33c4b",
-     "date": "2026-12-17T08:02:00+00:00",
-     "titre": "Anthropic prévient : 2027 sera dix fois plus intense",
-     "neuf": "Un cofondateur d'Anthropic prévient que l'année 2027 sera dix fois plus intense et difficile, conseillant aux équipes de se reposer.",
-     "fil": "Même discours d'alerte des dirigeants d'Anthropic sur l'intensité et la criticité de l'année 2027",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f2914edd540d0c",
-     "date": "2026-12-18T20:48:26+00:00",
-     "titre": "Trahison entre la prudence d'Anthropic et l'accélération de Wall Street",
-     "neuf": "Un fossé s'accentue entre les appels à la prudence d'Anthropic et l'accélération financière impulsée par Wall Street.",
-     "fil": "Tensions entre la prudence d'Anthropic et l'accélération financière",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "d62a01499d2c9a",
-     "date": "2026-12-18T20:48:26+00:00",
-     "titre": "Tollé entre le ralentissement voulu par Anthropic et les paris de Wall Street",
-     "neuf": "Wall Street mise sur des revenus massifs pour Anthropic au moment exact où la direction plaide pour un ralentissement de l'IA.",
-     "fil": "Décalage entre la volonté d'Anthropic de ralentir l'IA et les attentes financières de Wall Street",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "4550831995227c",
-     "date": "2026-12-18T23:45:00+00:00",
-     "titre": "'This is one of the defining moments in human history' Anthropic cofounder on how what's coming in AI might feel like '10 times this year' - TechRadar",
-     "neuf": "Un cofondateur d'Anthropic qualifie à nouveau la période à venir d'historique et comparable à dix fois l'année en cours.",
-     "fil": "Prise de parole des cofondateurs d'Anthropic sur l'intensité de 2027",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSUYxTGlmck82RDdvZDBjSkltNk5rTWhCV3RDVmtUTVI0MS1kaDVMUGpyZTdaeEtrQzNGTkhFdjZCNmlNR0gzbXVqb1JTclpkSkVCeThzNEV3OW1PRlY2QWwxazdRb2g1X25HRThId0xMSFo1T2VTVkRtSDAtMG43akZXZU1uRVNkNjkzU0dTSkdtbHRnSGtrQkNRcTBlV19ldEtvSGlYY1dTVm9Bak9KcnIxQnFHaHBnTmhjQlZDWkJJRXlCRXdaTUNPR0J3LUpsdUFURU1NMzd0SFNTWkJ6V3pQRk1TN1YzVVd5SUlNZ0xaU2JEaHRmU21XcE5LNV9QTTMtdkVaR1o0R09WeFc1X1BxZjVxX0RVSGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8025c1d204a876",
-     "date": "2026-12-21T04:44:00+00:00",
-     "titre": "Anthropic met en garde contre l'érosion de la pensée critique",
-     "neuf": "Anthropic met en garde contre l'érosion de la pensée critique liée à l'usage de l'IA.",
-     "fil": "mises en garde d'Anthropic sur l'impact sociétal de l'IA",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "usgov",
-    "openai",
-    "google"
-   ],
-   "audit": {
-    "le": "2026-12-13",
-    "n": 10
-   }
-  },
-  {
    "id": "h_c4961b9682",
    "titre": "Contrôles de la Chine sur l'export d'IA",
-   "resume": "Le Congrès et le Sénat américain adoptent à l'unanimité de nouvelles lois durcissant drastiquement les contrôles à l'exportation de puces et technologies IA vers la Chine, au milieu d'enquêtes et de pressions ciblant Nvidia.",
+   "resume": "Les autorités américaines renforcent les restrictions à l'exportation de technologies IA vers la Chine, avec un nouveau projet de débat à la Chambre des représentants consécutif aux pressions exercées sur Nvidia.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-21T03:56:25+00:00",
+   "maj": "2026-12-21T17:36:44+00:00",
    "episodes": [
     {
      "id": "751a7e7d96a765",
@@ -1011,6 +610,17 @@
      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbjEyclFXVFNPSkdRYmh5NENFdUpCamdKckNWaVlFcFdvX2RlQzRGVFpacEtnN1NTMXJXM1R3Y0ZXNEh3NTlUclA4MHFLOEQyRkZZMXNZNElSd204dVlBLXRYeHZVdkpBNFZ0aklSSlN4S2tGb1hSN1ZkWU5UczY5dnlINTFlUXk1TlYtZGh0N3hnRndvc1NhYXVsamk5dkF5VlVHYllqeGJ5WE9BYnNMcUQ5TW94OUdOSjlVRTRBNA?oc=5",
      "nb_sources": 2,
      "primaire": false
+    },
+    {
+     "id": "7b5b6c9837e395",
+     "date": "2026-12-21T17:36:44+00:00",
+     "titre": "Débat à la Chambre sur le durcissement des contrôles à l'exportation de puces IA vers la Chine",
+     "neuf": "La Chambre des représentants débat d'un nouveau projet de loi sur les puces IA suite à un scandale Nvidia.",
+     "fil": "Débat à la Chambre sur le durcissement des contrôles à l'exportation vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGZzTVBTSU9sT090T19iMWZWcm9sejFGZHZLN1A1U2VuS0dqUXBuVDRfamYtdThuYXJveEFxSjRILVRiVmtqaHIyY2M1OElpUXJwS0dJYld4SlNYTUxlcHBLcWNlUDloa2REX2J4SnZxQnFPRllkV3lKdkQ4blRIYU10bFRUQjFPSVp1eVlGaExxdlctTlpjLTNyS1lnc050S2ROekZhWld0QUpSaDNJZm5FTy1JTzh6OWp4ZEk4STFoZ0dUT3Mxc1A3VDFvRUdFR2ZrTnBCOTlUN0xLUU5keDR6QnNSVUNS?oc=5",
+     "nb_sources": 1,
+     "primaire": false
     }
    ],
    "statut": "active",
@@ -1030,11 +640,252 @@
    }
   },
   {
+   "id": "h_a651d2330d",
+   "titre": "Anthropic dévoile des cibles et découvertes biologiques par IA",
+   "resume": "Anthropic intensifie ses recherches en biologie avec l'annonce d'une découverte potentielle d'un 23e acide aminé par Claude et la publication publique de centaines d'hypothèses générées par l'IA.",
+   "creee": "2026-12-17T20:33:59.911436+00:00",
+   "maj": "2026-12-21T16:45:43+00:00",
+   "episodes": [
+    {
+     "id": "774232d6b2f4a9",
+     "date": "2026-12-17T17:00:00+00:00",
+     "titre": "Anthropic's AI agents make tens of thousands of possible biology breakthroughs - Fortune",
+     "neuf": "Un article de presse met en avant les dizaines de milliers de percées biologiques potentielles identifiées par les agents d'Anthropic.",
+     "fil": "Découvertes biologiques réalisées par les agents d'Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemdRaGplTUFPU1B5eFktY3hDSUdZNmlFbmE0SmhtdmFWbGstMFBlV0k4MVFhSzlnM1lTencxX2psM2trM1ZiRUZ0TWFRSXl3UFBETmU3c3BzRzlfd0tLSGd1VXp5eTlqYThIT0xaSmQ4cGl4YmtmWmh1LWxJbmdSbXNkZkYyblFBZnhnb2dQUm1yZkhGeDRNeURhdDFwXzVfLUtxVkpybDYwZy1sNEE?oc=5",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "d97b284e29fb2c",
+     "date": "2026-12-17T17:00:00+00:00",
+     "titre": "Anthropic propose 100 millions de dollars de subventions pour tester la biologie générée par IA",
+     "neuf": "Anthropic débloque un programme de subventions de 100 millions de dollars pour financer les tests expérimentaux de ses découvertes biologiques.",
+     "fil": "Même initiative de validation des cibles biologiques par des scientifiques",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGJGeWM4Q0U5eEJ3ZEtqODg2bEhfSVgzQmFnNms4dDA4ZmhqYm5tY3hHZnV3ajY3TmhGcjJOYTlJU2JtYU1zZldqb2JlZUF4Z2drTE55ak0yN0RWREM3MkswOXQ2RHFXWjllLVFaRmtTMk56bk8tYklZdDlydGI4WkJSdW9iaEk1c0RRMUNFMA?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "55b42f033e01d2",
+     "date": "2026-12-17T20:00:00+00:00",
+     "titre": "Anthropic demande à des scientifiques de tester des découvertes génétiques faites par Claude",
+     "neuf": "Anthropic sollicite la communauté scientifique pour valider les prédictions génétiques formulées par Claude.",
+     "fil": "Anthropic demande à des scientifiques de valider des découvertes génétiques",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVhmRkRKU01hRzl0c2tWLU51T3VXTnJ1TS1VT1YtMGxteG9IbGRCMXB3OHZmVDBROVQ2YUZoVEJ0c2lFNHRwV1lJYTVYZF94ZFlOZEk3UWdCa1F0VnlXR1NWSjI1Z2FwUjlQZVlOZEVFcUJPRk1EeGlqWUJjMFJwR0VQWDFmeHBLQVppZm1TcmxLdVVVZ1NGaUYyMzc2VW5RazMta1dYQktIRlhJSlRhNkI4cVdfN2Iyd1ZJWExwRzNZUnlzc1NlUkVBMGNoY1dQQkdjQmxMbzFSelk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "132e1dea801458",
+     "date": "2026-12-21T15:28:44+00:00",
+     "titre": "Claude d'Anthropic aurait découvert un 23e acide aminé",
+     "neuf": "Claude aurait permis de découvrir un possible 23e acide aminé.",
+     "fil": "Découverte biologique liée à Claude chez Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQazZyNHlsdW1JcWlnWXBxbEp6V013S01HQ3ZCY05McHBsXy1IaE5vZmZMdFlvTWxIdFFvUlM2NEJBREx6QWxYWk1ydHMzY3BfT21GbDVySl9YUDJJdXJEeDVhNThWekNJZzFhVDV0Tjk3YkFXX3piaU1mZTJjZGZfSGtZVDd3NnU3NkdFZmNaUkI2S3hTYko2R2Nn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1d9b69df94295",
+     "date": "2026-12-21T16:45:43+00:00",
+     "titre": "Anthropic publie des centaines de conjectures biologiques générées par IA",
+     "neuf": "Anthropic publie des centaines d'hypothèses biologiques générées par IA, accueillies tièdement.",
+     "fil": "Publication de conjectures biologiques générées par IA par Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOanEwT1BHNkdKdmhiZ2FQY0lidlNBQUlvblBxenBIWDJqNVp6ZjYwWk56MGwzX2U0c1Z3UnNMMU41UzZNalltcDVyUXRfQWdfSVc5a1FSVVFsWE9GU0MxQmZldnE5ZVRVVF84eFR4bXI4ZTVpMXpvVzQ0c3o5VHFVMTN1T1hMOGlHOF85ZWoyVl9QTlFDS3U4b1U1YU8zTDB5SFNsQ1ZCQndLUFUwZ1NZT05QelhOVEtYZ3hCQ3BpT1NsS0hENnZvREh5VzVTc09sTjhUU255Tm8?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ]
+  },
+  {
+   "id": "h_1f30cbf0ee",
+   "titre": "Restructuration et coupes budgétaires dans l'équipe Grok de SpaceXAI",
+   "resume": "L'écosystème de développement autour de SpaceX et Grok fait face à une concurrence persistante, les utilisateurs continuant de privilégier Claude malgré l'acquisition de Cursor.",
+   "creee": "2026-11-13T19:42:43.585169+00:00",
+   "maj": "2026-12-21T16:27:00+00:00",
+   "episodes": [
+    {
+     "id": "896568efc1ae69",
+     "date": "2026-11-13T14:24:00+00:00",
+     "titre": "SpaceXSI said to fire nearly entire Grok Imagine team - Breakingthenews.net",
+     "neuf": "Des rumeurs font état du licenciement de presque toute l'équipe de l'unité vidéo Grok Imagine.",
+     "fil": "Licenciements dans l'équipe Grok Imagine de SpaceXAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUFId1hVT0d6cUNzNUUtdTBiQi1FYU1iNU9VVXphVmNVRFV2QnVxbWR3R0d0bzl0SEhPN0JkcWxWSzZKdUJ3bk1QTEl5MkcycWVrenRVSW9Fbm00Q3FoWkVVcDJ0UXpVWjdYNVo2d2tTZGNTb3k5UU1aTUpJdVprdEdlc2JnWHhJX0ZJWHE3ODJwMmI2eG9WdWphX3J4SXM?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "e6706fda52b897",
+     "date": "2026-11-13T15:05:52+00:00",
+     "titre": "SpaceX Cuts Grok Video Team: So Where Does Its $7.6B AI Business Get Its Money? - Yahoo Finance",
+     "neuf": "Les coupes dans l'équipe vidéo Grok interrogent sur le modèle économique de l'activité IA de SpaceX.",
+     "fil": "Impact financier des coupes dans l'équipe vidéo Grok de SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFd6WlM1TjNOb1JLekszSV9xS2x1ZXF4QTJVOGp2VE9COGRnZ2paMVBHSm00bHF6d3RkdUxsMGMzT2UzT1NtOHZMb0tvbEhFN3R6cDZCTE0wTW9RS0wyaWNUd3hoZDUySy1iVk9TRHhjTnA0YmVQbjhQUlpBc0p3MDNOMjBWVWdoX0I3LU9ZT0Y0UWlaUEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "91e12b10cfff74",
+     "date": "2026-11-14T12:47:27+00:00",
+     "titre": "SpaceXAI cuts about 60 Grok Imagine staff to push coding tools and agents - Startup Fortune",
+     "neuf": "SpaceXAI supprime environ 60 postes dans l'équipe Grok Imagine pour réorienter ses efforts vers les outils et agents de codage.",
+     "fil": "même équipe Grok de SpaceXAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjA3LWd0RjhIRWo5R29iVW1oMmRkeHRQRmlMVkF2UlNMY0oyaUxyV2ZQYXk5eHY2NF96cWN6c1lvTEtnc2IwSkZ1M1VnM0ZfbnJ0bl96bzhlTlM3RmFqUjNnMTl6TVFuS0pfLUhDS2x1ck1UQ1Bkb2xhSUxjY0dmZG4yYU5GSXJxUnpUQVVuTXk3VkxoVU9tMWtWR3BYb1FVbVBr?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "392f634fb82e49",
+     "date": "2026-11-30T15:44:36+00:00",
+     "titre": "Elon Musk's companies are one big AI bet, but is Grok falling behind? - Yahoo Finance",
+     "neuf": "De nouvelles analyses questionnent le retard pris par Grok dans l'écosystème d'intelligence artificielle d'Elon Musk.",
+     "fil": "Interrogations sur le positionnement de Grok face à la stratégie globale de xAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0NFOVFMSjdZRE9rYm9US0o4Z2ZTMzJRdGZpbGhkOU1YQzJ2cmw2NW5DcmNNZ2ZVUldSYWIyV2hNbzJONXFUV1dSZFlDLXNUUnYwRDg5b2U2UUdfaHFmTF9zOVlocVFFdGZZZWxUeThoWEJtTFN3UzFsUU9WaGczU3F4eXFZU1lDZ09HMUxtaDctSWlxNjJ1UmI5WWIwbENRSldfaGxiM2FtNWg0d0o5MTJPdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "66c8ca0eb843ec",
+     "date": "2026-11-30T20:00:35+00:00",
+     "titre": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August - The Decoder",
+     "neuf": "SpaceXAI absorbe Cursor pour l'intégrer à Grok Build et retire la marque rachetée en août.",
+     "fil": "Intégration de Cursor dans Grok Build par SpaceXAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNG5KeFE1cFhkLS1iQV9NT29JWms1TDBhZ2kxdl9PRkFFakFadXRtSkhyakl6SE80MmI1aWxlNGJCMGtXQmpSdEtiLU1vLThLaU1DaWF2M3AxZWhZTVdKdWFRSjRCelg2R1p0LS1sb0l6TE83Y200ZGtMWlNxVnFaN2JlV3hGWFJaRGx1R09pdDJSZ0d3RUpQLWZyVkE2b3dKckY3Z1R2UmdpQ2NkTGctY1UteXIwNDg3OWc?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "5c6b225d0907d8",
+     "date": "2026-11-30T20:14:03+00:00",
+     "titre": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window - Unite.AI",
+     "neuf": "SpaceXAI unifie les environnements Cursor et Grok Build autour d'une interface commune pour les agents.",
+     "fil": "Unification de Cursor et Grok Build autour d'une nouvelle fenêtre d'agents",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRExONjZNQ1VkVmZid0haLTlvLXU0MU9CREdXbDlycE9HS2d1S2hsY01OekRaWFR5SHppRV9ncjhpRF9mWkJGNG9xaDA3WWhDaTM3ZEVrcWxzVUFtYXhmbnhPLTlscEowcW50YjVUWW55dU81VUlEUWVid052YzdPYXl1Y3hsUXItYmNDUDh1aks?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "5d0180cd55f5ee",
+     "date": "2026-11-30T21:09:51+00:00",
+     "titre": "SpaceX renames Cursor to Grok Build, opens rewritten agent interface in beta - Superpower Daily",
+     "neuf": "SpaceX formalise le renommage de Cursor en Grok Build en soulignant le rôle central des agents dans cette transition.",
+     "fil": "Même changement de nom de Cursor en Grok Build par SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUEZGM1hobXJ5YWFYUURud3JTNEc0TjdFSnA1bE9QdDdjbFY2U19JbXlPekRsMDNkVnNBSmNFRFpuUXpoMDFnRGlBYjVxS2g2MXhGS1hPWnUzYklsYUU1aHd4WXRVLUE5Y2RBaUhvRkdFTXFwUUNvVVViUmNrcjBib2lBYjd2ampOdTVqUmRCUkdnUDRZYzdfQWdUc2tzSjg1QnlxQ25TT0NqVVNNaXc?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "84c55c0383d437",
+     "date": "2026-12-01T16:10:18+00:00",
+     "titre": "Quoting Josh Dunsterville",
+     "neuf": "L'outil Cursor est officiellement renommé Grok Build par SpaceXSI.",
+     "fil": "Renommage et évolution de Cursor en Grok Build par SpaceXSI",
+     "source": "Simon Willison",
+     "lien": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a18d67b126e029",
+     "date": "2026-12-03T00:04:00+00:00",
+     "titre": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
+     "neuf": "OpenAI revient finalement sur sa décision et maintient l'accès de Cursor Grok Build à ses modèles suite à un nouvel accord.",
+     "fil": "Retour sur la décision d'OpenAI concernant l'accès de Cursor Grok Build à ses modèles",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c3f4a4d6dd26ad",
+     "date": "2026-12-03T02:10:36+00:00",
+     "titre": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "neuf": "OpenAI annule sa coupure d'accès pour Cursor après un accord renouvelé avec SpaceX.",
+     "fil": "Nouvel accord entre OpenAI et SpaceX concernant Cursor",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f0879506e0ffd9",
+     "date": "2026-12-04T15:05:18+00:00",
+     "titre": "How Cursor became Grok Build at SpaceX and OpenAI reversed its cutoff, in a timeline - qz.com",
+     "neuf": "Une chronologie détaillée revient sur la transformation de Cursor en Grok Build chez SpaceX et sur la réversion de la coupure d'OpenAI.",
+     "fil": "Même chronologie sur Cursor devenu Grok Build chez SpaceX et le retournement d'OpenAI",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2dqT216cVVRdjViTzRtTlh2X21teDJSc2QyOXhvNUUxbnUxTExiS0s1S3k4ZnktY2dPQ1AzQUEyX0F0VFIxaV9qaTlpS0JlSnk5RlZqVUJkNzZtT3AxRkotNndiVExKTDYyT2JoMjI3R29nb1JTMElLRnNFN2o2V2VpeWwwQjktRFN3TjhYZGxSbndCRmlEZWw0RTM2a1E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4608869f697f40",
+     "date": "2026-12-08T23:29:09+00:00",
+     "titre": "Grok Build CLI Migration From Cursor: 12 Steps, 75 Min - shattered.io",
+     "neuf": "Des guides détaillent la migration de Cursor vers Grok Build CLI.",
+     "fil": "Migration de Grok Build CLI depuis Cursor",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaG14Z2RHMlVhZHBBQnpiTEpYT2dzeHhSWVk0MkVXUDNPcXRqRGJER0prSlpwVzhNbDhsOUM5WDZJM19QbVdQX3A4ZUZTb2QyTWlodTZGVVY5V2JrZnEyMlFzYnBhNHhkSlBTUk9rcVJBVDh1dDFQOGx1VElWU1IyZm9nLXJ3YzZnUzFUQVFR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ec04343c6ec1b3",
+     "date": "2026-12-21T05:32:37+00:00",
+     "titre": "La part de Grok dans l'outil de code de SpaceX chute au profit de Claude",
+     "neuf": "La part de Grok dans l'outil de code de SpaceX recule au profit de Claude.",
+     "fil": "utilisation des outils de code et concurrence entre Grok et Claude chez SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmhPc1h4cXB4a1dqcm1aNEMyN29tY2xoVTVFT2w5bTZ4Wk1LSjdsaGx6TmRvY3IzeEZSb0NjbmJ3Smk5eFU4dVZaUm9DaExtY1ZhdFZHTTN3Zmg4Y3JHTjM1N1ZHaE5Yc1pLOU1FbU5mbjZmcnJRYlhMaWFpckM0aTBOT2FsX1JZZ09scTIwVlBweEJLSkt0ajZNSHBNd3B2NW8xYmMzZ090RXlZME5TRQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f906d5837e3f5c",
+     "date": "2026-12-21T16:27:00+00:00",
+     "titre": "SpaceX acquiert Cursor pour 60 milliards et les utilisateurs privilégient Claude",
+     "neuf": "Malgré l'acquisition de Cursor par SpaceX, les développeurs continuent de privilégier Claude.",
+     "fil": "Préférence des utilisateurs pour Claude malgré l'acquisition de Cursor par SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMG42RVZtUnJ3Rms5RTRKQlBwaG82ZWFFSDVaX1BqT0dCTlZrTlpwem1TeDVPdW5kNTczQm5zSXppb2pVMmtVV2NqUnVGYUhKTVVQQ0tkR1VjRVBnbUJJUXBhS1VudWYxYlFoWVI4dkVCeDNyWlJUQWFmRDlBZlJ2cnlPUnFOMzlwM1FybnVtNDk4aTJIM0hjaGxtZnFON2o5YWtOMThLZEtWNU55WVFVazNpbktQU0oz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai",
+    "openai",
+    "anthropic"
+   ],
+   "audit": {
+    "le": "2026-12-01",
+    "n": 6
+   }
+  },
+  {
    "id": "h_5febc86840",
    "titre": "L'introduction en Bourse d'Anthropic",
-   "resume": "Anthropic progresse vers son introduction en bourse, devançant le report d'OpenAI, tout en faisant face à des interrogations de ses prêteurs et à l'impact potentiel de la libération d'actions.",
+   "resume": "Anthropic concrétise son introduction en Bourse en faisant son entrée au Nasdaq-100, où l'action subit une baisse initiale qui teste le soutien des investisseurs face aux questions de rentabilité.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-20T22:06:00+00:00",
+   "maj": "2026-12-21T15:54:45+00:00",
    "episodes": [
     {
      "id": "6702d1aaf0afce",
@@ -2344,6 +2195,28 @@
      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5",
      "nb_sources": 1,
      "primaire": false
+    },
+    {
+     "id": "21bcdf7a8d0f98",
+     "date": "2026-12-21T15:40:19+00:00",
+     "titre": "Entrée d'Anthropic au Nasdaq-100 : la rentabilité peut attendre dans l'IA",
+     "neuf": "Anthropic entre au Nasdaq-100 malgré l'absence de rentabilité immédiate.",
+     "fil": "Entrée d'Anthropic au Nasdaq-100",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e4807730aaea3a",
+     "date": "2026-12-21T15:54:45+00:00",
+     "titre": "Anthropic chute lors de sa première journée au Nasdaq 100",
+     "neuf": "L'action d'Anthropic recule lors de sa première journée de cotation au Nasdaq 100.",
+     "fil": "Baisse de l'action Anthropic pour ses débuts au Nasdaq 100",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+     "nb_sources": 1,
+     "primaire": false
     }
    ],
    "statut": "active",
@@ -2357,295 +2230,534 @@
    }
   },
   {
-   "id": "h_706c77ae76",
-   "titre": "Le projet de loi d'Anthropic sur la sécurité de l'IA",
-   "resume": "Anthropic renforce ses protocoles de sécurité sur Claude et restreint son accès face à la réduction de l'avance technologique face à la Chine, suscitant des réactions contrastées et des appels au boycott dans l'écosystème.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-20T17:51:21+00:00",
+   "id": "h_da06066ad1",
+   "titre": "Meta dévoile son nouveau modèle Muse Wonder",
+   "resume": "L'agent Meta Muse poursuit son expansion multimédia avec l'annonce de Muse Video 2, qui améliore le réalisme des vidéos générées par intelligence artificielle.",
+   "creee": "2026-10-21T08:48:34.440401+00:00",
+   "maj": "2026-12-21T14:51:39+00:00",
    "episodes": [
     {
-     "id": "4a721a6610aa2c",
-     "date": "2026-10-16T21:45:00+00:00",
-     "titre": "Anthropic propose discrètement son propre projet de loi sur la sécurité de l'IA",
-     "neuf": "Anthropic soumet discrètement son propre texte législatif sur la sécurité aux législateurs.",
-     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "id": "6fc6a6f5cb21f3",
+     "date": "2026-10-12T07:00:00+00:00",
+     "titre": "Meta dévoile Muse Wonder pour concurrencer ChatGPT",
+     "neuf": "Lancement de l'assistant Muse Wonder pour concurrencer ChatGPT.",
+     "fil": "même modèle Muse Wonder de Meta",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUNBUWdzWkxHQ0RRdG5PRjJXbFJnMnNyQlZmd0pKelJXVHlZc1BvUVdQbE9jcDBsX0VfdTlPRnNSVEloeERsX053MlRUVVBVR0RWRmNqWERLVlVIancxYklVTjhhQWNXR0stNHlheHNWVmUxMzJuaTE5YzEyOXNkdFNHQXhJMWJpUzc0VlFod0U5TThBMXlZX055Y0JzOTd3eUlxamJqNkU1TFB6dkxHMmk1R2RuN01DanItSUdHTkU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "206dc2c9af9716",
+     "date": "2026-10-12T07:00:00+00:00",
+     "titre": "Meta releases its first frontier model, Muse Wonder - TechCrunch",
+     "neuf": "Meta officialise le lancement de son tout premier modèle de pointe, Muse Wonder.",
+     "fil": "Meta lance Muse Wonder",
      "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ydWVrbHdHeGNraEdTSHQ5eExwZ2lLRUU1U1BoVFJUTWNLenpWTXJOMHNnWnhaa0thQXlRbk1KdEliVVVGUEJXZWwtcWtUZE9Ielo2X05DaHJKSmJpd05rRl9vMWdQQUE4ZnVRRFBLQ3hlcm9FNG12bg?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c9634539a3ae68",
-     "date": "2026-10-17T02:44:47+00:00",
-     "titre": "Anthropic pousserait un projet de loi limitant le pouvoir de l'État",
-     "neuf": "Des analyses juridiques révèlent que le texte d'Anthropic viserait aussi à restreindre les blocages gouvernementaux de modèles.",
-     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUpETGxDdXo5QzRMMEdKUko5cWxsQzJSeDhRUUVZYV94Q2RKc1FjV2JaT1hmTUxBanF2WGN5bGFObkdXVTExVV80WFVpY2NfenEzOWFOUnFGbDRkbHBPcjRvcmJkbk5TYVRTV1U5NXNZajRlYVE5TTRKak1zYXNQNjlIUzNmVEw3?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkdnR0wyZkdNUGRYU2hGTDdfWTRncjBxeThHRUVhWXRndW5OYU1Ya3FJWEtCdWwwY2d0c1FEd29KWExNN2N1VkRCU01hVW9NYjE5UWFFV3MzNDRpREQ3ZWJVaEhZbXJkN2JEdlV0QXpYcWtETVNXYXFfU1NrWXN6RzI2VjhpcjNtdmhpdnBB?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "a07459ee24b06f",
-     "date": "2026-10-18T11:25:00+00:00",
-     "titre": "Le projet de loi sur la sécurité de l'IA d'Anthropic",
-     "neuf": "Précisions sur le périmètre du texte d'Anthropic, qui ne s'appliquerait qu'en présence de dommages massifs.",
-     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "id": "7f9781199dee27",
+     "date": "2026-10-12T17:00:25+00:00",
+     "titre": "Meta dévoile Muse Wonder, son nouveau modèle d'intelligence artificielle",
+     "neuf": "",
+     "fil": "l'introduction du nouveau modèle Muse Wonder de Meta",
      "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZzBaVmx3ZGk3YlBaUW1pR0FwLVdwWFlwaVlUeVFVdHY4dVhqRExLeV91blg0ZmNyRERfMFpQNmY5NlZtaW8xUDVwbEVlVWFMLUNkUnFiRk9KMEtsNThBR2loVXRxWkZiekxNYllWaEZpTzZBNUMtNndZUnVvTzQzZFJWS2d4NTE2eldDUzR0R2RDNHhuZ3p0cW9ib2puME5nQ2xpR2RRQkRkMmxjTmw2NV9Jck1tZjVCUDZwYjlYb0NyMS1MbWV0cE00SzlBbzZWcFB6M1FnRkFveFQxV0o2QS11MWtzOEUtQkx2NG40S3RJM0lOMUNBZjkzelBLdk94QzA3LUl6cDlPMFF3ZUM2MDYzSDRtQVlWR0pEeTVoY0JDdEN0WUxiUDl1eFpGTDBObUtZRHVlb0pyYzdMOFdTVUIxTXRQNnV5eGFlMWJIbEJhQWpKUDZEX1psZWxNakkzdWp2ekE3V3VFNWNXT21oYnA4c0w5bHZCTHNVUGNkLXRJU3pwMlV6V1p2aw?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11QldFTGNiMGg4N0FwZHE0OGl5ZTBoZkZGdnBjZ1ZyOURmb1lxUHZScVViOXQzMzNmZnJBdlNPbE1xdkVTWEpLSXVPR1R1ajRmTElvSi1JNG5YbHk0SnlnUUhVZzR5SG16YXZyMWFQQWQ2YzRUUmpZ0gF8QVVfeXFMUFVKWjBUSUhEcDFKSk1lQ2M0dVNWMHYtZVVlbkRfS0ZTVnZIQ0E2elc1UEdSbkFKcXRncjhOVjAteDJ0Y0R2YzVhRGlOY0tOWnpuUjN0dmxHSy0zUVk3bW5RWFBlUTJ5LWd0WWMxaEpqVkoxY05pdzY4a3JzSA?oc=5",
      "nb_sources": 2,
      "primaire": false
     },
     {
-     "id": "764ec59d5ad90e",
-     "date": "2026-10-18T23:10:26+00:00",
-     "titre": "Controverse autour d'une mesure de sécurité à un milliard de dollars d'Anthropic",
-     "neuf": "Des résistances et critiques émergent autour des initiatives et seuils de sécurité d'Anthropic.",
-     "fil": "même projet de loi / mesures de sécurité d'Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93SF8yZ0JVZjB5UWlKSklpRTRrVU5TaWlqTC1Mb2duVWlMQVVtRTJuZ1V2cnlsek5mTUxtVHdJQTR3RmZpRzViQTBkUTRyallVY3YzRjdqYlE4S2NCNnk3Z2JUcFhnM0xaOVdMNEpUMHppeFQ5?oc=5",
+     "id": "3ea3de408bbe32",
+     "date": "2026-10-13T03:55:09+00:00",
+     "titre": "Meta lance un nouveau modèle ouvert puissant aux États-Unis",
+     "neuf": "Meta annonce un nouveau modèle d'intelligence artificielle ouvert présenté comme le plus puissant des États-Unis.",
+     "fil": "même lancement de modèle ouvert de Meta",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSGNacDBzQ0tMM21scXpVRF9JRDkwcVpZNDBwb0Uzb2JYVkFhZnhYbm9rLVhkNFRDaVl1QkdHTHp1eXdCMU5rcGtPZTlHTEw3dWtRRkdsa0NwM0JoS2VCWnYwaDRmSXk1dGRIUkVLX3FnTzVfOEs1TmhzdXNKTEhmY1RXWlIwMGVxc0QyeWpUTDVGVWF2S2RKVWw1WW9yekVWTXB1dVIyUjRhR3dtbWJ0eE1zNmkzNllXdG1aOUFrbzBxSkpmZ0hJTk9GUFVxOEg2VDVZTlJvUHRMQS1XblBjTmNoNXFhdGw1ZFdBSk9mU0VSRE05YmRKVU9NOWM?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "de4b7835271034",
+     "date": "2026-10-15T07:00:00+00:00",
+     "titre": "Meta lance un nouveau modèle d'intelligence artificielle ouvert",
+     "neuf": "Meta positionne son nouveau modèle ouvert comme l'un des plus puissants des États-Unis.",
+     "fil": "même modèle Meta Muse Wonder",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkZDVUh1dExYWmFNYTBrakk4UmxwOTkzYm5NNXA3REdSSmRrWmlGSkpZaWxPdENSQXhHS1VyeWN0ZldzRVFsbVFMMVRFblJYRXVUMWtSNmtvWTJpclRFa0dMaldxWWVaUWpabXp3ZEVueWE5UUJnRy15dEt5S0NhUzVkcGJMQ29VdDV3Mkt0Sk1Va1Ftdi1JR2ZOZEJqRnF5T3FsWjNhWjh3Smt1NTFYUXZMd0l6MUEyRUF1VkQ2V29pYXlLTE8wQk5NNHRJaFlxZFE?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "caf615d2c5f937",
-     "date": "2026-10-19T02:46:30+00:00",
-     "titre": "Le PDG d'Anthropic appelle à une réglementation renforcée de l'IA",
-     "neuf": "Le PDG d'Anthropic plaide publiquement sur ABC News pour une réglementation renforcée.",
-     "fil": "même initiative réglementaire d'Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+     "id": "41a18fe1bc4c8c",
+     "date": "2026-10-15T07:00:00+00:00",
+     "titre": "Meta lance un modèle à poids ouverts optimisé pour les Mac d'Apple",
+     "neuf": "Meta sort un nouveau modèle à poids ouverts optimisé pour fonctionner nativement sur les ordinateurs Mac.",
+     "fil": "Meta lance un nouveau modèle open weights",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXFoMUYtNWZXUTBqSnNMQzlzQ2s4c3dDNkY4MnlOMFFoQUpTRW9XTmVjTm9fRDlVRmw3d0k2dFBhdHFfcWdwdjdrMzdBN1JoYzUtQWRGejNXdG1maGhUeThPVjJncmg3RFUwWVRSNE5lLWhBakRBRDdJeU9nMGNwaFl3N2M4OFIzWjJnQ2pSakxVZkVTOVhtVUNtYS1VZE5QN1lWclA3ZlBqd3dlb0RMdGMtdzdKSXNtb3JvNUF6aWM1SERTakYtSFdZaHk1TW1NWUpzdlhNYkY1a0REeVFvcWlpcGhxWWZ6QTVRSw?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "bcf713c50f3a36",
-     "date": "2026-10-20T00:29:45+00:00",
-     "titre": "Fuite d'un projet de loi lié à Anthropic dans The Washington Post",
-     "neuf": "Un projet de loi lié à Anthropic fait l'objet d'une fuite médiatique rapportée par le Washington Post.",
-     "fil": "même projet de loi ou texte législatif concernant Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3ZSeFlQcXJNaWYwT0RBeGN4WVhTWjRma2FRdHhzSlFRNmFZRnNOYzBSbDd3eE95ZFNqTkx1OEV0dkFXTXJCWFZsSEV4NHlLTjE4eU5rVDdzN0pfMnNWcFNmWk5jb0xnWHFyRUFZc1lsUFVUa2x6LVFjb214Ul9zU0dvQkh5emJZRWozVVFqNXU5SWN4dzBuZWc5Rm9JYURtMEV2ZE5qTzhDQ1Jlemc?oc=5",
+     "id": "c6134d61030c25",
+     "date": "2026-11-05T19:03:04+00:00",
+     "titre": "Muse has a voice mode now",
+     "neuf": "Meta ajoute un mode vocal en temps réel pour l'agent IA Muse sur iOS.",
+     "fil": "même assistant Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "c21f3eee513ab7",
-     "date": "2026-10-21T09:00:00+00:00",
-     "titre": "Pourquoi le projet de loi d'Anthropic fixe un seuil de risque à un milliard de dollars",
-     "neuf": "Des détails émergent sur le projet de loi d'Anthropic, révélant qu'il fixe un seuil de risque spécifique fixé à un milliard de dollars.",
-     "fil": "même projet de loi sur la sécurité de l'IA rédigé par Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWhaN0lXMkdTcldqYTBoVktsbUx1QzI3emNYTmZ2Q2ZENEp0NFh2My1VeGZLbnlYbS1SMFNkak1FLXk1eGtaMUMtME9EOFpCV3N4TG45ZEUyNHRiVFNZcHFSTURZel9kSzNKRU8ySHBNZmtrcEg0VkNrdHhjUF8yWFVjMEFlYzhpcVE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f34bda1d353d9b",
-     "date": "2026-10-21T09:58:26+00:00",
-     "titre": "Un projet de loi d'Anthropic permettrait à un juge de bloquer le lancement d'un modèle d'IA",
-     "neuf": "Le projet de loi soutenu par Anthropic prévoirait spécifiquement la possibilité pour un juge d'interdire la sortie d'un modèle jugé risqué.",
-     "fil": "même projet de loi d'Anthropic sur la sécurité",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVSGJfdmJHZU05d0ZGQWFTbzhRZlFhMDV5S2xSNWV6OXo2VmZFRTRRcE0xLWd4RkVacXNiYWRvVkE3OVBqbEVqcXFkbnpScHl4ZVJuLVg1V3YtWmc?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "fae5020dcddb5e",
-     "date": "2026-10-27T23:27:13+00:00",
-     "titre": "Anthropic demande à Gavin Newsom un pouvoir judiciaire de blocage pour l'IA risquée",
-     "neuf": "Anthropic demande formellement au gouverneur californien Gavin Newsom d'accorder aux tribunaux le pouvoir de bloquer les IA risquées.",
-     "fil": "Même projet de loi et pouvoirs judiciaires de blocage pour l'IA d'Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2xTVFlZTlJXd0o3TldUMTlEbnF2VFhPOXdNaGprUFBYM1lUTnNSZ0ZvY0ZxbWJ0dlBLRFBGQkVWVUJYU1VIRDdpdHBxanNpYUxrQTFyYVBEeHYzYnFhc29Od2RNakpDTGtKOHBBZk1nRmZHTFpsMVdKNGtTYy1mbTJROFJ5cS1ZTF9GT1lLMmwwcEJSQXE2RkNjWQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0992131bdda5c4",
-     "date": "2026-10-28T03:58:26+00:00",
-     "titre": "Senate draft: AI duty of care and a model block power - OrcaRouter",
-     "neuf": "Un projet de loi sénatorial reprend le devoir de diligence et le pouvoir de blocage des modèles.",
-     "fil": "même projet de loi sur la sécurité et le pouvoir de blocage",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vN1o2MDlwOHp2RWRGRHdlVU9UMm0xZ2F6X1RFa2dGb0NVMENZSGRVRUhFV2hueE1JNm9nWVQ5Nnp0MFRfTmtpenZzM0dha0l2RmVKeUl5NFlrVHhxNWRZMmh0cGtHVEVCQlEzcEd5bw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2462ecdf444b53",
-     "date": "2026-11-18T18:41:35+00:00",
-     "titre": "Le gouverneur de Californie Gavin Newsom souhaite un pouvoir d'arrêt d'urgence pour l'IA",
-     "neuf": "Le gouverneur Gavin Newsom formalise sa proposition d'interrupteur d'urgence et de signalement obligatoire des incidents en 48 heures.",
-     "fil": "même projet de loi et propositions du gouverneur de Californie sur l'interrupteur d'urgence",
-     "source": "Sécurité des modèles",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0t3eG1jMWl0Nm84MVNHb0I2b0pyTlBmblJ3Y3cyeXBHTkt0WDgta0lLTEUwN015cFBoTEZxY212Z0pKTzFUOFp3aWU1TDJtdmVkVWotdnBiSnN3VDFtTFVnNU1sZ040WGw3M210S0NXaWVwRUZkZ19YM0xHQmVfYWV5WmNGczE0OWRIbEhacGM?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "3fcdcdecba0d2f",
-     "date": "2026-12-11T06:33:35+00:00",
-     "titre": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
-     "neuf": "Anthropic déclare publiquement que les risques d'IA 'catastrophiques' ont augmenté depuis leur dernière évaluation.",
-     "fil": "Plaidoyer et alertes d'Anthropic sur les risques existentiels et la sécurité de l'IA",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "fef340febb3c46",
-     "date": "2026-12-14T04:03:04+00:00",
-     "titre": "Dario Amodei estime qu'aucun modèle d'Anthropic n'est trop dangereux pour sortir",
-     "neuf": "Dario Amodei estime qu'aucun modèle actuel d'Anthropic n'est trop dangereux pour être publié.",
-     "fil": "Évaluation de la dangerosité des modèles d'Anthropic et décisions de publication",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNmEyWWYySWJBRU1qbTN6V28tSTRja2tNRl81RVNkcm9SMXZsVTMxejFlaWJ3SnlvM3IzOVF3cFRXOWhkczRJamM4dm0ySWNLYlBoVG5weS1XWG1HNG5RVlY2S3lIcnhKQUpKSTVCVmFlaGFsSm1YVHJRbVB1QXNnVG5TV0dpeEk?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "d269579ee8829c",
-     "date": "2026-12-14T04:39:38+00:00",
-     "titre": "Anthropic estime n'avoir aucun modèle d'IA trop dangereux pour être publié",
-     "neuf": "Confirmation officielle de Dario Amodei qu'aucun modèle actuel de l'entreprise n'est jugé trop dangereux pour être publié.",
-     "fil": "Même déclaration de Dario Amodei sur la sécurité des modèles d'Anthropic",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KVWtNSkU0ZzNVeENLWm9XZ19Nai04ZkJuYnpsOFFxRWVaSnNvakN0S25DUnc4RHMzOTlNaHl1cFd3eEpyWkJ2YWpmUTk2NDI2UndCdA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c94a088c649e3e",
-     "date": "2026-12-17T00:08:58+00:00",
-     "titre": "Anthropic intègre la grippe aviaire et la surveillance de masse dans son rapport de sécurité",
-     "neuf": "Anthropic publie un rapport de sécurité abordant des sujets sensibles comme la grippe aviaire, les essaims de drones et la surveillance de masse.",
-     "fil": "Rapport de sécurité et risques de déploiement d'Anthropic",
-     "source": "Surveillance et IA",
-     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2VBMHJLUkhJZ3l3czdKekpOc3pwQWFJck4wYl8yclhsc2JFTWw0MTJkYUJaVUY1Z0dhNVQ3Z1J3VWF3YTh0bWs0aDgzbGt4V2JJU3I0VHFfZWF5QzFHRUo1RWFrV25jUWYwWElzM2dmakFuNmFwbW5Pc2pBUXc4NVpXaklIaFVWTmtHNzBiWi1lSjA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5d5f694a882697",
-     "date": "2026-12-17T00:21:58+00:00",
-     "titre": "Des ex-chercheurs accusent OpenAI et Anthropic de plier sur la sécurité",
-     "neuf": "Des déclarations sous serment d'anciens chercheurs affirment que la pression commerciale affaiblit la sécurité chez OpenAI et Anthropic.",
-     "fil": "Allégations d'ex-chercheurs sur la sécurité chez Anthropic",
+     "id": "9d6202c03434e4",
+     "date": "2026-11-05T19:48:28+00:00",
+     "titre": "Meta says US users can now video chat with their Muse AI avatar",
+     "neuf": "L'avatar animé de l'agent Muse de Meta peut désormais passer des appels vidéo.",
+     "fil": "même assistant Muse de Meta",
      "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "lien": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "24a0d41551237b",
-     "date": "2026-12-17T00:21:58+00:00",
-     "titre": "Allégations d'anciens chercheurs contre OpenAI et Anthropic sur la sécurité",
-     "neuf": "D'anciens chercheurs affirment qu'OpenAI et Anthropic auraient contourné leurs normes de sécurité pour rester compétitifs.",
-     "fil": "Allégations d'ex-chercheurs sur les normes de sécurité chez Anthropic",
+     "id": "52e0623fab799a",
+     "date": "2026-11-06T18:10:10+00:00",
+     "titre": "Meta intègre des \"espaces\" personnalisables dans son assistant Muse",
+     "neuf": "Meta enrichit son écosystème Muse en permettant aux utilisateurs de concevoir des interfaces et des mini-applications personnalisées au sein de l'assistant.",
+     "fil": "Intégration de nouvelles fonctions dans l'assistant Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "46e88a02e03424",
+     "date": "2026-11-06T18:44:20+00:00",
+     "titre": "Meta lance Spaces pour collaborer avec ses agents Muse",
+     "neuf": "Meta introduit officiellement Spaces pour structurer la collaboration des utilisateurs avec ses agents IA Muse.",
+     "fil": "Déploiement de la fonctionnalité Spaces pour les agents Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "05045298619b51",
+     "date": "2026-11-10T15:29:30+00:00",
+     "titre": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
+     "neuf": "L'agent IA Muse de Meta est désormais déployé sur Apple Watch et Android Wear OS.",
+     "fil": "Extension des plateformes pour les agents Meta Muse",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1a628d755dc37d",
+     "date": "2026-11-12T22:22:28+00:00",
+     "titre": "Muse can now place calls to US businesses — if you pay",
+     "neuf": "L'agent Muse de Meta peut désormais passer des appels vers des entreprises américaines moyennant paiement.",
+     "fil": "nouvelles fonctionnalités d'appels payants pour l'agent Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b0341a0ae37508",
+     "date": "2026-11-19T20:22:17+00:00",
+     "titre": "Le gadget IA Muse Charm de Meta serait vendu à 300 dollars",
+     "neuf": "Annonce de la commercialisation du boîtier Muse Charm à l'écran pour 300 dollars pour les fêtes.",
+     "fil": "Développement et commercialisation des produits liés à l'agent Muse de Meta",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "106e5d1cffec64",
+     "date": "2026-11-23T11:00:00+00:00",
+     "titre": "Meta Muse intègre Walmart pour faire vos achats de Black Friday",
+     "neuf": "L'agent Meta Muse s'intègre à Walmart pour les achats de Black Friday.",
+     "fil": "même agent Meta Muse",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "eaadf2423721fd",
+     "date": "2026-11-24T17:00:00+00:00",
+     "titre": "Meta intègre son assistant IA Muse directement dans les messages privés d'Instagram",
+     "neuf": "Meta déploie son assistant Muse directement dans les messages privés d'Instagram.",
+     "fil": "expansion et intégration de l'agent Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "418747f37420e4",
+     "date": "2026-12-04T22:04:00+00:00",
+     "titre": "Méfiance envers l'agent IA Muse de Meta pour les achats",
+     "neuf": "Des avertissements publics recommandent la prudence quant à l'utilisation de l'agent Muse pour les achats de fin d'année.",
+     "fil": "Même agent IA Muse de Meta et ses usages grand public.",
+     "source": "Vie privée et assistants IA",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a9a4264e79f631",
+     "date": "2026-12-09T12:45:00+00:00",
+     "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+     "neuf": "Meta déploie officiellement Muse auprès des majeurs de l'UE (dont plusieurs enseignes françaises) avec des options de paiement intégrées.",
+     "fil": "Déploiement et expansion de l'agent d'IA Muse de Meta sur les plateformes et sites marchands.",
+     "source": "ActuIA",
+     "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "78515a54a9d5be",
+     "date": "2026-12-09T17:50:19+00:00",
+     "titre": "Meta intègre son assistant Muse directement dans Messenger",
+     "neuf": "Meta intègre officiellement son assistant Muse directement dans l'application Messenger.",
+     "fil": "Extension de l'agent Meta Muse dans Messenger",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3765540da7d1ce",
+     "date": "2026-12-15T18:46:25+00:00",
+     "titre": "Muse AI now has a Windows app",
+     "neuf": "Meta déploie une application native Windows pour son agent Muse sur le Microsoft Store.",
+     "fil": "Expansion de l'agent Meta Muse sur de nouvelles plateformes",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bdbf3bef212298",
+     "date": "2026-12-16T03:42:00+00:00",
+     "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "neuf": "Meta déploie son application Muse en Inde sur iOS.",
+     "fil": "Expansion de Meta Muse en Inde",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ea7daf6e72e11b",
+     "date": "2026-12-16T18:30:00+00:00",
+     "titre": "Meta déploie son modèle Muse sur ses lunettes connectées",
+     "neuf": "Meta déploie son agent Muse en version bêta sur ses lunettes connectées aux États-Unis.",
+     "fil": "Même expansion multiplateforme de l'agent Meta Muse",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "624cc6e8f08120",
+     "date": "2026-12-17T01:09:22+00:00",
+     "titre": "L'agent Muse de Meta génère désormais des images et vidéos",
+     "neuf": "L'agent Muse de Meta permet désormais aux utilisateurs de générer et partager directement des images et des vidéos.",
+     "fil": "Nouvelles fonctionnalités multimédias pour l'agent Muse de Meta",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c8730a398a65be",
+     "date": "2026-12-17T18:00:31+00:00",
+     "titre": "Meta’s Muse wants to be the voice of your app",
+     "neuf": "Meta ouvre l'accès de sa technologie vocale Muse aux développeurs tiers pour intégration dans leurs applications.",
+     "fil": "Disponibilité de la technologie vocale de l'agent Muse pour les développeurs",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0a2cf31bf0b02a",
+     "date": "2026-12-21T14:51:39+00:00",
+     "titre": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA - Siècle Digital",
+     "neuf": "Meta lance Muse Video 2 pour améliorer le réalisme des vidéos générées par IA.",
+     "fil": "Sortie de Muse Video 2 par Meta",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlZiQXpFc3BVSmE4Y0ozTmdFSHQ3bHB4MXdmQk5SX1RCVWZ3RGdFcVFrdGl4Nnk4aEpNZFptcW9FOFdjWWtOdXM0TG9KZnhKYjVkNl9xRDFZWmtoNWYwdHd3ZFNPYWZ6a3ZlMHBkZWlsU1MwcWM3b2Y4OGdfNHhKQ0huUEVTc09sTEZ6dzZnRVRWSHBJSVB6b2FCZVp5S05kd3J6NU1zeVdhaEVCN3pSUmVyZEZIb2QxMTNF?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "meta",
+    "openai",
+    "google"
+   ],
+   "audit": {
+    "le": "2026-11-30",
+    "n": 15
+   }
+  },
+  {
+   "id": "h_27b5489481",
+   "titre": "Rupture entre le gouvernement américain et Anthropic",
+   "resume": "Les dirigeants d'Anthropic, notamment Dario Amodei, multiplient les avertissements sur les risques géopolitiques, la surveillance de masse en cas de victoire chinoise et l'érosion de la pensée critique humaine.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-21T04:44:00+00:00",
+   "episodes": [
+    {
+     "id": "a5d5379bc0d458",
+     "date": "2026-10-05T07:00:00+00:00",
+     "titre": "Le Pentagone cesse d'utiliser les outils d'Anthropic après une mise sur liste noire",
+     "neuf": "Le Pentagone cesse officiellement d'utiliser les outils d'Anthropic après sa mise sur liste noire.",
+     "fil": "même rupture des relations entre le Pentagone et Anthropic",
      "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "f76cd7519c0680",
-     "date": "2026-12-17T08:15:40+00:00",
-     "titre": "Témoignage d'un ancien responsable de la sécurité chez Anthropic",
-     "neuf": "Un ancien responsable de la sécurité d'Anthropic prend à son tour la parole publiquement sur les dilemmes éthiques du développement de l'IA.",
-     "fil": "Mêmes témoignages et prises de position d'anciens responsables sur la sécurité chez Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU05RWmF3aEoxWDZNMUNPZy1POVY2cEc5M3djelUwdjNfNWltQ0w4QjBUMUtNYU1aSHJKZXRPcEM0cU4yZl9zaFlJeGYtbkhrOFgweU9tVGZES01WMFdqelBxZW9jaFpnNUlQdm5kcG8zd0NzUnNHU2NXMTJUa1AzMnI0ZnBsWUhMVUxNWFNPTHl0MEFTLWlNOUhsN0duUFRZR3dIRk1JUzlIbS1TeG5ja2tZeVZIQ2dvNE5BS2d30gHGAUFVX3lxTE1IbHQ0NFpJejdsLXBFakZPYUl6Ykg0X3FwZ1JRZy01VmE4YWFuN2YzdU9hVy1vcG1IZ1hKNHY0elRnMmg2Q3Q2R0dJU0NmMjNWZzRFVUd1WmUxdFlJTUExa1FPWlRXSFVkMFVfamdLVGd3ZUJmOWIySzQ2c0ZYQmJCd2F4cWltNzJEZXVSYnhSOXBNQjFReDJUNFhYTGc0SGswVFk4di1ZNDFJUW8yTDE5N3MyaVpZSkVUb0NJeTR0azFDdUVRdw?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ILU5UbWc0NDdJSEowdm9PaE14Nkl1MjlpSEJ4djdRQUlhVWNocFAyMXpxN0pXOUZNQk1YQ3JiZnd5MVpGckNkLU5NU1FXTjZzS2EyWDU0RnB3N1U?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "4c17912b4b658a",
-     "date": "2026-12-17T11:00:00+00:00",
-     "titre": "Le programme réglementaire d'Anthropic menace-t-il la concurrence et la liberté d'expression ?",
-     "neuf": "Un article analyse l'impact négatif potentiel du programme réglementaire d'Anthropic sur la concurrence et la liberté d'expression.",
-     "fil": "Même débat sur l'agenda et le programme réglementaire d'Anthropic",
+     "id": "6369451ad30efe",
+     "date": "2026-10-14T00:50:00+00:00",
+     "titre": "Anthropic demande un réexamen de son classement comme risque de sécurité par le Pentagone",
+     "neuf": "Anthropic demande un réexamen judiciaire de sa désignation comme risque de sécurité nationale par le Pentagone.",
+     "fil": "même conflit juridique entre Anthropic et le Pentagone",
      "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlUyMjJEVkZpNDJXTXQtc09tN1BTTFl5T2JoUjBpa29Ud0dCQUk5am9ndUxQbElNdjBSTHJMNExaaDRCa2hkdThOOE9aTGVpNmt3WEJmbU93dEIwSmlSMlNXRVBvME1rcDNKZ3lGYWpJY1VOVFVYeEItdXNDeFlMQzIyTGIzUG9ITmFtVUNBcnZhVVdMX0pfVS1wVEZfU3lqZ0ZrNHJZQ1RESVRfSHN6QjYyNkh2dVJ5elhwRkp3?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "74e5f65b4bef8b",
-     "date": "2026-12-19T01:45:19+00:00",
-     "titre": "Anthropic renforce ses mesures de sécurité pour la recherche en IA",
-     "neuf": "Anthropic met à jour ses protocoles de sauvegarde pour encadrer ses travaux de recherche en IA.",
-     "fil": "Renforcement des mesures de sécurité pour la recherche chez Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "1e81f7a864f175",
-     "date": "2026-12-19T01:45:19+00:00",
-     "titre": "Expanding our safeguards on AI research",
-     "neuf": "Anthropic officialise et détaille l'élargissement de ses protocoles et barrières de sécurité pour la recherche en IA.",
-     "fil": "Extension des mesures de sécurité d'Anthropic sur la recherche en IA",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c59338fcc54df7",
-     "date": "2026-12-19T09:09:00+00:00",
-     "titre": "Anthropic limite l'usage de Claude pour concevoir de nouveaux modèles d'IA",
-     "neuf": "Anthropic restreint l'usage de Claude pour concevoir ou entraîner de nouveaux modèles d'IA concurrents.",
-     "fil": "même politique de sécurité et restrictions d'usage d'Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1dYcW5UaERLTGljYkt4UW1PQU9LUG5iVlhWcG1wckpnSzZUVnhPbFE1ZEZNVDNnZG5xQldlSi1rTW1GenR3UzR3R2dYcUhxbWJPZjNPa3Qtb1ROT245OGxET1pXNXprdlNsMGVhNTVkaWlhNGZsdUM2WG1xVlA4MkpDNy1RLUFlN3Z3ZEdoZzloZWkwRUgwZ1l4QVdOSUlYRy1iZnFvcHRyQ3ZuRU9uSF8tSV8wUkM1cnExdHgyOVJZTjVueUVFRGZxQThPNHI1SUtGWTMzSkx4TklEUGpPQ3ln0gHnAUFVX3lxTFB3ZGNWamFSQ3lIbWVwYjZKc2JpN3FlT3ZYZHFCYXpSdE5qcFB1Rlp4MUNteWFaRm9QQndTQzNTLUljNWtVYjFCXzFscUdtNWhFTXRPUmxRZmJUY1pHdmx1bGwteHVXek1TUXNudXNEcWs3Zk1Ob3Z3QkpoWHN0eVNVcTMyMF9CVTBCSDk5RlRKYmJpSTg3bTI2QmUtZjI5WVRRTW5xb19KeVRPMG1TbGZDOW8zejk3akM3NjJqUExlcEwzalRSZy1iNkw4bTFjXy1tWF9hSzljU3pHT1l5bG5RVzBUVTRlSQ?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "d22343194601ce",
-     "date": "2026-12-19T12:04:45+00:00",
-     "titre": "Anthropic bloque les utilisateurs de Claude pour la recherche en pré-entraînement",
-     "neuf": "Anthropic formalise le blocage de l'utilisation de Claude pour la recherche en pré-entraînement par les utilisateurs.",
-     "fil": "même politique de sécurité d'Anthropic",
+     "id": "77a430eb2248cd",
+     "date": "2026-10-17T19:57:28+00:00",
+     "titre": "Donald Trump ordonne au gouvernement américain de rompre avec Anthropic",
+     "neuf": "Donald Trump ordonne de rompre les liens entre l'État et Anthropic, qualifié de risque pour la chaîne d'approvisionnement.",
+     "fil": "Rupture entre le gouvernement américain et Anthropic",
      "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazMyTEtZY2RWSjJJaC05T0Y2NDE4bG9NeF9od29uVmtubVYxQnVNOGFuY0hrNjM1bW0xRFVGUkJHbEJNSjJWVGc0YzA0TFZKcl9fRlM0YnVjcU55aXhDcTk1Nl9PYkhXWWZYUnVpMUx5XzNIVTBwR0VPUkxfMnltUEExbGE0alRYZXQtUzhJWDZrTTFqbm1EMW5LbTd1UGx0Z1JCejgxVU1BOWs30gGyAUFVX3lxTE45MVA4TGJmSW1LU1BrdW5MOFhVb1UwU0FDdTZwcnhiNUN5NlhHaW4wTjc5ZDFya2NRUEE0TjEtU21INHhORE5LRUxoeEhNYmo5YXBVcEtjWm1JOGdUaFVYMHV4RndneXVIZ2EwWEN0QjVzOHBRVFVJODR3MzJGSVlPM0RfZTJQWENuaGZHck1zMmZUd0tsOFc0bUpRRmdjUzFTYUFtZHJGUmoxel9oV2t2MXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9f283278fce48b",
+     "date": "2026-10-20T07:12:24+00:00",
+     "titre": "Ultimatum du Pentagone adressé à Anthropic concernant sa technologie d'IA",
+     "neuf": "Le Pentagone aurait adressé un ultimatum à Anthropic dans le cadre des tensions géopolitiques et sécuritaires en cours.",
+     "fil": "même conflit entre le gouvernement américain / Pentagone et Anthropic",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmk1c3RRZUVnenpEV3lQRUtudTdTV05mVXo4MWxRVW91UkJCVTB0dmo1dDRfQy13Z2hRSkJ5UXN4NlRscjhaTk5uOEhLcElBckVjd0F4Z0hkUHFYejYwWi1tUjM0Vm9DeE9JdjYxWldSbGVOWjhzcEFTNzMxUDNKNG1ic2VhM2ZDVDVsZE15M0JzNzByUTUzZU1yMEppbWvSAaQBQVVfeXFMUFp0N0lQZWF3MHlhZUlzQXl0Wnp1VWxkMnlHZnh1dUM2RENlSll1QU5MVE9keFNUbzJoczlLT1Z3Z09tdHRyT044MVNwTF90YlNXYkNlVGFsWHdNMmdjSkMxOVNpQ3ZZSTBIWU5KUk5YOXBmcElYdmVHWUhqQXlSX0RWaWdrUV82NmRDN1pYU19GckhjOERTb1FHWkJJalk3ODRDM08?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d417c130eeded4",
+     "date": "2026-10-20T23:12:13+00:00",
+     "titre": "Le département américain de la Santé s'apprête à attribuer un contrat direct à Anthropic",
+     "neuf": "Malgré les tensions, le département de la Santé s'apprête à attribuer un contrat direct à Anthropic avant une compétition plus large.",
+     "fil": "même relation gouvernement américain et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUW41dkF1aFFTbHotcmJualhBVnlNWmhfY2oxMnpVNFYwTFlXa2MtWmp5N3BydWVDb2owRmliTVpSU3hiYVhVdF96TWtZSm1KQkUtWnlhRUVPWnhmWUlUSlpKYUtsUy1TZ3JHYXF3czc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d76be378318ff3",
+     "date": "2026-10-21T22:28:48+00:00",
+     "titre": "D'anciens responsables américains demandent au tribunal de réexaminer le litige entre Anthropic et le Pentagone",
+     "neuf": "D'anciens responsables demandent à la cour d'appel fédérale de réexaminer le dossier.",
+     "fil": "le litige entre Anthropic et le Pentagone",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazV1Y2dCb0s2SlJQSnh2TUdlcE1NQ01hSXVqWTVuSVNxc2lSY1c0eW1fSmZpYXM0MjNZWEFFZUUtYW4tSUNSLU8xOGxNbUNwcnVZOXl5bWc1VjlHeFFOX05aLVdZQTBwSGR6MjZSdU4zUVEzWU45YmhKQ3FOclNNRGt1VUpCc2s0?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8b92c82988b602",
+     "date": "2026-10-26T16:30:52+00:00",
+     "titre": "Appel du DOJ pour lever l'interdiction d'utilisation d'Anthropic",
+     "neuf": "Le Département de la justice fait appel pour contester l'interdiction d'utilisation d'Anthropic par les agences fédérales.",
+     "fil": "Même litige entre le gouvernement américain et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkNjb2FLcGRnbnJTd0l6VjNEbmQ3c2Fyd0pwR0xSUTRSQnJ6b3kzckJqSDBtdXNNUlhPWlVhMFFVbjVBMW9CWjlhbVBnekxiY3M4NW9DaGZ5VDdCWk9aWWQxSGg5Q2E1QjV0WFhKZVBOUDFlQ092R25nUFh2UnlRYVdjb2UyTndZVzNOLXk5cURWeWE3MnJxckVwc0dSNjRoR1FKMV8xRzRSdkdkS0ctZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e4f2c5fb50a524",
+     "date": "2026-10-28T02:14:04+00:00",
+     "titre": "Anthropic élargit son contrat gouvernemental américain malgré un différend avec le Pentagone",
+     "neuf": "Anthropic étend son contrat gouvernemental avec une réduction de 40 % malgré le différend avec le Pentagone.",
+     "fil": "même relation tendue entre le gouvernement américain et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2ZVOHlybkQ3YkRVTGtfTEVMTVB2YVRyTWUzeXZfd2lGbE1TZ0EtMzZndnVUclhoT0NGMHJXNndSWWJtUkprdHdjV3N5Wi1UYzFnUnJvWnN3aGpPYXcxYko1a1p4VkUwMlFfakRaR1ZPSFY1Q2hQYVNaX0JSd0h1cEVDTktNd3QwX2V2cnp3NHdybnVTaXA5XzNWUWMzaFJuUlY5Z3pITUZRMzlCQnJyWEs0VGJqc3V4U3V0TGx0ZWNVM2pF0gHKAUFVX3lxTE5WMVk0THVNdk85OUt3WVJnaUpqRERZS1JpY2JUdC1UcjRwdXVwQ3MzZllOeGI5XzdLMDVXSnh5ak1XQzBvQjJheUh0MXdRdUZYb0NUcjhONDFBdDBfUmI4dHBOeXp6a2paaDZ0OHFpdDBJQWNMN3RyNkhlSGFRdHZnVHRINDBYM19JTVdTVU9vMWxyeXJzMDNTOXFvbDRmamdhbGk2aXgxUHk2SWstclV1TGtVRmZqS3RlZDVocVU2TEtJVUxYU1VzVEE?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "1a10449f35f94f",
+     "date": "2026-12-02T19:02:58+00:00",
+     "titre": "Le Pentagone discute du rôle d'Anthropic et de l'IA dans la guerre",
+     "neuf": "Le Pentagone discute publiquement du rôle d'Anthropic et de l'IA dans la guerre.",
+     "fil": "Implication d'Anthropic et de l'IA dans les affaires militaires",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHUxMnNLZ0FGcnNTVHo1ZUFYRkJRMVFiWUNRRjdNY3RiVnRFLTVBbjBOT2lLVmR2Y2Q4M0drOXI1QWY2aGpqM3Z6elBseGhKSHhDSGR0MVg1eTlveV9xMkZOZmdKQWhiYUhEZVRyVDZWY2FqZExlSzkwN1pjdm9yYlZaUXpZOXBhSUh5b2NNTkdpUldIbXh6VjdpQksybUhVaGpkYVZXcUw1UQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7a3547761d477f",
+     "date": "2026-12-12T09:32:53+00:00",
+     "titre": "Accusation de capture réglementaire contre Anthropic par un ancien responsable américain",
+     "neuf": "David Sacks accuse Dario Amodei de 'capture réglementaire' de Washington.",
+     "fil": "Accusations politiques et réglementaires visant Dario Amodei et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ3BOaFRvNXdPVjJfUVZ2MlNUR05UOWUtdHVMNzZ2RTd6bkdkUUd2YU01WEp0S2JMOU9LdkN2cnhLR2Vic3daS1d2d0NydzA2cVhjYkxHdUIxQzJId0FGTnFGVlEyeGtBNEpqVUV1SkRIUTY5eXAxQ2hZMHIyZGpxLTd3TW11a3ZiZENqYzk0OVZfRWJfUm1uNzF3ZWl3bnpwb2JvU0RCUzBJZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "51b216215b07bb",
+     "date": "2026-12-13T10:15:00+00:00",
+     "titre": "Le PDG d'Anthropic critique ses rivaux lors d'une émission télévisée",
+     "neuf": "Dario Amodei prend ouvertement à partie ses rivaux lors de son intervention télévisée dans l'émission '60 Minutes'.",
+     "fil": "Critiques des concurrents par le PDG d'Anthropic sur une chaîne de télévision.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EbUx3Y1hqbGJBanRhNkpKNTkzRFlrTGhJa1RnSml0Rmkyb3hMWnJkekdmOUprNzdZVnYtN3lkeHNqYmloVHpfbEF1QXVlcGJPbG5qM0sxdlNKVFFfMmhVN3FHOTN0aFMwbHpVZDg2VmU3alpKTm9LdFZXbmpsZw?oc=5",
      "nb_sources": 2,
      "primaire": false
     },
     {
-     "id": "f50e9f8fa14840",
-     "date": "2026-12-19T18:36:00+00:00",
-     "titre": "Controverse autour des nouvelles mesures de sécurité de Claude par Anthropic",
-     "neuf": "Les nouvelles restrictions et mesures de sécurité de Claude par Anthropic déclenchent un mécontentement marqué dans la tech.",
-     "fil": "Mesures de sécurité d'Anthropic et polémiques associées",
+     "id": "ad34f0adda828c",
+     "date": "2026-12-14T04:18:57+00:00",
+     "titre": "Le patron d'Anthropic avertit sur les risques de surveillance de masse par la Chine",
+     "neuf": "Dario Amodei émet un avertissement public concernant l'utilisation potentielle de l'IA par la Chine pour la surveillance de masse.",
+     "fil": "Avertissements géopolitiques de Dario Amodei",
+     "source": "Surveillance et IA",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52Rkp4TWRHWXJRR0VORGFXTExxV3EwYUFkdzhCbTRobDhHSFBmWWY0Q29KUTM2dWh2UHI3TXNvM1NfRS1tb2pFZHRsanU4VXRycHRBZHBVY1RrblZ0WE8tZ0dacFZlLURKNHF0VjNfbDZ6TEttd0JBdVlB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7dd595c36f89d5",
+     "date": "2026-12-14T07:59:11+00:00",
+     "titre": "Intelligence artificielle : Anthropic veut ralentir une course qu’elle a contribué à accélérer - Economie Matin",
+     "neuf": "Rappels sur la volonté d'Anthropic de ralentir une course qu'elle a contribué à accélérer.",
+     "fil": "Même position d'Anthropic sur le ralentissement de la course à l'IA",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1JUZ0d0TUs2UVR6RHlNTHRDUEFOc2E4cEZuLWt5S2pNYlR6VWtYU25pRTVQcWpvdnVtbVl3dkN5V2t4c2dSWDMzV1ZqLUlPWGZHMWFybTJPLTJtY3c3VnlvN18yd3hhN21rMG1ta3NJVlFod09VQ2NCSlZoU0piTFVLSDd6Y1U?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "171328ad1af666",
+     "date": "2026-12-14T12:13:42+00:00",
+     "titre": "Anthropic boss says we need to slow AI ‘down to human speed’ - Yahoo Tech",
+     "neuf": "Dario Amodei appelle à ralentir le développement de l'IA pour l'aligner sur la vitesse humaine.",
+     "fil": "Dario Amodei plaide pour ralentir l'IA",
      "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWm9Idmo2ajNuX3FVRnkxSXl1blA0LVRfNERtaThGWVZFTFh5RXdtRFVMd3ZhejhsQWNHaEx4V1JselJBX1NYRmU5WXYtdm82cXV2eWpMaWJkcXJvY0p6TTlWdGNWcjhXdGZFbGxsR25jalpLMEFDbzRZTER0Q1dhb1NidjNJVThjMjBTMA?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "23904829fbf7a2",
-     "date": "2026-12-19T21:29:21+00:00",
-     "titre": "Appel à boycotter Claude pour défendre la recherche ouverte en IA",
-     "neuf": "Une initiative communautaire appelle au boycott de Claude pour protester contre la politique restrictive et fermée d'Anthropic.",
-     "fil": "critique de la stratégie fermée et des restrictions d'Anthropic",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://dumpclaude.com/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8ca45ece291764",
-     "date": "2026-12-20T17:51:21+00:00",
-     "titre": "Restrictions d'Anthropic sur Claude face à la concurrence chinoise et réactions",
-     "neuf": "Anthropic restreint l'accès à Claude face à la réduction de l'avance technologique américaine sur la Chine, déclenchant des réactions négatives.",
-     "fil": "restrictions d'accès à Claude et débats sur l'avance technologique face à la Chine",
+     "id": "1629856d9414ed",
+     "date": "2026-12-14T12:18:07+00:00",
+     "titre": "Dario Amodei juge le risque d'extinction par l'IA inférieur à 10%",
+     "neuf": "Dario Amodei évalue le risque d'extinction humaine par l'IA à moins de 10 % tout en soulignant son imprévisibilité.",
+     "fil": "Déclarations de Dario Amodei sur les risques existentiels",
      "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1USExvZHVBZ0R1UTNPMXVrclpsYmtYeUVISzRocUNfOHowYjhiTUx3ZjlNS3NneXprem9ZdlhMZzZEY2tueW9tdVdTdWpneldXSkhUa0JRV1hVZk1BamNpa2tIdHFxaVFxVGRSdUx5VQ?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOV045Q3ZWOEhRTG1lVnRqOXpsV28wbTlHTXlySW1SdlFRbUk4VWw4ZHpIb3FuMnJKMlZnRlVFbG9yYVdfMXQ4Wnl6bWdRZXEwVUE4RXZoMkY2aXVWVk9WWEhLbmRSdDdBV0d3d0RRWl90dVVlcWNYNzdDMWIxMlk1aG1mM2NkOVdIOVdOWkNLTEN1VGZ5NktQQWZPamN0X19LSWs5VVJWQVF4UGVYZ2JMYThndnRyVXlwY2ZCd3hYNnF5Mi1xYURSZHZrN3JrMzRaM2tSSWZkaGx3c2VuSHJfSmxFanZ2dnFnU1VobDh0QV9Da1ZtMXB0d0kxOHJyVmx3MGF1dkVEcXp5UUdHVVI2VVNGSmplbTNhSUh4Sko4cG1oNmlLWklCMS1mSENNZm1UNUlsc2EzSzY3bjM2TU54cllXVmY2SVVIaDNhWnVySXBMNVNRNkExbTlPXzc0UGVxeEQ5LVkwc2FPalNrbHdla09IYnlTS2NzdkpOYVZkZGh2a0w2TzVubGJlY1I0ZTZOWEEtbG1ERnRQeXdCVHh2ampkMTVFUC1NN3NLcElCRWhJeFV4VDFYT3dGYw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "617e19627ca563",
+     "date": "2026-12-14T19:36:00+00:00",
+     "titre": "Alerte d'Anthropic sur un risque d'échappement de l'IA",
+     "neuf": "Dario Amodei avertit à nouveau sur un effet boule de neige menant à une IA hors de contrôle.",
+     "fil": "Mises en garde de Dario Amodei sur les risques de perte de contrôle de l'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU09RRmtXZGprZTV6UXd0NGt2YmRsWXhlZkktcEtmRUN0RWNuS3VpeG5HcnpWajF5X3dCM2JpWXNoaWhjaVJ6bV9uT0phU3ByVDF5T3B0WXcxUDRDZmIxeWlHS1oxSmVnRFlJTFhmWGk3U3UwRGdtLW1tejVzT1RIWTVKRTdwSmVrUUx5LW12cVA3NVd4WkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f5d30859d0b7db",
+     "date": "2026-12-15T14:35:27+00:00",
+     "titre": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios",
+     "neuf": "Dario Amodei avertit qu'une IA incontrôlée pourrait s'emparer d'Internet dès 2027.",
+     "fil": "Nouvelles alertes de Dario Amodei sur les risques d'échappement de l'IA",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b4394f41f33c4b",
+     "date": "2026-12-17T08:02:00+00:00",
+     "titre": "Anthropic prévient : 2027 sera dix fois plus intense",
+     "neuf": "Un cofondateur d'Anthropic prévient que l'année 2027 sera dix fois plus intense et difficile, conseillant aux équipes de se reposer.",
+     "fil": "Même discours d'alerte des dirigeants d'Anthropic sur l'intensité et la criticité de l'année 2027",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f2914edd540d0c",
+     "date": "2026-12-18T20:48:26+00:00",
+     "titre": "Trahison entre la prudence d'Anthropic et l'accélération de Wall Street",
+     "neuf": "Un fossé s'accentue entre les appels à la prudence d'Anthropic et l'accélération financière impulsée par Wall Street.",
+     "fil": "Tensions entre la prudence d'Anthropic et l'accélération financière",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "d62a01499d2c9a",
+     "date": "2026-12-18T20:48:26+00:00",
+     "titre": "Tollé entre le ralentissement voulu par Anthropic et les paris de Wall Street",
+     "neuf": "Wall Street mise sur des revenus massifs pour Anthropic au moment exact où la direction plaide pour un ralentissement de l'IA.",
+     "fil": "Décalage entre la volonté d'Anthropic de ralentir l'IA et les attentes financières de Wall Street",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "4550831995227c",
+     "date": "2026-12-18T23:45:00+00:00",
+     "titre": "'This is one of the defining moments in human history' Anthropic cofounder on how what's coming in AI might feel like '10 times this year' - TechRadar",
+     "neuf": "Un cofondateur d'Anthropic qualifie à nouveau la période à venir d'historique et comparable à dix fois l'année en cours.",
+     "fil": "Prise de parole des cofondateurs d'Anthropic sur l'intensité de 2027",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSUYxTGlmck82RDdvZDBjSkltNk5rTWhCV3RDVmtUTVI0MS1kaDVMUGpyZTdaeEtrQzNGTkhFdjZCNmlNR0gzbXVqb1JTclpkSkVCeThzNEV3OW1PRlY2QWwxazdRb2g1X25HRThId0xMSFo1T2VTVkRtSDAtMG43akZXZU1uRVNkNjkzU0dTSkdtbHRnSGtrQkNRcTBlV19ldEtvSGlYY1dTVm9Bak9KcnIxQnFHaHBnTmhjQlZDWkJJRXlCRXdaTUNPR0J3LUpsdUFURU1NMzd0SFNTWkJ6V3pQRk1TN1YzVVd5SUlNZ0xaU2JEaHRmU21XcE5LNV9QTTMtdkVaR1o0R09WeFc1X1BxZjVxX0RVSGc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8025c1d204a876",
+     "date": "2026-12-21T04:44:00+00:00",
+     "titre": "Anthropic met en garde contre l'érosion de la pensée critique",
+     "neuf": "Anthropic met en garde contre l'érosion de la pensée critique liée à l'usage de l'IA.",
+     "fil": "mises en garde d'Anthropic sur l'impact sociétal de l'IA",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5",
      "nb_sources": 1,
      "primaire": false
     }
@@ -2653,11 +2765,13 @@
    "statut": "active",
    "societes": [
     "anthropic",
-    "openai"
+    "usgov",
+    "openai",
+    "google"
    ],
    "audit": {
-    "le": "2026-12-01",
-    "n": 11
+    "le": "2026-12-13",
+    "n": 10
    }
   },
   {
@@ -4980,6 +5094,17 @@
      "primaire": false
     },
     {
+     "id": "622c21d527f954",
+     "date": "2026-12-11T18:57:48+00:00",
+     "titre": "GPT-6.3 Astra se positionne juste derrière Claude Fable 5.2",
+     "neuf": "GPT-6.3 Astra se positionne juste derrière Claude Fable 5.2 avec un coût par tâche quatre fois inférieur.",
+     "fil": "Performances comparatives de GPT-6.3 Astra",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
      "id": "a0beaac744c132",
      "date": "2026-12-11T19:00:00+00:00",
      "titre": "OpenAI présente GPT-6.3 Astra, son nouveau modèle phare",
@@ -5010,17 +5135,6 @@
      "source": "OpenAI (actus)",
      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
      "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "8176e92ea46f9b",
-     "date": "2026-12-11T21:12:51+00:00",
-     "titre": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-     "neuf": "GPT-6.3 Astra se positionne juste derrière Claude Fable 5.2 avec un coût par tâche quatre fois inférieur.",
-     "fil": "Performances comparatives de GPT-6.3 Astra",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-     "nb_sources": 1,
      "primaire": false
     },
     {
@@ -6606,52 +6720,6 @@
    }
   },
   {
-   "id": "h_a651d2330d",
-   "titre": "Anthropic dévoile des cibles et découvertes biologiques par IA",
-   "resume": "Anthropic intensifie son programme de recherche en biologie avec Claude, qui génère des centaines d'hypothèses novatrices soutenues par un programme de subventions de 100 millions de dollars.",
-   "creee": "2026-12-17T20:33:59.911436+00:00",
-   "maj": "2026-12-17T20:00:00+00:00",
-   "episodes": [
-    {
-     "id": "774232d6b2f4a9",
-     "date": "2026-12-17T17:00:00+00:00",
-     "titre": "Anthropic's AI agents make tens of thousands of possible biology breakthroughs - Fortune",
-     "neuf": "Un article de presse met en avant les dizaines de milliers de percées biologiques potentielles identifiées par les agents d'Anthropic.",
-     "fil": "Découvertes biologiques réalisées par les agents d'Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemdRaGplTUFPU1B5eFktY3hDSUdZNmlFbmE0SmhtdmFWbGstMFBlV0k4MVFhSzlnM1lTencxX2psM2trM1ZiRUZ0TWFRSXl3UFBETmU3c3BzRzlfd0tLSGd1VXp5eTlqYThIT0xaSmQ4cGl4YmtmWmh1LWxJbmdSbXNkZkYyblFBZnhnb2dQUm1yZkhGeDRNeURhdDFwXzVfLUtxVkpybDYwZy1sNEE?oc=5",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "d97b284e29fb2c",
-     "date": "2026-12-17T17:00:00+00:00",
-     "titre": "Anthropic propose 100 millions de dollars de subventions pour tester la biologie générée par IA",
-     "neuf": "Anthropic débloque un programme de subventions de 100 millions de dollars pour financer les tests expérimentaux de ses découvertes biologiques.",
-     "fil": "Même initiative de validation des cibles biologiques par des scientifiques",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGJGeWM4Q0U5eEJ3ZEtqODg2bEhfSVgzQmFnNms4dDA4ZmhqYm5tY3hHZnV3ajY3TmhGcjJOYTlJU2JtYU1zZldqb2JlZUF4Z2drTE55ak0yN0RWREM3MkswOXQ2RHFXWjllLVFaRmtTMk56bk8tYklZdDlydGI4WkJSdW9iaEk1c0RRMUNFMA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "55b42f033e01d2",
-     "date": "2026-12-17T20:00:00+00:00",
-     "titre": "Anthropic demande à des scientifiques de tester des découvertes génétiques faites par Claude",
-     "neuf": "Anthropic sollicite la communauté scientifique pour valider les prédictions génétiques formulées par Claude.",
-     "fil": "Anthropic demande à des scientifiques de valider des découvertes génétiques",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVhmRkRKU01hRzl0c2tWLU51T3VXTnJ1TS1VT1YtMGxteG9IbGRCMXB3OHZmVDBROVQ2YUZoVEJ0c2lFNHRwV1lJYTVYZF94ZFlOZEk3UWdCa1F0VnlXR1NWSjI1Z2FwUjlQZVlOZEVFcUJPRk1EeGlqWUJjMFJwR0VQWDFmeHBLQVppZm1TcmxLdVVVZ1NGaUYyMzc2VW5RazMta1dYQktIRlhJSlRhNkI4cVdfN2Iyd1ZJWExwRzNZUnlzc1NlUkVBMGNoY1dQQkdjQmxMbzFSelk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic"
-   ]
-  },
-  {
    "id": "h_d3b04f81b4",
    "titre": "Lancement de nouveaux modèles par Mistral AI",
    "resume": "Mistral AI poursuit sa stratégie de déploiement multi-canaux en lançant de grands modèles ouverts, des publications sur BitTorrent et la sortie officielle de la gamme Mistral 5.",
@@ -6685,278 +6753,6 @@
    "societes": [
     "mistral"
    ]
-  },
-  {
-   "id": "h_da06066ad1",
-   "titre": "Meta dévoile son nouveau modèle Muse Wonder",
-   "resume": "L'agent Meta Muse poursuit son expansion multiplateforme en ouvrant l'accès de sa technologie vocale aux développeurs et en s'enrichissant de nouvelles fonctionnalités de génération d'images et de vidéos.",
-   "creee": "2026-10-21T08:48:34.440401+00:00",
-   "maj": "2026-12-17T18:00:31+00:00",
-   "episodes": [
-    {
-     "id": "6fc6a6f5cb21f3",
-     "date": "2026-10-12T07:00:00+00:00",
-     "titre": "Meta dévoile Muse Wonder pour concurrencer ChatGPT",
-     "neuf": "Lancement de l'assistant Muse Wonder pour concurrencer ChatGPT.",
-     "fil": "même modèle Muse Wonder de Meta",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUNBUWdzWkxHQ0RRdG5PRjJXbFJnMnNyQlZmd0pKelJXVHlZc1BvUVdQbE9jcDBsX0VfdTlPRnNSVEloeERsX053MlRUVVBVR0RWRmNqWERLVlVIancxYklVTjhhQWNXR0stNHlheHNWVmUxMzJuaTE5YzEyOXNkdFNHQXhJMWJpUzc0VlFod0U5TThBMXlZX055Y0JzOTd3eUlxamJqNkU1TFB6dkxHMmk1R2RuN01DanItSUdHTkU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "206dc2c9af9716",
-     "date": "2026-10-12T07:00:00+00:00",
-     "titre": "Meta releases its first frontier model, Muse Wonder - TechCrunch",
-     "neuf": "Meta officialise le lancement de son tout premier modèle de pointe, Muse Wonder.",
-     "fil": "Meta lance Muse Wonder",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkdnR0wyZkdNUGRYU2hGTDdfWTRncjBxeThHRUVhWXRndW5OYU1Ya3FJWEtCdWwwY2d0c1FEd29KWExNN2N1VkRCU01hVW9NYjE5UWFFV3MzNDRpREQ3ZWJVaEhZbXJkN2JEdlV0QXpYcWtETVNXYXFfU1NrWXN6RzI2VjhpcjNtdmhpdnBB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7f9781199dee27",
-     "date": "2026-10-12T17:00:25+00:00",
-     "titre": "Meta dévoile Muse Wonder, son nouveau modèle d'intelligence artificielle",
-     "neuf": "",
-     "fil": "l'introduction du nouveau modèle Muse Wonder de Meta",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11QldFTGNiMGg4N0FwZHE0OGl5ZTBoZkZGdnBjZ1ZyOURmb1lxUHZScVViOXQzMzNmZnJBdlNPbE1xdkVTWEpLSXVPR1R1ajRmTElvSi1JNG5YbHk0SnlnUUhVZzR5SG16YXZyMWFQQWQ2YzRUUmpZ0gF8QVVfeXFMUFVKWjBUSUhEcDFKSk1lQ2M0dVNWMHYtZVVlbkRfS0ZTVnZIQ0E2elc1UEdSbkFKcXRncjhOVjAteDJ0Y0R2YzVhRGlOY0tOWnpuUjN0dmxHSy0zUVk3bW5RWFBlUTJ5LWd0WWMxaEpqVkoxY05pdzY4a3JzSA?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "3ea3de408bbe32",
-     "date": "2026-10-13T03:55:09+00:00",
-     "titre": "Meta lance un nouveau modèle ouvert puissant aux États-Unis",
-     "neuf": "Meta annonce un nouveau modèle d'intelligence artificielle ouvert présenté comme le plus puissant des États-Unis.",
-     "fil": "même lancement de modèle ouvert de Meta",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSGNacDBzQ0tMM21scXpVRF9JRDkwcVpZNDBwb0Uzb2JYVkFhZnhYbm9rLVhkNFRDaVl1QkdHTHp1eXdCMU5rcGtPZTlHTEw3dWtRRkdsa0NwM0JoS2VCWnYwaDRmSXk1dGRIUkVLX3FnTzVfOEs1TmhzdXNKTEhmY1RXWlIwMGVxc0QyeWpUTDVGVWF2S2RKVWw1WW9yekVWTXB1dVIyUjRhR3dtbWJ0eE1zNmkzNllXdG1aOUFrbzBxSkpmZ0hJTk9GUFVxOEg2VDVZTlJvUHRMQS1XblBjTmNoNXFhdGw1ZFdBSk9mU0VSRE05YmRKVU9NOWM?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "de4b7835271034",
-     "date": "2026-10-15T07:00:00+00:00",
-     "titre": "Meta lance un nouveau modèle d'intelligence artificielle ouvert",
-     "neuf": "Meta positionne son nouveau modèle ouvert comme l'un des plus puissants des États-Unis.",
-     "fil": "même modèle Meta Muse Wonder",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkZDVUh1dExYWmFNYTBrakk4UmxwOTkzYm5NNXA3REdSSmRrWmlGSkpZaWxPdENSQXhHS1VyeWN0ZldzRVFsbVFMMVRFblJYRXVUMWtSNmtvWTJpclRFa0dMaldxWWVaUWpabXp3ZEVueWE5UUJnRy15dEt5S0NhUzVkcGJMQ29VdDV3Mkt0Sk1Va1Ftdi1JR2ZOZEJqRnF5T3FsWjNhWjh3Smt1NTFYUXZMd0l6MUEyRUF1VkQ2V29pYXlLTE8wQk5NNHRJaFlxZFE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "41a18fe1bc4c8c",
-     "date": "2026-10-15T07:00:00+00:00",
-     "titre": "Meta lance un modèle à poids ouverts optimisé pour les Mac d'Apple",
-     "neuf": "Meta sort un nouveau modèle à poids ouverts optimisé pour fonctionner nativement sur les ordinateurs Mac.",
-     "fil": "Meta lance un nouveau modèle open weights",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXFoMUYtNWZXUTBqSnNMQzlzQ2s4c3dDNkY4MnlOMFFoQUpTRW9XTmVjTm9fRDlVRmw3d0k2dFBhdHFfcWdwdjdrMzdBN1JoYzUtQWRGejNXdG1maGhUeThPVjJncmg3RFUwWVRSNE5lLWhBakRBRDdJeU9nMGNwaFl3N2M4OFIzWjJnQ2pSakxVZkVTOVhtVUNtYS1VZE5QN1lWclA3ZlBqd3dlb0RMdGMtdzdKSXNtb3JvNUF6aWM1SERTakYtSFdZaHk1TW1NWUpzdlhNYkY1a0REeVFvcWlpcGhxWWZ6QTVRSw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c6134d61030c25",
-     "date": "2026-11-05T19:03:04+00:00",
-     "titre": "Muse has a voice mode now",
-     "neuf": "Meta ajoute un mode vocal en temps réel pour l'agent IA Muse sur iOS.",
-     "fil": "même assistant Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9d6202c03434e4",
-     "date": "2026-11-05T19:48:28+00:00",
-     "titre": "Meta says US users can now video chat with their Muse AI avatar",
-     "neuf": "L'avatar animé de l'agent Muse de Meta peut désormais passer des appels vidéo.",
-     "fil": "même assistant Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "52e0623fab799a",
-     "date": "2026-11-06T18:10:10+00:00",
-     "titre": "Meta intègre des \"espaces\" personnalisables dans son assistant Muse",
-     "neuf": "Meta enrichit son écosystème Muse en permettant aux utilisateurs de concevoir des interfaces et des mini-applications personnalisées au sein de l'assistant.",
-     "fil": "Intégration de nouvelles fonctions dans l'assistant Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "46e88a02e03424",
-     "date": "2026-11-06T18:44:20+00:00",
-     "titre": "Meta lance Spaces pour collaborer avec ses agents Muse",
-     "neuf": "Meta introduit officiellement Spaces pour structurer la collaboration des utilisateurs avec ses agents IA Muse.",
-     "fil": "Déploiement de la fonctionnalité Spaces pour les agents Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "05045298619b51",
-     "date": "2026-11-10T15:29:30+00:00",
-     "titre": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
-     "neuf": "L'agent IA Muse de Meta est désormais déployé sur Apple Watch et Android Wear OS.",
-     "fil": "Extension des plateformes pour les agents Meta Muse",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "1a628d755dc37d",
-     "date": "2026-11-12T22:22:28+00:00",
-     "titre": "Muse can now place calls to US businesses — if you pay",
-     "neuf": "L'agent Muse de Meta peut désormais passer des appels vers des entreprises américaines moyennant paiement.",
-     "fil": "nouvelles fonctionnalités d'appels payants pour l'agent Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b0341a0ae37508",
-     "date": "2026-11-19T20:22:17+00:00",
-     "titre": "Le gadget IA Muse Charm de Meta serait vendu à 300 dollars",
-     "neuf": "Annonce de la commercialisation du boîtier Muse Charm à l'écran pour 300 dollars pour les fêtes.",
-     "fil": "Développement et commercialisation des produits liés à l'agent Muse de Meta",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "106e5d1cffec64",
-     "date": "2026-11-23T11:00:00+00:00",
-     "titre": "Meta Muse intègre Walmart pour faire vos achats de Black Friday",
-     "neuf": "L'agent Meta Muse s'intègre à Walmart pour les achats de Black Friday.",
-     "fil": "même agent Meta Muse",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "eaadf2423721fd",
-     "date": "2026-11-24T17:00:00+00:00",
-     "titre": "Meta intègre son assistant IA Muse directement dans les messages privés d'Instagram",
-     "neuf": "Meta déploie son assistant Muse directement dans les messages privés d'Instagram.",
-     "fil": "expansion et intégration de l'agent Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "418747f37420e4",
-     "date": "2026-12-04T22:04:00+00:00",
-     "titre": "Méfiance envers l'agent IA Muse de Meta pour les achats",
-     "neuf": "Des avertissements publics recommandent la prudence quant à l'utilisation de l'agent Muse pour les achats de fin d'année.",
-     "fil": "Même agent IA Muse de Meta et ses usages grand public.",
-     "source": "Vie privée et assistants IA",
-     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a9a4264e79f631",
-     "date": "2026-12-09T12:45:00+00:00",
-     "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
-     "neuf": "Meta déploie officiellement Muse auprès des majeurs de l'UE (dont plusieurs enseignes françaises) avec des options de paiement intégrées.",
-     "fil": "Déploiement et expansion de l'agent d'IA Muse de Meta sur les plateformes et sites marchands.",
-     "source": "ActuIA",
-     "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "78515a54a9d5be",
-     "date": "2026-12-09T17:50:19+00:00",
-     "titre": "Meta intègre son assistant Muse directement dans Messenger",
-     "neuf": "Meta intègre officiellement son assistant Muse directement dans l'application Messenger.",
-     "fil": "Extension de l'agent Meta Muse dans Messenger",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3765540da7d1ce",
-     "date": "2026-12-15T18:46:25+00:00",
-     "titre": "Muse AI now has a Windows app",
-     "neuf": "Meta déploie une application native Windows pour son agent Muse sur le Microsoft Store.",
-     "fil": "Expansion de l'agent Meta Muse sur de nouvelles plateformes",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bdbf3bef212298",
-     "date": "2026-12-16T03:42:00+00:00",
-     "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-     "neuf": "Meta déploie son application Muse en Inde sur iOS.",
-     "fil": "Expansion de Meta Muse en Inde",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ea7daf6e72e11b",
-     "date": "2026-12-16T18:30:00+00:00",
-     "titre": "Meta déploie son modèle Muse sur ses lunettes connectées",
-     "neuf": "Meta déploie son agent Muse en version bêta sur ses lunettes connectées aux États-Unis.",
-     "fil": "Même expansion multiplateforme de l'agent Meta Muse",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "624cc6e8f08120",
-     "date": "2026-12-17T01:09:22+00:00",
-     "titre": "L'agent Muse de Meta génère désormais des images et vidéos",
-     "neuf": "L'agent Muse de Meta permet désormais aux utilisateurs de générer et partager directement des images et des vidéos.",
-     "fil": "Nouvelles fonctionnalités multimédias pour l'agent Muse de Meta",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c8730a398a65be",
-     "date": "2026-12-17T18:00:31+00:00",
-     "titre": "Meta’s Muse wants to be the voice of your app",
-     "neuf": "Meta ouvre l'accès de sa technologie vocale Muse aux développeurs tiers pour intégration dans leurs applications.",
-     "fil": "Disponibilité de la technologie vocale de l'agent Muse pour les développeurs",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "meta",
-    "openai",
-    "google"
-   ],
-   "audit": {
-    "le": "2026-11-30",
-    "n": 15
-   }
   },
   {
    "id": "h_055c170d73",
@@ -7158,6 +6954,156 @@
     "meta",
     "openai"
    ]
+  },
+  {
+   "id": "h_706c77ae76",
+   "titre": "Le projet de loi d'Anthropic sur la sécurité de l'IA",
+   "resume": "Anthropic renforce ses protocoles de sécurité sur Claude et restreint son accès face à la réduction de l'avance technologique face à la Chine, suscitant des réactions contrastées et des appels au boycott dans l'écosystème.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-17T11:00:00+00:00",
+   "episodes": [
+    {
+     "id": "4a721a6610aa2c",
+     "date": "2026-10-16T21:45:00+00:00",
+     "titre": "Anthropic propose discrètement son propre projet de loi sur la sécurité de l'IA",
+     "neuf": "Anthropic soumet discrètement son propre texte législatif sur la sécurité aux législateurs.",
+     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ydWVrbHdHeGNraEdTSHQ5eExwZ2lLRUU1U1BoVFJUTWNLenpWTXJOMHNnWnhaa0thQXlRbk1KdEliVVVGUEJXZWwtcWtUZE9Ielo2X05DaHJKSmJpd05rRl9vMWdQQUE4ZnVRRFBLQ3hlcm9FNG12bg?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c9634539a3ae68",
+     "date": "2026-10-17T02:44:47+00:00",
+     "titre": "Anthropic pousserait un projet de loi limitant le pouvoir de l'État",
+     "neuf": "Des analyses juridiques révèlent que le texte d'Anthropic viserait aussi à restreindre les blocages gouvernementaux de modèles.",
+     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUpETGxDdXo5QzRMMEdKUko5cWxsQzJSeDhRUUVZYV94Q2RKc1FjV2JaT1hmTUxBanF2WGN5bGFObkdXVTExVV80WFVpY2NfenEzOWFOUnFGbDRkbHBPcjRvcmJkbk5TYVRTV1U5NXNZajRlYVE5TTRKak1zYXNQNjlIUzNmVEw3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a07459ee24b06f",
+     "date": "2026-10-18T11:25:00+00:00",
+     "titre": "Le projet de loi sur la sécurité de l'IA d'Anthropic",
+     "neuf": "Précisions sur le périmètre du texte d'Anthropic, qui ne s'appliquerait qu'en présence de dommages massifs.",
+     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZzBaVmx3ZGk3YlBaUW1pR0FwLVdwWFlwaVlUeVFVdHY4dVhqRExLeV91blg0ZmNyRERfMFpQNmY5NlZtaW8xUDVwbEVlVWFMLUNkUnFiRk9KMEtsNThBR2loVXRxWkZiekxNYllWaEZpTzZBNUMtNndZUnVvTzQzZFJWS2d4NTE2eldDUzR0R2RDNHhuZ3p0cW9ib2puME5nQ2xpR2RRQkRkMmxjTmw2NV9Jck1tZjVCUDZwYjlYb0NyMS1MbWV0cE00SzlBbzZWcFB6M1FnRkFveFQxV0o2QS11MWtzOEUtQkx2NG40S3RJM0lOMUNBZjkzelBLdk94QzA3LUl6cDlPMFF3ZUM2MDYzSDRtQVlWR0pEeTVoY0JDdEN0WUxiUDl1eFpGTDBObUtZRHVlb0pyYzdMOFdTVUIxTXRQNnV5eGFlMWJIbEJhQWpKUDZEX1psZWxNakkzdWp2ekE3V3VFNWNXT21oYnA4c0w5bHZCTHNVUGNkLXRJU3pwMlV6V1p2aw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "764ec59d5ad90e",
+     "date": "2026-10-18T23:10:26+00:00",
+     "titre": "Controverse autour d'une mesure de sécurité à un milliard de dollars d'Anthropic",
+     "neuf": "Des résistances et critiques émergent autour des initiatives et seuils de sécurité d'Anthropic.",
+     "fil": "même projet de loi / mesures de sécurité d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93SF8yZ0JVZjB5UWlKSklpRTRrVU5TaWlqTC1Mb2duVWlMQVVtRTJuZ1V2cnlsek5mTUxtVHdJQTR3RmZpRzViQTBkUTRyallVY3YzRjdqYlE4S2NCNnk3Z2JUcFhnM0xaOVdMNEpUMHppeFQ5?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "caf615d2c5f937",
+     "date": "2026-10-19T02:46:30+00:00",
+     "titre": "Le PDG d'Anthropic appelle à une réglementation renforcée de l'IA",
+     "neuf": "Le PDG d'Anthropic plaide publiquement sur ABC News pour une réglementation renforcée.",
+     "fil": "même initiative réglementaire d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bcf713c50f3a36",
+     "date": "2026-10-20T00:29:45+00:00",
+     "titre": "Fuite d'un projet de loi lié à Anthropic dans The Washington Post",
+     "neuf": "Un projet de loi lié à Anthropic fait l'objet d'une fuite médiatique rapportée par le Washington Post.",
+     "fil": "même projet de loi ou texte législatif concernant Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3ZSeFlQcXJNaWYwT0RBeGN4WVhTWjRma2FRdHhzSlFRNmFZRnNOYzBSbDd3eE95ZFNqTkx1OEV0dkFXTXJCWFZsSEV4NHlLTjE4eU5rVDdzN0pfMnNWcFNmWk5jb0xnWHFyRUFZc1lsUFVUa2x6LVFjb214Ul9zU0dvQkh5emJZRWozVVFqNXU5SWN4dzBuZWc5Rm9JYURtMEV2ZE5qTzhDQ1Jlemc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c21f3eee513ab7",
+     "date": "2026-10-21T09:00:00+00:00",
+     "titre": "Pourquoi le projet de loi d'Anthropic fixe un seuil de risque à un milliard de dollars",
+     "neuf": "Des détails émergent sur le projet de loi d'Anthropic, révélant qu'il fixe un seuil de risque spécifique fixé à un milliard de dollars.",
+     "fil": "même projet de loi sur la sécurité de l'IA rédigé par Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWhaN0lXMkdTcldqYTBoVktsbUx1QzI3emNYTmZ2Q2ZENEp0NFh2My1VeGZLbnlYbS1SMFNkak1FLXk1eGtaMUMtME9EOFpCV3N4TG45ZEUyNHRiVFNZcHFSTURZel9kSzNKRU8ySHBNZmtrcEg0VkNrdHhjUF8yWFVjMEFlYzhpcVE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f34bda1d353d9b",
+     "date": "2026-10-21T09:58:26+00:00",
+     "titre": "Un projet de loi d'Anthropic permettrait à un juge de bloquer le lancement d'un modèle d'IA",
+     "neuf": "Le projet de loi soutenu par Anthropic prévoirait spécifiquement la possibilité pour un juge d'interdire la sortie d'un modèle jugé risqué.",
+     "fil": "même projet de loi d'Anthropic sur la sécurité",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVSGJfdmJHZU05d0ZGQWFTbzhRZlFhMDV5S2xSNWV6OXo2VmZFRTRRcE0xLWd4RkVacXNiYWRvVkE3OVBqbEVqcXFkbnpScHl4ZVJuLVg1V3YtWmc?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "fae5020dcddb5e",
+     "date": "2026-10-27T23:27:13+00:00",
+     "titre": "Anthropic demande à Gavin Newsom un pouvoir judiciaire de blocage pour l'IA risquée",
+     "neuf": "Anthropic demande formellement au gouverneur californien Gavin Newsom d'accorder aux tribunaux le pouvoir de bloquer les IA risquées.",
+     "fil": "Même projet de loi et pouvoirs judiciaires de blocage pour l'IA d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2xTVFlZTlJXd0o3TldUMTlEbnF2VFhPOXdNaGprUFBYM1lUTnNSZ0ZvY0ZxbWJ0dlBLRFBGQkVWVUJYU1VIRDdpdHBxanNpYUxrQTFyYVBEeHYzYnFhc29Od2RNakpDTGtKOHBBZk1nRmZHTFpsMVdKNGtTYy1mbTJROFJ5cS1ZTF9GT1lLMmwwcEJSQXE2RkNjWQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0992131bdda5c4",
+     "date": "2026-10-28T03:58:26+00:00",
+     "titre": "Senate draft: AI duty of care and a model block power - OrcaRouter",
+     "neuf": "Un projet de loi sénatorial reprend le devoir de diligence et le pouvoir de blocage des modèles.",
+     "fil": "même projet de loi sur la sécurité et le pouvoir de blocage",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vN1o2MDlwOHp2RWRGRHdlVU9UMm0xZ2F6X1RFa2dGb0NVMENZSGRVRUhFV2hueE1JNm9nWVQ5Nnp0MFRfTmtpenZzM0dha0l2RmVKeUl5NFlrVHhxNWRZMmh0cGtHVEVCQlEzcEd5bw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2462ecdf444b53",
+     "date": "2026-11-18T18:41:35+00:00",
+     "titre": "Le gouverneur de Californie Gavin Newsom souhaite un pouvoir d'arrêt d'urgence pour l'IA",
+     "neuf": "Le gouverneur Gavin Newsom formalise sa proposition d'interrupteur d'urgence et de signalement obligatoire des incidents en 48 heures.",
+     "fil": "même projet de loi et propositions du gouverneur de Californie sur l'interrupteur d'urgence",
+     "source": "Sécurité des modèles",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0t3eG1jMWl0Nm84MVNHb0I2b0pyTlBmblJ3Y3cyeXBHTkt0WDgta0lLTEUwN015cFBoTEZxY212Z0pKTzFUOFp3aWU1TDJtdmVkVWotdnBiSnN3VDFtTFVnNU1sZ040WGw3M210S0NXaWVwRUZkZ19YM0xHQmVfYWV5WmNGczE0OWRIbEhacGM?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "4c17912b4b658a",
+     "date": "2026-12-17T11:00:00+00:00",
+     "titre": "Le programme réglementaire d'Anthropic menace-t-il la concurrence et la liberté d'expression ?",
+     "neuf": "Un article analyse l'impact négatif potentiel du programme réglementaire d'Anthropic sur la concurrence et la liberté d'expression.",
+     "fil": "Même débat sur l'agenda et le programme réglementaire d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-21",
+    "n": 12
+   }
   },
   {
    "id": "h_3d39bb8f6e",
@@ -10048,7 +9994,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "meta"
    ]
@@ -10149,7 +10095,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "openai"
    ],
@@ -10177,7 +10123,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": []
   },
   {

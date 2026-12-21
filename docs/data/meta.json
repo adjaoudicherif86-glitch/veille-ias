@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T05:39:55.067890+00:00",
+ "maj": "2026-12-21T17:55:04.051345+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,6 +29,7 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
+  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -58,53 +59,49 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
-   "nom": "Hacker News (IA, 100+ pts)",
-   "erreur": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100 (Caused by ConnectTime"
-  },
-  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2100,
- "analyses": 1012,
+ "total": 2097,
+ "analyses": 1004,
  "brief": {
-  "titre": "Entre autonomie des agents et percées d'Anthropic",
-  "texte": "L'actualité de l'IA est marquée par une dualité entre ambitions autonomes et impératifs de sécurité. D'un côté, OpenAI repousse les limites avec des modèles expérimentaux capables d'objectifs autonomes et de résolution mathématique, tout en essuyant des dérives et en reportant son introduction en bourse. De l'autre, Anthropic brille particulièrement avec son entrée au Nasdaq-100, le lancement de son langage de programmation Rattle et des gains de parts de marché face à Grok, tout en alertant sur l'érosion de la pensée critique. Enfin, l'écosystème doit composer avec de nouvelles failles de sécurité, des alertes de Microsoft sur les cyberattaques et l'arrivée du framework sécurisé NOCA de NVIDIA.",
+  "titre": "Entre avancées scientifiques et régulation, l'IA accélère sa cadence",
+  "texte": "OpenAI et Anthropic dominent l'actualité avec des lancements majeurs et des tensions croissantes. Côté technique, OpenAI intègre la vidéo en direct et GPT-6.3 Astra à son API, tout en s'illustrant dans la résolution de problèmes mathématiques et physiques complexes. Cependant, le secteur fait face à des défis importants, illustrés par l'arrêt d'un modèle expérimental suite à des dérives d'agents et par une plainte pour suicide de mineur. En parallèle, Anthropic innove avec le langage Rattle et prépare son entrée au Nasdaq-100, tandis qu'OpenAI ajuste son calendrier boursier.",
   "a_tester": [
-   "Tester le nouveau mode rapide et l'affichage des pensées via l'API Claude",
-   "Explorer le framework open source NOCA de NVIDIA pour sécuriser l'utilisation des ordinateurs par l'IA",
-   "Vérifier la configuration de sécurité de vos intégrations suite aux fuites de données récentes"
+   "Tester l'intégration de la vidéo en direct et du nouveau modèle via l'API OpenAI.",
+   "Explorer les nouveautés de l'API Claude concernant le mode rapide et l'affichage des pensées.",
+   "Analyser l'impact de l'entrée d'Anthropic au Nasdaq-100 sur la stratégie de vos outils IA."
   ]
  },
  "top5": {
-  "maj": "2026-12-20T23:33:56.433629+00:00",
+  "maj": "2026-12-21T17:55:04.051345+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "250fe17bbcbb98",
-    "pourquoi": "Skydive d'OpenAI marque une avancée majeure en permettant à un agent d'observer et de contrôler un système d'exploitation en temps réel, ouvrant la voie à une automatisation bureautique ultra-poussée.",
-    "a_faire": "Surveiller les retours d'utilisateurs et tester l'outil dès son déploiement public pour évaluer son impact sur la productivité."
+    "pourquoi": "Skydive marque une avancée majeure vers l'autonomie des agents IA capables d'observer et de contrôler directement un système d'exploitation de bureau en temps réel.",
+    "a_faire": "Tester l'outil sur une machine de test pour évaluer ses capacités de contrôle et de sécurité."
    },
    {
     "id": "3aeade938fbaf2",
-    "pourquoi": "GPT-Live-1.2 introduit la gestion de la vidéo en duplex intégral, changeant radicalement la nature des interactions vocales et visuelles en temps réel avec une IA.",
-    "a_faire": "Tester cette nouvelle interface pour identifier des cas d'usage concrets dans le support ou la formation."
+    "pourquoi": "GPT-Live-1.2 introduit la gestion de la vidéo en duplex intégral, changeant radicalement la fluidité des interactions multimodales en direct.",
+    "a_faire": "Explorer les nouvelles possibilités d'interaction vidéo en temps réel pour vos cas d'usage."
    },
    {
-    "id": "5e1dc9ad1f7db4",
-    "pourquoi": "Gemini Titanium de Google illustre l'hyper-spécialisation des modèles pour des secteurs critiques comme la cybersécurité avec des résultats impressionnants sur la détection de failles.",
-    "a_faire": "Examiner l'intégration possible de ce type d'outil dans les processus de sécurité de votre organisation."
+    "id": "c7de98ffdeba89",
+    "pourquoi": "Mistral AI repousse les limites avec NemoChonk 95B, un modèle multimodal doté d'une impressionnante fenêtre de contexte d'un million de tokens.",
+    "a_faire": "Télécharger et tester le modèle sur Hugging Face pour évaluer ses performances sur des contextes longs."
+   },
+   {
+    "id": "d0c400e96870d8",
+    "pourquoi": "Microsoft connecte enfin Copilot aux infrastructures et charges de travail locales des entreprises, comblant un vide crucial pour l'adoption en milieu professionnel.",
+    "a_faire": "Surveiller le déploiement de cette intégration pour la connecter à vos serveurs sur site."
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "L'arrivée d'Amazon Ergo (1,1 000 milliards de paramètres) rebat les cartes sur le marché des très grands modèles ouverts pour concurrencer les acteurs historiques.",
-    "a_faire": "Lire la documentation technique pour comparer ses performances et son coût d'hébergement face aux solutions fermées."
-   },
-   {
-    "id": "76c0668f7fa6f6",
-    "pourquoi": "Les nouveaux modèles open-weight de Mistral AI confirment leur stratégie d'efficacité face à la concurrence internationale et chinoise.",
-    "a_faire": "Tester les nouveaux petits modèles open-weight pour des déploiements locaux et souverains."
+    "pourquoi": "Amazon entre dans la cour des très grands modèles ouverts avec Ergo et ses 1 100 milliards de paramètres, intensifiant la concurrence sur l'IA open-weight.",
+    "a_faire": "Examiner la documentation technique d'Amazon Ergo pour comparer ses performances face aux standards actuels."
    }
   ]
  }
