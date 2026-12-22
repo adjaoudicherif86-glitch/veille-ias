@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T02:08:57.696882+00:00",
+ "maj": "2026-12-22T11:36:59.038710+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,8 +63,8 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2095,
- "analyses": 1012,
+ "total": 2105,
+ "analyses": 1020,
  "brief": {
   "titre": "Anthropic et OpenAI accélèrent sur les agents et la cybersécurité",
   "texte": "Anthropic et OpenAI ont dévoilé d'importantes mises à jour de leurs API, marquant une accélération majeure dans le développement des agents autonomes. Anthropic lance ainsi les modèles Claude Opus 5.6 et Sonnet 5.6, enrichis de compétences 3D et taillés pour le code. De son côté, OpenAI frappe fort avec GPT-6.2 Cyber dédié à la cybersécurité et l'intégration de la vidéo en direct via GPT-6.3 Astra. L'écosystème voit également l'émergence d'initiatives open source comme Pi Roam et de nouveaux cas d'usage allant de la création de jeux vidéo à la physique. Ces avancées confirment la transition vers des IA toujours plus proactives, bien que la sécurité et la dérive des agents restent des sujets sensibles.",
@@ -75,33 +75,33 @@
   ]
  },
  "top5": {
-  "maj": "2026-12-21T17:55:04.051345+00:00",
+  "maj": "2026-12-22T11:36:59.038710+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "250fe17bbcbb98",
-    "pourquoi": "Skydive marque une avancée majeure vers l'autonomie des agents IA capables d'observer et de contrôler directement un système d'exploitation de bureau en temps réel.",
-    "a_faire": "Tester l'outil sur une machine de test pour évaluer ses capacités de contrôle et de sécurité."
+    "id": "25dd25ae8797c7",
+    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, des modèles majeurs optimisés spécifiquement pour le code et les agents longue durée.",
+    "a_faire": "Tester ces nouveaux modèles sur vos pipelines de développement et d'agents autonomes."
    },
    {
     "id": "3aeade938fbaf2",
-    "pourquoi": "GPT-Live-1.2 introduit la gestion de la vidéo en duplex intégral, changeant radicalement la fluidité des interactions multimodales en direct.",
-    "a_faire": "Explorer les nouvelles possibilités d'interaction vidéo en temps réel pour vos cas d'usage."
+    "pourquoi": "OpenAI introduit GPT-Live-1.2, marquant une avancée importante avec la gestion de la vidéo en duplex intégral en temps réel.",
+    "a_faire": "Surveiller les cas d'usage potentiels pour les interfaces utilisateur visuelles et interactives."
    },
    {
-    "id": "c7de98ffdeba89",
-    "pourquoi": "Mistral AI repousse les limites avec NemoChonk 95B, un modèle multimodal doté d'une impressionnante fenêtre de contexte d'un million de tokens.",
-    "a_faire": "Télécharger et tester le modèle sur Hugging Face pour évaluer ses performances sur des contextes longs."
-   },
-   {
-    "id": "d0c400e96870d8",
-    "pourquoi": "Microsoft connecte enfin Copilot aux infrastructures et charges de travail locales des entreprises, comblant un vide crucial pour l'adoption en milieu professionnel.",
-    "a_faire": "Surveiller le déploiement de cette intégration pour la connecter à vos serveurs sur site."
+    "id": "4fbf601dcc6635",
+    "pourquoi": "L'arrivée de GPT-6.2 Cyber via l'API Responses offre un outil spécialisé très puissant pour l'analyse de code et la détection de failles.",
+    "a_faire": "Demander l'accès à l'API pour évaluer son efficacité sur vos audits de sécurité internes."
    },
    {
     "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre dans la cour des très grands modèles ouverts avec Ergo et ses 1 100 milliards de paramètres, intensifiant la concurrence sur l'IA open-weight.",
-    "a_faire": "Examiner la documentation technique d'Amazon Ergo pour comparer ses performances face aux standards actuels."
+    "pourquoi": "Amazon entre dans la cour des très grands modèles ouverts avec Ergo (1,1 000 milliards de paramètres), modifiant le paysage du open-weight.",
+    "a_faire": "Lire la documentation technique pour évaluer les prérequis d'infrastructure de ce modèle massif."
+   },
+   {
+    "id": "c7de98ffdeba89",
+    "pourquoi": "Mistral AI et NVIDIA publient NemoChonk 95B, un modèle multimodal doté d'une fenêtre de contexte impressionnante d'un million de tokens.",
+    "a_faire": "Tester ce modèle sur Hugging Face pour des tâches d'analyse documentaire à grande échelle."
    }
   ]
  }
