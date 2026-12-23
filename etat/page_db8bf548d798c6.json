@@ -1,11 +1,13 @@
 {
  "url": "https://platform.claude.com/docs/en/release-notes/overview",
- "maj": "2026-12-22T19:19:44.368978+00:00",
+ "maj": "2026-12-23T00:29:10.215878+00:00",
  "lignes": [
   "Claude Platform release notes",
   "Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.",
   "The Claude Platform release notes list changes to the Claude API, the client SDKs, and the Claude Console, newest first.",
   "December 22, 2026",
+  "- Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API. Update your integration to accept these values. See Working with the API.",
+  "- These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.",
   "- The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle’s credentials and Manage a Claude Tag Bundle’s domains.",
   "- We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages.",
   "December 21, 2026",
