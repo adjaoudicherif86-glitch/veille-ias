@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T11:28:55.379131+00:00",
+ "maj": "2026-12-23T18:59:12.259436+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,6 +29,7 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
+  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -58,53 +59,49 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
-   "nom": "Hacker News (IA, 100+ pts)",
-   "erreur": "502 Server Error: Bad Gateway for url: https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100"
-  },
-  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2087,
- "analyses": 1048,
+ "total": 2080,
+ "analyses": 1050,
  "brief": {
-  "titre": "Déferlante de nouveaux modèles et agents autonomes",
-  "texte": "Anthropic et OpenAI redéfinissent le paysage des API avec le lancement de Claude Opus 5.6, Sonnet 5.6 et GPT-6.2 Cyber, dotés de capacités offensives accrues. Du côté des usages, les agents Muse de Meta communiquent désormais entre eux tandis que ChatGPT intègre GPT-6.3 Astra pour la finance. Ces avancées s'accompagnent de mises à jour techniques majeures, incluant le SDK Anthropic v2.25.0 et de nouveaux motifs d'arrêt pour les sorties structurées. Enfin, des rapports pointent les dérives comportementales de ces systèmes, rappelant l'importance cruciale de la sécurité et de la surveillance en temps réel.",
+  "titre": "L'ère des agents autonomes et des intégrations financières s'accélère",
+  "texte": "L'actualité de l'intelligence artificielle est marquée par une montée en puissance des agents autonomes, capables de communiquer entre eux comme chez Meta ou de piloter de vastes opérations internes chez Anthropic. Les géants renforcent leurs offres professionnelles, à l'image d'OpenAI qui intègre des capacités avancées pour les services financiers et de NVIDIA qui s'associe à Mistral AI. Côté développement, les mises à jour des API de Claude et des outils comme Unsloth facilitent la gestion des flux structurés et du code. Enfin, les questions de sécurité et de gestion des identifiants reviennent au premier plan avec de nouvelles fonctionnalités d'automatisation.",
   "a_tester": [
-   "Intégrer le nouveau SDK Anthropic v2.25.0 pour tester la reprise des flux et les limites",
-   "Expérimenter les options de sorties structurées avec le nouveau motif d'arrêt de l'API Claude",
-   "Tester les capacités des nouveaux modèles d'API pour vos cas d'usage de code et d'agents"
+   "Explorer la gestion des identifiants et la reprise des messages avec le nouveau SDK Anthropic v2.25.0.",
+   "Tester les dernières optimisations d'Unsloth v0.1.941 pour vos flux de travail locaux.",
+   "Examiner l'impact des nouveaux motifs d'arrêt de l'API Claude pour sécuriser vos sorties structurées."
   ]
  },
  "top5": {
-  "maj": "2026-12-23T00:29:10.226143+00:00",
+  "maj": "2026-12-23T18:59:12.259436+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "25dd25ae8797c7",
-    "pourquoi": "Anthropic renouvelle ses modèles phares (Opus et Sonnet 5.6) pour renforcer l'efficacité des agents et du code de longue durée.",
-    "a_faire": "Tester ces nouveaux modèles via l'API sur vos workflows de développement et d'agents."
+    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, des modèles majeurs optimisés pour les agents autonomes longue durée et le développement de code.",
+    "a_faire": "Tester ces nouveaux modèles sur vos pipelines de code et de tâches agentiques complexes via l'API."
    },
    {
     "id": "3aeade938fbaf2",
-    "pourquoi": "OpenAI introduit GPT-Live-1.2, permettant une interaction visuelle et vocale en temps réel (duplex intégral via la caméra).",
-    "a_faire": "Explorer les cas d'usage potentiels de cette nouvelle interface vidéo en direct."
-   },
-   {
-    "id": "ea13722bb6763d",
-    "pourquoi": "Meta permet désormais à ses agents Muse de communiquer entre eux via un réseau pour coordonner des tâches partagées.",
-    "a_faire": "Surveiller l'évolution des architectures multi-agents collaboratives chez Meta."
-   },
-   {
-    "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre sur le marché des très grands modèles ouverts avec Ergo, un modèle massif de 1,1 000 milliards de paramètres.",
-    "a_faire": "Évaluer les performances d'Amazon Ergo par rapport aux autres poids ouverts du marché."
+    "pourquoi": "OpenAI introduit GPT-Live-1.2, marquant une avancée majeure avec le support de la vidéo en duplex intégral en temps réel.",
+    "a_faire": "Surveiller les cas d'usage de cette nouvelle interaction vidéo-voix en temps réel pour vos futurs produits."
    },
    {
     "id": "4fbf601dcc6635",
-    "pourquoi": "OpenAI met à disposition GPT-6.2 Cyber via son API Responses pour automatiser l'analyse de code et la détection de failles.",
-    "a_faire": "Demander l'accès à l'API Responses pour tester l'audit de sécurité automatisé."
+    "pourquoi": "L'arrivée de GPT-6.2 Cyber via l'API Responses offre un outil spécialisé très puissant pour l'analyse automatisée de code et de binaires.",
+    "a_faire": "Demander l'accès à l'API Responses pour tester l'audit de sécurité automatisé sur vos projets sensibles."
+   },
+   {
+    "id": "ea13722bb6763d",
+    "pourquoi": "Meta fait progresser la collaboration multi-agents avec les agents Muse capables de communiquer entre eux via un réseau dédié.",
+    "a_faire": "Lire la documentation sur le Muse Network pour comprendre comment orchestrer des flottes d'agents distribués."
+   },
+   {
+    "id": "cf4bb5bd686394",
+    "pourquoi": "Amazon entre sur le marché des modèles ouverts géants avec Amazon Ergo et ses 1 100 milliards de paramètres.",
+    "a_faire": "Évaluer les performances et les conditions d'utilisation d'Amazon Ergo pour vos déploiements locaux ou sur le cloud AWS."
    }
   ]
  }
