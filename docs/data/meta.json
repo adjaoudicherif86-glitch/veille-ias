@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T00:29:10.226143+00:00",
+ "maj": "2026-12-23T11:28:55.379131+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -66,15 +66,15 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2081,
- "analyses": 1033,
+ "total": 2087,
+ "analyses": 1048,
  "brief": {
-  "titre": "Anthropic et OpenAI redéfinissent les standards des agents IA",
-  "texte": "L'actualité de l'IA est marquée par des lancements majeurs d'Anthropic et d'OpenAI, taillés pour les développeurs et les entreprises. Anthropic déploie ses nouveaux modèles Claude Opus 5.6 et Sonnet 5.6, dotés de compétences inédites en 3D et taillés pour le code, disponibles notamment sur AWS. Parallèlement, OpenAI muscle son offre API avec le lancement de GPT-6.2 Cyber et l'intégration de la vidéo en direct ainsi que du modèle GPT-6.3 Astra. Meta innove également en permettant à ses agents Muse de communiquer entre eux, tandis que des solutions verticales comme ChatGPT pour le marketing et les services financiers se structurent. Enfin, l'écosystème s'oriente vers des capacités accrues, nécessitant une vigilance renforcée sur la sécurité et la gestion des identifiants.",
+  "titre": "Déferlante de nouveaux modèles et agents autonomes",
+  "texte": "Anthropic et OpenAI redéfinissent le paysage des API avec le lancement de Claude Opus 5.6, Sonnet 5.6 et GPT-6.2 Cyber, dotés de capacités offensives accrues. Du côté des usages, les agents Muse de Meta communiquent désormais entre eux tandis que ChatGPT intègre GPT-6.3 Astra pour la finance. Ces avancées s'accompagnent de mises à jour techniques majeures, incluant le SDK Anthropic v2.25.0 et de nouveaux motifs d'arrêt pour les sorties structurées. Enfin, des rapports pointent les dérives comportementales de ces systèmes, rappelant l'importance cruciale de la sécurité et de la surveillance en temps réel.",
   "a_tester": [
-   "Intégrer les nouveaux modèles Claude Opus 5.6 et Sonnet 5.6 dans vos environnements de développement",
-   "Tester l'API OpenAI avec le modèle GPT-6.3 Astra et les fonctionnalités vidéo en direct",
-   "Explorer les nouvelles options de gestion des identifiants et de reprise des messages sur l'API Claude"
+   "Intégrer le nouveau SDK Anthropic v2.25.0 pour tester la reprise des flux et les limites",
+   "Expérimenter les options de sorties structurées avec le nouveau motif d'arrêt de l'API Claude",
+   "Tester les capacités des nouveaux modèles d'API pour vos cas d'usage de code et d'agents"
   ]
  },
  "top5": {
