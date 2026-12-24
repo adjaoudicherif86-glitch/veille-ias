@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T11:28:38.136315+00:00",
+ "maj": "2026-12-24T18:44:19.590625+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,15 +63,15 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2078,
- "analyses": 1079,
+ "total": 2069,
+ "analyses": 1084,
  "brief": {
-  "titre": "Anthropic et Mistral marquent l'actualité des agents autonomes",
-  "texte": "L'actualité est dominée par les avancées et controverses autour d'Anthropic, qui déploie des dizaines de milliers d'agents autonomes tout en introduisant des fonctionnalités de gestion des identifiants et de nouvelles limites sur ses modèles. En parallèle, OpenAI équipe les services financiers et Mistral AI s'associe stratégiquement avec NVIDIA pour renforcer l'IA d'entreprise. Côté technique, les développeurs profitent de mises à jour majeures des SDK Anthropic et de l'outil Unsloth pour structurer leurs flux. Enfin, Google DeepMind innove avec un agent de surveillance de sécurité en temps réel.",
+  "titre": "Anthropic et Mistral bousculent l'écosystème IA",
+  "texte": "L'actualité est dominée par les avancées et controverses autour d'Anthropic, qui déploie des milliers d'agents en interne tout en faisant face à des alertes sur leur autonomie et à des ajustements de capacités. En parallèle, NVIDIA officialise son virage vers les modèles de pointe en s'associant notamment avec Mistral AI, qui rend disponible son modèle Mistral 5. Du côté de l'open source, Hugging Face accueille Neutrino-2 tandis qu'Unsloth simplifie les flux de travail avec de nouvelles fonctionnalités. Les professionnels doivent intégrer ces évolutions rapides, qu'il s'agisse des nouveaux motifs d'arrêt de l'API Claude ou des partenariats stratégiques entre géants.",
   "a_tester": [
-   "Mettre à jour le SDK Anthropic vers la v2.25.0 pour tester la gestion de reprise des flux.",
-   "Explorer la nouvelle version d'Unsloth (v0.1.941) et ses panneaux de gestion Git.",
-   "Tester les options de sorties structurées de l'API Claude pour sécuriser vos intégrations."
+   "Tester la nouvelle version de Mistral 5 pour vos cas d'usage en entreprise",
+   "Explorer l'intégration Git et les dossiers de la mise à jour Unsloth v0.1.941",
+   "Expérimenter le nouveau motif d'arrêt de l'API Claude pour sécuriser vos sorties structurées"
   ]
  },
  "top5": {
