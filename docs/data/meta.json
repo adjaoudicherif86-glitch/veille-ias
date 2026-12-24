@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T00:21:04.451948+00:00",
+ "maj": "2026-12-24T11:28:38.136315+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -23,6 +23,7 @@
   "NVIDIA",
   "Hugging Face",
   "Anthropic (actus)",
+  "Mistral AI (actus)",
   "Meta Llama (actus)",
   "MIT Technology Review",
   "The Verge IA",
@@ -38,9 +39,11 @@
   "OpenAI (actus)",
   "Grok et SpaceXAI (actus)",
   "Grandes annonces IA",
+  "Surveillance et IA",
   "IA et surveillance (FR)",
   "IA militaire",
   "Anthropic et gouvernement",
+  "Sécurité des modèles",
   "Contrôles à l'export IA",
   "Désinformation et deepfakes",
   "Régulation européenne",
@@ -52,28 +55,16 @@
    "erreur": "page vide ou générée en JavaScript"
   },
   {
-   "nom": "Mistral AI (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Mistral+AI%22&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
    "nom": "VentureBeat IA",
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  },
-  {
-   "nom": "Surveillance et IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Sécurité des modèles",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
   }
  ],
- "total": 2060,
- "analyses": 1064,
+ "total": 2078,
+ "analyses": 1079,
  "brief": {
   "titre": "Anthropic et Mistral marquent l'actualité des agents autonomes",
   "texte": "L'actualité est dominée par les avancées et controverses autour d'Anthropic, qui déploie des dizaines de milliers d'agents autonomes tout en introduisant des fonctionnalités de gestion des identifiants et de nouvelles limites sur ses modèles. En parallèle, OpenAI équipe les services financiers et Mistral AI s'associe stratégiquement avec NVIDIA pour renforcer l'IA d'entreprise. Côté technique, les développeurs profitent de mises à jour majeures des SDK Anthropic et de l'outil Unsloth pour structurer leurs flux. Enfin, Google DeepMind innove avec un agent de surveillance de sécurité en temps réel.",
@@ -84,33 +75,33 @@
   ]
  },
  "top5": {
-  "maj": "2026-12-23T18:59:12.259436+00:00",
+  "maj": "2026-12-24T11:28:38.136315+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "25dd25ae8797c7",
-    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, des modèles majeurs optimisés pour les agents autonomes longue durée et le développement de code.",
-    "a_faire": "Tester ces nouveaux modèles sur vos pipelines de code et de tâches agentiques complexes via l'API."
+    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, marquant une mise à jour majeure pour les agents autonomes et le développement logiciel.",
+    "a_faire": "Tester ces nouveaux modèles sur vos pipelines de code et vos workflows agentiques."
    },
    {
     "id": "3aeade938fbaf2",
-    "pourquoi": "OpenAI introduit GPT-Live-1.2, marquant une avancée majeure avec le support de la vidéo en duplex intégral en temps réel.",
-    "a_faire": "Surveiller les cas d'usage de cette nouvelle interaction vidéo-voix en temps réel pour vos futurs produits."
+    "pourquoi": "OpenAI introduit GPT-Live-1.2 avec une gestion de la vidéo en duplex intégral, ouvrant la voie à des interactions multimodales en temps réel inédites.",
+    "a_faire": "Explorer les nouvelles possibilités de vision et d'interaction en direct pour vos applications."
    },
    {
     "id": "4fbf601dcc6635",
-    "pourquoi": "L'arrivée de GPT-6.2 Cyber via l'API Responses offre un outil spécialisé très puissant pour l'analyse automatisée de code et de binaires.",
-    "a_faire": "Demander l'accès à l'API Responses pour tester l'audit de sécurité automatisé sur vos projets sensibles."
+    "pourquoi": "La mise à disposition de GPT-6.2 Cyber via l'API Responses apporte un outil spécialisé puissant pour l'analyse de failles de sécurité et de binaires.",
+    "a_faire": "Demander l'accès approuvé à l'API pour auditer vos processus de sécurité logicielle."
    },
    {
     "id": "ea13722bb6763d",
-    "pourquoi": "Meta fait progresser la collaboration multi-agents avec les agents Muse capables de communiquer entre eux via un réseau dédié.",
-    "a_faire": "Lire la documentation sur le Muse Network pour comprendre comment orchestrer des flottes d'agents distribués."
+    "pourquoi": "Meta permet à ses agents Muse de communiquer entre eux via un réseau, franchissant une étape concrète vers la collaboration multi-agents décentralisée.",
+    "a_faire": "Surveiller les cas d'usage de coordination entre agents pour vos futurs projets d'automatisation."
    },
    {
-    "id": "cf4bb5bd686394",
-    "pourquoi": "Amazon entre sur le marché des modèles ouverts géants avec Amazon Ergo et ses 1 100 milliards de paramètres.",
-    "a_faire": "Évaluer les performances et les conditions d'utilisation d'Amazon Ergo pour vos déploiements locaux ou sur le cloud AWS."
+    "id": "121baa8e7a91fc",
+    "pourquoi": "La sortie de Mistral 5 offre une nouvelle alternative performante directement téléchargeable, adaptée aux infrastructures locales et aux PC grand public.",
+    "a_faire": "Télécharger Mistral 5 et évaluer ses performances sur vos équipements matériels locaux."
    }
   ]
  }
