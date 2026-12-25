@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T15:43:37.975683+00:00",
+ "maj": "2026-12-25T21:19:12.323939+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,7 +29,6 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
-  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -59,19 +58,23 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
+   "nom": "Hacker News (IA, 100+ pts)",
+   "erreur": "502 Server Error: Bad Gateway for url: https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100"
+  },
+  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 2026,
- "analyses": 1099,
+ "total": 1998,
+ "analyses": 1094,
  "brief": {
-  "titre": "Anthropic, Mistral 5 et agents IA redessinent le paysage",
-  "texte": "L'actualité est dominée par les avancées majeures d'Anthropic, qui lance de nouvelles versions de Claude et fait sensation avec ses flottes d'agents IA pilotant des structures complexes. En parallèle, Mistral frappe fort avec la sortie de Mistral 5, tandis que NVIDIA s'impose officiellement comme un acteur majeur des modèles de pointe. Du côté des usages et des controverses, Tesla déploie la messagerie Grok pour les fêtes et Meta fait face à des accusations sur l'utilisation de données piratées pour Llama. Ces dynamiques confirment l'accélération industrielle des agents autonomes et l'évolution rapide des modèles propriétaires comme open-source.",
+  "titre": "Nvidia, Anthropic et Grok accélèrent la course aux modèles",
+  "texte": "L'actualité de l'IA est marquée par une accélération majeure des annonces de modèles et de fonctionnalités. Nvidia s'impose comme un acteur central des modèles de pointe avec un projet titanesque de 2 000 milliards de paramètres, tandis qu'Anthropic renouvelle sa gamme Claude tout en faisant face à des controverses sur ses données. Du côté de l'écosystème, Grok se multiplie entre version bêta, intégration MCP et déploiement chez Tesla, illustrant la diffusion rapide des assistants. Enfin, les questions éthiques et stratégiques persistent, entre les agents IA liés à des cyberattaques et l'impact du trafic sur les éditeurs.",
   "a_tester": [
-   "Tester les nouvelles versions de Claude et explorer la création d'agents autonomes.",
-   "Télécharger et évaluer les performances de Mistral 5 pour vos cas d'usage.",
-   "Analyser l'impact de la mise à jour Grok sur l'écosystème Tesla."
+   "Tester les nouvelles versions de Claude d'Anthropic sur vos cas d'usage récents",
+   "Explorer l'intégration du protocole MCP avec les assistants compatibles comme ChatGPT ou Claude",
+   "Analyser l'impact potentiel des nouveaux modèles de Nvidia et Grok sur vos flux de travail"
   ]
  },
  "top5": {
