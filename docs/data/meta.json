@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T06:10:57.547077+00:00",
+ "maj": "2026-12-25T15:43:37.975683+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -33,15 +33,21 @@
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
+  "IA en français (actus)",
   "Microsoft Copilot (actus)",
+  "Google Gemini (actus)",
   "OpenAI (actus)",
   "Grok et SpaceXAI (actus)",
   "Grandes annonces IA",
   "Surveillance et IA",
   "IA et surveillance (FR)",
+  "IA militaire",
   "Anthropic et gouvernement",
+  "Sécurité des modèles",
   "Contrôles à l'export IA",
-  "Régulation européenne"
+  "Désinformation et deepfakes",
+  "Régulation européenne",
+  "Vie privée et assistants IA"
  ],
  "sources_ko": [
   {
@@ -55,33 +61,9 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  },
-  {
-   "nom": "IA en français (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+nouveau+mod%C3%A8le&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Google Gemini (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Gemini+Google+OR+DeepMind&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "IA militaire",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+Pentagon+OR+%22autonomous+weapons%22+OR+%22military+AI%22&hl=en-US&gl=US&ce"
-  },
-  {
-   "nom": "Sécurité des modèles",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
-  },
-  {
-   "nom": "Désinformation et deepfakes",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en-US"
-  },
-  {
-   "nom": "Vie privée et assistants IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+assistant+privacy+data&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 2045,
+ "total": 2026,
  "analyses": 1099,
  "brief": {
   "titre": "Anthropic, Mistral 5 et agents IA redessinent le paysage",
@@ -93,33 +75,33 @@
   ]
  },
  "top5": {
-  "maj": "2026-12-25T00:14:53.048763+00:00",
+  "maj": "2026-12-25T15:43:37.975683+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "25dd25ae8797c7",
-    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, marquant une avancée majeure pour le codage et les agents autonomes longue durée.",
-    "a_faire": "Tester ces nouveaux modèles sur vos flux de travail d'agents et de développement de code."
+    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, maj majeure pour les agents autonomes et le code de longue durée.",
+    "a_faire": "Tester ces nouveaux modèles sur vos pipelines de développement et d'agents pour évaluer les gains de performance."
    },
    {
-    "id": "3aeade938fbaf2",
-    "pourquoi": "OpenAI introduit GPT-Live-1.2 avec gestion vidéo en duplex intégral, ouvrant de nouvelles perspectives pour les interactions multimodales en temps réel.",
-    "a_faire": "Explorer les cas d'usage de la vidéo en temps réel pour vos applications interactives."
+    "id": "e4a5fc069b6dd7",
+    "pourquoi": "OpenAI intègre le flux vidéo en direct et de nouvelles voix dans GPT-Live-1.2, ouvrant de nouveaux cas d'usage conversationnels et multimodaux.",
+    "a_faire": "Tester l'API GPT-Live-1.2 pour intégrer l'entrée vidéo en direct dans vos applications vocales."
    },
    {
     "id": "4fbf601dcc6635",
-    "pourquoi": "OpenAI déploie GPT-6.2 Cyber via l'API Responses, un outil spécialisé dans l'analyse de code et de binaires pour la cybersécurité.",
-    "a_faire": "Soumettre une demande d'accès à l'API Responses pour tester l'analyse de failles de sécurité."
+    "pourquoi": "OpenAI lance GPT-6.2 Cyber via l'API Responses, un modèle spécialisé dans l'analyse de code et de binaires pour la cybersécurité.",
+    "a_faire": "Demander l'accès à l'API Responses pour tester l'audit automatisé de sécurité sur vos environnements."
    },
    {
     "id": "ea13722bb6763d",
-    "pourquoi": "Meta permet à ses agents Muse de communiquer entre eux via un réseau dédié, initiant la collaboration décentralisée entre IA.",
-    "a_faire": "Surveiller l'évolution des architectures multi-agents collaboratives chez Meta."
+    "pourquoi": "Meta permet à ses agents Muse de communiquer entre eux via un réseau collaboratif, structurant un nouveau standard pour le multi-agents.",
+    "a_faire": "Surveiller les retours sur le Muse Network pour anticiper les architectures d'agents communicants."
    },
    {
-    "id": "121baa8e7a91fc",
-    "pourquoi": "La sortie de Mistral 5 en open source permet une exécution locale, testant les capacités des PC grand public face aux poids lourds du secteur.",
-    "a_faire": "Télécharger Mistral 5 et évaluer ses performances sur votre matériel local."
+    "id": "d259095bd86aa2",
+    "pourquoi": "NVIDIA officialise son virrage stratégique en devenant un éditeur direct de modèles d'IA de pointe, modifiant l'écosystème.",
+    "a_faire": "Surveiller le catalogue des futurs modèles propriétaires de NVIDIA pour vos choix d'infrastructure."
    }
   ]
  }
