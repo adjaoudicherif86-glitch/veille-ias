@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T21:19:12.323765+00:00",
+ "maj": "2026-12-26T05:52:31.609601+00:00",
  "regles": 2,
  "histoires": [
   {
@@ -413,6 +413,17 @@
      "primaire": false
     },
     {
+     "id": "19aea07fbb855f",
+     "date": "2026-12-21T12:11:34+00:00",
+     "titre": "Mise à jour de la constitution de Claude par Anthropic",
+     "neuf": "Anthropic intègre formellement une règle de non-nuisance envers l'humanité dans les consignes de son modèle Claude.",
+     "fil": "Ajout par Anthropic de consignes et règles de sécurité explicites dans Claude.",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmgwZE9od29mRWtvaEplcXZ1aVdiaDVWS245azB4OE56VFRETkplYlpGWFVrZjRpbWdVRlNJUkQ1Q25zLWF0ZGlJUTdMQ3BXN3E3Mjh2aG9NNlhHOGphZXdoVXBWR25BN3JTM2lVcFkydjQtVFlWLXZYRmxndXpxM1gtV1lBWThWc3VLSGZJY05DZXpYXzIyN2VaMHR1ZkVBUVRnLTVoalE3ZWZ3M25tTWR1cUlfdHlFTW82eE0yRQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
      "id": "dce9dd7c5ed5b7",
      "date": "2026-12-21T18:21:00+00:00",
      "titre": "Anthropic dévoile de nouveaux garde-fous contre l'autonomie des IA",
@@ -464,17 +475,6 @@
      "fil": "même politique de pause et de sécurité chez Anthropic",
      "source": "Anthropic (actus)",
      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "585fbeff8a1e94",
-     "date": "2026-12-23T21:24:45+00:00",
-     "titre": "Anthropic intègre une règle de sécurité majeure à Claude",
-     "neuf": "Anthropic intègre formellement une règle de non-nuisance envers l'humanité dans les consignes de son modèle Claude.",
-     "fil": "Ajout par Anthropic de consignes et règles de sécurité explicites dans Claude.",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUNVSUxITnFVcTM4YkhOeThCV1lDaVJ1VDJNRnhhVnR3RS14VzF5MVJaalJjeTZEYThUaEV0a3NiSVlFQlRrel92VTlRY2NhU0lDVGh2YkMtdE5fY1NxZ25OQ2QzbnFEMW95QjVaYlZNTkltUzZzZ2xlbFNsWmpHVXJ5NEFMWkNvV0E?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -2376,7 +2376,7 @@
   {
    "id": "h_cdfce65b0d",
    "titre": "Loi américaine sur le contrôle des exportations de puces IA",
-   "resume": "Le Congrès américain a adopté l'Export Controls Modernization Act et de nouveaux textes renforçant les contrôles sur les puces d'intelligence artificielle, malgré les critiques. Le président Donald Trump a confirmé qu'il promulguerait cette législation prévoyant de sévères sanctions en cas de violation.",
+   "resume": "Le Congrès américain adopte l'Export Controls Modernization Act et de nouveaux textes renforçant les contrôles sur les puces d'intelligence artificielle. Face aux scandales et aux failles permettant de contourner l'interdiction, le président Donald Trump confirme la promulgation imminente de la législation.",
    "creee": "2026-12-25T21:19:12.323765+00:00",
    "maj": "2026-12-24T19:06:50+00:00",
    "episodes": [
@@ -2403,13 +2403,24 @@
      "primaire": false
     },
     {
-     "id": "53c53fe38caf7e",
-     "date": "2026-12-21T19:15:23+00:00",
-     "titre": "La Chambre américaine adopte des lois de contrôle des exportations d'IA après un scandale Nvidia",
+     "id": "08eec2af02bfad",
+     "date": "2026-12-20T19:53:00+00:00",
+     "titre": "Le Congrès américain veut durcir les contrôles à l'exportation après des enquêtes sur Nvidia",
      "neuf": "La Chambre des représentants adopte les lois de contrôle des exportations d'IA et les transmet au président Donald Trump suite au scandale Nvidia.",
      "fil": "adoption par la Chambre et transmission à Donald Trump",
      "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bd9a1a0ff129c8",
+     "date": "2026-12-21T13:02:00+00:00",
+     "titre": "Le Congrès américain durcit les contrôles sur l'exportation des puces IA après un scandale Nvidia",
+     "neuf": "Le Congrès américain approuve de nouvelles restrictions suite à un scandale lié à Nvidia.",
+     "fil": "Le Congrès américain durcit les contrôles à l'exportation des puces IA.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvSDZpVWNmRUhCUG1ka0duV0dnZFV2VmZSdGhkbmtuVkppcWF3ZXR6SjNMaHpsV0FZVGtDVFdiTEp1V2QyaVZ2ZFA3TmVVaUtVazlVZWR3Ymh5cEt4eGxoeXFfcGN5RC1velYxdlN1MndrUQ?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -2432,18 +2443,7 @@
      "fil": "projet de loi sur le contrôle des puces IA",
      "source": "Contrôles à l'export IA",
      "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "08e560c2cc1253",
-     "date": "2026-12-23T01:10:00+00:00",
-     "titre": "Contrôles à l'exportation des puces IA adoptés par la Chambre",
-     "neuf": "La Chambre adopte définitivement les contrôles à l'exportation, impactant potentiellement des acteurs comme Micron.",
-     "fil": "contrôles à l'exportation des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDJiQ212eVBxei1nOUY4cWhpR0Y1V1liNjFOWF9Ha3VEVUZpNlRVa0E1MTdXVFdwR3pybXNIYmllRXJKWnZQTXVRWDRtcGotcjYyc09ReGhEUTlFOENJTmVGbm93Z1lzSWNiQ244MGxvbU5peEdBN0k5TzJGbXJiZXR3eGJzZ25EaXk4ZjFrODBxLW1uSm1ULUJYV2pSUQ?oc=5",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -2476,17 +2476,6 @@
      "fil": "loi sur la modernisation des contrôles à l'exportation",
      "source": "Contrôles à l'export IA",
      "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3c196761c6ff0f",
-     "date": "2026-12-24T12:30:00+00:00",
-     "titre": "Une faille d'exportation permet à des entreprises chinoises de louer des GPU aux États-Unis",
-     "neuf": "Un ancien responsable alerte sur une faille permettant à des entreprises chinoises de louer des GPU directement aux États-Unis.",
-     "fil": "contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnhfMnc5MjQ1V3MxdGQyNFBIUVcxWGVjMjZHVnhjLTYxVGxyeU1HT09lYWw4RnVkWmZ4bE96V2JHZVZZd21MZE1MTnRXY3VIVTlOTGFKQm9TWFNTUGljTHFWekUxN0tsbUtfVjNsaXZxUDM3LWhiZGpXVzZEdmdneGczME5FckRvNHFQdW5SdkhaSk1vUllRYWM1dElfWEppczhaeGNzS1l0VUJTTHlzWXFKRVhHMVBrNnM4c2EtQWNpVnFnVktVdU5WQ3RvMl9nSXVVbmdJRVpLSGxSZmJMNzdMSXdNaG9OOF9TdUt4YjRIVlY2TjhIU1BFUGEzOGl1ZVlBWXlPTmkyblY4dTdXNXVwYkRLaXY4MHlJZWE4aHlJNU0?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
@@ -2529,6 +2518,57 @@
     "nvidia",
     "usgov",
     "ue"
+   ],
+   "audit": {
+    "le": "2026-12-26",
+    "n": 11
+   }
+  },
+  {
+   "id": "h_239c96e138",
+   "titre": "Mistral AI dévoile NemoChonk 95B",
+   "resume": "Mistral AI présente NemoChonk 95B, un modèle MoE multimodal doté d'une grande fenêtre de contexte, dont l'écosystème open source s'enrichit de quantifications GGUF et GSQ-RCO sur Hugging Face.",
+   "creee": "2026-12-17T20:33:59.911436+00:00",
+   "maj": "2026-12-24T12:38:00+00:00",
+   "episodes": [
+    {
+     "id": "c7de98ffdeba89",
+     "date": "2026-12-16T13:29:19+00:00",
+     "titre": "Mistral AI lance NemoChonk 95B : un modèle multimodal à 1M de contexte",
+     "neuf": "Mistral AI introduit NemoChonk-Nano-95B-A7B-Preview, un modèle multimodal MoE avec 1 million de contexte.",
+     "fil": "Lancement du modèle NemoChonk 95B par Mistral AI",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "0b1c8aac746cd4",
+     "date": "2026-12-18T11:27:26+00:00",
+     "titre": "En tendance sur Hugging Face : unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+     "neuf": "Le modèle NemoChonk 95B bénéficie d'une version GGUF publiée par Unsloth sur Hugging Face.",
+     "fil": "Mise à disposition du modèle NemoChonk 95B via unsloth sur Hugging Face",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "9343641b800e98",
+     "date": "2026-12-24T12:38:00+00:00",
+     "titre": "NemoChonk-Nano-95B : Quantifications GGUF non uniformes par ISTA-DASLab",
+     "neuf": "Diffusion de versions quantifiées non uniformes (GSQ-RCO) du modèle NemoChonk-Nano-95B par ISTA-DASLab.",
+     "fil": "Nouvelles quantifications GGUF pour NemoChonk 95B sur Hugging Face.",
+     "source": "Hugging Face : modèles en tendance",
+     "lien": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "mistral",
+    "huggingface"
    ]
   },
   {
@@ -3007,6 +3047,97 @@
     "le": "2026-12-24",
     "n": 8
    }
+  },
+  {
+   "id": "h_4232960d19",
+   "titre": "Gemini Helium : annonce et disponibilité",
+   "resume": "Google lance et déploie Gemini Helium, un modèle d'IA rapide et économique. L'entreprise en précise les tarifs attractifs et la fenêtre de contexte d'un million de tokens pour optimiser les flux de travail.",
+   "creee": "2026-12-18T20:31:22.274139+00:00",
+   "maj": "2026-12-24T06:45:15+00:00",
+   "episodes": [
+    {
+     "id": "d0e0c3863b688b",
+     "date": "2026-12-08T14:20:38+00:00",
+     "titre": "Introducing Gemini Helium",
+     "neuf": "Google DeepMind présente initialement le modèle Gemini Helium.",
+     "fil": "Annonce de Gemini Helium",
+     "source": "Google DeepMind",
+     "lien": "https://deepmind.google/blog/introducing-gemini-helium/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7483aa1c4daeb6",
+     "date": "2026-12-18T16:00:01+00:00",
+     "titre": "Google lance le modèle d'IA Gemini Helium pour réduire les coûts de codage",
+     "neuf": "Google lance Gemini Helium, un modèle d'IA spécifiquement conçu pour réduire les coûts de développement et de programmation.",
+     "fil": "Lancement du nouveau modèle Gemini Helium de Google",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "30be574f6391cc",
+     "date": "2026-12-18T16:33:12+00:00",
+     "titre": "Gemini Helium",
+     "neuf": "La communauté discute du lancement de Gemini Helium par Google.",
+     "fil": "Discussion sur le nouveau modèle Gemini Helium",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "e5a02ddb525cf1",
+     "date": "2026-12-18T17:12:53+00:00",
+     "titre": "Google lance Gemini Helium, un modèle d'IA à bas coût",
+     "neuf": "Google positionne Gemini Helium comme un modèle à bas coût pour affronter la concurrence sur les prix.",
+     "fil": "Lancement du modèle Gemini Helium",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZF9ocHJCU3FSTFREdHhSS3MwMmxPWEZLTnQ0VGFkZFlQMW4ycVJfdE1hR0hEOGcxNEE2Z1dmREhVVC1yaVVxYzZSYktha1RWNFlVaHR5MHVwVDBJbU5kODk2QzRqV0RUNjZrVjFYVXE2NWZaaF81NENQQV84OVI4LU05LWdtX0NQZ3AydTJxbUFFdEtjalVCNXhCVThkVmtfRG8wSmYxMDRkQzhnVGFGM3hqem9nd3hFV3pReVpqM3BuclN2OTBSYlpWNUttUlF6eUwyS3E4VURnVzFSbUxLUkRWSzFfdEI1WEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "240d53810a6d95",
+     "date": "2026-12-18T17:33:01+00:00",
+     "titre": "Gemini Helium : voici le nouveau modèle d'IA de Google qui est déjà disponible partout (et gratuit) - Rotek",
+     "neuf": "Le nouveau modèle Gemini Helium de Google est rendu disponible partout et gratuitement.",
+     "fil": "Disponibilité générale de Gemini Helium",
+     "source": "IA en français (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2pKOEFWbjVsS2IxOHpJdkxqakR5T3RWeEd2ZnRUclE1Q3NoZzJtc2llWWp6V3ZUVHpDRzU1ZXVOTHZIV2tQVDhfQkNTeDY0NjdVQkJFM3hXN1BGcGxBTzZnZDJlaGgtVnNKd2cwQTFaQVJTZG52UWQyTHpMU1NpWUc5ei1ReVU2RGRORTlVMVp3V2Z4SnU1bmFnTEpKOFc5OS1ka0VWTUYwUDFnRHVfMXpR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8e8ab67657a83a",
+     "date": "2026-12-19T23:08:44+00:00",
+     "titre": "Google DeepMind annonce Gemini Helium pour des flux IA plus rapides",
+     "neuf": "Google DeepMind positionne Gemini Helium comme un accélérateur de flux de travail à bas coût.",
+     "fil": "Annonce de Gemini Helium par Google DeepMind",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xWXROZXdjYUx6ZzM0VVlqY2tXNGhENktoVzFTUkJXUWVLOWM4YVhWVk1XdHFRX2hCNm9mTFdQem9ad2g3S0NvbDZBd0JfczRlTHVmX2FVQ21LZ1VnZHd2elk2a0JKc3FTRi1yclp1cmE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "068f882eaa1f69",
+     "date": "2026-12-24T06:45:15+00:00",
+     "titre": "Google lance Gemini Helium avec un contexte d'un million de tokens",
+     "neuf": "Google précise les caractéristiques tarifaires (1,50 $ / 7,50 $) et la fenêtre de contexte d'un million de tokens pour Gemini Helium.",
+     "fil": "Google déploie et détaille les tarifs et capacités de Gemini Helium.",
+     "source": "Google Gemini (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "google",
+    "openai"
+   ]
   },
   {
    "id": "h_b46d598787",
@@ -3614,110 +3745,6 @@
    ],
    "statut": "active",
    "societes": []
-  },
-  {
-   "id": "h_80a91ec6ea",
-   "titre": "The Trinity : cadre d'auto-amélioration récursive",
-   "resume": "Le domaine de l'auto-amélioration récursive (RSI) progresse avec l'arrivée de RSIBench, un nouveau benchmark conçu pour évaluer la capacité des agents à perfectionner leur propre environnement de manière généralisée.",
-   "creee": "2026-10-28T16:59:03.629060+00:00",
-   "maj": "2026-12-23T19:00:00+00:00",
-   "episodes": [
-    {
-     "id": "fe8043987991c4",
-     "date": "2026-10-25T20:00:00+00:00",
-     "titre": "The Trinity : l'auto-amélioration récursive pour agents multimodaux",
-     "neuf": "Présentation de The Trinity, un nouveau cadre d'auto-amélioration récursive pour agents multimodaux.",
-     "fil": "Le cadre d'auto-amélioration The Trinity",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2610.36077",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "58e537080248dc",
-     "date": "2026-10-27T20:00:00+00:00",
-     "titre": "A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement",
-     "neuf": "Publication de recherche de Xiaomi sur l'auto-amélioration multimodale.",
-     "fil": "même cadre d'auto-amélioration récursive",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2610.38568",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "a3500a91695227",
-     "date": "2026-11-15T11:21:12+00:00",
-     "titre": "[Paper] No Second Run: Does RSI Stop at Frontier Pre-training? - 801-30B-A3B-Base Coming Soon",
-     "neuf": "La recherche s'oriente vers l'application de l'auto-amélioration récursive directement au stade du pré-entraînement pour la création des modèles de fondation.",
-     "fil": "extension du cadre d'auto-amélioration récursive (RSI) à la pré-entraînement",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwt3ri/paper_no_second_run_does_rsi_stop_at_frontier/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "26593d8ec664d5",
-     "date": "2026-12-07T19:00:00+00:00",
-     "titre": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-     "neuf": "Sortie de RSI-Exam 1.0 pour évaluer l'auto-amélioration récursive des agents LLM.",
-     "fil": "Évaluation et benchmarking de l'auto-amélioration récursive (RSI-Exam 1.0).",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.12838",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "febb52e1a46ec5",
-     "date": "2026-12-09T05:00:00+00:00",
-     "titre": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-     "neuf": "Nouvelle publication académique sur la régulation statistique et l'optimisation méta sandboxed pour l'auto-amélioration des agents.",
-     "fil": "recherche sur le self-improvement récursive et les barrières sandboxed",
-     "source": "arXiv cs.AI",
-     "lien": "https://arxiv.org/abs/2612.11856",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "418e758422c25b",
-     "date": "2026-12-17T11:56:37+00:00",
-     "titre": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-     "neuf": "Publication d'un nouveau cadre de recherche explorant l'auto-amélioration récursive explicite via des boucles imbriquées.",
-     "fil": "recherche sur l'auto-amélioration récursive (Recursive Self-Improvement)",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.29132",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "432f9439276a80",
-     "date": "2026-12-20T19:00:00+00:00",
-     "titre": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-     "neuf": "Une nouvelle étude explore l'infrastructure d'action pour les agents médicaux via l'auto-amélioration récursive.",
-     "fil": "Recherche sur l'auto-amélioration récursive (RSI) appliquée aux agents médicaux.",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.35112",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "e93b7c6286f360",
-     "date": "2026-12-23T19:00:00+00:00",
-     "titre": "RSIBench : évaluer la capacité des agents IA à s'auto-améliorer",
-     "neuf": "Introduction de RSIBench, un nouveau benchmark pour tester la capacité des agents à améliorer leur propre environnement.",
-     "fil": "benchmark pour évaluer l'auto-amélioration des agents IA",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.41450",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "huggingface",
-    "meta",
-    "openai",
-    "alibaba"
-   ]
   },
   {
    "id": "h_915039c39f",
@@ -6843,6 +6870,103 @@
    ]
   },
   {
+   "id": "h_80a91ec6ea",
+   "titre": "The Trinity : cadre d'auto-amélioration récursive",
+   "resume": "Le domaine de l'auto-amélioration récursive (RSI) progresse avec l'arrivée de RSIBench, un nouveau benchmark conçu pour évaluer la capacité des agents à perfectionner leur propre environnement de manière généralisée.",
+   "creee": "2026-10-28T16:59:03.629060+00:00",
+   "maj": "2026-12-20T19:00:00+00:00",
+   "episodes": [
+    {
+     "id": "fe8043987991c4",
+     "date": "2026-10-25T20:00:00+00:00",
+     "titre": "The Trinity : l'auto-amélioration récursive pour agents multimodaux",
+     "neuf": "Présentation de The Trinity, un nouveau cadre d'auto-amélioration récursive pour agents multimodaux.",
+     "fil": "Le cadre d'auto-amélioration The Trinity",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2610.36077",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "58e537080248dc",
+     "date": "2026-10-27T20:00:00+00:00",
+     "titre": "A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement",
+     "neuf": "Publication de recherche de Xiaomi sur l'auto-amélioration multimodale.",
+     "fil": "même cadre d'auto-amélioration récursive",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2610.38568",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a3500a91695227",
+     "date": "2026-11-15T11:21:12+00:00",
+     "titre": "[Paper] No Second Run: Does RSI Stop at Frontier Pre-training? - 801-30B-A3B-Base Coming Soon",
+     "neuf": "La recherche s'oriente vers l'application de l'auto-amélioration récursive directement au stade du pré-entraînement pour la création des modèles de fondation.",
+     "fil": "extension du cadre d'auto-amélioration récursive (RSI) à la pré-entraînement",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwt3ri/paper_no_second_run_does_rsi_stop_at_frontier/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "26593d8ec664d5",
+     "date": "2026-12-07T19:00:00+00:00",
+     "titre": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+     "neuf": "Sortie de RSI-Exam 1.0 pour évaluer l'auto-amélioration récursive des agents LLM.",
+     "fil": "Évaluation et benchmarking de l'auto-amélioration récursive (RSI-Exam 1.0).",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.12838",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "febb52e1a46ec5",
+     "date": "2026-12-09T05:00:00+00:00",
+     "titre": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+     "neuf": "Nouvelle publication académique sur la régulation statistique et l'optimisation méta sandboxed pour l'auto-amélioration des agents.",
+     "fil": "recherche sur le self-improvement récursive et les barrières sandboxed",
+     "source": "arXiv cs.AI",
+     "lien": "https://arxiv.org/abs/2612.11856",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "418e758422c25b",
+     "date": "2026-12-17T11:56:37+00:00",
+     "titre": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+     "neuf": "Publication d'un nouveau cadre de recherche explorant l'auto-amélioration récursive explicite via des boucles imbriquées.",
+     "fil": "recherche sur l'auto-amélioration récursive (Recursive Self-Improvement)",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.29132",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "432f9439276a80",
+     "date": "2026-12-20T19:00:00+00:00",
+     "titre": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+     "neuf": "Une nouvelle étude explore l'infrastructure d'action pour les agents médicaux via l'auto-amélioration récursive.",
+     "fil": "Recherche sur l'auto-amélioration récursive (RSI) appliquée aux agents médicaux.",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.35112",
+     "nb_sources": 2,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "huggingface",
+    "meta",
+    "openai",
+    "alibaba"
+   ],
+   "audit": {
+    "le": "2026-12-26",
+    "n": 7
+   }
+  },
+  {
    "id": "h_e912928726",
    "titre": "PDRVLA : modèle robotique avec dynamique physique",
    "resume": "La recherche robotique progresse avec de nouvelles méthodes comme CoSiT pour le transfert de compétences réelles et simulées, complétant les initiatives de conversion d'expériences locales.",
@@ -7897,86 +8021,6 @@
    ]
   },
   {
-   "id": "h_4232960d19",
-   "titre": "Gemini Helium : annonce et disponibilité",
-   "resume": "Google lance et déploie Gemini Helium, un modèle d'IA rapide et économique affichant un débit élevé pour réduire les coûts de programmation et fluidifier les flux de travail.",
-   "creee": "2026-12-18T20:31:22.274139+00:00",
-   "maj": "2026-12-19T23:08:44+00:00",
-   "episodes": [
-    {
-     "id": "d0e0c3863b688b",
-     "date": "2026-12-08T14:20:38+00:00",
-     "titre": "Introducing Gemini Helium",
-     "neuf": "Google DeepMind présente initialement le modèle Gemini Helium.",
-     "fil": "Annonce de Gemini Helium",
-     "source": "Google DeepMind",
-     "lien": "https://deepmind.google/blog/introducing-gemini-helium/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7483aa1c4daeb6",
-     "date": "2026-12-18T16:00:01+00:00",
-     "titre": "Google lance le modèle d'IA Gemini Helium pour réduire les coûts de codage",
-     "neuf": "Google lance Gemini Helium, un modèle d'IA spécifiquement conçu pour réduire les coûts de développement et de programmation.",
-     "fil": "Lancement du nouveau modèle Gemini Helium de Google",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "30be574f6391cc",
-     "date": "2026-12-18T16:33:12+00:00",
-     "titre": "Gemini Helium",
-     "neuf": "La communauté discute du lancement de Gemini Helium par Google.",
-     "fil": "Discussion sur le nouveau modèle Gemini Helium",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "e5a02ddb525cf1",
-     "date": "2026-12-18T17:12:53+00:00",
-     "titre": "Google lance Gemini Helium, un modèle d'IA à bas coût",
-     "neuf": "Google positionne Gemini Helium comme un modèle à bas coût pour affronter la concurrence sur les prix.",
-     "fil": "Lancement du modèle Gemini Helium",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZF9ocHJCU3FSTFREdHhSS3MwMmxPWEZLTnQ0VGFkZFlQMW4ycVJfdE1hR0hEOGcxNEE2Z1dmREhVVC1yaVVxYzZSYktha1RWNFlVaHR5MHVwVDBJbU5kODk2QzRqV0RUNjZrVjFYVXE2NWZaaF81NENQQV84OVI4LU05LWdtX0NQZ3AydTJxbUFFdEtjalVCNXhCVThkVmtfRG8wSmYxMDRkQzhnVGFGM3hqem9nd3hFV3pReVpqM3BuclN2OTBSYlpWNUttUlF6eUwyS3E4VURnVzFSbUxLUkRWSzFfdEI1WEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "240d53810a6d95",
-     "date": "2026-12-18T17:33:01+00:00",
-     "titre": "Gemini Helium : voici le nouveau modèle d'IA de Google qui est déjà disponible partout (et gratuit) - Rotek",
-     "neuf": "Le nouveau modèle Gemini Helium de Google est rendu disponible partout et gratuitement.",
-     "fil": "Disponibilité générale de Gemini Helium",
-     "source": "IA en français (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2pKOEFWbjVsS2IxOHpJdkxqakR5T3RWeEd2ZnRUclE1Q3NoZzJtc2llWWp6V3ZUVHpDRzU1ZXVOTHZIV2tQVDhfQkNTeDY0NjdVQkJFM3hXN1BGcGxBTzZnZDJlaGgtVnNKd2cwQTFaQVJTZG52UWQyTHpMU1NpWUc5ei1ReVU2RGRORTlVMVp3V2Z4SnU1bmFnTEpKOFc5OS1ka0VWTUYwUDFnRHVfMXpR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8e8ab67657a83a",
-     "date": "2026-12-19T23:08:44+00:00",
-     "titre": "Google DeepMind annonce Gemini Helium pour des flux IA plus rapides",
-     "neuf": "Google DeepMind positionne Gemini Helium comme un accélérateur de flux de travail à bas coût.",
-     "fil": "Annonce de Gemini Helium par Google DeepMind",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xWXROZXdjYUx6ZzM0VVlqY2tXNGhENktoVzFTUkJXUWVLOWM4YVhWVk1XdHFRX2hCNm9mTFdQem9ad2g3S0NvbDZBd0JfczRlTHVmX2FVQ21LZ1VnZHd2elk2a0JKc3FTRi1yclp1cmE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "google",
-    "openai"
-   ]
-  },
-  {
    "id": "h_3d39bb8f6e",
    "titre": "Gemini Titanium : nouveau modèle et capacités de sécurité",
    "resume": "Google DeepMind déploie Gemini Titanium pour la cybersécurité, un modèle qui confirme son efficacité en dominant des benchmarks majeurs dans sa spécialité.",
@@ -8515,42 +8559,6 @@
     "le": "2026-12-16",
     "n": 17
    }
-  },
-  {
-   "id": "h_239c96e138",
-   "titre": "Mistral AI dévoile NemoChonk 95B",
-   "resume": "Mistral AI présente NemoChonk 95B, un modèle MoE multimodal doté d'une fenêtre de contexte d'un million de tokens, dont les poids GGUF sont désormais diffusés par Unsloth sur Hugging Face.",
-   "creee": "2026-12-17T20:33:59.911436+00:00",
-   "maj": "2026-12-18T11:27:26+00:00",
-   "episodes": [
-    {
-     "id": "c7de98ffdeba89",
-     "date": "2026-12-16T13:29:19+00:00",
-     "titre": "Mistral AI lance NemoChonk 95B : un modèle multimodal à 1M de contexte",
-     "neuf": "Mistral AI introduit NemoChonk-Nano-95B-A7B-Preview, un modèle multimodal MoE avec 1 million de contexte.",
-     "fil": "Lancement du modèle NemoChonk 95B par Mistral AI",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "0b1c8aac746cd4",
-     "date": "2026-12-18T11:27:26+00:00",
-     "titre": "En tendance sur Hugging Face : unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "neuf": "Le modèle NemoChonk 95B bénéficie d'une version GGUF publiée par Unsloth sur Hugging Face.",
-     "fil": "Mise à disposition du modèle NemoChonk 95B via unsloth sur Hugging Face",
-     "source": "Hugging Face : modèles en tendance",
-     "lien": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "mistral",
-    "huggingface"
-   ]
   },
   {
    "id": "h_9d6979cdff",
@@ -10748,7 +10756,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": []
   },
   {

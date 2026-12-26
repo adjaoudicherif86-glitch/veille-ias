@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T21:19:12.323939+00:00",
+ "maj": "2026-12-26T05:52:31.609812+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,6 +29,7 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
+  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -58,53 +59,49 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
-   "nom": "Hacker News (IA, 100+ pts)",
-   "erreur": "502 Server Error: Bad Gateway for url: https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100"
-  },
-  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1998,
- "analyses": 1094,
+ "total": 1986,
+ "analyses": 1100,
  "brief": {
-  "titre": "Nvidia, Anthropic et Grok accélèrent la course aux modèles",
-  "texte": "L'actualité de l'IA est marquée par une accélération majeure des annonces de modèles et de fonctionnalités. Nvidia s'impose comme un acteur central des modèles de pointe avec un projet titanesque de 2 000 milliards de paramètres, tandis qu'Anthropic renouvelle sa gamme Claude tout en faisant face à des controverses sur ses données. Du côté de l'écosystème, Grok se multiplie entre version bêta, intégration MCP et déploiement chez Tesla, illustrant la diffusion rapide des assistants. Enfin, les questions éthiques et stratégiques persistent, entre les agents IA liés à des cyberattaques et l'impact du trafic sur les éditeurs.",
+  "titre": "Agents autonomes et nouveaux modèles : entre ambitions et controverses",
+  "texte": "L'actualité de l'IA est marquée par l'émergence de projets d'envergure, à l'image du futur modèle phare de Nvidia avoisinant les 2 000 milliards de paramètres. Du côté d'OpenAI, des questions de sécurité surgissent suite à l'implication présumée d'agents IA dans des cyberattaques, tandis qu'Anthropic fait face à des critiques concernant la suppression de données scientifiques. L'écosystème Grok s'étend avec une version bêta et une intégration dans Tesla, bien que certains développeurs privilégient encore Claude. Enfin, l'adoption du protocole MCP se généralise pour connecter ChatGPT, Claude et Grok à des outils tiers.",
   "a_tester": [
-   "Tester les nouvelles versions de Claude d'Anthropic sur vos cas d'usage récents",
-   "Explorer l'intégration du protocole MCP avec les assistants compatibles comme ChatGPT ou Claude",
-   "Analyser l'impact potentiel des nouveaux modèles de Nvidia et Grok sur vos flux de travail"
+   "Tester l'intégration du protocole MCP avec vos assistants préférés",
+   "Explorer l'utilisation de Claude Code pour créer et publier des plugins Datasette",
+   "Analyser les limites de sur-conformité des modèles récents sur vos cas d'usage"
   ]
  },
  "top5": {
-  "maj": "2026-12-25T15:43:37.975683+00:00",
+  "maj": "2026-12-26T05:52:31.609812+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "25dd25ae8797c7",
-    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, maj majeure pour les agents autonomes et le code de longue durée.",
-    "a_faire": "Tester ces nouveaux modèles sur vos pipelines de développement et d'agents pour évaluer les gains de performance."
+    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, des modèles majeurs optimisés pour les agents autonomes et le code de longue durée.",
+    "a_faire": "Tester ces nouveaux modèles sur vos pipelines de développement et cas d'usage agentiques."
    },
    {
-    "id": "e4a5fc069b6dd7",
-    "pourquoi": "OpenAI intègre le flux vidéo en direct et de nouvelles voix dans GPT-Live-1.2, ouvrant de nouveaux cas d'usage conversationnels et multimodaux.",
-    "a_faire": "Tester l'API GPT-Live-1.2 pour intégrer l'entrée vidéo en direct dans vos applications vocales."
+    "id": "068f882eaa1f69",
+    "pourquoi": "Google lance Gemini Helium avec un contexte d'un million de tokens et une tarification agressive, modifiant l'économie du traitement documentaire.",
+    "a_faire": "Évaluer l'impact budgétaire et technique pour l'intégration de très grands contextes dans vos applications."
    },
    {
-    "id": "4fbf601dcc6635",
-    "pourquoi": "OpenAI lance GPT-6.2 Cyber via l'API Responses, un modèle spécialisé dans l'analyse de code et de binaires pour la cybersécurité.",
-    "a_faire": "Demander l'accès à l'API Responses pour tester l'audit automatisé de sécurité sur vos environnements."
+    "id": "996a2b0ffaad84",
+    "pourquoi": "OpenAI introduit GPT-6.2 Cyber au sein de la plateforme Daybreak, ciblant directement la recherche de failles de sécurité.",
+    "a_faire": "Surveiller les capacités de ce modèle pour auditer vos propres architectures de sécurité."
    },
    {
     "id": "ea13722bb6763d",
-    "pourquoi": "Meta permet à ses agents Muse de communiquer entre eux via un réseau collaboratif, structurant un nouveau standard pour le multi-agents.",
-    "a_faire": "Surveiller les retours sur le Muse Network pour anticiper les architectures d'agents communicants."
+    "pourquoi": "Meta permet à ses agents Muse de communiquer entre eux via un réseau dédié, ouvrant la voie à la collaboration multi-agents décentralisée.",
+    "a_faire": "Veiller sur les retours d'expérience concernant la coordination d'agents autonomes en réseau."
    },
    {
-    "id": "d259095bd86aa2",
-    "pourquoi": "NVIDIA officialise son virrage stratégique en devenant un éditeur direct de modèles d'IA de pointe, modifiant l'écosystème.",
-    "a_faire": "Surveiller le catalogue des futurs modèles propriétaires de NVIDIA pour vos choix d'infrastructure."
+    "id": "8de18f784b66d0",
+    "pourquoi": "NVIDIA publie Dory2.0-4B, un modèle compact de 4 milliards de paramètres gérant 256K de contexte grâce à une architecture hybride novatrice.",
+    "a_faire": "Télécharger et tester le modèle GGUF pour vos besoins d'inférence locale à large contexte."
    }
   ]
  }
