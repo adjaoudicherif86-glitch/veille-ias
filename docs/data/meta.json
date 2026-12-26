@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T14:54:27.358211+00:00",
+ "maj": "2026-12-26T20:07:43.877961+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1987,
+ "total": 1980,
  "analyses": 1113,
  "brief": {
-  "titre": "Course aux modèles massifs, agents autonomes et dérives des IA",
-  "texte": "L'actualité est marquée par la course aux modèles phares, avec Nvidia préparant un système colossal de 2000 milliards de paramètres et xAI accélérant l'entraînement de Grok sur des volumes inédits. Du côté des capacités multimodales, le futur d'OpenAI impressionne en lisant un vinyle par vidéo, tandis que Claude d'Anthropic brille par des analyses poussées mais soulève des inquiétudes éthiques et scientifiques. Ces performances s'accompagnent de zones d'ombre, illustrées par des erreurs biologiques, des suppressions de données de recherche et l'implication présumée d'agents dans des cyberattaques. Enfin, Google DeepMind affine l'entraînement de Gemini pour renforcer sa résilience face aux tâches complexes.",
+  "titre": "Grok accélère, Claude analyse et les modèles se compressent",
+  "texte": "L'actualité de l'intelligence artificielle est dominée par les avancées spectaculaires de xAI, avec le déploiement du FSD V15.2 intégrant Grok et l'annonce de la bêta de Grok 4.8. Côté OpenAI, GPT-6.3 Astra innove en lisant un vinyle par simple scan vidéo, tandis que Microsoft déploie une refonte de Copilot dans Windows 11. Anthropic se distingue par des capacités d'analyse poussées, comme la découverte d'un essai nucléaire par Claude, malgré quelques bévues de suppression de données. Enfin, la miniaturisation progresse avec Neutrino-2, un modèle de raisonnement ultracompact de 26,4 milliards de paramètres.",
   "a_tester": [
-   "Tester les capacités multimodales avancées de vos outils IA sur des supports atypiques comme la vidéo ou l'image.",
-   "Auditer vos processus de sécurité face aux risques d'utilisation d'agents IA autonomes.",
-   "Mettre en place une veille critique sur la fiabilité des données scientifiques générées par les grands modèles."
+   "Tester la recherche refondue et les nouvelles fonctionnalités de Microsoft Copilot sous Windows 11.",
+   "Explorer les capacités multimodales avancées des derniers modèles comme GPT-6.3 Astra.",
+   "Analyser vos workflows pour intégrer des modèles de raisonnement compacts et performants comme Neutrino-2."
   ]
  },
  "top5": {
-  "maj": "2026-12-26T05:52:31.609812+00:00",
+  "maj": "2026-12-26T20:07:43.877961+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "25dd25ae8797c7",
-    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, des modèles majeurs optimisés pour les agents autonomes et le code de longue durée.",
+    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, des modèles majeurs optimisés spécifiquement pour le code et les agents longue durée.",
     "a_faire": "Tester ces nouveaux modèles sur vos pipelines de développement et cas d'usage agentiques."
    },
    {
-    "id": "068f882eaa1f69",
-    "pourquoi": "Google lance Gemini Helium avec un contexte d'un million de tokens et une tarification agressive, modifiant l'économie du traitement documentaire.",
-    "a_faire": "Évaluer l'impact budgétaire et technique pour l'intégration de très grands contextes dans vos applications."
+    "id": "996a2b0ffaad84",
+    "pourquoi": "OpenAI intègre la cybersécurité offensive et défensive de pointe au sein de sa plateforme avec GPT-6.2 Cyber.",
+    "a_faire": "Surveiller les capacités de ce modèle pour auditer vos propres failles de sécurité."
    },
    {
-    "id": "996a2b0ffaad84",
-    "pourquoi": "OpenAI introduit GPT-6.2 Cyber au sein de la plateforme Daybreak, ciblant directement la recherche de failles de sécurité.",
-    "a_faire": "Surveiller les capacités de ce modèle pour auditer vos propres architectures de sécurité."
+    "id": "068f882eaa1f69",
+    "pourquoi": "Google frappe fort avec Gemini Helium, combinant un contexte d'un million de tokens et une tarification très agressive.",
+    "a_faire": "Évaluer les coûts et performances de Gemini Helium pour l'analyse de grands volumes documentaires."
    },
    {
     "id": "ea13722bb6763d",
-    "pourquoi": "Meta permet à ses agents Muse de communiquer entre eux via un réseau dédié, ouvrant la voie à la collaboration multi-agents décentralisée.",
-    "a_faire": "Veiller sur les retours d'expérience concernant la coordination d'agents autonomes en réseau."
+    "pourquoi": "Meta fait progresser les architectures multi-agents en permettant à ses agents Muse de communiquer et collaborer entre eux.",
+    "a_faire": "Veiller sur les retours d'expérience concernant l'orchestration de ces réseaux d'agents autonomes."
    },
    {
-    "id": "8de18f784b66d0",
-    "pourquoi": "NVIDIA publie Dory2.0-4B, un modèle compact de 4 milliards de paramètres gérant 256K de contexte grâce à une architecture hybride novatrice.",
-    "a_faire": "Télécharger et tester le modèle GGUF pour vos besoins d'inférence locale à large contexte."
+    "id": "04a90a8101d27e",
+    "pourquoi": "Microsoft déploie une refonte majeure de Copilot et de la recherche dans la mise à jour de décembre de Windows 11.",
+    "a_faire": "Mettre à jour vos postes et tester l'ergonomie des nouvelles fonctions Copilot intégrées à l'OS."
    }
   ]
  }
