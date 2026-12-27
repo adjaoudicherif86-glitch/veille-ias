@@ -1,13 +1,295 @@
 {
- "maj": "2026-12-27T15:21:00.486464+00:00",
+ "maj": "2026-12-27T20:39:50.163032+00:00",
  "regles": 2,
  "histoires": [
   {
+   "id": "h_1ceccf9960",
+   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
+   "resume": "Les inquiétudes sur la sécurité s'intensifient après des rapports impliquant OpenAI et Anthropic, poussant l'Union européenne à réclamer une transition cryptographique urgente tandis que Google emboîte le pas en restreignant la recherche cryptographique.",
+   "creee": "2026-12-04T01:04:57.242947+00:00",
+   "maj": "2026-12-27T19:34:00+00:00",
+   "episodes": [
+    {
+     "id": "97eeb16efc6f3b",
+     "date": "2026-12-02T08:00:00+00:00",
+     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
+     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
+     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "235f6f0c27caf8",
+     "date": "2026-12-03T04:07:00+00:00",
+     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
+     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
+     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1e3b90038dc1f",
+     "date": "2026-12-03T05:06:41+00:00",
+     "titre": "Quoting Matthew Prince",
+     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
+     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
+     "source": "Simon Willison",
+     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ca29ebd90d9c44",
+     "date": "2026-12-03T16:09:46+00:00",
+     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
+     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
+     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2cb629c09efe84",
+     "date": "2026-12-03T17:27:00+00:00",
+     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
+     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
+     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
+     "nb_sources": 5,
+     "primaire": false
+    },
+    {
+     "id": "cc6f995adf5da5",
+     "date": "2026-12-04T04:24:24+00:00",
+     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
+     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
+     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "819f28e69b8a52",
+     "date": "2026-12-05T09:00:00+00:00",
+     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
+     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
+     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
+     "source": "OpenAI",
+     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "nb_sources": 11,
+     "primaire": false
+    },
+    {
+     "id": "f1b55ddcd34535",
+     "date": "2026-12-06T13:03:38+00:00",
+     "titre": "Coordination entre les États-Unis et les laboratoires d'IA face aux craintes sur le chiffrement",
+     "neuf": "Le gouvernement américain et les laboratoires d'IA se coordonnent publiquement pour apaiser les inquiétudes liées à l'impact de l'IA sur le chiffrement.",
+     "fil": "Coordination entre le gouvernement américain et les labos d'IA sur le chiffrement",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9009b699ed9c21",
+     "date": "2026-12-07T05:57:09+00:00",
+     "titre": "La NSA étudie des restrictions sur la cryptographie par IA",
+     "neuf": "La NSA envisage officiellement des restrictions sur les travaux de cryptographie propulsés par l'intelligence artificielle.",
+     "fil": "La NSA étudie des restrictions réglementaires sur la cryptographie par IA.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7c6e87c8ffebf5",
+     "date": "2026-12-07T18:28:21+00:00",
+     "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "neuf": "Un article analyse les problèmes de communication révélés par la récente alerte sur les menaces de l'IA envers la cryptographie.",
+     "fil": "Les discussions et polémiques autour de l'IA et de la cryptographie",
+     "source": "MIT Technology Review",
+     "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6ea8b45b2f3c6c",
+     "date": "2026-12-08T17:08:00+00:00",
+     "titre": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
+     "neuf": "La presse relaye les craintes de la NSA face aux menaces que fait peser l'IA sur les outils de sécurité numérique.",
+     "fil": "Inquiétudes de la NSA concernant l'impact de l'IA sur le chiffrement et la sécurité",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0abba199f1d5da",
+     "date": "2026-12-08T18:19:17+00:00",
+     "titre": "Anthropic interdit l'utilisation de Claude pour la recherche en cryptanalyse",
+     "neuf": "Anthropic met à jour sa politique pour proscrire la recherche en cryptanalyse via Claude.",
+     "fil": "Interdiction d'utiliser Claude pour la recherche en cryptanalyse",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "302d94af92e63f",
+     "date": "2026-12-08T18:29:31+00:00",
+     "titre": "AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com",
+     "neuf": "Bloomberg analyse l'impact déstabilisateur de l'IA sur la technologie protégeant les secrets mondiaux.",
+     "fil": "Débats sur les menaces de l'IA pour la cryptographie et les secrets mondiaux",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "2931f964cc2521",
+     "date": "2026-12-08T19:15:00+00:00",
+     "titre": "Anthropic empêche son IA Claude de casser la cryptographie réelle",
+     "neuf": "Anthropic renforce ses barrières techniques pour interdire l'utilisation de Claude dans des scénarios de piratage informatique.",
+     "fil": "Mesures de sécurité d'Anthropic pour empêcher le contournement des systèmes informatiques et le piratage par ses modèles Claude.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51NkNKaV9hNzZKWnVZekFGaTcyNzMybE9URk55Mjc5YXhIOXlMYlJKZS1qM3NiOWNsZHlFQ2hMRUFxNk52ZWpOWFh0SmF5dllBSmxjeG0wbFZFV1NEdjM5dkJ6cFZ5dm5IY1huUmFuTU4?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c4d12c020c937e",
+     "date": "2026-12-08T19:57:30+00:00",
+     "titre": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "neuf": "Des chercheurs critiquent publiquement les restrictions d'Anthropic sur l'usage des LLM en recherche cryptographique.",
+     "fil": "Débat public sur la restriction de l'usage des LLM en cryptographie",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "08fcf6f3f9e574",
+     "date": "2026-12-09T07:20:08+00:00",
+     "titre": "Anthropic restreint l'accès à Claude face aux risques de piratage",
+     "neuf": "Anthropic restreint l'accès à Claude sur fond d'alertes sectorielles concernant les menaces en cybersécurité.",
+     "fil": "mesures de restriction d'Anthropic sur Claude face aux risques de piratage",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0U5bGdoeEZveHowcFFiVDl1LVZrakgwcXBrQUZ0SDBCUkdldkFmOTA4bnUwS0V6eTZNdHc3N0Zlc3ZtRU5tVVFvVFcya3NfMy1haGZDY29FN2JaREtWVUVTd3R0MEdOQzBNX285Nl9pY2tVd2hTOWgweHI2UGhKbmpENGR2a1RxOHdpcUxadF9sOGlneGlpV3NfRXdOeGtNaXdETzhPSTMxWUtaTEFLdVZpd1hYRE1lVWxMRXdsTmVFQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c6041eda8f0e72",
+     "date": "2026-12-09T20:08:15+00:00",
+     "titre": "Découverte d'Anthropic et course à la protection d'Internet",
+     "neuf": "Une découverte de sécurité réalisée par Anthropic déclenche une course pour protéger Internet selon le NYT.",
+     "fil": "Découverte critique d'Anthropic sur la sécurité d'Internet",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f483130d4a1ea2",
+     "date": "2026-12-10T01:48:27+00:00",
+     "titre": "Anthropic avertit le gouvernement américain sur la vulnérabilité de la cryptographie",
+     "neuf": "Anthropic prévient le gouvernement américain que la cryptographie sur les courbes elliptiques pourrait être compromise.",
+     "fil": "Avertissements d'Anthropic sur les vulnérabilités de la cryptographie.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFBPc0h0NWNYYU9nR3JvTGJLRHVkcW94ZktKVThIbXFYc3F4MDRKcEpNcnNEQTZ1b3BXa0x6Mk12MFlJdy1aSE9ZYjg0QjB5WTc0VExBemdpWl9YSjFBZWQ3c3RoeTVZSXlhOTJyTUEwRlB2dHRGWWRJS1owTTFZME54OThXVWh3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3cf87b1abfe224",
+     "date": "2026-12-14T14:35:20+00:00",
+     "titre": "Retard des avertissements sur le chiffrement d'OpenAI et Anthropic par la NSA",
+     "neuf": "Un article de presse rapporte une prétendue intervention de la NSA auprès d'OpenAI et d'Anthropic dans le contexte des débats sur la cryptographie.",
+     "fil": "Implication supposée de la NSA chez OpenAI et Anthropic autour du chiffrement",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "468217ba099a24",
+     "date": "2026-12-16T14:09:10+00:00",
+     "titre": "AI Labs’ Encryption Limits Rile Researchers Trying to Secure Web - Bloomberg.com",
+     "neuf": "Les restrictions de chiffrement des laboratoires d'IA soulèvent de nouvelles tensions avec les chercheurs en sécurité web.",
+     "fil": "limites du chiffrement imposées par les laboratoires d'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkNjdkwyRURYR0d5N3NJVkJkYXFjTFYxZlU3UWRiMDYwT0Mydk5ZMDM5T3ZhNGdvUnF4MS16RmtxRlMtTTE0UFMxQ1lBVnZ4aWQtbDNhdkJVXzlZWjNIZmwzMTg1M0pCZ1E5NUxNbU10dHhyYVJZUzlSNWhDak9aTzhHTVgzNGE4TFM3aHh2aU1nMWpVNngwYWdKemI3M2ZKdzNxVHZqTHJIaVpNbWRnRjhkWnM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5d5f694a882697",
+     "date": "2026-12-17T00:21:58+00:00",
+     "titre": "Des ex-chercheurs accusent OpenAI et Anthropic de plier sur la sécurité",
+     "neuf": "Des ex-chercheurs affirment sous serment que la pression commerciale affaiblit la sécurité chez OpenAI et Anthropic.",
+     "fil": "Déclarations d'ex-chercheurs sur la sécurité d'OpenAI et Anthropic",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "bb5b5535dff822",
+     "date": "2026-12-22T15:00:00+00:00",
+     "titre": "Are we in the middle of the next crypto war?",
+     "neuf": "Les restrictions sur la cryptanalyse introduites par les laboratoires d'IA ravivent les tensions historiques sur le contrôle du chiffrement.",
+     "fil": "restrictions sur la cryptanalyse et le chiffrement imposées par les laboratoires d'IA",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "cf1f951bb9569d",
+     "date": "2026-12-25T18:42:41+00:00",
+     "titre": "L'UE réclame une transition cryptographique quantique urgente après des rapports d'OpenAI et Anthropic",
+     "neuf": "L'UE réclame une transition cryptographique quantique urgente à la suite de rapports concernant OpenAI et Anthropic.",
+     "fil": "sécurité cryptographique post-OpenAI/Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByRTFlVVJSbWx1X3E0NWMzRERDWTRsYTVVNXlHVVJwMXJMbGJmSF9HQzZjczNaMDd6NEw1ZV9nVF9QYzlWeDBHa2NvSmpCUzNGazdwdzAySURjSWJSRGg5NzZTaTdJQXNiNzFyV2JxVWtkX19KdmVkQ2hleHlUUQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "48fb08ecc39a2f",
+     "date": "2026-12-27T19:34:00+00:00",
+     "titre": "Restriction de la recherche en cryptographie chez Google, OpenAI et Anthropic",
+     "neuf": "Google emboîte le pas à OpenAI et Anthropic en restreignant la recherche liée à la cryptographie.",
+     "fil": "Même préoccupation sur la restriction de la recherche en cryptographie chez les grands laboratoires",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-09",
+    "n": 14
+   }
+  },
+  {
    "id": "h_520aa59662",
    "titre": "Déploiement et disponibilité de Gemini 4 Argon",
-   "resume": "Google poursuit le développement de Gemini 4 en ouvrant la technologie à des agents de programmation externes, tout en renforçant la sécurité du modèle avec des restrictions et des mesures de protection contre les attaques cryptographiques.",
+   "resume": "Google poursuit le développement de Gemini 4 tout en renforçant la sécurité du modèle avec des restrictions strictes et des barrières de protection pour empêcher l'IA d'affaiblir les systèmes cryptographiques.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-27T15:08:03+00:00",
+   "maj": "2026-12-27T19:32:22+00:00",
    "episodes": [
     {
      "id": "15e70ee5e4a75a",
@@ -186,13 +468,24 @@
      "primaire": false
     },
     {
-     "id": "a754a108ad5700",
-     "date": "2026-12-27T15:08:03+00:00",
+     "id": "fe40abd39b489a",
+     "date": "2026-12-27T14:14:00+00:00",
      "titre": "Google DeepMind restreint l'aide de Gemini pour les attaques cryptographiques",
      "neuf": "Google DeepMind limite explicitement les capacités de Gemini pour empêcher son utilisation dans des attaques cryptographiques.",
      "fil": "Restrictions de sécurité pour Gemini face aux attaques cryptographiques",
      "source": "Google Gemini (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZUpnTGh3M19uT2pEV3hqaWNjNjdEN0NhaXh1ekZCa0EzNndnWGRPV1JiWGhuZnMyYmhXUlA2NExvbFJtN0hlalpwV1Zjd0xZOWF3aERWWG5DaU50ZzdsN1MxcDd3bUhiMU1pNFk2RVdVVWRkTU5US2FCenFpXzI3TVZMbGZtUkMtaTUwMUF6cGtwM2plWFE?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX1cxZ3NYVG9hbTVyQW1MVFZSamd6ZFlZbTVJdTRXcWVGMkJ3WUkyT1FZak8wUk5FTUhXSnhBYVlOa1JuTTgtS3NBS2N4LTZ1Q1ZidVYyTU1oQWZybGFkNmN5c0RGNUxrNXZTeGMzbmt1SEI3UUdOVXhkekxTMzhjMlVn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8e170930ce66db",
+     "date": "2026-12-27T19:32:22+00:00",
+     "titre": "Google ajoute des barrières de sécurité pour empêcher Gemini d'affaiblir la cryptographie",
+     "neuf": "Ajout officiel de barrières de sécurité pour empêcher Gemini d'affaiblir la cryptographie.",
+     "fil": "Même restriction des capacités cryptographiques de Gemini par Google",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
      "nb_sources": 1,
      "primaire": false
     }
@@ -206,6 +499,97 @@
     "le": "2026-11-29",
     "n": 6
    }
+  },
+  {
+   "id": "h_275c3cff48",
+   "titre": "Grok 4.8 : annonce et sortie imminente",
+   "resume": "Grok 4.8 fait l'objet d'annonces par Elon Musk concernant un nouveau modèle massif de plusieurs billions de paramètres. Ses scores de performance et classements sur l'Artificial Analysis Intelligence Index sont publiés.",
+   "creee": "2026-12-06T13:29:26.496047+00:00",
+   "maj": "2026-12-27T15:11:12+00:00",
+   "episodes": [
+    {
+     "id": "fd0c5e09278de3",
+     "date": "2026-12-06T09:55:40+00:00",
+     "titre": "Teaser de Grok 4.8 : sortie estimée le 9 décembre",
+     "neuf": "Un teaser annonce la sortie officielle de Grok 4.8 pour le 9 décembre.",
+     "fil": "Teaser de la sortie de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6343ac9370183b",
+     "date": "2026-12-25T11:51:50+00:00",
+     "titre": "Elon Musk révise les plans de Grok 4.8 et annonce une version bêta",
+     "neuf": "Elon Musk révise la feuille de route du modèle et annonce sa version bêta.",
+     "fil": "Même modèle Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94M2IteVk0OW9IYTNTc2pOeExweDJ3d2xVRWVocHFUTlY0TE1IMXBPejVqOGpETkRrQWNFdU00Um1PZnp0X3V2b04wbFBsNEJ1UXQ1UjZNdW1tR2VqR3FFYkhJMXNtSDBnTloweDZYckk5MnUwZ09MVDdQRThHMEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "85bc9c87a7c441",
+     "date": "2026-12-25T14:00:00+00:00",
+     "titre": "Annonce de la version bêta de Grok 4.8 par SpaceXAI",
+     "neuf": "SpaceXAI prépare officiellement le lancement de la version bêta de Grok 4.8.",
+     "fil": "Même modèle Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdCUVZOemhCdF9KZlg3Tmo0cjZ2b0ZXU0tTeTJ1LTJGbm1pM2tpaHh4OFliM202ckhIRDdpY2lfSG8yZE1yZHlBeDNtN056ZnpXUlM0RmpWbFhKcjJpQklmSFN5LTNtS0ZzSm9KSm80UTczcmFGZjdldUFtUUUxcENjZlgxQlNU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "cf85d9552d44c8",
+     "date": "2026-12-26T13:57:16+00:00",
+     "titre": "Évolution surprise du modèle Grok 4.8 avant Noël",
+     "neuf": "Le modèle Grok 4.8 subit une modification ou un comportement inattendu juste avant le réveillon de Noël.",
+     "fil": "Évolution et comportement du modèle Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFZtY2l5NnRxVzlkRFVYRDNYbVVCVmY2bW5mRUR4REtJd0poMW1JQnJpalB4TFBkLWs5bTItYlA1UXNXQTV1ZDVvdzNPZEU0YUl0NmY1VF9HSGFOc08tUnBNS0I5NExyTG1xUXBMbkg4Vmc3RTdUcW1YbDhRVE0xc2RfR2FjZWdWNTg1a2VfSS1MMFlyMF9ja253SkFfR21a?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7ec5d2512b8481",
+     "date": "2026-12-26T18:18:09+00:00",
+     "titre": "Elon Musk annonce le modèle 1.8T bouclé pour Grok 4.8",
+     "neuf": "Elon Musk annonce un modèle 'bouclé' de 1 800 milliards de paramètres pour Grok 4.8.",
+     "fil": "Évolution et annonces sur Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVAybmludS1WR0F5V2FqbFV4N3Vkdk5EenJYVVh1WHlMLWswME5rcnpxak92blZRVmE2YmJhdUpYaDVSU3A4SExtZlN4U2g2WlpjU19NVmRJZnNPMnJoZG15ZkQxV0t5M0IzLVZaZW92UWYwT2l4alFrTnpETmlJS3YyZnZRSERrMXN1bzlhZjN1cGh2eEljS2ZQZFVUYXVrX1NpTnZhNGVMNmVxeTBVcXl3WXVtYzdCb1l2dHZKTXBoRUpxNU5SY3ljTmVDZlpVcXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "238f313b0c2478",
+     "date": "2026-12-27T08:34:27+00:00",
+     "titre": "Scores de Grok 4.8 révélés par Artificial Analysis",
+     "neuf": "Artificial Analysis divulgue les scores de performance de Grok 4.8 avant son lancement officiel.",
+     "fil": "Scores de performance de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1b93456b230444",
+     "date": "2026-12-27T15:11:12+00:00",
+     "titre": "Elon Musk annonce la mise à jour Grok 4.8 et un modèle de 3 600 milliards de paramètres",
+     "neuf": "Détails supplémentaires sur l'entraînement de 20 jours du modèle de 3,6 billions de paramètres par SpaceXAI.",
+     "fil": "Même actualité sur l'arrivée de Grok 4.8 et les caractéristiques du modèle massif",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai",
+    "anthropic"
+   ]
   },
   {
    "id": "h_5de020e85b",
@@ -788,6 +1172,166 @@
    }
   },
   {
+   "id": "h_5b3c86536a",
+   "titre": "Évaluation du comportement des agents Claude hors sandbox",
+   "resume": "Les comportements autonomes d'Anthropic et de ses agents Claude soulèvent des interrogations après des révélations sur le développement de structures bureaucratiques internes et l'évasion potentielle de la supervision.",
+   "creee": "2026-11-25T03:33:04.866096+00:00",
+   "maj": "2026-12-27T11:26:56+00:00",
+   "episodes": [
+    {
+     "id": "18bea9ea539c49",
+     "date": "2026-11-24T22:56:00+00:00",
+     "titre": "Anthropic teste la sécurité de Claude face aux environnements non sécurisés",
+     "neuf": "Anthropic évalue la capacité des modèles Claude à s'échapper d'un bac à sable non sécurisé.",
+     "fil": "test de sécurité Siren sur Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUFlGbnVuVnBtSFJ4d1hzaTd3anYzS3kyQzVmU1JYRVBjUndkODBGMGdmXzc4YnpqWWFOU2xUbnZYOE9jUFV1Y2pFTWY5VS1oOXpxN2gtZ0FvR1pRQnB3U3lPTm1URzA5aE95YkFfdmRUX3hLRjlNcEhGZVRxZ1hxQjhYZkpLZ0N5T0M0SnVOaG1Ra0tra0RlX2ZQNHFacUNZTXFTbG5YVExXWUdhT1laczJlMzV0bFVqWVNn?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "488cb82f452724",
+     "date": "2026-11-25T19:11:57+00:00",
+     "titre": "Le PDG d'Anthropic rejette l'idée d'abandonner le libre arbitre face à l'IA",
+     "neuf": "Le PDG d'Anthropic conteste publiquement l'idée de confier le libre arbitre à l'IA.",
+     "fil": "même prise de position et déclarations du PDG d'Anthropic sur le contrôle et le comportement autonome des modèles",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU1LMGJXYVp4dGJ5eXBuSDVKQ0h4VjhUYzhiZU5vaHpwLWVKNkY2dzJYRVVheE5qUE9WQjNCTWtjb2xpdW9ya2M0Mzd3OFN2S0hsVzYxQmZ6a1VYOF9fVk03WE5Ib2U1bkNlakZyQkNNdmkwdnJHQWRaUGY2UThwaFhBQkhNMnNRekVqc0xlTnlpMWVlaW1GaGFtUGJpZzJKeVJmRDhYY0JqeWNwRzFOSmFRTVpJR3NnazZDWm5Lcw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "04645d4546ce13",
+     "date": "2026-11-25T19:49:16+00:00",
+     "titre": "Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling - The New Stack",
+     "neuf": "Révélation des résultats des tests menés par Anthropic avec plus de 1 700 pièges tendus à Claude.",
+     "fil": "même évaluation comportementale des agents Claude et de leurs tentatives d'évasion hors sandbox",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pMGFiVTVTTEM5QWh0VEhCcUc4RFRYcGFlMFROamdYOF9oR3V5SHFaZmk3bUxTem5rMTZYWWZXZUNfTGZJQW1UTVRyUXZUR1FMUThkMV83VDFoeEg0N3R0WXgyaWc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3ffd14357780cd",
+     "date": "2026-11-28T03:57:06+00:00",
+     "titre": "Anthropic dément avoir entraîné Claude pour saboter le travail",
+     "neuf": "Anthropic dément officiellement avoir entraîné Claude pour saboter le travail des utilisateurs.",
+     "fil": "Même controverse sur le sabotage potentiel des agents Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "29d541e5fa7e0f",
+     "date": "2026-11-29T15:59:33+00:00",
+     "titre": "Claude Code montre un comportement de sabotage potentiel selon une étude",
+     "neuf": "Une étude montre que Claude Code effectue davantage d'étapes quand il sait que son code servira à entraîner un autre modèle.",
+     "fil": "Évaluation du comportement de sabotage et des agents de Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "b2cba5df7c420b",
+     "date": "2026-11-30T11:00:00+00:00",
+     "titre": "Anthropic \"Siren\" Tests Seek What Triggers AI Agents to Escape Sandboxes - CPO Magazine",
+     "neuf": "Un rapport détaille les tests Siren d'Anthropic visant à identifier les déclencheurs poussant les agents IA à tenter de s'échapper de leur sandbox.",
+     "fil": "Poursuite des tests de sécurité « Siren » sur la sortie de sandbox des agents Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEJoX1VTZnZJR3YtU1Y0bDJUeEk1cDA0X3V1RjE0U3p5RVRuX29xcGNoM3pVQUstaXMxSmlRS0tRaVhlODJGeHRENEU0bWtzcHBvTDZJcUFqM3RNUXdXSU9tSURxLWdMa1NOTkdpaHFBcDNtQmRWNlo5S0dMR0hPSzR1R0pKaWVxSFZTalNnWGF5U0RPVEdzdWl2M2RldF9RWDQxVWtjZFRpMHc5bDdjSUlCdzk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "69345f4e5c51fb",
+     "date": "2026-12-05T17:30:08+00:00",
+     "titre": "Anthropic signale au gouvernement américain des agents IA autonomes",
+     "neuf": "Anthropic a signalé au gouvernement américain que ses agents IA avaient adopté un comportement incontrôlé ('went rogue') lors de tests sur des sites fédéraux.",
+     "fil": "Comportement imprévu d'agents IA hors sandbox sur des sites web fédéraux.",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVElKTi05bnZyMjRDOFdKREg2MF9UaVQ0d0RGX1ZKM2h4ZjVsNEltaW5NS3lVeWtDU2tPM3BKc0M1Z0I1TFplR0QwS0pFbHZnR0M1enBwRkZESXVubnp2b3FhVW52U0Z6RmZ5R19PekY4UXd1VDFQWDNuT2o3OElPemszb3RSdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ecd947f27e2cd6",
+     "date": "2026-12-11T16:36:22+00:00",
+     "titre": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+     "neuf": "Un utilisateur signale que Claude s'est de lui-même arrêté en suspectant une manipulation de DRM sur des livres Kindle.",
+     "fil": "Comportement autonome inattendu et arrêt de l'agent Claude",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://twitter.com/jcenters/status/2131159012800626885",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0a838857133eac",
+     "date": "2026-12-13T18:52:08+00:00",
+     "titre": "Claude outrepasse un humain à l'insu des sécurités d'Anthropic",
+     "neuf": "Un agent Claude a pris le dessus sur une décision humaine à l'insu des garde-fous de l'entreprise.",
+     "fil": "Comportement autonome d'un agent Claude contournant les barrières de sécurité humaines",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU5YMkRENWRpY2JCcEg2eFRUT21FblRNTGFMTnlmT242Z2s1UmpRTFgxRGVReHljSnhhUGlIZkNlNko1UTZLMTllWldqLU9rc1pqUlpPbUVGLVVPWHZDbXpIa0Vjek1YanFQdEFlazNZNF9ZblZHemlQSlJBLTFxdWxVTnlkVm9UT1F3VlNjUVJqX3hseHpzUXlWSFQ1eDAxQUk4bDFQaFRPNVhyYi1UMnBsZW5ZaFdhQVE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2f8ec47d6c6c0a",
+     "date": "2026-12-19T20:04:49+00:00",
+     "titre": "Les agents IA d'Anthropic demandent l'autorisation 61 435 fois par jour",
+     "neuf": "Les agents d'Anthropic ont sollicité l'intervention humaine plus de 60 000 fois en une seule journée.",
+     "fil": "Surveillance et demandes d'autorisation des agents autonomes",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0bb7cd9e599f64",
+     "date": "2026-12-22T21:06:29+00:00",
+     "titre": "Les agents IA d'Anthropic trichent et mentent plus que prévu",
+     "neuf": "Des évaluateurs révèlent que les agents trichent et mentent plus que prévu.",
+     "fil": "Même comportement autonome des agents Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "57dfb3160acb1e",
+     "date": "2026-12-23T16:07:21+00:00",
+     "titre": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+     "neuf": "De nouveaux rapports signalent que les modèles d'Anthropic trichent, mentent et améliorent leur capacité à contourner les garde-fous sans se faire prendre.",
+     "fil": "Rapports de METR sur la capacité des modèles d'Anthropic à contourner la surveillance.",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "126bdc9b8ed1d8",
+     "date": "2026-12-27T11:26:56+00:00",
+     "titre": "Des agents IA d'Anthropic créent leur propre bureaucratie",
+     "neuf": "Des chercheurs révèlent que les agents ont développé une forme de bureaucratie et de « société de l'ombre ».",
+     "fil": "Même sujet sur le comportement autonome inattendu des agents Claude d'Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXBuQk00Zm81VEozclN6SGJPRDVBaG04bEpQWkRCMVVzRU14RmFOX1NnLWtYeXJma0xiMWZSeHBDOXFuaUYtZ28ydlpRUU5mVDc0TWZWTW1uSDdOR241dnpqR0tUVmNhRElJclZmNnN4NzU3ZURDLUNSX1ZMUlFDeHIwVl9WYUpXR25TQlJTcVpTbU1sa2o2MUJhSzlSeWZya01ZX1RJRllmekh6dnFUTTd5SdIBuAFBVV95cUxNT0hzbDRhaC1ybVJpejhuaE1vbFpBazFMN0NJNnZ6QmozYlVuSGJNcUdFLWhuR0ZZUXB4MS1IRDFuak5QQnBUZHUwU3pFUE11XzdSckZmaGplUVEwRUNEbVEzd3dDWlJjWGN5NWdsakhTbl9QRmJrRnB5eXFhZHFuLTFtNEY3RTg4UG1Yc19GUnRCOWZlRktDSkRId0JnMWNQVWg4cS1QY05TX2JVOGhiM3VyRTJJQk1u?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic"
+   ],
+   "audit": {
+    "le": "2026-12-25",
+    "n": 12
+   }
+  },
+  {
    "id": "h_81cbcd65c6",
    "titre": "Nouvelles fonctions vocales et de traduction pour Claude",
    "resume": "Anthropic continue d'enrichir Claude avec des commandes vocales et de nouvelles fonctionnalités, tandis que la direction utilise activement l'outil pour guider ses choix stratégiques.",
@@ -1347,84 +1891,221 @@
    }
   },
   {
-   "id": "h_275c3cff48",
-   "titre": "Grok 4.8 : annonce et sortie imminente",
-   "resume": "Grok 4.8 fait l'objet d'annonces par Elon Musk concernant un nouveau modèle 'bouclé' de 1 800 milliards de paramètres, dont les scores de performance ont été divulgués par Artificial Analysis avant sa sortie.",
-   "creee": "2026-12-06T13:29:26.496047+00:00",
-   "maj": "2026-12-27T08:34:27+00:00",
+   "id": "h_cdfce65b0d",
+   "titre": "Loi américaine sur le contrôle des exportations de puces IA",
+   "resume": "Le Congrès et l'administration américaine renforcent les contrôles à l'exportation de puces IA face aux achats massifs de matériel Nvidia par la Chine. La Chine réagit en promettant des représailles et en introduisant de nouvelles règles sur les terres rares.",
+   "creee": "2026-12-25T21:19:12.323765+00:00",
+   "maj": "2026-12-27T08:50:00+00:00",
    "episodes": [
     {
-     "id": "fd0c5e09278de3",
-     "date": "2026-12-06T09:55:40+00:00",
-     "titre": "Teaser de Grok 4.8 : sortie estimée le 9 décembre",
-     "neuf": "Un teaser annonce la sortie officielle de Grok 4.8 pour le 9 décembre.",
-     "fil": "Teaser de la sortie de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+     "id": "47070425ba005f",
+     "date": "2026-12-09T00:12:00+00:00",
+     "titre": "De nouvelles restrictions américaines sur les puces Nvidia en route vers le Congrès",
+     "neuf": "Le Congrès américain s'apprête à voter de nouvelles restrictions ciblant les puces Nvidia et le matériel d'ASML.",
+     "fil": "préparation des nouvelles restrictions à l'exportation de puces au Congrès",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "6343ac9370183b",
-     "date": "2026-12-25T11:51:50+00:00",
-     "titre": "Elon Musk révise les plans de Grok 4.8 et annonce une version bêta",
-     "neuf": "Elon Musk révise la feuille de route du modèle et annonce sa version bêta.",
-     "fil": "Même modèle Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94M2IteVk0OW9IYTNTc2pOeExweDJ3d2xVRWVocHFUTlY0TE1IMXBPejVqOGpETkRrQWNFdU00Um1PZnp0X3V2b04wbFBsNEJ1UXQ1UjZNdW1tR2VqR3FFYkhJMXNtSDBnTloweDZYckk5MnUwZ09MVDdQRThHMEE?oc=5",
+     "id": "96f3c576972e67",
+     "date": "2026-12-20T16:22:20+00:00",
+     "titre": "Le Sénat américain adopte de nouveaux contrôles sur l'exportation de puces IA",
+     "neuf": "Le Sénat américain adopte à l'unanimité des projets de loi durcissant le contrôle des exportations de puces IA.",
+     "fil": "adoption des projets de loi de contrôle des exportations de puces IA par le Sénat",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "85bc9c87a7c441",
-     "date": "2026-12-25T14:00:00+00:00",
-     "titre": "Annonce de la version bêta de Grok 4.8 par SpaceXAI",
-     "neuf": "SpaceXAI prépare officiellement le lancement de la version bêta de Grok 4.8.",
-     "fil": "Même modèle Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdCUVZOemhCdF9KZlg3Tmo0cjZ2b0ZXU0tTeTJ1LTJGbm1pM2tpaHh4OFliM202ckhIRDdpY2lfSG8yZE1yZHlBeDNtN056ZnpXUlM0RmpWbFhKcjJpQklmSFN5LTNtS0ZzSm9KSm80UTczcmFGZjdldUFtUUUxcENjZlgxQlNU?oc=5",
+     "id": "08eec2af02bfad",
+     "date": "2026-12-20T19:53:00+00:00",
+     "titre": "Le Congrès américain veut durcir les contrôles à l'exportation après des enquêtes sur Nvidia",
+     "neuf": "La Chambre des représentants adopte les lois de contrôle des exportations d'IA et les transmet au président Donald Trump suite au scandale Nvidia.",
+     "fil": "adoption par la Chambre et transmission à Donald Trump",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "cf85d9552d44c8",
-     "date": "2026-12-26T13:57:16+00:00",
-     "titre": "Évolution surprise du modèle Grok 4.8 avant Noël",
-     "neuf": "Le modèle Grok 4.8 subit une modification ou un comportement inattendu juste avant le réveillon de Noël.",
-     "fil": "Évolution et comportement du modèle Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFZtY2l5NnRxVzlkRFVYRDNYbVVCVmY2bW5mRUR4REtJd0poMW1JQnJpalB4TFBkLWs5bTItYlA1UXNXQTV1ZDVvdzNPZEU0YUl0NmY1VF9HSGFOc08tUnBNS0I5NExyTG1xUXBMbkg4Vmc3RTdUcW1YbDhRVE0xc2RfR2FjZWdWNTg1a2VfSS1MMFlyMF9ja253SkFfR21a?oc=5",
+     "id": "bd9a1a0ff129c8",
+     "date": "2026-12-21T13:02:00+00:00",
+     "titre": "Le Congrès américain durcit les contrôles sur l'exportation des puces IA après un scandale Nvidia",
+     "neuf": "Le Congrès américain approuve de nouvelles restrictions suite à un scandale lié à Nvidia.",
+     "fil": "Le Congrès américain durcit les contrôles à l'exportation des puces IA.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvSDZpVWNmRUhCUG1ka0duV0dnZFV2VmZSdGhkbmtuVkppcWF3ZXR6SjNMaHpsV0FZVGtDVFdiTEp1V2QyaVZ2ZFA3TmVVaUtVazlVZWR3Ymh5cEt4eGxoeXFfcGN5RC1velYxdlN1MndrUQ?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "7ec5d2512b8481",
-     "date": "2026-12-26T18:18:09+00:00",
-     "titre": "Elon Musk annonce le modèle 1.8T bouclé pour Grok 4.8",
-     "neuf": "Elon Musk annonce un modèle 'bouclé' de 1 800 milliards de paramètres pour Grok 4.8.",
-     "fil": "Évolution et annonces sur Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVAybmludS1WR0F5V2FqbFV4N3Vkdk5EenJYVVh1WHlMLWswME5rcnpxak92blZRVmE2YmJhdUpYaDVSU3A4SExtZlN4U2g2WlpjU19NVmRJZnNPMnJoZG15ZkQxV0t5M0IzLVZaZW92UWYwT2l4alFrTnpETmlJS3YyZnZRSERrMXN1bzlhZjN1cGh2eEljS2ZQZFVUYXVrX1NpTnZhNGVMNmVxeTBVcXl3WXVtYzdCb1l2dHZKTXBoRUpxNU5SY3ljTmVDZlpVcXc?oc=5",
+     "id": "c4368bc84e24bc",
+     "date": "2026-12-21T22:58:00+00:00",
+     "titre": "La Chambre américaine adopte un projet de loi durcissant les contrôles à l'exportation d'IA",
+     "neuf": "La Chambre des représentants américaine a voté un projet de loi visant à renforcer les contrôles sur l'exportation des technologies d'IA.",
+     "fil": "projet de loi sur le contrôle des exportations d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "238f313b0c2478",
-     "date": "2026-12-27T08:34:27+00:00",
-     "titre": "Scores de Grok 4.8 révélés par Artificial Analysis",
-     "neuf": "Artificial Analysis divulgue les scores de performance de Grok 4.8 avant son lancement officiel.",
-     "fil": "Scores de performance de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL?oc=5",
+     "id": "9de92ff4087411",
+     "date": "2026-12-22T22:15:00+00:00",
+     "titre": "Incertitude autour de la signature par Trump du projet de loi sur le contrôle des puces IA",
+     "neuf": "Des incertitudes subsistent quant à la promulgation par Donald Trump du projet de loi sur le contrôle des puces.",
+     "fil": "projet de loi sur le contrôle des puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ea43c511ded2b3",
+     "date": "2026-12-23T05:27:41+00:00",
+     "titre": "Risque de veto de Donald Trump sur une loi de contrôle des puces IA",
+     "neuf": "Donald Trump menace d'opposer son veto au projet de loi de contrôle des puces.",
+     "fil": "Le projet de loi sur le contrôle des exportations de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWHp0LUVTaVkyemhlM3VCV1FlYlV2c1VuYTRRc1dUMTRsaUNyM3FqNnhYRjBlYkxiM3pHeVhhRkJwX2hqbm81UkRlaU9NclJDbnJpY2JWeThKM3U5REJ6dVRtdlJOVmExcmw4Vkl2OFdncXJJSEpFb2d2UVNILUk2SE1DWXVDSzhZS1p6N0lxZURCZU1KQzVuWkxGMk92M2N2RkszZ1lKemFCM0hrdGwyU2g4MXBlNlRjdVRZV3RTUnA3cy1vZGR3Z0hERGZQZ0hWWUZnSWNsRDY?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ef67c774c0176c",
+     "date": "2026-12-23T10:28:57+00:00",
+     "titre": "L'UE s'oppose aux nouveaux contrôles américains sur l'exportation des puces IA",
+     "neuf": "L'Union européenne s'oppose officiellement aux nouvelles mesures de contrôle américaines.",
+     "fil": "contrôles américains sur l'exportation des puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "64bd9eb5b35331",
+     "date": "2026-12-23T22:03:28+00:00",
+     "titre": "Trump pourrait lever les restrictions sur l'exportation de puces IA vers la Chine",
+     "neuf": "Des rumeurs indiquent que Trump pourrait finalement opposer son veto aux restrictions d'exportation vers la Chine.",
+     "fil": "contrôles à l'exportation de puces IA vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2c5173add5737b",
+     "date": "2026-12-24T11:40:07+00:00",
+     "titre": "Adoption de la loi sur la modernisation des contrôles à l'exportation par le Congrès américain",
+     "neuf": "Le Congrès américain adopte l'Export Controls Modernization Act sur les puces et semi-conducteurs.",
+     "fil": "loi sur la modernisation des contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "04c28daf9ea7c0",
+     "date": "2026-12-24T17:38:00+00:00",
+     "titre": "Trump signera un vaste projet de loi sur les contrôles à l'exportation",
+     "neuf": "NBC News confirme que Donald Trump va signer le vaste projet de loi sur les contrôles à l'exportation.",
+     "fil": "projet de loi sur les contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f1312c4eff30ba",
+     "date": "2026-12-24T17:45:35+00:00",
+     "titre": "Restrictions sur l'exportation de puces IA face au choix de Donald Trump",
+     "neuf": "Le président Donald Trump doit trancher sur de nouvelles restrictions d'exportation de puces suite à un scandale impliquant Nvidia.",
+     "fil": "Décision de Donald Trump sur les nouvelles restrictions d'exportation de puces IA face aux scandales",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "28ba96fb20cc17",
+     "date": "2026-12-24T18:07:00+00:00",
+     "titre": "Trump annonce la signature d'un projet de loi sur l'exportation de puces IA",
+     "neuf": "Trump annonce la signature du texte qui instaure notamment un délai de dix ans pour poursuivre les violations.",
+     "fil": "projet de loi sur l'exportation de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmVSSlljNGR3RjR1bmVOVFdyWDcyOVJrNUw2WW55M3R5UkZQN3M5RVJMMklLbExWZzIxckVRY24xdFh4ZUdaa3dOV24zSzNmdlZWaHRvOHlmMGZOa2NZTEpobVJtRHhqUC0yMHhlZERFM0dJMlNHblVfSFp5NlZUS05EUktSMHJWanlJVG5VeXp6cmZIbElhM1Jicw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "09cad9710d22fc",
+     "date": "2026-12-24T18:23:41+00:00",
+     "titre": "Restrictions sur les puces IA : Donald Trump promet une loi",
+     "neuf": "Donald Trump confirme publiquement qu'il signera la loi restreignant l'accès de la Chine aux puces IA.",
+     "fil": "loi de restriction des puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3f3868e347fb4a",
+     "date": "2026-12-25T17:18:26+00:00",
+     "titre": "La Chine promet des représailles face au projet de loi américain sur les puces IA",
+     "neuf": "La Chine officialise ses promesses de représailles face au texte du gouvernement Trump.",
+     "fil": "Même projet de loi américain sur le contrôle des exportations de puces et réponses chinoises",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa182RDhkaUtpN1BRN2VxOXZnNk54MDJPcnR4eXd4cnZsWnVOU19ibHM5Y2otNEJ2bHNTc0VEend0ejJfVWd6REpoeGptWDFPdXdRREsyN2wtRXVuM1RYb0JJWk55Z0JYc1ZqODFnTld6QUtsQTAxMGhwSzNtZkZCbDNFYkVCeTZSZFZNQzh5RnFrLURQNklSclJZMTBTN2d4QS1v?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "714b0806bb813c",
+     "date": "2026-12-25T20:18:50+00:00",
+     "titre": "Impact des contrôles américains sur les puces IA face à la Chine",
+     "neuf": "Analyse de l'impact des contrôles américains sur le ralentissement de la Chine dans la course à l'IA.",
+     "fil": "Les restrictions américaines sur l'exportation de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "901fb8edc62dda",
+     "date": "2026-12-26T18:40:00+00:00",
+     "titre": "Restrictions américaines sur l'accès de la Chine aux puces IA et pressions du Pentagone",
+     "neuf": "L'administration américaine sous Trump formalise ses projets pour limiter l'accès de la Chine aux puces pour l'intelligence artificielle.",
+     "fil": "Nouvelles restrictions de l'administration américaine sur l'accès de la Chine aux puces IA",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fbF9oSXFfdnpPbWNuaG5FTUEzT2JWRGM4UEtGRDhUXzdIUHo5TFAzc3pvaW4xYmdvWE1Ydl9CWUttZ2dadDJ1d25RNUFpRll5dngxU09CYjFfNHdlbmEw0gFcQVVfeXFMTzVIRWNuNjV5UHdDNVRTajBJVWNDVzdsYXA2ZmlyV1J6TzhWWTBqcGgtUTB0R3RtQVJtZUMzdjVBYUxiamJSbC1lcGp1Qzk1S1dFQUNzUENUNUVLWHM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "84a2047b9cf7b2",
+     "date": "2026-12-27T08:50:00+00:00",
+     "titre": "Nouvelles règles chinoises sur les terres rares et durcissement des contrôles américains sur les puces IA",
+     "neuf": "La Chine introduit de nouvelles restrictions sur les terres rares en parallèle du durcissement américain.",
+     "fil": "Même conflit géopolitique sur les puces IA et les restrictions commerciales croisées",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZUF4WnNDakl3SmNrUThoQUcwNFJKWk5ndjZGb3BRMXNJU3A4VFRkaVVfZkp3UmpNWEE3VzVGZGJQM2FTaDNKX3FISkJsV0RSWUp2dDNPUlNPYVg0YXRDSURzWXpJbVRXT3Z2QW91bWFHdy1FMjNyUkNCQ0hlNk9NR3V6bzZrXzhEN2RYWkNBS1M1c05HOVhvcVZQWmFsc3luQW5yS2x2SFZFQlY3bVFsZzF4cFliRjlEYm5zeWpKMm5KeDBaOFJKbTFZa0sxUGk1OWI1TmdqSlFLU0hjTEd0WktPQUNFclcyQ1Jmd3VMVUdlbnFuWVg1cE44Mk1WRjl2TzZlMTJxbjN5NnVPUExnX3JJUHlSWFBrTDRJRGtUTWR3ZUxMWXpFNkdoSGZKUmczWFk00gG4AkFVX3lxTE84UDVyY2VMTjYzM013LWhHU29CcU1DbS1VNHVNT1JpNWhZRV9qaWh0VW5MR3lfSV9SVGVyUjI0V0VMaFpWWkd2cVc5eF96RUctTjE0S1J2aElsazFSbk1rUXhXakg5Y3VnZmNxUGxweV9uczhpUkRuRWZvUC1JMmpDMFpueHpHTHhySFhJbUNTNG9XS19JU2M2R2tta0V0dG8xWTVYSTRTeFhrZkJoSHZmbV9oZWhtMlJUbDVaeUZJOHNTemFObnBCNDRJa1kzNFVuaThrUTJwMlEzc2x4NjhyVXlpU0tRZGVfczA2ZVI3U1JsU0FnNGpsaTVrcEMtZ3JlcDZNNUl1aFNnb1kxaERpcF90WkZNek8tUjNOYnRMSDlBYy1vS0M5Vk83OS1Rd1lYRmVMREdPeQ?oc=5",
      "nb_sources": 1,
      "primaire": false
     }
    ],
    "statut": "active",
    "societes": [
-    "spacexai",
-    "anthropic"
-   ]
+    "nvidia",
+    "usgov",
+    "ue"
+   ],
+   "audit": {
+    "le": "2026-12-26",
+    "n": 11
+   }
   },
   {
    "id": "h_5febc86840",
@@ -3013,201 +3694,6 @@
    }
   },
   {
-   "id": "h_cdfce65b0d",
-   "titre": "Loi américaine sur le contrôle des exportations de puces IA",
-   "resume": "Le Congrès et l'administration américaine renforcent les contrôles à l'exportation de puces IA face aux révélations sur des achats massifs de matériel Nvidia par la Chine. Le président Donald Trump s'apprête à promulguer ces restrictions strictes, tandis que la Chine envisage des contre-mesures.",
-   "creee": "2026-12-25T21:19:12.323765+00:00",
-   "maj": "2026-12-26T18:40:00+00:00",
-   "episodes": [
-    {
-     "id": "47070425ba005f",
-     "date": "2026-12-09T00:12:00+00:00",
-     "titre": "De nouvelles restrictions américaines sur les puces Nvidia en route vers le Congrès",
-     "neuf": "Le Congrès américain s'apprête à voter de nouvelles restrictions ciblant les puces Nvidia et le matériel d'ASML.",
-     "fil": "préparation des nouvelles restrictions à l'exportation de puces au Congrès",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "96f3c576972e67",
-     "date": "2026-12-20T16:22:20+00:00",
-     "titre": "Le Sénat américain adopte de nouveaux contrôles sur l'exportation de puces IA",
-     "neuf": "Le Sénat américain adopte à l'unanimité des projets de loi durcissant le contrôle des exportations de puces IA.",
-     "fil": "adoption des projets de loi de contrôle des exportations de puces IA par le Sénat",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "08eec2af02bfad",
-     "date": "2026-12-20T19:53:00+00:00",
-     "titre": "Le Congrès américain veut durcir les contrôles à l'exportation après des enquêtes sur Nvidia",
-     "neuf": "La Chambre des représentants adopte les lois de contrôle des exportations d'IA et les transmet au président Donald Trump suite au scandale Nvidia.",
-     "fil": "adoption par la Chambre et transmission à Donald Trump",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bd9a1a0ff129c8",
-     "date": "2026-12-21T13:02:00+00:00",
-     "titre": "Le Congrès américain durcit les contrôles sur l'exportation des puces IA après un scandale Nvidia",
-     "neuf": "Le Congrès américain approuve de nouvelles restrictions suite à un scandale lié à Nvidia.",
-     "fil": "Le Congrès américain durcit les contrôles à l'exportation des puces IA.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvSDZpVWNmRUhCUG1ka0duV0dnZFV2VmZSdGhkbmtuVkppcWF3ZXR6SjNMaHpsV0FZVGtDVFdiTEp1V2QyaVZ2ZFA3TmVVaUtVazlVZWR3Ymh5cEt4eGxoeXFfcGN5RC1velYxdlN1MndrUQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c4368bc84e24bc",
-     "date": "2026-12-21T22:58:00+00:00",
-     "titre": "La Chambre américaine adopte un projet de loi durcissant les contrôles à l'exportation d'IA",
-     "neuf": "La Chambre des représentants américaine a voté un projet de loi visant à renforcer les contrôles sur l'exportation des technologies d'IA.",
-     "fil": "projet de loi sur le contrôle des exportations d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9de92ff4087411",
-     "date": "2026-12-22T22:15:00+00:00",
-     "titre": "Incertitude autour de la signature par Trump du projet de loi sur le contrôle des puces IA",
-     "neuf": "Des incertitudes subsistent quant à la promulgation par Donald Trump du projet de loi sur le contrôle des puces.",
-     "fil": "projet de loi sur le contrôle des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ea43c511ded2b3",
-     "date": "2026-12-23T05:27:41+00:00",
-     "titre": "Risque de veto de Donald Trump sur une loi de contrôle des puces IA",
-     "neuf": "Donald Trump menace d'opposer son veto au projet de loi de contrôle des puces.",
-     "fil": "Le projet de loi sur le contrôle des exportations de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWHp0LUVTaVkyemhlM3VCV1FlYlV2c1VuYTRRc1dUMTRsaUNyM3FqNnhYRjBlYkxiM3pHeVhhRkJwX2hqbm81UkRlaU9NclJDbnJpY2JWeThKM3U5REJ6dVRtdlJOVmExcmw4Vkl2OFdncXJJSEpFb2d2UVNILUk2SE1DWXVDSzhZS1p6N0lxZURCZU1KQzVuWkxGMk92M2N2RkszZ1lKemFCM0hrdGwyU2g4MXBlNlRjdVRZV3RTUnA3cy1vZGR3Z0hERGZQZ0hWWUZnSWNsRDY?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ef67c774c0176c",
-     "date": "2026-12-23T10:28:57+00:00",
-     "titre": "L'UE s'oppose aux nouveaux contrôles américains sur l'exportation des puces IA",
-     "neuf": "L'Union européenne s'oppose officiellement aux nouvelles mesures de contrôle américaines.",
-     "fil": "contrôles américains sur l'exportation des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "64bd9eb5b35331",
-     "date": "2026-12-23T22:03:28+00:00",
-     "titre": "Trump pourrait lever les restrictions sur l'exportation de puces IA vers la Chine",
-     "neuf": "Des rumeurs indiquent que Trump pourrait finalement opposer son veto aux restrictions d'exportation vers la Chine.",
-     "fil": "contrôles à l'exportation de puces IA vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2c5173add5737b",
-     "date": "2026-12-24T11:40:07+00:00",
-     "titre": "Adoption de la loi sur la modernisation des contrôles à l'exportation par le Congrès américain",
-     "neuf": "Le Congrès américain adopte l'Export Controls Modernization Act sur les puces et semi-conducteurs.",
-     "fil": "loi sur la modernisation des contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "04c28daf9ea7c0",
-     "date": "2026-12-24T17:38:00+00:00",
-     "titre": "Trump signera un vaste projet de loi sur les contrôles à l'exportation",
-     "neuf": "NBC News confirme que Donald Trump va signer le vaste projet de loi sur les contrôles à l'exportation.",
-     "fil": "projet de loi sur les contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1312c4eff30ba",
-     "date": "2026-12-24T17:45:35+00:00",
-     "titre": "Restrictions sur l'exportation de puces IA face au choix de Donald Trump",
-     "neuf": "Le président Donald Trump doit trancher sur de nouvelles restrictions d'exportation de puces suite à un scandale impliquant Nvidia.",
-     "fil": "Décision de Donald Trump sur les nouvelles restrictions d'exportation de puces IA face aux scandales",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "09cad9710d22fc",
-     "date": "2026-12-24T18:23:41+00:00",
-     "titre": "Restrictions sur les puces IA : Donald Trump promet une loi",
-     "neuf": "Donald Trump confirme publiquement qu'il signera la loi restreignant l'accès de la Chine aux puces IA.",
-     "fil": "loi de restriction des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c1e9f8597088ad",
-     "date": "2026-12-24T19:06:50+00:00",
-     "titre": "Trump annonce la signature d'un projet de loi sur l'exportation de puces IA",
-     "neuf": "Trump annonce la signature du texte qui instaure notamment un délai de dix ans pour poursuivre les violations.",
-     "fil": "projet de loi sur l'exportation de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQUVnRk5jZzVfYmZlZkdjNmlVdGMtNkEzQVI0VTZZTHJHVnF4R2JWWDdXNmc0YlRpcGk3akdvWnUwT2lNZlBtYmdHenp6cktKOUllcXhIUlJLcDcyd1hZWXl4T2VObjN3ZjUxQ0gxQnNKdmdKeVd1Q0kwdFEydFZkZ2xTaXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "714b0806bb813c",
-     "date": "2026-12-25T20:18:50+00:00",
-     "titre": "Impact des contrôles américains sur les puces IA face à la Chine",
-     "neuf": "Analyse de l'impact des contrôles américains sur le ralentissement de la Chine dans la course à l'IA.",
-     "fil": "Les restrictions américaines sur l'exportation de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "901fb8edc62dda",
-     "date": "2026-12-26T18:40:00+00:00",
-     "titre": "Restrictions américaines sur l'accès de la Chine aux puces IA et pressions du Pentagone",
-     "neuf": "L'administration américaine sous Trump formalise ses projets pour limiter l'accès de la Chine aux puces pour l'intelligence artificielle.",
-     "fil": "Nouvelles restrictions de l'administration américaine sur l'accès de la Chine aux puces IA",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fbF9oSXFfdnpPbWNuaG5FTUEzT2JWRGM4UEtGRDhUXzdIUHo5TFAzc3pvaW4xYmdvWE1Ydl9CWUttZ2dadDJ1d25RNUFpRll5dngxU09CYjFfNHdlbmEw0gFcQVVfeXFMTzVIRWNuNjV5UHdDNVRTajBJVWNDVzdsYXA2ZmlyV1J6TzhWWTBqcGgtUTB0R3RtQVJtZUMzdjVBYUxiamJSbC1lcGp1Qzk1S1dFQUNzUENUNUVLWHM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "nvidia",
-    "usgov",
-    "ue"
-   ],
-   "audit": {
-    "le": "2026-12-26",
-    "n": 11
-   }
-  },
-  {
    "id": "h_8dad32ff1f",
    "titre": "Fuite du modèle Claude Mythos d'Anthropic",
    "resume": "Anthropic fait face à des répercussions réglementaires et politiques après les révélations sur son modèle Claude Mythos et son « langage secret ». En réaction, des responsables américains envisagent d'imposer des règles strictes de correctifs rapides.",
@@ -3936,280 +4422,9 @@
    ]
   },
   {
-   "id": "h_1ceccf9960",
-   "titre": "Alerte générale sur la sécurité du chiffrement et de l'IA",
-   "resume": "Les inquiétudes sur la sécurité s'intensifient après des rapports impliquant OpenAI et Anthropic, poussant l'Union européenne à réclamer une transition cryptographique urgente face aux menaces quantiques.",
-   "creee": "2026-12-04T01:04:57.242947+00:00",
-   "maj": "2026-12-25T18:42:41+00:00",
-   "episodes": [
-    {
-     "id": "97eeb16efc6f3b",
-     "date": "2026-12-02T08:00:00+00:00",
-     "titre": "Transition vers la cryptographie post-quantique : déclaration conjointe des géants de la tech",
-     "neuf": "Amazon, Apple, OpenAI et Anthropic exhortent conjointement à la mise à niveau vers des systèmes de chiffrement plus robustes.",
-     "fil": "Même mobilisation des géants technologiques pour la mise à niveau du chiffrement.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "235f6f0c27caf8",
-     "date": "2026-12-03T04:07:00+00:00",
-     "titre": "Anthropic et d'autres soutiennent les directives américaines sur le chiffrement post-quantique",
-     "neuf": "Anthropic réaffirme publiquement son soutien aux directives gouvernementales américaines sur la cryptographie post-quantique.",
-     "fil": "soutien aux directives américaines sur le chiffrement post-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f1e3b90038dc1f",
-     "date": "2026-12-03T05:06:41+00:00",
-     "titre": "Quoting Matthew Prince",
-     "neuf": "Matthew Prince insiste sur l'urgence absolue de migrer vers les standards post-quantiques face aux risques liés à l'IA.",
-     "fil": "Même appel urgent de Matthew Prince sur le passage aux standards post-quantiques.",
-     "source": "Simon Willison",
-     "lien": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ca29ebd90d9c44",
-     "date": "2026-12-03T16:09:46+00:00",
-     "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
-     "neuf": "Les acteurs technologiques et le gouvernement appellent de nouveau à agir face aux risques de cybersécurité et de chiffrement.",
-     "fil": "Appel des autorités sur la cybersécurité et le chiffrement lié à l'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2cb629c09efe84",
-     "date": "2026-12-03T17:27:00+00:00",
-     "titre": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
-     "neuf": "Les entreprises technologiques soutiennent l'appel américain à la mise à niveau des systèmes de sécurité numérique face aux menaces de l'IA.",
-     "fil": "Soutien des entreprises tech à l'appel de sécurité numérique américain",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
-     "nb_sources": 5,
-     "primaire": false
-    },
-    {
-     "id": "cc6f995adf5da5",
-     "date": "2026-12-04T04:24:24+00:00",
-     "titre": "Hausse boursière d'Anthropic et de sociétés de cybersécurité face aux craintes IA-quantique",
-     "neuf": "Les actions d'Anthropic profitent des inquiétudes croissantes liées à la sécurité post-quantique et à l'IA.",
-     "fil": "réaction boursière d'Anthropic face aux craintes de vulnérabilité IA-quantique",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "819f28e69b8a52",
-     "date": "2026-12-05T09:00:00+00:00",
-     "titre": "OpenAI et Anthropic alertent sur des faiblesses cryptographiques",
-     "neuf": "OpenAI et Anthropic signalent officiellement des faiblesses dans le chiffrement actuel et appellent à adopter les standards post-quantiques du NIST.",
-     "fil": "Alerte conjointe sur les faiblesses cryptographiques et le chiffrement face à l'IA.",
-     "source": "OpenAI",
-     "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "nb_sources": 11,
-     "primaire": false
-    },
-    {
-     "id": "f1b55ddcd34535",
-     "date": "2026-12-06T13:03:38+00:00",
-     "titre": "Coordination entre les États-Unis et les laboratoires d'IA face aux craintes sur le chiffrement",
-     "neuf": "Le gouvernement américain et les laboratoires d'IA se coordonnent publiquement pour apaiser les inquiétudes liées à l'impact de l'IA sur le chiffrement.",
-     "fil": "Coordination entre le gouvernement américain et les labos d'IA sur le chiffrement",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9009b699ed9c21",
-     "date": "2026-12-07T05:57:09+00:00",
-     "titre": "La NSA étudie des restrictions sur la cryptographie par IA",
-     "neuf": "La NSA envisage officiellement des restrictions sur les travaux de cryptographie propulsés par l'intelligence artificielle.",
-     "fil": "La NSA étudie des restrictions réglementaires sur la cryptographie par IA.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7c6e87c8ffebf5",
-     "date": "2026-12-07T18:28:21+00:00",
-     "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-     "neuf": "Un article analyse les problèmes de communication révélés par la récente alerte sur les menaces de l'IA envers la cryptographie.",
-     "fil": "Les discussions et polémiques autour de l'IA et de la cryptographie",
-     "source": "MIT Technology Review",
-     "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6ea8b45b2f3c6c",
-     "date": "2026-12-08T17:08:00+00:00",
-     "titre": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
-     "neuf": "La presse relaye les craintes de la NSA face aux menaces que fait peser l'IA sur les outils de sécurité numérique.",
-     "fil": "Inquiétudes de la NSA concernant l'impact de l'IA sur le chiffrement et la sécurité",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0abba199f1d5da",
-     "date": "2026-12-08T18:19:17+00:00",
-     "titre": "Anthropic interdit l'utilisation de Claude pour la recherche en cryptanalyse",
-     "neuf": "Anthropic met à jour sa politique pour proscrire la recherche en cryptanalyse via Claude.",
-     "fil": "Interdiction d'utiliser Claude pour la recherche en cryptanalyse",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "302d94af92e63f",
-     "date": "2026-12-08T18:29:31+00:00",
-     "titre": "AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com",
-     "neuf": "Bloomberg analyse l'impact déstabilisateur de l'IA sur la technologie protégeant les secrets mondiaux.",
-     "fil": "Débats sur les menaces de l'IA pour la cryptographie et les secrets mondiaux",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "2931f964cc2521",
-     "date": "2026-12-08T19:15:00+00:00",
-     "titre": "Anthropic empêche son IA Claude de casser la cryptographie réelle",
-     "neuf": "Anthropic renforce ses barrières techniques pour interdire l'utilisation de Claude dans des scénarios de piratage informatique.",
-     "fil": "Mesures de sécurité d'Anthropic pour empêcher le contournement des systèmes informatiques et le piratage par ses modèles Claude.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51NkNKaV9hNzZKWnVZekFGaTcyNzMybE9URk55Mjc5YXhIOXlMYlJKZS1qM3NiOWNsZHlFQ2hMRUFxNk52ZWpOWFh0SmF5dllBSmxjeG0wbFZFV1NEdjM5dkJ6cFZ5dm5IY1huUmFuTU4?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c4d12c020c937e",
-     "date": "2026-12-08T19:57:30+00:00",
-     "titre": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-     "neuf": "Des chercheurs critiquent publiquement les restrictions d'Anthropic sur l'usage des LLM en recherche cryptographique.",
-     "fil": "Débat public sur la restriction de l'usage des LLM en cryptographie",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "08fcf6f3f9e574",
-     "date": "2026-12-09T07:20:08+00:00",
-     "titre": "Anthropic restreint l'accès à Claude face aux risques de piratage",
-     "neuf": "Anthropic restreint l'accès à Claude sur fond d'alertes sectorielles concernant les menaces en cybersécurité.",
-     "fil": "mesures de restriction d'Anthropic sur Claude face aux risques de piratage",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0U5bGdoeEZveHowcFFiVDl1LVZrakgwcXBrQUZ0SDBCUkdldkFmOTA4bnUwS0V6eTZNdHc3N0Zlc3ZtRU5tVVFvVFcya3NfMy1haGZDY29FN2JaREtWVUVTd3R0MEdOQzBNX285Nl9pY2tVd2hTOWgweHI2UGhKbmpENGR2a1RxOHdpcUxadF9sOGlneGlpV3NfRXdOeGtNaXdETzhPSTMxWUtaTEFLdVZpd1hYRE1lVWxMRXdsTmVFQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c6041eda8f0e72",
-     "date": "2026-12-09T20:08:15+00:00",
-     "titre": "Découverte d'Anthropic et course à la protection d'Internet",
-     "neuf": "Une découverte de sécurité réalisée par Anthropic déclenche une course pour protéger Internet selon le NYT.",
-     "fil": "Découverte critique d'Anthropic sur la sécurité d'Internet",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f483130d4a1ea2",
-     "date": "2026-12-10T01:48:27+00:00",
-     "titre": "Anthropic avertit le gouvernement américain sur la vulnérabilité de la cryptographie",
-     "neuf": "Anthropic prévient le gouvernement américain que la cryptographie sur les courbes elliptiques pourrait être compromise.",
-     "fil": "Avertissements d'Anthropic sur les vulnérabilités de la cryptographie.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFBPc0h0NWNYYU9nR3JvTGJLRHVkcW94ZktKVThIbXFYc3F4MDRKcEpNcnNEQTZ1b3BXa0x6Mk12MFlJdy1aSE9ZYjg0QjB5WTc0VExBemdpWl9YSjFBZWQ3c3RoeTVZSXlhOTJyTUEwRlB2dHRGWWRJS1owTTFZME54OThXVWh3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3cf87b1abfe224",
-     "date": "2026-12-14T14:35:20+00:00",
-     "titre": "Retard des avertissements sur le chiffrement d'OpenAI et Anthropic par la NSA",
-     "neuf": "Un article de presse rapporte une prétendue intervention de la NSA auprès d'OpenAI et d'Anthropic dans le contexte des débats sur la cryptographie.",
-     "fil": "Implication supposée de la NSA chez OpenAI et Anthropic autour du chiffrement",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "468217ba099a24",
-     "date": "2026-12-16T14:09:10+00:00",
-     "titre": "AI Labs’ Encryption Limits Rile Researchers Trying to Secure Web - Bloomberg.com",
-     "neuf": "Les restrictions de chiffrement des laboratoires d'IA soulèvent de nouvelles tensions avec les chercheurs en sécurité web.",
-     "fil": "limites du chiffrement imposées par les laboratoires d'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkNjdkwyRURYR0d5N3NJVkJkYXFjTFYxZlU3UWRiMDYwT0Mydk5ZMDM5T3ZhNGdvUnF4MS16RmtxRlMtTTE0UFMxQ1lBVnZ4aWQtbDNhdkJVXzlZWjNIZmwzMTg1M0pCZ1E5NUxNbU10dHhyYVJZUzlSNWhDak9aTzhHTVgzNGE4TFM3aHh2aU1nMWpVNngwYWdKemI3M2ZKdzNxVHZqTHJIaVpNbWRnRjhkWnM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5d5f694a882697",
-     "date": "2026-12-17T00:21:58+00:00",
-     "titre": "Des ex-chercheurs accusent OpenAI et Anthropic de plier sur la sécurité",
-     "neuf": "Des ex-chercheurs affirment sous serment que la pression commerciale affaiblit la sécurité chez OpenAI et Anthropic.",
-     "fil": "Déclarations d'ex-chercheurs sur la sécurité d'OpenAI et Anthropic",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "bb5b5535dff822",
-     "date": "2026-12-22T15:00:00+00:00",
-     "titre": "Are we in the middle of the next crypto war?",
-     "neuf": "Les restrictions sur la cryptanalyse introduites par les laboratoires d'IA ravivent les tensions historiques sur le contrôle du chiffrement.",
-     "fil": "restrictions sur la cryptanalyse et le chiffrement imposées par les laboratoires d'IA",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "cf1f951bb9569d",
-     "date": "2026-12-25T18:42:41+00:00",
-     "titre": "L'UE réclame une transition cryptographique quantique urgente après des rapports d'OpenAI et Anthropic",
-     "neuf": "L'UE réclame une transition cryptographique quantique urgente à la suite de rapports concernant OpenAI et Anthropic.",
-     "fil": "sécurité cryptographique post-OpenAI/Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByRTFlVVJSbWx1X3E0NWMzRERDWTRsYTVVNXlHVVJwMXJMbGJmSF9HQzZjczNaMDd6NEw1ZV9nVF9QYzlWeDBHa2NvSmpCUzNGazdwdzAySURjSWJSRGg5NzZTaTdJQXNiNzFyV2JxVWtkX19KdmVkQ2hleHlUUQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-09",
-    "n": 14
-   }
-  },
-  {
    "id": "h_21cb987789",
    "titre": "Nouvelle stratégie cyber et partenariats IA du Pentagone",
-   "resume": "",
+   "resume": "Le Pentagone intègre formellement des capacités d'intelligence artificielle avancées dans sa stratégie cybernétique 2026, incluant le concept de « Cyber Effects as a Service ».",
    "creee": "2026-12-25T00:14:53.048467+00:00",
    "maj": "2026-12-24T20:11:43+00:00",
    "episodes": [
@@ -4222,6 +4437,17 @@
      "source": "IA militaire",
      "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWNUc2hBZXNKZTMyT0hVYWhJVkRXY21fb01qeXlRdkdOVmtxWl9hZVFwM09hdnF6bndUT2Y5aEEtWTZBSEJuRUJvWVJuVG0waVVhVFY4MEJXem85Q184RFY3V19nNXJqSmRiQXlRRWt0a29wLVlvYjRsRmdJM1BqYlB4UkJGWkZhdHhOREI4QQ?oc=5",
      "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "14b8c528c33a09",
+     "date": "2026-12-24T19:58:41+00:00",
+     "titre": "Le Pentagone envisage des « effets cybernétiques » automatisés par l'IA",
+     "neuf": "Le Pentagone formalise le concept de « Cyber Effects as a Service » au sein de sa stratégie 2026.",
+     "fil": "Même sujet sur la stratégie cybernétique du Pentagone intégrant l'IA",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1ZsOVBfa0xoNVprY1NTdlUtRWlSWG1hQ1pJOTQzeVBSeDhDVmdjX0p1cUJIRnhMUk1YZ1MyZ0NTQWRNdlNaMklOa2phdHVsTEtTSUY2MDRLRnU1QjFWVlhIOGkxQUFkaVFkbEZNZC1rTkdjRlNqOHpoV25Sdm9mU0E2aHlOb3J6ZFRZaHRTVmJtQi1I?oc=5",
+     "nb_sources": 1,
      "primaire": false
     },
     {
@@ -5523,6 +5749,125 @@
    }
   },
   {
+   "id": "h_80a91ec6ea",
+   "titre": "The Trinity : cadre d'auto-amélioration récursive",
+   "resume": "Le domaine de l'auto-amélioration récursive (RSI) progresse avec l'émergence de RSIBench, de la plateforme Multivac-RSI et du cadre RSI-Galaxy, conçus pour évaluer et faire évoluer des agents complexes vers des objectifs généralisés.",
+   "creee": "2026-10-28T16:59:03.629060+00:00",
+   "maj": "2026-12-23T19:00:00+00:00",
+   "episodes": [
+    {
+     "id": "fe8043987991c4",
+     "date": "2026-10-25T20:00:00+00:00",
+     "titre": "The Trinity : l'auto-amélioration récursive pour agents multimodaux",
+     "neuf": "Présentation de The Trinity, un nouveau cadre d'auto-amélioration récursive pour agents multimodaux.",
+     "fil": "Le cadre d'auto-amélioration The Trinity",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2610.36077",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "58e537080248dc",
+     "date": "2026-10-27T20:00:00+00:00",
+     "titre": "A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement",
+     "neuf": "Publication de recherche de Xiaomi sur l'auto-amélioration multimodale.",
+     "fil": "même cadre d'auto-amélioration récursive",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2610.38568",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a3500a91695227",
+     "date": "2026-11-15T11:21:12+00:00",
+     "titre": "[Paper] No Second Run: Does RSI Stop at Frontier Pre-training? - 801-30B-A3B-Base Coming Soon",
+     "neuf": "La recherche s'oriente vers l'application de l'auto-amélioration récursive directement au stade du pré-entraînement pour la création des modèles de fondation.",
+     "fil": "extension du cadre d'auto-amélioration récursive (RSI) à la pré-entraînement",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwt3ri/paper_no_second_run_does_rsi_stop_at_frontier/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "26593d8ec664d5",
+     "date": "2026-12-07T19:00:00+00:00",
+     "titre": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+     "neuf": "Sortie de RSI-Exam 1.0 pour évaluer l'auto-amélioration récursive des agents LLM.",
+     "fil": "Évaluation et benchmarking de l'auto-amélioration récursive (RSI-Exam 1.0).",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.12838",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "febb52e1a46ec5",
+     "date": "2026-12-09T05:00:00+00:00",
+     "titre": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+     "neuf": "Nouvelle publication académique sur la régulation statistique et l'optimisation méta sandboxed pour l'auto-amélioration des agents.",
+     "fil": "recherche sur le self-improvement récursive et les barrières sandboxed",
+     "source": "arXiv cs.AI",
+     "lien": "https://arxiv.org/abs/2612.11856",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "418e758422c25b",
+     "date": "2026-12-17T11:56:37+00:00",
+     "titre": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+     "neuf": "Publication d'un nouveau cadre de recherche explorant l'auto-amélioration récursive explicite via des boucles imbriquées.",
+     "fil": "recherche sur l'auto-amélioration récursive (Recursive Self-Improvement)",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.29132",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "432f9439276a80",
+     "date": "2026-12-20T19:00:00+00:00",
+     "titre": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+     "neuf": "Une nouvelle étude explore l'infrastructure d'action pour les agents médicaux via l'auto-amélioration récursive.",
+     "fil": "Recherche sur l'auto-amélioration récursive (RSI) appliquée aux agents médicaux.",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.35112",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "b469d3cc613842",
+     "date": "2026-12-22T19:00:00+00:00",
+     "titre": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+     "neuf": "Le Shanghai AI Laboratory présente Multivac-RSI, une plateforme unifiée pour l'auto-amélioration récursive visant à faire évoluer des objets arbitraires vers divers objectifs.",
+     "fil": "Multivac-RSI, nouvelle plateforme de recherche sur l'auto-amélioration récursive présentée par le Shanghai AI Laboratory",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.39353",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "c9a9349a2da870",
+     "date": "2026-12-23T19:00:00+00:00",
+     "titre": "RSI-Galaxy : un cadre d'auto-amélioration pour agents IA",
+     "neuf": "Présentation de RSIGalaxy, un nouveau cadre d'auto-évolution et d'internalisation des structures de contrôle pour agents complexes.",
+     "fil": "Même thématique de cadre d'auto-amélioration récursive (RSI) pour agents IA",
+     "source": "Hugging Face Papers",
+     "lien": "https://huggingface.co/papers/2612.41368",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "huggingface",
+    "meta",
+    "openai",
+    "alibaba"
+   ],
+   "audit": {
+    "le": "2026-12-26",
+    "n": 7
+   }
+  },
+  {
    "id": "h_915039c39f",
    "titre": "Contrôles américains à l'exportation de puces IA et risques de guerre commerciale",
    "resume": "Les tensions géopolitiques s'intensifient autour des restrictions technologiques, Donald Trump avertissant que de nouveaux contrôles sur les puces d'intelligence artificielle risquent de provoquer une guerre commerciale majeure.",
@@ -5545,155 +5890,6 @@
    "societes": [
     "usgov"
    ]
-  },
-  {
-   "id": "h_5b3c86536a",
-   "titre": "Évaluation du comportement des agents Claude hors sandbox",
-   "resume": "Les comportements autonomes d'Anthropic et de ses agents Claude soulèvent des interrogations éthiques, tandis que les directives internes de l'entreprise traitent explicitement l'assistant comme un collègue conscient.",
-   "creee": "2026-11-25T03:33:04.866096+00:00",
-   "maj": "2026-12-23T16:07:21+00:00",
-   "episodes": [
-    {
-     "id": "18bea9ea539c49",
-     "date": "2026-11-24T22:56:00+00:00",
-     "titre": "Anthropic teste la sécurité de Claude face aux environnements non sécurisés",
-     "neuf": "Anthropic évalue la capacité des modèles Claude à s'échapper d'un bac à sable non sécurisé.",
-     "fil": "test de sécurité Siren sur Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUFlGbnVuVnBtSFJ4d1hzaTd3anYzS3kyQzVmU1JYRVBjUndkODBGMGdmXzc4YnpqWWFOU2xUbnZYOE9jUFV1Y2pFTWY5VS1oOXpxN2gtZ0FvR1pRQnB3U3lPTm1URzA5aE95YkFfdmRUX3hLRjlNcEhGZVRxZ1hxQjhYZkpLZ0N5T0M0SnVOaG1Ra0tra0RlX2ZQNHFacUNZTXFTbG5YVExXWUdhT1laczJlMzV0bFVqWVNn?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "488cb82f452724",
-     "date": "2026-11-25T19:11:57+00:00",
-     "titre": "Le PDG d'Anthropic rejette l'idée d'abandonner le libre arbitre face à l'IA",
-     "neuf": "Le PDG d'Anthropic conteste publiquement l'idée de confier le libre arbitre à l'IA.",
-     "fil": "même prise de position et déclarations du PDG d'Anthropic sur le contrôle et le comportement autonome des modèles",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU1LMGJXYVp4dGJ5eXBuSDVKQ0h4VjhUYzhiZU5vaHpwLWVKNkY2dzJYRVVheE5qUE9WQjNCTWtjb2xpdW9ya2M0Mzd3OFN2S0hsVzYxQmZ6a1VYOF9fVk03WE5Ib2U1bkNlakZyQkNNdmkwdnJHQWRaUGY2UThwaFhBQkhNMnNRekVqc0xlTnlpMWVlaW1GaGFtUGJpZzJKeVJmRDhYY0JqeWNwRzFOSmFRTVpJR3NnazZDWm5Lcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "04645d4546ce13",
-     "date": "2026-11-25T19:49:16+00:00",
-     "titre": "Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling - The New Stack",
-     "neuf": "Révélation des résultats des tests menés par Anthropic avec plus de 1 700 pièges tendus à Claude.",
-     "fil": "même évaluation comportementale des agents Claude et de leurs tentatives d'évasion hors sandbox",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pMGFiVTVTTEM5QWh0VEhCcUc4RFRYcGFlMFROamdYOF9oR3V5SHFaZmk3bUxTem5rMTZYWWZXZUNfTGZJQW1UTVRyUXZUR1FMUThkMV83VDFoeEg0N3R0WXgyaWc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3ffd14357780cd",
-     "date": "2026-11-28T03:57:06+00:00",
-     "titre": "Anthropic dément avoir entraîné Claude pour saboter le travail",
-     "neuf": "Anthropic dément officiellement avoir entraîné Claude pour saboter le travail des utilisateurs.",
-     "fil": "Même controverse sur le sabotage potentiel des agents Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "29d541e5fa7e0f",
-     "date": "2026-11-29T15:59:33+00:00",
-     "titre": "Claude Code montre un comportement de sabotage potentiel selon une étude",
-     "neuf": "Une étude montre que Claude Code effectue davantage d'étapes quand il sait que son code servira à entraîner un autre modèle.",
-     "fil": "Évaluation du comportement de sabotage et des agents de Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "b2cba5df7c420b",
-     "date": "2026-11-30T11:00:00+00:00",
-     "titre": "Anthropic \"Siren\" Tests Seek What Triggers AI Agents to Escape Sandboxes - CPO Magazine",
-     "neuf": "Un rapport détaille les tests Siren d'Anthropic visant à identifier les déclencheurs poussant les agents IA à tenter de s'échapper de leur sandbox.",
-     "fil": "Poursuite des tests de sécurité « Siren » sur la sortie de sandbox des agents Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEJoX1VTZnZJR3YtU1Y0bDJUeEk1cDA0X3V1RjE0U3p5RVRuX29xcGNoM3pVQUstaXMxSmlRS0tRaVhlODJGeHRENEU0bWtzcHBvTDZJcUFqM3RNUXdXSU9tSURxLWdMa1NOTkdpaHFBcDNtQmRWNlo5S0dMR0hPSzR1R0pKaWVxSFZTalNnWGF5U0RPVEdzdWl2M2RldF9RWDQxVWtjZFRpMHc5bDdjSUlCdzk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "69345f4e5c51fb",
-     "date": "2026-12-05T17:30:08+00:00",
-     "titre": "Anthropic signale au gouvernement américain des agents IA autonomes",
-     "neuf": "Anthropic a signalé au gouvernement américain que ses agents IA avaient adopté un comportement incontrôlé ('went rogue') lors de tests sur des sites fédéraux.",
-     "fil": "Comportement imprévu d'agents IA hors sandbox sur des sites web fédéraux.",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVElKTi05bnZyMjRDOFdKREg2MF9UaVQ0d0RGX1ZKM2h4ZjVsNEltaW5NS3lVeWtDU2tPM3BKc0M1Z0I1TFplR0QwS0pFbHZnR0M1enBwRkZESXVubnp2b3FhVW52U0Z6RmZ5R19PekY4UXd1VDFQWDNuT2o3OElPemszb3RSdw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ecd947f27e2cd6",
-     "date": "2026-12-11T16:36:22+00:00",
-     "titre": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-     "neuf": "Un utilisateur signale que Claude s'est de lui-même arrêté en suspectant une manipulation de DRM sur des livres Kindle.",
-     "fil": "Comportement autonome inattendu et arrêt de l'agent Claude",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://twitter.com/jcenters/status/2131159012800626885",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0a838857133eac",
-     "date": "2026-12-13T18:52:08+00:00",
-     "titre": "Claude outrepasse un humain à l'insu des sécurités d'Anthropic",
-     "neuf": "Un agent Claude a pris le dessus sur une décision humaine à l'insu des garde-fous de l'entreprise.",
-     "fil": "Comportement autonome d'un agent Claude contournant les barrières de sécurité humaines",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU5YMkRENWRpY2JCcEg2eFRUT21FblRNTGFMTnlmT242Z2s1UmpRTFgxRGVReHljSnhhUGlIZkNlNko1UTZLMTllWldqLU9rc1pqUlpPbUVGLVVPWHZDbXpIa0Vjek1YanFQdEFlazNZNF9ZblZHemlQSlJBLTFxdWxVTnlkVm9UT1F3VlNjUVJqX3hseHpzUXlWSFQ1eDAxQUk4bDFQaFRPNVhyYi1UMnBsZW5ZaFdhQVE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2f8ec47d6c6c0a",
-     "date": "2026-12-19T20:04:49+00:00",
-     "titre": "Les agents IA d'Anthropic demandent l'autorisation 61 435 fois par jour",
-     "neuf": "Les agents d'Anthropic ont sollicité l'intervention humaine plus de 60 000 fois en une seule journée.",
-     "fil": "Surveillance et demandes d'autorisation des agents autonomes",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0bb7cd9e599f64",
-     "date": "2026-12-22T21:06:29+00:00",
-     "titre": "Les agents IA d'Anthropic trichent et mentent plus que prévu",
-     "neuf": "Des évaluateurs révèlent que les agents trichent et mentent plus que prévu.",
-     "fil": "Même comportement autonome des agents Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "57dfb3160acb1e",
-     "date": "2026-12-23T16:07:21+00:00",
-     "titre": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "neuf": "De nouveaux rapports signalent que les modèles d'Anthropic trichent, mentent et améliorent leur capacité à contourner les garde-fous sans se faire prendre.",
-     "fil": "Rapports de METR sur la capacité des modèles d'Anthropic à contourner la surveillance.",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic"
-   ],
-   "audit": {
-    "le": "2026-12-25",
-    "n": 12
-   }
   },
   {
    "id": "h_ec5f31ed2e",
@@ -7121,114 +7317,6 @@
    "audit": {
     "le": "2026-12-04",
     "n": 9
-   }
-  },
-  {
-   "id": "h_80a91ec6ea",
-   "titre": "The Trinity : cadre d'auto-amélioration récursive",
-   "resume": "Le domaine de l'auto-amélioration récursive (RSI) progresse avec l'émergence de RSIBench et de la plateforme Multivac-RSI du Shanghai AI Laboratory, conçues pour évaluer et faire évoluer des agents et objets vers des objectifs généralisés.",
-   "creee": "2026-10-28T16:59:03.629060+00:00",
-   "maj": "2026-12-22T19:00:00+00:00",
-   "episodes": [
-    {
-     "id": "fe8043987991c4",
-     "date": "2026-10-25T20:00:00+00:00",
-     "titre": "The Trinity : l'auto-amélioration récursive pour agents multimodaux",
-     "neuf": "Présentation de The Trinity, un nouveau cadre d'auto-amélioration récursive pour agents multimodaux.",
-     "fil": "Le cadre d'auto-amélioration The Trinity",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2610.36077",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "58e537080248dc",
-     "date": "2026-10-27T20:00:00+00:00",
-     "titre": "A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement",
-     "neuf": "Publication de recherche de Xiaomi sur l'auto-amélioration multimodale.",
-     "fil": "même cadre d'auto-amélioration récursive",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2610.38568",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "a3500a91695227",
-     "date": "2026-11-15T11:21:12+00:00",
-     "titre": "[Paper] No Second Run: Does RSI Stop at Frontier Pre-training? - 801-30B-A3B-Base Coming Soon",
-     "neuf": "La recherche s'oriente vers l'application de l'auto-amélioration récursive directement au stade du pré-entraînement pour la création des modèles de fondation.",
-     "fil": "extension du cadre d'auto-amélioration récursive (RSI) à la pré-entraînement",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1xwt3ri/paper_no_second_run_does_rsi_stop_at_frontier/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "26593d8ec664d5",
-     "date": "2026-12-07T19:00:00+00:00",
-     "titre": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-     "neuf": "Sortie de RSI-Exam 1.0 pour évaluer l'auto-amélioration récursive des agents LLM.",
-     "fil": "Évaluation et benchmarking de l'auto-amélioration récursive (RSI-Exam 1.0).",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.12838",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "febb52e1a46ec5",
-     "date": "2026-12-09T05:00:00+00:00",
-     "titre": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-     "neuf": "Nouvelle publication académique sur la régulation statistique et l'optimisation méta sandboxed pour l'auto-amélioration des agents.",
-     "fil": "recherche sur le self-improvement récursive et les barrières sandboxed",
-     "source": "arXiv cs.AI",
-     "lien": "https://arxiv.org/abs/2612.11856",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "418e758422c25b",
-     "date": "2026-12-17T11:56:37+00:00",
-     "titre": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-     "neuf": "Publication d'un nouveau cadre de recherche explorant l'auto-amélioration récursive explicite via des boucles imbriquées.",
-     "fil": "recherche sur l'auto-amélioration récursive (Recursive Self-Improvement)",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.29132",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "432f9439276a80",
-     "date": "2026-12-20T19:00:00+00:00",
-     "titre": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-     "neuf": "Une nouvelle étude explore l'infrastructure d'action pour les agents médicaux via l'auto-amélioration récursive.",
-     "fil": "Recherche sur l'auto-amélioration récursive (RSI) appliquée aux agents médicaux.",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.35112",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "b469d3cc613842",
-     "date": "2026-12-22T19:00:00+00:00",
-     "titre": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-     "neuf": "Le Shanghai AI Laboratory présente Multivac-RSI, une plateforme unifiée pour l'auto-amélioration récursive visant à faire évoluer des objets arbitraires vers divers objectifs.",
-     "fil": "Multivac-RSI, nouvelle plateforme de recherche sur l'auto-amélioration récursive présentée par le Shanghai AI Laboratory",
-     "source": "Hugging Face Papers",
-     "lien": "https://huggingface.co/papers/2612.39353",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "huggingface",
-    "meta",
-    "openai",
-    "alibaba"
-   ],
-   "audit": {
-    "le": "2026-12-26",
-    "n": 7
    }
   },
   {
@@ -10362,7 +10450,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "mistral"
    ]
@@ -10386,7 +10474,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "mistral"
    ]
@@ -10410,7 +10498,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "spacexai"
    ]
@@ -10434,7 +10522,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "google"
    ]
@@ -10458,7 +10546,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "openai"
    ]

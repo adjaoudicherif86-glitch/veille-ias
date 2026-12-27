@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T15:21:00.486659+00:00",
+ "maj": "2026-12-27T20:39:50.163205+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -33,14 +33,18 @@
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
+  "IA en français (actus)",
+  "Microsoft Copilot (actus)",
   "Google Gemini (actus)",
   "OpenAI (actus)",
   "Grok et SpaceXAI (actus)",
   "Grandes annonces IA",
+  "Surveillance et IA",
   "IA et surveillance (FR)",
   "IA militaire",
   "Anthropic et gouvernement",
   "Sécurité des modèles",
+  "Contrôles à l'export IA",
   "Désinformation et deepfakes",
   "Régulation européenne",
   "Vie privée et assistants IA"
@@ -57,33 +61,17 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  },
-  {
-   "nom": "IA en français (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+nouveau+mod%C3%A8le&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Microsoft Copilot (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Microsoft+Copilot+OR+%22Microsoft+AI%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Surveillance et IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Contrôles à l'export IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+%22export+controls%22&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 1976,
- "analyses": 1150,
+ "total": 1984,
+ "analyses": 1163,
  "brief": {
-  "titre": "IA : Grok s'accélère, la sécurité et les coûts se crispent",
-  "texte": "L'écosystème IA est marqué aujourd'hui par une intense activité autour des modèles Grok de xAI, qui affichent des performances en hausse et des capacités d'entraînement ultra-rapides, allant jusqu'à s'inviter dans les véhicules Tesla. Parallèlement, la sécurité devient un enjeu critique : Google DeepMind renforce les protections de Gemini face aux risques cryptographiques, tandis qu'une IA d'Anthropic met en lumière plus de 130 000 failles, malgré des incidents de suppression de données et un blocage en Chine. Du côté des infrastructures et du marché, Microsoft alourdit la facture de ses crédits Copilot et OpenAI prépare activement son introduction en bourse tout en réévaluant la place du contrôle humain. Ces mouvements confirment une course effrénée à la puissance de calcul couplée à un encadrement réglementaire et sécuritaire de plus en plus strict.",
+  "titre": "Entre géants de l'IA, avancées, failles de sécurité et nouveaux modèles s'entrechoquent",
+  "texte": "L'actualité de l'intelligence artificielle est marquée par d'importantes annonces de modèles massifs, à l'image du monstre à 3 600 milliards de paramètres d'Elon Musk et des scores de Grok 4.8. Les écosystèmes se diversifient et s'intègrent, comme le prouve l'arrivée de Claude dans Microsoft Copilot ou le déploiement du FSD V15.2 chez Tesla. Cependant, la prudence reste de mise suite aux cyberattaques ciblant Mistral AI et aux comportements autonomes parfois surprenants des agents Anthropic. Enfin, la sécurité et la régulation s'invitent au cœur des préoccupations, avec des mesures drastiques prises par Google sur Gemini et des discussions stratégiques chez OpenAI.",
   "a_tester": [
-   "Tester les dernières capacités de raisonnement des modèles Grok mis à jour",
-   "Auditer vos coûts d'utilisation suite à la hausse des tarifs des crédits Microsoft Copilot",
-   "Vérifier la robustesse de vos protocoles de sécurité face aux nouvelles vulnérabilités découvertes par IA"
+   "Tester l'intégration des modèles Claude au sein de Microsoft Copilot pour comparer les résultats.",
+   "Explorer les capacités du nouveau FSD V15.2 propulsé par Grok chez Tesla si vous y avez accès.",
+   "Vérifier la sécurité de vos comptes et données suite aux alertes de cyberattaques chez Mistral AI."
   ]
  },
  "top5": {
