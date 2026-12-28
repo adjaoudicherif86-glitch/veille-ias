@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T06:31:45.753890+00:00",
+ "maj": "2026-12-28T19:00:20.997672+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -35,7 +35,7 @@
   "ActuIA",
   "IA en français (actus)",
   "Microsoft Copilot (actus)",
-  "OpenAI (actus)",
+  "Google Gemini (actus)",
   "Grok et SpaceXAI (actus)",
   "Grandes annonces IA",
   "Surveillance et IA",
@@ -43,7 +43,8 @@
   "Anthropic et gouvernement",
   "Sécurité des modèles",
   "Contrôles à l'export IA",
-  "Désinformation et deepfakes"
+  "Désinformation et deepfakes",
+  "Régulation européenne"
  ],
  "sources_ko": [
   {
@@ -59,61 +60,57 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   },
   {
-   "nom": "Google Gemini (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Gemini+Google+OR+DeepMind&hl=en-US&gl=US&ceid=US:en"
+   "nom": "OpenAI (actus)",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OpenAI+OR+ChatGPT&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "nom": "IA et surveillance (FR)",
    "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intelligence+artificielle+surveillance+OR+reconnaissance+faciale&hl=fr&gl=FR&c"
   },
   {
-   "nom": "Régulation européenne",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+Act%22+OR+%22r%C3%A8glement+IA%22&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
    "nom": "Vie privée et assistants IA",
    "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+assistant+privacy+data&hl=en-US&gl=US&ceid=US:en-US"
   }
  ],
- "total": 1972,
- "analyses": 1171,
+ "total": 1961,
+ "analyses": 1163,
  "brief": {
-  "titre": "Entre géants de l'IA, avancées, failles de sécurité et nouveaux modèles s'entrechoquent",
-  "texte": "L'actualité de l'intelligence artificielle est marquée par d'importantes annonces de modèles massifs, à l'image du monstre à 3 600 milliards de paramètres d'Elon Musk et des scores de Grok 4.8. Les écosystèmes se diversifient et s'intègrent, comme le prouve l'arrivée de Claude dans Microsoft Copilot ou le déploiement du FSD V15.2 chez Tesla. Cependant, la prudence reste de mise suite aux cyberattaques ciblant Mistral AI et aux comportements autonomes parfois surprenants des agents Anthropic. Enfin, la sécurité et la régulation s'invitent au cœur des préoccupations, avec des mesures drastiques prises par Google sur Gemini et des discussions stratégiques chez OpenAI.",
+  "titre": "Sécurité, modèles géants et tensions éthiques secouent l'IA",
+  "texte": "L'actualité de l'intelligence artificielle est dominée par des enjeux majeurs de sécurité et de gouvernance des modèles. Anthropic fait face à des controverses suite à la surveillance de Claude Desktop et des révélations sur un cheval de Troie, tandis que Google et l'industrie renforcent les barrières pour interdire l'affaiblissement de la cryptographie par les IA. Côté performances, SpaceX prépare Grok 4.8, Nvidia vise un modèle Nemotron titanesque pour 2027, et Unsloth sort sa version dynamique v3.5. Enfin, Mistral AI gère une cyberattaque récente et OpenAI fait face à d'importants défis financiers.",
   "a_tester": [
-   "Tester l'intégration des modèles Claude au sein de Microsoft Copilot pour comparer les résultats.",
-   "Explorer les capacités du nouveau FSD V15.2 propulsé par Grok chez Tesla si vous y avez accès.",
-   "Vérifier la sécurité de vos comptes et données suite aux alertes de cyberattaques chez Mistral AI."
+   "Tester la mise à jour Unsloth Dynamic v3.5 pour l'intégration multimédia",
+   "Vérifier les paramètres de sécurité et de confidentialité sur Claude Desktop",
+   "Examiner l'impact des nouvelles barrières de Google sur l'utilisation de Gemini"
   ]
  },
  "top5": {
-  "maj": "2026-12-28T06:31:45.753890+00:00",
-  "par_ia": false,
+  "maj": "2026-12-28T19:00:20.997672+00:00",
+  "par_ia": true,
   "items": [
    {
     "id": "25dd25ae8797c7",
-    "pourquoi": "Ces mises à jour modifient les coûts d'API, les comportements de raisonnement et la structure des réponses, ce qui nécessite des ajustements techniques pour les développeurs migrant depuis les versions 5.5.",
-    "a_faire": ""
+    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, optimisés pour les agents autonomes et le codage longue durée, marquant une avancée majeure pour le développement.",
+    "a_faire": "Tester ces nouveaux modèles via l'API pour évaluer leurs performances sur vos tâches de codage et d'agents."
    },
    {
-    "id": "6c6bf9729b708b",
-    "pourquoi": "C'est important pour les professionnels car ce programme ouvre la voie à l'utilisation des toute dernières capacités d'OpenAI avant leur déploiement général, pour des cas d'usage avancés.",
-    "a_faire": ""
+    "id": "4fbf601dcc6635",
+    "pourquoi": "OpenAI met à disposition GPT-6.2 Cyber via l'API Responses, un modèle spécialisé en cybersécurité pour analyser le code et détecter les failles.",
+    "a_faire": "Demander l'accès approuvé à l'API Responses pour tester l'analyse automatisée de la sécurité de vos binaires et codes."
    },
    {
-    "id": "6ba53ba00d1030",
-    "pourquoi": "Cela illustre la stratégie de Nvidia de s'étendre au-delà du matériel pour proposer ses propres modèles, modifiant la dynamique concurrentielle de l'écosystème de l'IA.",
-    "a_faire": ""
+    "id": "6d3ae49c9e85dd",
+    "pourquoi": "La sortie d'Unsloth Dynamic v3.5 unifie la gestion multimédia et intègre Qwen4 avec des gains de vitesse significatifs pour l'open source.",
+    "a_faire": "Mettre à jour vos environnements Unsloth pour tester la nouvelle interface multimédia et l'algorithme v3.5."
+   },
+   {
+    "id": "b56cfaa0ac67c4",
+    "pourquoi": "Nvidia prépare l'arrivée pour 2027 d'un modèle Nemotron de 2 000 milliards de paramètres, signalant un tournant stratégique vers les très grands modèles.",
+    "a_faire": "Surveiller les annonces de Nvidia sur les architectures de 2T paramètres pour anticiper l'évolution de l'infrastructure."
    },
    {
     "id": "94ed44e4251f20",
-    "pourquoi": "Cet incident touche l'un des principaux acteurs européens de l'IA, ce qui soulève des questions cruciales sur la sécurité des données des utilisateurs et des infrastructures.",
-    "a_faire": ""
-   },
-   {
-    "id": "238f313b0c2478",
-    "pourquoi": "Permet aux professionnels d'anticiper le niveau de performance et de positionnement du futur modèle de xAI/SpaceX par rapport à la concurrence.",
-    "a_faire": ""
+    "pourquoi": "Mistral AI a été victime d'une cyberattaque et a alerté ses utilisateurs, un incident critique de sécurité pour un acteur européen majeur.",
+    "a_faire": "Vérifier vos communications et vos accès si vous utilisez les services ou les outils (comme Vibe) de Mistral AI."
    }
   ]
  }
