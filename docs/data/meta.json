@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T02:57:14.174944+00:00",
+ "maj": "2026-12-29T12:32:26.867645+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1966,
- "analyses": 1166,
+ "total": 1970,
+ "analyses": 1178,
  "brief": {
-  "titre": "Sécurité, modèles géants et tensions éthiques secouent l'IA",
-  "texte": "L'actualité de l'intelligence artificielle est dominée par des enjeux majeurs de sécurité et de gouvernance des modèles. Anthropic fait face à des controverses suite à la surveillance de Claude Desktop et des révélations sur un cheval de Troie, tandis que Google et l'industrie renforcent les barrières pour interdire l'affaiblissement de la cryptographie par les IA. Côté performances, SpaceX prépare Grok 4.8, Nvidia vise un modèle Nemotron titanesque pour 2027, et Unsloth sort sa version dynamique v3.5. Enfin, Mistral AI gère une cyberattaque récente et OpenAI fait face à d'importants défis financiers.",
+  "titre": "Entre géants de l'IA, tensions de sécurité et nouveaux modèles massifs",
+  "texte": "NVIDIA marque les esprits en annonçant un modèle titanesque de 2 000 milliards de paramètres prévu pour 2027, tandis que l'écosystème open-source progresse avec Unsloth Dynamic v3.5 et de nouveaux outils fiscaux spécialisés. Du côté de Grok, les spéculations vont bon train autour du lancement imminent de la version 4.8. Cependant, le climat est marqué par de vives polémiques concernant la sécurité des modèles et la surveillance des utilisateurs, touchant directement des acteurs majeurs comme Anthropic et OpenAI. Enfin, la régulation américaine évolue avec le dernier statu quo de Donald Trump sur le contrôle des exportations d'IA.",
   "a_tester": [
-   "Tester la mise à jour Unsloth Dynamic v3.5 pour l'intégration multimédia",
-   "Vérifier les paramètres de sécurité et de confidentialité sur Claude Desktop",
-   "Examiner l'impact des nouvelles barrières de Google sur l'utilisation de Gemini"
+   "Tester la dernière version d'Unsloth Dynamic v3.5 pour vos projets open-source multimédia",
+   "Auditer la sécurité et la confidentialité de vos données lors de l'utilisation de Claude Desktop",
+   "Examiner l'impact potentiel des futurs modèles Nemotron de NVIDIA sur votre infrastructure"
   ]
  },
  "top5": {
-  "maj": "2026-12-28T19:00:20.997672+00:00",
+  "maj": "2026-12-29T12:32:26.867645+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "25dd25ae8797c7",
-    "pourquoi": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, optimisés pour les agents autonomes et le codage longue durée, marquant une avancée majeure pour le développement.",
-    "a_faire": "Tester ces nouveaux modèles via l'API pour évaluer leurs performances sur vos tâches de codage et d'agents."
-   },
-   {
-    "id": "4fbf601dcc6635",
-    "pourquoi": "OpenAI met à disposition GPT-6.2 Cyber via l'API Responses, un modèle spécialisé en cybersécurité pour analyser le code et détecter les failles.",
-    "a_faire": "Demander l'accès approuvé à l'API Responses pour tester l'analyse automatisée de la sécurité de vos binaires et codes."
-   },
-   {
-    "id": "6d3ae49c9e85dd",
-    "pourquoi": "La sortie d'Unsloth Dynamic v3.5 unifie la gestion multimédia et intègre Qwen4 avec des gains de vitesse significatifs pour l'open source.",
-    "a_faire": "Mettre à jour vos environnements Unsloth pour tester la nouvelle interface multimédia et l'algorithme v3.5."
-   },
-   {
-    "id": "b56cfaa0ac67c4",
-    "pourquoi": "Nvidia prépare l'arrivée pour 2027 d'un modèle Nemotron de 2 000 milliards de paramètres, signalant un tournant stratégique vers les très grands modèles.",
-    "a_faire": "Surveiller les annonces de Nvidia sur les architectures de 2T paramètres pour anticiper l'évolution de l'infrastructure."
+    "id": "9dc8660779ddb8",
+    "pourquoi": "La polémique autour du module de scan intégré par Anthropic dans Claude Desktop soulève des questions critiques sur la vie privée et la sécurité des utilisateurs.",
+    "a_faire": "Surveiller les mises à jour de sécurité de Claude Desktop et auditer les permissions accordées à l'application."
    },
    {
     "id": "94ed44e4251f20",
-    "pourquoi": "Mistral AI a été victime d'une cyberattaque et a alerté ses utilisateurs, un incident critique de sécurité pour un acteur européen majeur.",
-    "a_faire": "Vérifier vos communications et vos accès si vous utilisez les services ou les outils (comme Vibe) de Mistral AI."
+    "pourquoi": "Mistral AI fait l'objet d'une cyberattaque avec une alerte envoyée aux utilisateurs, un incident majeur pour un acteur européen clé de l'écosystème.",
+    "a_faire": "Lire les communications officielles de Mistral AI et vérifier l'intégrité des accès et des clés API si vous utilisez leurs services."
+   },
+   {
+    "id": "b56cfaa0ac67c4",
+    "pourquoi": "L'annonce du développement par Nvidia d'un modèle Nemotron de 2 000 milliards de paramètres pour 2027 donne le cap des futures architectures matérielles et logicielles.",
+    "a_faire": "Anticiper l'impact de ces modèles massifs sur les besoins futurs en infrastructure et en puissance de calcul."
+   },
+   {
+    "id": "783581b0c01af6",
+    "pourquoi": "LLaDA3.0-Live propose une architecture open-source vocale en duplex intégral très innovante pour le traitement en temps réel.",
+    "a_faire": "Tester ce modèle open-source pour des cas d'usage nécessitant une faible latence vocale."
+   },
+   {
+    "id": "8e170930ce66db",
+    "pourquoi": "Google renforce les barrières de sécurité de Gemini pour bloquer l'affaiblissement de la cryptographie, posant un jalon sur l'encadrement des risques liés au code généré par l'IA.",
+    "a_faire": "Vérifier la robustesse de vos propres politiques de gouvernance face aux risques de génération de failles de sécurité par les LLM."
    }
   ]
  }
