@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T22:13:18.140620+00:00",
+ "maj": "2026-12-30T06:25:37.231153+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -29,7 +29,6 @@
   "The Verge IA",
   "TechCrunch IA",
   "Simon Willison",
-  "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
   "ActuIA",
@@ -43,7 +42,6 @@
   "IA et surveillance (FR)",
   "IA militaire",
   "Anthropic et gouvernement",
-  "Sécurité des modèles",
   "Contrôles à l'export IA",
   "Désinformation et deepfakes",
   "Régulation européenne",
@@ -59,49 +57,57 @@
    "erreur": "429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
   },
   {
+   "nom": "Hacker News (IA, 100+ pts)",
+   "erreur": "HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=100 (Caused by ConnectTime"
+  },
+  {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+  },
+  {
+   "nom": "Sécurité des modèles",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
   }
  ],
- "total": 1939,
- "analyses": 1174,
+ "total": 1941,
+ "analyses": 1187,
  "brief": {
-  "titre": "Course à la superintelligence et modèles massifs pour 2027",
-  "texte": "L'écosystème de l'IA s'accélère avec des annonces majeures pour 2027, menées par Nvidia qui prépare un modèle Nemotron de 2 000 milliards de paramètres, tandis que Microsoft anticipe l'arrivée d'une superintelligence d'ici fin 2027. Malgré les appels au calme et les controverses de sécurité ciblant OpenAI et Anthropic, les sorties s'intensifient avec plus de 70 nouveaux modèles, l'arrivée de Grok 4.8 et l'engagement d'Anthropic pour la sécurité biologique. En parallèle, l'open-source continue de progresser dynamiquement avec des lancements comme MAGI-2, Unsloth Dynamic v3.5 et des outils spécialisés en fiscalité. Cette effervescence montre que la course à la performance et aux architectures multimodales reste la priorité absolue des géants du secteur.",
+  "titre": "Entre appels au calme et course aux superintelligences",
+  "texte": "Le secteur de l'IA accélère frénétiquement en ce mois de décembre 2026, malgré des paradoxes saisissants. D'un côté, les dirigeants de Microsoft réclament l'interdiction des agents autonomes tout en prédisant une superintelligence d'ici 2027. De l'autre, la course aux armements continue avec Nvidia préparant un modèle de 2 000 milliards de paramètres et l'arrivée de plus de 70 nouveaux modèles signés OpenAI, Anthropic et Google. Pendant ce temps, Anthropic muscle ses offres bureautiques et sécuritaires, tandis que les infrastructures se financent à coups de milliards, comme le montre l'emprunt massif d'Oracle pour des puces OpenAI.",
   "a_tester": [
-   "Tester le nouveau modèle open-source MAGI-2 de Sand AI pour l'audio et la vidéo",
-   "Explorer les capacités de la mise à jour Unsloth Dynamic v3.5 avec Qwen4",
-   "Évaluer l'impact des dernières sorties de modèles sur vos workflows métiers actuels"
+   "Tester la nouvelle suite bureautique intégrée de Claude.",
+   "Évaluer les performances de MAGI-2, le nouveau modèle multimodal open source de Sand AI.",
+   "Suivre l'évolution des fonctionnalités de Grok 4.8."
   ]
  },
  "top5": {
-  "maj": "2026-12-29T12:32:26.867645+00:00",
+  "maj": "2026-12-30T06:25:37.231153+00:00",
   "par_ia": true,
   "items": [
    {
+    "id": "38d406f0353fb2",
+    "pourquoi": "L'annonce par Nvidia d'un modèle phare de 2 000 milliards de paramètres pour 2027 trace la feuille de route technique et matérielle de l'industrie pour les deux prochaines années.",
+    "a_faire": "Surveiller l'évolution des infrastructures requises pour supporter ces futurs modèles géants."
+   },
+   {
+    "id": "6577ca1e06b83e",
+    "pourquoi": "Le lancement d'une suite bureautique intégrée à Claude marque un tournant stratégique pour Anthropic, qui vient concurrencer directement les environnements de travail traditionnels.",
+    "a_faire": "Tester l'ergonomie de cette suite bureautique pour évaluer son potentiel d'intégration dans vos flux de travail."
+   },
+   {
+    "id": "decc452f50336d",
+    "pourquoi": "MiniCPM-o 5.5 démocratise l'interaction multimodale full-duplex open source, permettant de traiter simultanément flux audio et vidéo en temps réel.",
+    "a_faire": "Tester ce modèle open source pour des cas d'usage nécessitant une faible latence multimodale."
+   },
+   {
+    "id": "c2a86e319eaa3d",
+    "pourquoi": "La prise de position du PDG de Microsoft AI contre les agents autonomes soulève des questions éthiques et réglementaires majeures qui influenceront les politiques d'entreprise.",
+    "a_faire": "Lire la déclaration complète pour anticiper les futures régulations sur l'autonomie des IA."
+   },
+   {
     "id": "9dc8660779ddb8",
-    "pourquoi": "La polémique autour du module de scan intégré par Anthropic dans Claude Desktop soulève des questions critiques sur la vie privée et la sécurité des utilisateurs.",
-    "a_faire": "Surveiller les mises à jour de sécurité de Claude Desktop et auditer les permissions accordées à l'application."
-   },
-   {
-    "id": "94ed44e4251f20",
-    "pourquoi": "Mistral AI fait l'objet d'une cyberattaque avec une alerte envoyée aux utilisateurs, un incident majeur pour un acteur européen clé de l'écosystème.",
-    "a_faire": "Lire les communications officielles de Mistral AI et vérifier l'intégrité des accès et des clés API si vous utilisez leurs services."
-   },
-   {
-    "id": "b56cfaa0ac67c4",
-    "pourquoi": "L'annonce du développement par Nvidia d'un modèle Nemotron de 2 000 milliards de paramètres pour 2027 donne le cap des futures architectures matérielles et logicielles.",
-    "a_faire": "Anticiper l'impact de ces modèles massifs sur les besoins futurs en infrastructure et en puissance de calcul."
-   },
-   {
-    "id": "783581b0c01af6",
-    "pourquoi": "LLaDA3.0-Live propose une architecture open-source vocale en duplex intégral très innovante pour le traitement en temps réel.",
-    "a_faire": "Tester ce modèle open-source pour des cas d'usage nécessitant une faible latence vocale."
-   },
-   {
-    "id": "8e170930ce66db",
-    "pourquoi": "Google renforce les barrières de sécurité de Gemini pour bloquer l'affaiblissement de la cryptographie, posant un jalon sur l'encadrement des risques liés au code généré par l'IA.",
-    "a_faire": "Vérifier la robustesse de vos propres politiques de gouvernance face aux risques de génération de failles de sécurité par les LLM."
+    "pourquoi": "La polémique autour du scan des appareils par Claude Desktop met en lumière les tensions croissantes entre sécurité des éditeurs et respect de la vie privée des utilisateurs.",
+    "a_faire": "Vérifier les paramètres de confidentialité et les conditions d'utilisation de vos applications de bureau IA."
    }
   ]
  }
