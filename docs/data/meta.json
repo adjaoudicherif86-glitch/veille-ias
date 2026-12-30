@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T16:05:49.911792+00:00",
+ "maj": "2026-12-30T22:05:42.700720+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -22,6 +22,9 @@
   "Google AI",
   "NVIDIA",
   "Hugging Face",
+  "Anthropic (actus)",
+  "Mistral AI (actus)",
+  "Meta Llama (actus)",
   "MIT Technology Review",
   "The Verge IA",
   "TechCrunch IA",
@@ -29,24 +32,24 @@
   "Hacker News (IA, 100+ pts)",
   "arXiv cs.AI",
   "arXiv cs.CL",
-  "ActuIA"
+  "ActuIA",
+  "IA en français (actus)",
+  "Microsoft Copilot (actus)",
+  "OpenAI (actus)",
+  "Grok et SpaceXAI (actus)",
+  "Surveillance et IA",
+  "IA et surveillance (FR)",
+  "IA militaire",
+  "Anthropic et gouvernement",
+  "Contrôles à l'export IA",
+  "Désinformation et deepfakes",
+  "Régulation européenne",
+  "Vie privée et assistants IA"
  ],
  "sources_ko": [
   {
    "nom": "Notes de version Gemini (API)",
    "erreur": "page vide ou générée en JavaScript"
-  },
-  {
-   "nom": "Anthropic (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Anthropic+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Mistral AI (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Mistral+AI%22&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Meta Llama (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Meta%22+Llama+AI&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "nom": "VentureBeat IA",
@@ -57,105 +60,57 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   },
   {
-   "nom": "IA en français (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+nouveau+mod%C3%A8le&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Microsoft Copilot (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Microsoft+Copilot+OR+%22Microsoft+AI%22&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
    "nom": "Google Gemini (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Gemini+Google+OR+DeepMind&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "OpenAI (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+ChatGPT&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Grok et SpaceXAI (actus)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Grok+OR+SpaceXAI&hl=en-US&gl=US&ceid=US:en"
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Gemini+Google+OR+DeepMind&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "nom": "Grandes annonces IA",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+model%22+launch+OR+release&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Surveillance et IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en-US"
-  },
-  {
-   "nom": "IA et surveillance (FR)",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=intelligence+artificielle+surveillance+OR+reconnaissance+faciale&hl=fr&gl=FR"
-  },
-  {
-   "nom": "IA militaire",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+Pentagon+OR+%22autonomous+weapons%22+OR+%22military+AI%22&hl=en-US&gl=US&"
-  },
-  {
-   "nom": "Anthropic et gouvernement",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Anthropic+Pentagon+OR+Anthropic+court+OR+Anthropic+government&hl=en-US&gl=US"
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+model%22+launch+OR+release&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "nom": "Sécurité des modèles",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-"
-  },
-  {
-   "nom": "Contrôles à l'export IA",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+%22export+controls%22&hl=en-US&gl=US&ceid=US:en-US"
-  },
-  {
-   "nom": "Désinformation et deepfakes",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en-"
-  },
-  {
-   "nom": "Régulation européenne",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+Act%22+OR+%22r%C3%A8glement+IA%22&hl=fr&gl=FR&ceid=FR:fr"
-  },
-  {
-   "nom": "Vie privée et assistants IA",
-   "erreur": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+assistant+privacy+data&hl=en-US&gl=US&ceid=US:en-US"
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
   }
  ],
- "total": 1903,
- "analyses": 1173,
+ "total": 1906,
+ "analyses": 1181,
  "brief": {
-  "titre": "Course aux modèles géants et appels à la régulation",
-  "texte": "Le paysage de l'IA est marqué par une fuite en avant frénétique, avec le lancement de plus de 70 nouveaux modèles par les géants du secteur et l'annonce par Nvidia d'un monstre de 2 000 milliards de paramètres pour 2027. Cette accélération s'accompagne paradoxalement de prises de position surprenantes, les dirigeants de Microsoft réclamant l'interdiction des agents autonomes tout en prédisant une superintelligence d'ici fin 2027. Pendant ce temps, Anthropic muscle son offre avec une suite bureautique intégrée et des initiatives de sécurité biologique, tandis que DeepMind fait face à une enquête du FBI pour vol de code. Enfin, l'écosystème open-source évolue avec Unsloth Creative Studio et l'arrivée de Grok 4.8.",
+  "titre": "Entre régulation, tensions matérielles et nouvelles suites bureautiques",
+  "texte": "L'actualité de l'IA est marquée par des mouvements stratégiques majeurs et des prises de position inattendues. Microsoft demande paradoxalement l'interdiction des agents autonomes tout en soulignant l'importance critique de sécuriser SharePoint avant de déployer Copilot. Sur le plan matériel, les investissements s'accélèrent avec des négociations géantes entre Oracle et Broadcom pour les puces OpenAI. Pendant ce temps, Anthropic muscle son offre en lançant une suite bureautique intégrée avec Claude, tandis que l'écosystème open source s'enrichit avec le lancement de Unsloth Creative Studio. Enfin, la course aux modèles se poursuit intensément avec plus de 70 sorties récentes malgré un climat d'incertitude.",
   "a_tester": [
-   "Tester la nouvelle suite bureautique intégrée d'Anthropic avec Claude pour vos tâches quotidiennes",
-   "Explorer les capacités de l'outil Unsloth Creative Studio pour vos besoins de fine-tuning",
-   "Analyser l'impact potentiel des annonces de modèles massifs sur votre stratégie technique pour 2027"
+   "Auditer et sécuriser les autorisations SharePoint avant d'étendre l'usage de Microsoft 365 Copilot.",
+   "Tester la nouvelle suite bureautique intégrée d'Anthropic avec Claude pour vos flux documentaires.",
+   "Explorer les fonctionnalités de Unsloth Creative Studio pour optimiser vos entraînements de modèles."
   ]
  },
  "top5": {
-  "maj": "2026-12-30T06:25:37.231153+00:00",
+  "maj": "2026-12-30T22:05:42.700720+00:00",
   "par_ia": true,
   "items": [
    {
     "id": "38d406f0353fb2",
-    "pourquoi": "L'annonce par Nvidia d'un modèle phare de 2 000 milliards de paramètres pour 2027 trace la feuille de route technique et matérielle de l'industrie pour les deux prochaines années.",
-    "a_faire": "Surveiller l'évolution des infrastructures requises pour supporter ces futurs modèles géants."
-   },
-   {
-    "id": "6577ca1e06b83e",
-    "pourquoi": "Le lancement d'une suite bureautique intégrée à Claude marque un tournant stratégique pour Anthropic, qui vient concurrencer directement les environnements de travail traditionnels.",
-    "a_faire": "Tester l'ergonomie de cette suite bureautique pour évaluer son potentiel d'intégration dans vos flux de travail."
+    "pourquoi": "L'annonce d'un modèle à 2 000 milliards de paramètres par Nvidia pour 2027 redéfinit les standards de l'industrie en matière de puissance de calcul et d'infrastructure.",
+    "a_faire": "Surveiller l'évolution des infrastructures nécessaires pour anticiper l'impact sur vos futurs déploiements matériels."
    },
    {
     "id": "decc452f50336d",
-    "pourquoi": "MiniCPM-o 5.5 démocratise l'interaction multimodale full-duplex open source, permettant de traiter simultanément flux audio et vidéo en temps réel.",
-    "a_faire": "Tester ce modèle open source pour des cas d'usage nécessitant une faible latence multimodale."
+    "pourquoi": "La sortie de MiniCPM-o 5.5 offre une alternative open source performante et multimodale en temps réel (full-duplex audio/vidéo).",
+    "a_faire": "Tester ce nouveau modèle open source pour vos cas d'usage nécessitant une interaction vocale et visuelle fluide."
    },
    {
-    "id": "c2a86e319eaa3d",
-    "pourquoi": "La prise de position du PDG de Microsoft AI contre les agents autonomes soulève des questions éthiques et réglementaires majeures qui influenceront les politiques d'entreprise.",
-    "a_faire": "Lire la déclaration complète pour anticiper les futures régulations sur l'autonomie des IA."
+    "id": "8a5d74d7b04fe4",
+    "pourquoi": "La prise de position de Microsoft contre les agents autonomes marque un tournant réglementaire et stratégique majeur sur la gouvernance de l'IA.",
+    "a_faire": "Lire la déclaration pour anticiper les futures restrictions de conformité sur l'autonomie des agents dans vos projets."
    },
    {
-    "id": "9dc8660779ddb8",
-    "pourquoi": "La polémique autour du scan des appareils par Claude Desktop met en lumière les tensions croissantes entre sécurité des éditeurs et respect de la vie privée des utilisateurs.",
-    "a_faire": "Vérifier les paramètres de confidentialité et les conditions d'utilisation de vos applications de bureau IA."
+    "id": "cbb9f8e25f6fdb",
+    "pourquoi": "Le vol de code source de Gemini DeepMind par le FBI met en lumière les risques critiques de cybersécurité ciblant les actifs propriétaires en IA.",
+    "a_faire": "Auditer la sécurité de vos propres pipelines de données et de vos intégrations d'IA sensibles."
+   },
+   {
+    "id": "cfad39926dc272",
+    "pourquoi": "Unsloth Creative Studio démocratise la génération multimodale (images, vidéos, audio) avec des intégrations de pointe.",
+    "a_faire": "Tester l'outil pour évaluer ses capacités de génération de contenus créatifs."
    }
   ]
  }
