@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T22:05:42.700720+00:00",
+ "maj": "2026-12-31T06:20:44.782436+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -35,14 +35,11 @@
   "ActuIA",
   "IA en français (actus)",
   "Microsoft Copilot (actus)",
+  "Google Gemini (actus)",
   "OpenAI (actus)",
-  "Grok et SpaceXAI (actus)",
-  "Surveillance et IA",
+  "Grandes annonces IA",
   "IA et surveillance (FR)",
   "IA militaire",
-  "Anthropic et gouvernement",
-  "Contrôles à l'export IA",
-  "Désinformation et deepfakes",
   "Régulation européenne",
   "Vie privée et assistants IA"
  ],
@@ -60,20 +57,32 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   },
   {
-   "nom": "Google Gemini (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Gemini+Google+OR+DeepMind&hl=en-US&gl=US&ceid=US:en"
+   "nom": "Grok et SpaceXAI (actus)",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Grok+OR+SpaceXAI&hl=en-US&gl=US&ceid=US:en"
   },
   {
-   "nom": "Grandes annonces IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+model%22+launch+OR+release&hl=en-US&gl=US&ceid=US:en"
+   "nom": "Surveillance et IA",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en-US"
+  },
+  {
+   "nom": "Anthropic et gouvernement",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Anthropic+Pentagon+OR+Anthropic+court+OR+Anthropic+government&hl=en-US&gl=US&c"
   },
   {
    "nom": "Sécurité des modèles",
    "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
+  },
+  {
+   "nom": "Contrôles à l'export IA",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+%22export+controls%22&hl=en-US&gl=US&ceid=US:en-US"
+  },
+  {
+   "nom": "Désinformation et deepfakes",
+   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en"
   }
  ],
- "total": 1906,
- "analyses": 1181,
+ "total": 1882,
+ "analyses": 1185,
  "brief": {
   "titre": "Entre régulation, tensions matérielles et nouvelles suites bureautiques",
   "texte": "L'actualité de l'IA est marquée par des mouvements stratégiques majeurs et des prises de position inattendues. Microsoft demande paradoxalement l'interdiction des agents autonomes tout en soulignant l'importance critique de sécuriser SharePoint avant de déployer Copilot. Sur le plan matériel, les investissements s'accélèrent avec des négociations géantes entre Oracle et Broadcom pour les puces OpenAI. Pendant ce temps, Anthropic muscle son offre en lançant une suite bureautique intégrée avec Claude, tandis que l'écosystème open source s'enrichit avec le lancement de Unsloth Creative Studio. Enfin, la course aux modèles se poursuit intensément avec plus de 70 sorties récentes malgré un climat d'incertitude.",
