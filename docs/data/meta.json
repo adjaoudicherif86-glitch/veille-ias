@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T06:20:44.782436+00:00",
+ "maj": "2026-12-31T16:25:13.083622+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -37,9 +37,15 @@
   "Microsoft Copilot (actus)",
   "Google Gemini (actus)",
   "OpenAI (actus)",
+  "Grok et SpaceXAI (actus)",
   "Grandes annonces IA",
+  "Surveillance et IA",
   "IA et surveillance (FR)",
   "IA militaire",
+  "Anthropic et gouvernement",
+  "Sécurité des modèles",
+  "Contrôles à l'export IA",
+  "Désinformation et deepfakes",
   "Régulation européenne",
   "Vie privée et assistants IA"
  ],
@@ -55,71 +61,47 @@
   {
    "nom": "r/LocalLLaMA",
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  },
-  {
-   "nom": "Grok et SpaceXAI (actus)",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Grok+OR+SpaceXAI&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "nom": "Surveillance et IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+mass+surveillance+OR+%22facial+recognition%22&hl=en-US&gl=US&ceid=US:en-US"
-  },
-  {
-   "nom": "Anthropic et gouvernement",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Anthropic+Pentagon+OR+Anthropic+court+OR+Anthropic+government&hl=en-US&gl=US&c"
-  },
-  {
-   "nom": "Sécurité des modèles",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI+safety%22+incident+OR+%22AI+model%22+shutdown+OR+%22rogue+AI%22&hl=en-US"
-  },
-  {
-   "nom": "Contrôles à l'export IA",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+%22export+controls%22&hl=en-US&gl=US&ceid=US:en-US"
-  },
-  {
-   "nom": "Désinformation et deepfakes",
-   "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=deepfake+election+OR+%22AI+influence+operation%22&hl=en-US&gl=US&ceid=US:en"
   }
  ],
- "total": 1882,
- "analyses": 1185,
+ "total": 1862,
+ "analyses": 1188,
  "brief": {
-  "titre": "Entre régulation, tensions matérielles et nouvelles suites bureautiques",
-  "texte": "L'actualité de l'IA est marquée par des mouvements stratégiques majeurs et des prises de position inattendues. Microsoft demande paradoxalement l'interdiction des agents autonomes tout en soulignant l'importance critique de sécuriser SharePoint avant de déployer Copilot. Sur le plan matériel, les investissements s'accélèrent avec des négociations géantes entre Oracle et Broadcom pour les puces OpenAI. Pendant ce temps, Anthropic muscle son offre en lançant une suite bureautique intégrée avec Claude, tandis que l'écosystème open source s'enrichit avec le lancement de Unsloth Creative Studio. Enfin, la course aux modèles se poursuit intensément avec plus de 70 sorties récentes malgré un climat d'incertitude.",
+  "titre": "Entre innovations open source, tensions sur les puces et sécurité",
+  "texte": "Le paysage de l'IA est marqué aujourd'hui par des performances bluffantes en open source, illustrées par le nouveau modèle Marlin-4B et les optimisations d'Unsloth pour Qwen4. Côté infrastructures, les investissements continuent de s'envoler avec des négociations colossales entre Oracle et Broadcom pour les puces OpenAI, tandis que la consommation énergétique des data centers de Meta pose question. Les tensions géopolitiques et concurrentielles s'intensifient aussi, entre l'enquête du FBI sur un vol de code chez Google DeepMind et la brève coupure d'accès à Anthropic pour SpaceX et Tesla suite à l'entraînement supposé de Grok. Enfin, les usages se démocratisent avec la possibilité de créer des applications iPhone directement depuis ChatGPT, tout en rappelant l'impératif de sécuriser les autorisations SharePoint avant de déployer Microsoft 365 Copilot.",
   "a_tester": [
-   "Auditer et sécuriser les autorisations SharePoint avant d'étendre l'usage de Microsoft 365 Copilot.",
-   "Tester la nouvelle suite bureautique intégrée d'Anthropic avec Claude pour vos flux documentaires.",
-   "Explorer les fonctionnalités de Unsloth Creative Studio pour optimiser vos entraînements de modèles."
+   "Tester la création d'applications iPhone directement depuis ChatGPT",
+   "Vérifier et sécuriser vos autorisations SharePoint avant de déployer Microsoft 365 Copilot",
+   "Explorer les performances du nouveau modèle open source Marlin-4B"
   ]
  },
  "top5": {
-  "maj": "2026-12-30T22:05:42.700720+00:00",
+  "maj": "2026-12-31T16:25:13.083622+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "38d406f0353fb2",
-    "pourquoi": "L'annonce d'un modèle à 2 000 milliards de paramètres par Nvidia pour 2027 redéfinit les standards de l'industrie en matière de puissance de calcul et d'infrastructure.",
-    "a_faire": "Surveiller l'évolution des infrastructures nécessaires pour anticiper l'impact sur vos futurs déploiements matériels."
+    "id": "4f247f60b4241d",
+    "pourquoi": "Cette fonctionnalité démocratise le prototypage d'applications mobiles en permettant de créer et prévisualiser des apps iPhone directement depuis ChatGPT, sans nécessiter de Mac.",
+    "a_faire": "Tester la création et la prévisualisation d'une application iPhone simple dans ChatGPT."
    },
    {
-    "id": "decc452f50336d",
-    "pourquoi": "La sortie de MiniCPM-o 5.5 offre une alternative open source performante et multimodale en temps réel (full-duplex audio/vidéo).",
-    "a_faire": "Tester ce nouveau modèle open source pour vos cas d'usage nécessitant une interaction vocale et visuelle fluide."
-   },
-   {
-    "id": "8a5d74d7b04fe4",
-    "pourquoi": "La prise de position de Microsoft contre les agents autonomes marque un tournant réglementaire et stratégique majeur sur la gouvernance de l'IA.",
-    "a_faire": "Lire la déclaration pour anticiper les futures restrictions de conformité sur l'autonomie des agents dans vos projets."
-   },
-   {
-    "id": "cbb9f8e25f6fdb",
-    "pourquoi": "Le vol de code source de Gemini DeepMind par le FBI met en lumière les risques critiques de cybersécurité ciblant les actifs propriétaires en IA.",
-    "a_faire": "Auditer la sécurité de vos propres pipelines de données et de vos intégrations d'IA sensibles."
+    "id": "ea73886baf065a",
+    "pourquoi": "Le modèle open source Marlin-4B offre des performances de pointe avec seulement 2,6 Go de poids, surpassant des modèles nettement plus grands.",
+    "a_faire": "Télécharger et tester les performances du modèle Marlin-4B sur votre propre matériel."
    },
    {
     "id": "cfad39926dc272",
-    "pourquoi": "Unsloth Creative Studio démocratise la génération multimodale (images, vidéos, audio) avec des intégrations de pointe.",
-    "a_faire": "Tester l'outil pour évaluer ses capacités de génération de contenus créatifs."
+    "pourquoi": "Unsloth lance Creative Studio, regroupant génération d'images, vidéos, audio et l'intégration de nouveaux modèles, facilitant les workflows multimodaux.",
+    "a_faire": "Explorer les fonctionnalités de Unsloth Creative Studio pour vos projets de génération multimédia."
+   },
+   {
+    "id": "decc452f50336d",
+    "pourquoi": "MiniCPM-o 5.5 s'impose comme un agent multimodal open source majeur gérant l'interaction full-duplex audio et vidéo en temps réel.",
+    "a_faire": "Surveiller les benchmarks et tester les capacités de cet agent multimodal open source."
+   },
+   {
+    "id": "38d406f0353fb2",
+    "pourquoi": "L'annonce par Nvidia d'un modèle de 2 000 milliards de paramètres pour fin 2027 marque l'entrée directe du fabricant de puces sur le marché des modèles frontières.",
+    "a_faire": "Suivre l'évolution de la feuille de route de Nvidia et la compatibilité avec leur future plateforme matérielle."
    }
   ]
  }

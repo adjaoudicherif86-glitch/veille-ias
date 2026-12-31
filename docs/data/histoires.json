@@ -1,1051 +1,165 @@
 {
- "maj": "2026-12-31T06:20:44.782281+00:00",
+ "maj": "2026-12-31T16:25:13.083439+00:00",
  "regles": 2,
  "histoires": [
   {
-   "id": "h_706c77ae76",
-   "titre": "Le projet de loi d'Anthropic sur la sécurité de l'IA",
-   "resume": "Anthropic accumule les controverses, allant des critiques sur sa gestion de la sécurité et ses outils de bureau aux accusations publiques de 'capture réglementaire' formulées par des anciens responsables. Ces polémiques s'accompagnent de débats éthiques internes et de l'émergence d'initiatives restrictives tierces.",
+   "id": "h_67e5d1cbff",
+   "titre": "MiniMax M3.1 Flash : annonce et publication des poids",
+   "resume": "L'écosystème Unsloth progresse avec le déploiement de plus de 350 améliorations dans Unsloth Creative Studio, offrant des démarrages de modèles accélérés et une nette optimisation pour Qwen4 en termes de vitesse et de contexte étendu.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-31T04:22:03+00:00",
+   "maj": "2026-12-31T14:18:44+00:00",
    "episodes": [
     {
-     "id": "4a721a6610aa2c",
-     "date": "2026-10-16T21:45:00+00:00",
-     "titre": "Anthropic propose discrètement son propre projet de loi sur la sécurité de l'IA",
-     "neuf": "Anthropic soumet discrètement son propre texte législatif sur la sécurité aux législateurs.",
-     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "id": "e9dbb9f1437361",
+     "date": "2026-10-19T10:05:08+00:00",
+     "titre": "Sortie de MiniMax M3.1 Flash avec poids prévus le 23 octobre",
+     "neuf": "Annonce de la sortie de MiniMax M3.1 Flash avec une publication des poids prévue pour le 23 octobre.",
+     "fil": "même modèle MiniMax M3.1 Flash",
+     "source": "r/LocalLLaMA",
+     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1x9suvs/minimaxm31flash_is_coming/",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "96564b8d90d1a2",
+     "date": "2026-10-19T18:09:15+00:00",
+     "titre": "MiniMax M3.1 Flash : 3 fois plus rapide et 70 % moins cher",
+     "neuf": "Le modèle MiniMax M3.1 Flash confirme ses gains de performance avec une exécution trois fois plus rapide et moins coûteuse.",
+     "fil": "Même modèle MiniMax M3.1 Flash",
      "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ydWVrbHdHeGNraEdTSHQ5eExwZ2lLRUU1U1BoVFJUTWNLenpWTXJOMHNnWnhaa0thQXlRbk1KdEliVVVGUEJXZWwtcWtUZE9Ielo2X05DaHJKSmJpd05rRl9vMWdQQUE4ZnVRRFBLQ3hlcm9FNG12bg?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "c9634539a3ae68",
-     "date": "2026-10-17T02:44:47+00:00",
-     "titre": "Anthropic pousserait un projet de loi limitant le pouvoir de l'État",
-     "neuf": "Des analyses juridiques révèlent que le texte d'Anthropic viserait aussi à restreindre les blocages gouvernementaux de modèles.",
-     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUpETGxDdXo5QzRMMEdKUko5cWxsQzJSeDhRUUVZYV94Q2RKc1FjV2JaT1hmTUxBanF2WGN5bGFObkdXVTExVV80WFVpY2NfenEzOWFOUnFGbDRkbHBPcjRvcmJkbk5TYVRTV1U5NXNZajRlYVE5TTRKak1zYXNQNjlIUzNmVEw3?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VUnVhRFpRZlQyLXJoRnAyUkpYM3BTU1QzZDVQd0h0eW5JWUtEYm5tZFJSYUt3YzFDZm5qX0V2UGg3bl95MXl3YnM2SHhfbHhDb0hFZ04tVlZIS190U01uZlZHazNVQjQ?oc=5",
      "nb_sources": 1,
      "primaire": false
     },
     {
-     "id": "a07459ee24b06f",
-     "date": "2026-10-18T11:25:00+00:00",
-     "titre": "Le projet de loi sur la sécurité de l'IA d'Anthropic",
-     "neuf": "Précisions sur le périmètre du texte d'Anthropic, qui ne s'appliquerait qu'en présence de dommages massifs.",
-     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZzBaVmx3ZGk3YlBaUW1pR0FwLVdwWFlwaVlUeVFVdHY4dVhqRExLeV91blg0ZmNyRERfMFpQNmY5NlZtaW8xUDVwbEVlVWFMLUNkUnFiRk9KMEtsNThBR2loVXRxWkZiekxNYllWaEZpTzZBNUMtNndZUnVvTzQzZFJWS2d4NTE2eldDUzR0R2RDNHhuZ3p0cW9ib2puME5nQ2xpR2RRQkRkMmxjTmw2NV9Jck1tZjVCUDZwYjlYb0NyMS1MbWV0cE00SzlBbzZWcFB6M1FnRkFveFQxV0o2QS11MWtzOEUtQkx2NG40S3RJM0lOMUNBZjkzelBLdk94QzA3LUl6cDlPMFF3ZUM2MDYzSDRtQVlWR0pEeTVoY0JDdEN0WUxiUDl1eFpGTDBObUtZRHVlb0pyYzdMOFdTVUIxTXRQNnV5eGFlMWJIbEJhQWpKUDZEX1psZWxNakkzdWp2ekE3V3VFNWNXT21oYnA4c0w5bHZCTHNVUGNkLXRJU3pwMlV6V1p2aw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "764ec59d5ad90e",
-     "date": "2026-10-18T23:10:26+00:00",
-     "titre": "Controverse autour d'une mesure de sécurité à un milliard de dollars d'Anthropic",
-     "neuf": "Des résistances et critiques émergent autour des initiatives et seuils de sécurité d'Anthropic.",
-     "fil": "même projet de loi / mesures de sécurité d'Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93SF8yZ0JVZjB5UWlKSklpRTRrVU5TaWlqTC1Mb2duVWlMQVVtRTJuZ1V2cnlsek5mTUxtVHdJQTR3RmZpRzViQTBkUTRyallVY3YzRjdqYlE4S2NCNnk3Z2JUcFhnM0xaOVdMNEpUMHppeFQ5?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "caf615d2c5f937",
-     "date": "2026-10-19T02:46:30+00:00",
-     "titre": "Le PDG d'Anthropic appelle à une réglementation renforcée de l'IA",
-     "neuf": "Le PDG d'Anthropic plaide publiquement sur ABC News pour une réglementation renforcée.",
-     "fil": "même initiative réglementaire d'Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bcf713c50f3a36",
-     "date": "2026-10-20T00:29:45+00:00",
-     "titre": "Fuite d'un projet de loi lié à Anthropic dans The Washington Post",
-     "neuf": "Un projet de loi lié à Anthropic fait l'objet d'une fuite médiatique rapportée par le Washington Post.",
-     "fil": "même projet de loi ou texte législatif concernant Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3ZSeFlQcXJNaWYwT0RBeGN4WVhTWjRma2FRdHhzSlFRNmFZRnNOYzBSbDd3eE95ZFNqTkx1OEV0dkFXTXJCWFZsSEV4NHlLTjE4eU5rVDdzN0pfMnNWcFNmWk5jb0xnWHFyRUFZc1lsUFVUa2x6LVFjb214Ul9zU0dvQkh5emJZRWozVVFqNXU5SWN4dzBuZWc5Rm9JYURtMEV2ZE5qTzhDQ1Jlemc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c21f3eee513ab7",
-     "date": "2026-10-21T09:00:00+00:00",
-     "titre": "Pourquoi le projet de loi d'Anthropic fixe un seuil de risque à un milliard de dollars",
-     "neuf": "Des détails émergent sur le projet de loi d'Anthropic, révélant qu'il fixe un seuil de risque spécifique fixé à un milliard de dollars.",
-     "fil": "même projet de loi sur la sécurité de l'IA rédigé par Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWhaN0lXMkdTcldqYTBoVktsbUx1QzI3emNYTmZ2Q2ZENEp0NFh2My1VeGZLbnlYbS1SMFNkak1FLXk1eGtaMUMtME9EOFpCV3N4TG45ZEUyNHRiVFNZcHFSTURZel9kSzNKRU8ySHBNZmtrcEg0VkNrdHhjUF8yWFVjMEFlYzhpcVE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f34bda1d353d9b",
-     "date": "2026-10-21T09:58:26+00:00",
-     "titre": "Un projet de loi d'Anthropic permettrait à un juge de bloquer le lancement d'un modèle d'IA",
-     "neuf": "Le projet de loi soutenu par Anthropic prévoirait spécifiquement la possibilité pour un juge d'interdire la sortie d'un modèle jugé risqué.",
-     "fil": "même projet de loi d'Anthropic sur la sécurité",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVSGJfdmJHZU05d0ZGQWFTbzhRZlFhMDV5S2xSNWV6OXo2VmZFRTRRcE0xLWd4RkVacXNiYWRvVkE3OVBqbEVqcXFkbnpScHl4ZVJuLVg1V3YtWmc?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "fae5020dcddb5e",
-     "date": "2026-10-27T23:27:13+00:00",
-     "titre": "Anthropic demande à Gavin Newsom un pouvoir judiciaire de blocage pour l'IA risquée",
-     "neuf": "Anthropic demande formellement au gouverneur californien Gavin Newsom d'accorder aux tribunaux le pouvoir de bloquer les IA risquées.",
-     "fil": "Même projet de loi et pouvoirs judiciaires de blocage pour l'IA d'Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2xTVFlZTlJXd0o3TldUMTlEbnF2VFhPOXdNaGprUFBYM1lUTnNSZ0ZvY0ZxbWJ0dlBLRFBGQkVWVUJYU1VIRDdpdHBxanNpYUxrQTFyYVBEeHYzYnFhc29Od2RNakpDTGtKOHBBZk1nRmZHTFpsMVdKNGtTYy1mbTJROFJ5cS1ZTF9GT1lLMmwwcEJSQXE2RkNjWQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0992131bdda5c4",
-     "date": "2026-10-28T03:58:26+00:00",
-     "titre": "Senate draft: AI duty of care and a model block power - OrcaRouter",
-     "neuf": "Un projet de loi sénatorial reprend le devoir de diligence et le pouvoir de blocage des modèles.",
-     "fil": "même projet de loi sur la sécurité et le pouvoir de blocage",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vN1o2MDlwOHp2RWRGRHdlVU9UMm0xZ2F6X1RFa2dGb0NVMENZSGRVRUhFV2hueE1JNm9nWVQ5Nnp0MFRfTmtpenZzM0dha0l2RmVKeUl5NFlrVHhxNWRZMmh0cGtHVEVCQlEzcEd5bw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2462ecdf444b53",
-     "date": "2026-11-18T18:41:35+00:00",
-     "titre": "Le gouverneur de Californie Gavin Newsom souhaite un pouvoir d'arrêt d'urgence pour l'IA",
-     "neuf": "Le gouverneur Gavin Newsom formalise sa proposition d'interrupteur d'urgence et de signalement obligatoire des incidents en 48 heures.",
-     "fil": "même projet de loi et propositions du gouverneur de Californie sur l'interrupteur d'urgence",
-     "source": "Sécurité des modèles",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0t3eG1jMWl0Nm84MVNHb0I2b0pyTlBmblJ3Y3cyeXBHTkt0WDgta0lLTEUwN015cFBoTEZxY212Z0pKTzFUOFp3aWU1TDJtdmVkVWotdnBiSnN3VDFtTFVnNU1sZ040WGw3M210S0NXaWVwRUZkZ19YM0xHQmVfYWV5WmNGczE0OWRIbEhacGM?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "4c17912b4b658a",
-     "date": "2026-12-17T11:00:00+00:00",
-     "titre": "Le programme réglementaire d'Anthropic menace-t-il la concurrence et la liberté d'expression ?",
-     "neuf": "Un article analyse l'impact négatif potentiel du programme réglementaire d'Anthropic sur la concurrence et la liberté d'expression.",
-     "fil": "Même débat sur l'agenda et le programme réglementaire d'Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "258956c81345f7",
-     "date": "2026-12-27T18:48:38+00:00",
-     "titre": "Débat éthique chez Anthropic : les limites de l'IA selon un employé",
-     "neuf": "Une déclaration publique d'un employé relance le débat sur l'éthique et les limites de l'IA au sein de l'entreprise.",
-     "fil": "Débats éthiques internes et controverses chez Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblFmLTRyd3RpbUlYb1AycjNFV0V4TV9paGVLVmk0S01fcGtOeFo0d3pjemE1dXREZDhsSTBvT1NCOEprLUZ6VFZaY2RRek9RYkdXRkxlUkduVDRUN3FzYVZtbWNiVDEtTXJsc0VKUlBuN0tvN3ljcVJZaDRmWHlkcXpwaEZpNzZ3REFiaWROZm5LX2hFa20tbmF1d1BYZUpuaTBGTjFLVnA4OXN1cXpka0x1Zw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "5046e879267453",
-     "date": "2026-12-29T02:47:00+00:00",
-     "titre": "Anthropic détaille la collecte de données lors d'un test controversé",
-     "neuf": "Anthropic publie des précisions chiffrées sur le volume de données d'appareils collectées lors de son test récent.",
-     "fil": "précisions sur la collecte de données lors d'un test d'Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTENIOVVCTWc0Qmg5ZUV1eURFMGhJc09MX0o5aW95bU1NdVJmZ3FYbFhpaGlpSWFVR0VVNVF5OWFiLUhWcHhVVkNheTlILW9saGY2YnRzV3JTeDJkX3RNRkx1amlBWk5TbW8wTlg4dE9ETW5FNlhfdFI4S1lKVEV2MTN1Y3BiRDRZRnBhNlBkbFg1UmhQZmQ2cnUyMVdlWXY3Y3piS1dOdlNpb2JH?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6c384f7d82f8b7",
-     "date": "2026-12-29T17:37:29+00:00",
-     "titre": "Anthropic supprime une fonction de fingerprinting après des critiques",
-     "neuf": "Anthropic retire une fonction de 'fingerprinting' chiffré suite aux protestations des utilisateurs.",
-     "fil": "Suppression d'une fonction de traçage/fingerprinting après des critiques sur la vie privée",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXdPTUxFdG5sRHNnX0czNm9xRjBXendYWlJrc0YySjJNNkstMnRoWWRCZ0ZnUkdMWFZiWTJ3eDYxOS1jWUVQWW43YzJRaVNuODBfM3R6MWp1NktzVkVQVW1NS0g4bE80MDFKODc4bHM3V0tscVk5ZXAtS1NobnMtdDJEVlR1MkVOWkFrV05ob2ZPRWc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "ef66efe2cc6d52",
-     "date": "2026-12-29T20:46:58+00:00",
-     "titre": "La confiance des utilisateurs envers l'assistant Claude d'Anthropic s'érode",
-     "neuf": "La dégradation de la confiance des utilisateurs envers l'assistant Claude est relayée par les communautés tech.",
-     "fil": "Érosion de la confiance des utilisateurs envers Claude suite aux controverses sur les données",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2474ccf9c10305",
-     "date": "2026-12-29T22:48:00+00:00",
-     "titre": "Anthropic’s New Data Policy for Opus Model Sparks Backlash - The Information",
-     "neuf": "Une nouvelle politique de gestion des données pour le modèle Opus suscite de vives critiques et réactions négatives.",
-     "fil": "Nouvelle politique de données d'Anthropic pour son modèle Opus",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "09b2f33b2bd28b",
-     "date": "2026-12-30T02:36:55+00:00",
-     "titre": "Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios",
-     "neuf": "Des utilisateurs annulent massivement leur abonnement à Claude pour protester contre un outil de suivi caché.",
-     "fil": "Colère des utilisateurs face aux outils de suivi cachés d'Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "05de27b2f0e60a",
-     "date": "2026-12-30T03:26:00+00:00",
-     "titre": "Controverse sur la confidentialité de Claude Desktop et impact sur Anthropic",
-     "neuf": "La gestion des données personnelles par Claude Desktop est critiquée, mettant à l'épreuve l'image de sécurité d'Anthropic.",
-     "fil": "Controverse sur la confidentialité de Claude Desktop",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "cdb2efc28f944a",
-     "date": "2026-12-30T05:08:38+00:00",
-     "titre": "Critiques sur les pratiques de suivi d'Anthropic par Patrick Moorhead",
-     "neuf": "L'analyste Patrick Moorhead critique publiquement les pratiques de suivi de l'assistant Claude d'Anthropic.",
-     "fil": "Critiques des pratiques de suivi de Claude par Patrick Moorhead",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "513e75eb2b4dc8",
-     "date": "2026-12-30T11:21:33+00:00",
-     "titre": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 - The Decoder",
-     "neuf": "Anthropic limite l'option Zero Data Retention pour les entreprises utilisant Claude Opus 5.6.",
-     "fil": "Restrictions sur la conservation des données pour Claude Opus 5.6",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHpJRE9Qck1rdHdZcXB1N3NmSV9Mam1nWXRiMkgxRUN1cFB2NDB0Ql9CUzZhbjZ0QkpsZDROcVU2Tm1wVkF2RHNHMjlPNzA0dFNMZ014cFhCYkNOOHM5RE4xOW41ZUNZUnFGdFVGWDdYWDJpSkk3T3NITVloejNyMkRZWGQydi11elpaTHg1Z3lpaEhaLUhuSUhKdnRWMEk?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "623d8b8ad1a60a",
-     "date": "2026-12-30T16:47:15+00:00",
-     "titre": "La licence 'No Claude' atteint 25 000 étoiles sur GitHub",
-     "neuf": "La licence restrictive anti-Claude gagne en popularité sur GitHub avant d'ajuster ses termes.",
-     "fil": "Mesures restrictives et licence anti-Claude",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ydjQ0TXRMd1B0MjB2NkZmRUs2ZEsyekc4bmF5VjFwYlQ1SzFoUFhVVUd5T0tfYkFVMVRSalFVVVFkMTE3Q3lhQmM3Z3gzME1KUXFWMWx4M3pKbjQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "0202f72958779e",
-     "date": "2026-12-30T19:13:52+00:00",
-     "titre": "Claude 5.6 bloque désormais les recherches généalogiques",
-     "neuf": "Les filtres de sécurité de Claude bloquent désormais les recherches portant sur la généalogie et la lignée familiale.",
-     "fil": "Nouvelles restrictions et filtres de sécurité intégrés aux modèles Claude d'Anthropic.",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://imgur.com/a/3YQon9a",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "390e8a7e6904dd",
-     "date": "2026-12-31T04:22:03+00:00",
-     "titre": "Demandez et récupérez vos données Claude",
-     "neuf": "Un service tiers émerge pour faciliter l'exportation et la récupération des données personnelles des utilisateurs de Claude.",
-     "fil": "Outils tiers et gestion des données Claude",
-     "source": "Hacker News (IA, 100+ pts)",
-     "lien": "https://declauding.org/",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-29",
-    "n": 12
-   }
-  },
-  {
-   "id": "h_27b5489481",
-   "titre": "Rupture entre le gouvernement américain et Anthropic",
-   "resume": "Des tensions majeures ont éclaté entre SpaceX et Anthropic après des accusations reprochant à xAI d'avoir utilisé secrètement les modèles d'Anthropic pour entraîner Grok. Cette crise a provoqué une coupure d'accès, une enquête du New York Times et des répercussions immédiates avant une résolution annoncée par Elon Musk.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-31T00:05:00+00:00",
-   "episodes": [
-    {
-     "id": "a5d5379bc0d458",
-     "date": "2026-10-05T07:00:00+00:00",
-     "titre": "Le Pentagone cesse d'utiliser les outils d'Anthropic après une mise sur liste noire",
-     "neuf": "Le Pentagone cesse officiellement d'utiliser les outils d'Anthropic après sa mise sur liste noire.",
-     "fil": "même rupture des relations entre le Pentagone et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ILU5UbWc0NDdJSEowdm9PaE14Nkl1MjlpSEJ4djdRQUlhVWNocFAyMXpxN0pXOUZNQk1YQ3JiZnd5MVpGckNkLU5NU1FXTjZzS2EyWDU0RnB3N1U?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6369451ad30efe",
-     "date": "2026-10-14T00:50:00+00:00",
-     "titre": "Anthropic demande un réexamen de son classement comme risque de sécurité par le Pentagone",
-     "neuf": "Anthropic demande un réexamen judiciaire de sa désignation comme risque de sécurité nationale par le Pentagone.",
-     "fil": "même conflit juridique entre Anthropic et le Pentagone",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlUyMjJEVkZpNDJXTXQtc09tN1BTTFl5T2JoUjBpa29Ud0dCQUk5am9ndUxQbElNdjBSTHJMNExaaDRCa2hkdThOOE9aTGVpNmt3WEJmbU93dEIwSmlSMlNXRVBvME1rcDNKZ3lGYWpJY1VOVFVYeEItdXNDeFlMQzIyTGIzUG9ITmFtVUNBcnZhVVdMX0pfVS1wVEZfU3lqZ0ZrNHJZQ1RESVRfSHN6QjYyNkh2dVJ5elhwRkp3?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "77a430eb2248cd",
-     "date": "2026-10-17T19:57:28+00:00",
-     "titre": "Donald Trump ordonne au gouvernement américain de rompre avec Anthropic",
-     "neuf": "Donald Trump ordonne de rompre les liens entre l'État et Anthropic, qualifié de risque pour la chaîne d'approvisionnement.",
-     "fil": "Rupture entre le gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazMyTEtZY2RWSjJJaC05T0Y2NDE4bG9NeF9od29uVmtubVYxQnVNOGFuY0hrNjM1bW0xRFVGUkJHbEJNSjJWVGc0YzA0TFZKcl9fRlM0YnVjcU55aXhDcTk1Nl9PYkhXWWZYUnVpMUx5XzNIVTBwR0VPUkxfMnltUEExbGE0alRYZXQtUzhJWDZrTTFqbm1EMW5LbTd1UGx0Z1JCejgxVU1BOWs30gGyAUFVX3lxTE45MVA4TGJmSW1LU1BrdW5MOFhVb1UwU0FDdTZwcnhiNUN5NlhHaW4wTjc5ZDFya2NRUEE0TjEtU21INHhORE5LRUxoeEhNYmo5YXBVcEtjWm1JOGdUaFVYMHV4RndneXVIZ2EwWEN0QjVzOHBRVFVJODR3MzJGSVlPM0RfZTJQWENuaGZHck1zMmZUd0tsOFc0bUpRRmdjUzFTYUFtZHJGUmoxel9oV2t2MXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9f283278fce48b",
-     "date": "2026-10-20T07:12:24+00:00",
-     "titre": "Ultimatum du Pentagone adressé à Anthropic concernant sa technologie d'IA",
-     "neuf": "Le Pentagone aurait adressé un ultimatum à Anthropic dans le cadre des tensions géopolitiques et sécuritaires en cours.",
-     "fil": "même conflit entre le gouvernement américain / Pentagone et Anthropic",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmk1c3RRZUVnenpEV3lQRUtudTdTV05mVXo4MWxRVW91UkJCVTB0dmo1dDRfQy13Z2hRSkJ5UXN4NlRscjhaTk5uOEhLcElBckVjd0F4Z0hkUHFYejYwWi1tUjM0Vm9DeE9JdjYxWldSbGVOWjhzcEFTNzMxUDNKNG1ic2VhM2ZDVDVsZE15M0JzNzByUTUzZU1yMEppbWvSAaQBQVVfeXFMUFp0N0lQZWF3MHlhZUlzQXl0Wnp1VWxkMnlHZnh1dUM2RENlSll1QU5MVE9keFNUbzJoczlLT1Z3Z09tdHRyT044MVNwTF90YlNXYkNlVGFsWHdNMmdjSkMxOVNpQ3ZZSTBIWU5KUk5YOXBmcElYdmVHWUhqQXlSX0RWaWdrUV82NmRDN1pYU19GckhjOERTb1FHWkJJalk3ODRDM08?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d417c130eeded4",
-     "date": "2026-10-20T23:12:13+00:00",
-     "titre": "Le département américain de la Santé s'apprête à attribuer un contrat direct à Anthropic",
-     "neuf": "Malgré les tensions, le département de la Santé s'apprête à attribuer un contrat direct à Anthropic avant une compétition plus large.",
-     "fil": "même relation gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUW41dkF1aFFTbHotcmJualhBVnlNWmhfY2oxMnpVNFYwTFlXa2MtWmp5N3BydWVDb2owRmliTVpSU3hiYVhVdF96TWtZSm1KQkUtWnlhRUVPWnhmWUlUSlpKYUtsUy1TZ3JHYXF3czc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d76be378318ff3",
-     "date": "2026-10-21T22:28:48+00:00",
-     "titre": "D'anciens responsables américains demandent au tribunal de réexaminer le litige entre Anthropic et le Pentagone",
-     "neuf": "D'anciens responsables demandent à la cour d'appel fédérale de réexaminer le dossier.",
-     "fil": "le litige entre Anthropic et le Pentagone",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazV1Y2dCb0s2SlJQSnh2TUdlcE1NQ01hSXVqWTVuSVNxc2lSY1c0eW1fSmZpYXM0MjNZWEFFZUUtYW4tSUNSLU8xOGxNbUNwcnVZOXl5bWc1VjlHeFFOX05aLVdZQTBwSGR6MjZSdU4zUVEzWU45YmhKQ3FOclNNRGt1VUpCc2s0?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "8b92c82988b602",
-     "date": "2026-10-26T16:30:52+00:00",
-     "titre": "Appel du DOJ pour lever l'interdiction d'utilisation d'Anthropic",
-     "neuf": "Le Département de la justice fait appel pour contester l'interdiction d'utilisation d'Anthropic par les agences fédérales.",
-     "fil": "Même litige entre le gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkNjb2FLcGRnbnJTd0l6VjNEbmQ3c2Fyd0pwR0xSUTRSQnJ6b3kzckJqSDBtdXNNUlhPWlVhMFFVbjVBMW9CWjlhbVBnekxiY3M4NW9DaGZ5VDdCWk9aWWQxSGg5Q2E1QjV0WFhKZVBOUDFlQ092R25nUFh2UnlRYVdjb2UyTndZVzNOLXk5cURWeWE3MnJxckVwc0dSNjRoR1FKMV8xRzRSdkdkS0ctZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e4f2c5fb50a524",
-     "date": "2026-10-28T02:14:04+00:00",
-     "titre": "Anthropic élargit son contrat gouvernemental américain malgré un différend avec le Pentagone",
-     "neuf": "Anthropic étend son contrat gouvernemental avec une réduction de 40 % malgré le différend avec le Pentagone.",
-     "fil": "même relation tendue entre le gouvernement américain et Anthropic",
-     "source": "Anthropic et gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2ZVOHlybkQ3YkRVTGtfTEVMTVB2YVRyTWUzeXZfd2lGbE1TZ0EtMzZndnVUclhoT0NGMHJXNndSWWJtUkprdHdjV3N5Wi1UYzFnUnJvWnN3aGpPYXcxYko1a1p4VkUwMlFfakRaR1ZPSFY1Q2hQYVNaX0JSd0h1cEVDTktNd3QwX2V2cnp3NHdybnVTaXA5XzNWUWMzaFJuUlY5Z3pITUZRMzlCQnJyWEs0VGJqc3V4U3V0TGx0ZWNVM2pF0gHKAUFVX3lxTE5WMVk0THVNdk85OUt3WVJnaUpqRERZS1JpY2JUdC1UcjRwdXVwQ3MzZllOeGI5XzdLMDVXSnh5ak1XQzBvQjJheUh0MXdRdUZYb0NUcjhONDFBdDBfUmI4dHBOeXp6a2paaDZ0OHFpdDBJQWNMN3RyNkhlSGFRdHZnVHRINDBYM19JTVdTVU9vMWxyeXJzMDNTOXFvbDRmamdhbGk2aXgxUHk2SWstclV1TGtVRmZqS3RlZDVocVU2TEtJVUxYU1VzVEE?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "ba1f2b6dece7d9",
-     "date": "2026-12-31T00:05:00+00:00",
-     "titre": "Résolution du différend entre SpaceX et Anthropic selon Elon Musk",
-     "neuf": "Elon Musk annonce la résolution de la crise et du différend opposant SpaceX à Anthropic.",
-     "fil": "Résolution du différend entre SpaceX et Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3gtN1hIQXlRVkx2WnZEa0U2RnNJNVpSQ1ROVzN3ZnhuQk5VUnFLbnpvb3poT0s0OXl4cnR4S3l3MVRhdVdITk9JVVIxQlpvblRDSUZjQWVkbVZnSEJFUlFlVVNXOXB1U3NNZDRMNWVGNG12Q1Q4akJVeXpBNlJITC1wZFdNd0JCMFN0UHZVM0lFd2ItTmx6U09OONIBoAFBVV95cUxOZ2ZpR0JhTVJVa3lDTGI1Yk5NU0p3S1M4V0FoRGFOZlc4XzB0eWNINDdmRk1lcGlWblJNdUFsRFVTOG1iT09zcWVqQWxCVXEyajBwRTJoc24yX1dUVXNJRUdBZHl6MXlkNkFuREZvcnpkWmxlM2k1dGxDVTM4UzcxR2d2OGx1dWxFUTdrUHA2WjZibDVMWmNUeDBkNUMyY1c2?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "anthropic",
-    "usgov",
-    "openai",
-    "google",
-    "spacexai"
-   ],
-   "audit": {
-    "le": "2026-12-31",
-    "n": 8
-   }
-  },
-  {
-   "id": "h_cdfce65b0d",
-   "titre": "Loi américaine sur le contrôle des exportations de puces IA",
-   "resume": "La législation américaine sur le contrôle des exportations de puces d'IA est renforcée par l'adoption de l'Export Controls Modernization Act au Congrès et transmise à l'exécutif. Ces mesures actent l'interdiction de ces ventes et poussent des acteurs à s'adapter face aux sanctions.",
-   "creee": "2026-12-25T21:19:12.323765+00:00",
-   "maj": "2026-12-30T21:40:00+00:00",
-   "episodes": [
-    {
-     "id": "47070425ba005f",
-     "date": "2026-12-09T00:12:00+00:00",
-     "titre": "De nouvelles restrictions américaines sur les puces Nvidia en route vers le Congrès",
-     "neuf": "Le Congrès américain s'apprête à voter de nouvelles restrictions ciblant les puces Nvidia et le matériel d'ASML.",
-     "fil": "préparation des nouvelles restrictions à l'exportation de puces au Congrès",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "96f3c576972e67",
-     "date": "2026-12-20T16:22:20+00:00",
-     "titre": "Le Sénat américain adopte de nouveaux contrôles sur l'exportation de puces IA",
-     "neuf": "Le Sénat américain adopte à l'unanimité des projets de loi durcissant le contrôle des exportations de puces IA.",
-     "fil": "adoption des projets de loi de contrôle des exportations de puces IA par le Sénat",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "08eec2af02bfad",
-     "date": "2026-12-20T19:53:00+00:00",
-     "titre": "Le Congrès américain veut durcir les contrôles à l'exportation après des enquêtes sur Nvidia",
-     "neuf": "La Chambre des représentants adopte les lois de contrôle des exportations d'IA et les transmet au président Donald Trump suite au scandale Nvidia.",
-     "fil": "adoption par la Chambre et transmission à Donald Trump",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bd9a1a0ff129c8",
-     "date": "2026-12-21T13:02:00+00:00",
-     "titre": "Le Congrès américain durcit les contrôles sur l'exportation des puces IA après un scandale Nvidia",
-     "neuf": "Le Congrès américain approuve de nouvelles restrictions suite à un scandale lié à Nvidia.",
-     "fil": "Le Congrès américain durcit les contrôles à l'exportation des puces IA.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvSDZpVWNmRUhCUG1ka0duV0dnZFV2VmZSdGhkbmtuVkppcWF3ZXR6SjNMaHpsV0FZVGtDVFdiTEp1V2QyaVZ2ZFA3TmVVaUtVazlVZWR3Ymh5cEt4eGxoeXFfcGN5RC1velYxdlN1MndrUQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "c4368bc84e24bc",
-     "date": "2026-12-21T22:58:00+00:00",
-     "titre": "La Chambre américaine adopte un projet de loi durcissant les contrôles à l'exportation d'IA",
-     "neuf": "La Chambre des représentants américaine a voté un projet de loi visant à renforcer les contrôles sur l'exportation des technologies d'IA.",
-     "fil": "projet de loi sur le contrôle des exportations d'IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "9de92ff4087411",
-     "date": "2026-12-22T22:15:00+00:00",
-     "titre": "Incertitude autour de la signature par Trump du projet de loi sur le contrôle des puces IA",
-     "neuf": "Des incertitudes subsistent quant à la promulgation par Donald Trump du projet de loi sur le contrôle des puces.",
-     "fil": "projet de loi sur le contrôle des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ea43c511ded2b3",
-     "date": "2026-12-23T05:27:41+00:00",
-     "titre": "Risque de veto de Donald Trump sur une loi de contrôle des puces IA",
-     "neuf": "Donald Trump menace d'opposer son veto au projet de loi de contrôle des puces.",
-     "fil": "Le projet de loi sur le contrôle des exportations de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWHp0LUVTaVkyemhlM3VCV1FlYlV2c1VuYTRRc1dUMTRsaUNyM3FqNnhYRjBlYkxiM3pHeVhhRkJwX2hqbm81UkRlaU9NclJDbnJpY2JWeThKM3U5REJ6dVRtdlJOVmExcmw4Vkl2OFdncXJJSEpFb2d2UVNILUk2SE1DWXVDSzhZS1p6N0lxZURCZU1KQzVuWkxGMk92M2N2RkszZ1lKemFCM0hrdGwyU2g4MXBlNlRjdVRZV3RTUnA3cy1vZGR3Z0hERGZQZ0hWWUZnSWNsRDY?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "ef67c774c0176c",
-     "date": "2026-12-23T10:28:57+00:00",
-     "titre": "L'UE s'oppose aux nouveaux contrôles américains sur l'exportation des puces IA",
-     "neuf": "L'Union européenne s'oppose officiellement aux nouvelles mesures de contrôle américaines.",
-     "fil": "contrôles américains sur l'exportation des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "64bd9eb5b35331",
-     "date": "2026-12-23T22:03:28+00:00",
-     "titre": "Trump pourrait lever les restrictions sur l'exportation de puces IA vers la Chine",
-     "neuf": "Des rumeurs indiquent que Trump pourrait finalement opposer son veto aux restrictions d'exportation vers la Chine.",
-     "fil": "contrôles à l'exportation de puces IA vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2c5173add5737b",
-     "date": "2026-12-24T11:40:07+00:00",
-     "titre": "Adoption de la loi sur la modernisation des contrôles à l'exportation par le Congrès américain",
-     "neuf": "Le Congrès américain adopte l'Export Controls Modernization Act sur les puces et semi-conducteurs.",
-     "fil": "loi sur la modernisation des contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "04c28daf9ea7c0",
-     "date": "2026-12-24T17:38:00+00:00",
-     "titre": "Trump signera un vaste projet de loi sur les contrôles à l'exportation",
-     "neuf": "NBC News confirme que Donald Trump va signer le vaste projet de loi sur les contrôles à l'exportation.",
-     "fil": "projet de loi sur les contrôles à l'exportation",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "f1312c4eff30ba",
-     "date": "2026-12-24T17:45:35+00:00",
-     "titre": "Restrictions sur l'exportation de puces IA face au choix de Donald Trump",
-     "neuf": "Le président Donald Trump doit trancher sur de nouvelles restrictions d'exportation de puces suite à un scandale impliquant Nvidia.",
-     "fil": "Décision de Donald Trump sur les nouvelles restrictions d'exportation de puces IA face aux scandales",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "09cad9710d22fc",
-     "date": "2026-12-24T18:23:41+00:00",
-     "titre": "Restrictions sur les puces IA : Donald Trump promet une loi",
-     "neuf": "Donald Trump confirme publiquement qu'il signera la loi restreignant l'accès de la Chine aux puces IA.",
-     "fil": "loi de restriction des puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "3f3868e347fb4a",
-     "date": "2026-12-25T17:18:26+00:00",
-     "titre": "La Chine promet des représailles face au projet de loi américain sur les puces IA",
-     "neuf": "La Chine officialise ses promesses de représailles face au texte du gouvernement Trump.",
-     "fil": "Même projet de loi américain sur le contrôle des exportations de puces et réponses chinoises",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa182RDhkaUtpN1BRN2VxOXZnNk54MDJPcnR4eXd4cnZsWnVOU19ibHM5Y2otNEJ2bHNTc0VEend0ejJfVWd6REpoeGptWDFPdXdRREsyN2wtRXVuM1RYb0JJWk55Z0JYc1ZqODFnTld6QUtsQTAxMGhwSzNtZkZCbDNFYkVCeTZSZFZNQzh5RnFrLURQNklSclJZMTBTN2d4QS1v?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "714b0806bb813c",
-     "date": "2026-12-25T20:18:50+00:00",
-     "titre": "Impact des contrôles américains sur les puces IA face à la Chine",
-     "neuf": "Analyse de l'impact des contrôles américains sur le ralentissement de la Chine dans la course à l'IA.",
-     "fil": "Les restrictions américaines sur l'exportation de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "901fb8edc62dda",
-     "date": "2026-12-26T18:40:00+00:00",
-     "titre": "Restrictions américaines sur l'accès de la Chine aux puces IA et pressions du Pentagone",
-     "neuf": "L'administration américaine sous Trump formalise ses projets pour limiter l'accès de la Chine aux puces pour l'intelligence artificielle.",
-     "fil": "Nouvelles restrictions de l'administration américaine sur l'accès de la Chine aux puces IA",
-     "source": "IA militaire",
-     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fbF9oSXFfdnpPbWNuaG5FTUEzT2JWRGM4UEtGRDhUXzdIUHo5TFAzc3pvaW4xYmdvWE1Ydl9CWUttZ2dadDJ1d25RNUFpRll5dngxU09CYjFfNHdlbmEw0gFcQVVfeXFMTzVIRWNuNjV5UHdDNVRTajBJVWNDVzdsYXA2ZmlyV1J6TzhWWTBqcGgtUTB0R3RtQVJtZUMzdjVBYUxiamJSbC1lcGp1Qzk1S1dFQUNzUENUNUVLWHM?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "84a2047b9cf7b2",
-     "date": "2026-12-27T08:50:00+00:00",
-     "titre": "Nouvelles règles chinoises sur les terres rares et durcissement des contrôles américains sur les puces IA",
-     "neuf": "La Chine introduit de nouvelles restrictions sur les terres rares en parallèle du durcissement américain.",
-     "fil": "Même conflit géopolitique sur les puces IA et les restrictions commerciales croisées",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZUF4WnNDakl3SmNrUThoQUcwNFJKWk5ndjZGb3BRMXNJU3A4VFRkaVVfZkp3UmpNWEE3VzVGZGJQM2FTaDNKX3FISkJsV0RSWUp2dDNPUlNPYVg0YXRDSURzWXpJbVRXT3Z2QW91bWFHdy1FMjNyUkNCQ0hlNk9NR3V6bzZrXzhEN2RYWkNBS1M1c05HOVhvcVZQWmFsc3luQW5yS2x2SFZFQlY3bVFsZzF4cFliRjlEYm5zeWpKMm5KeDBaOFJKbTFZa0sxUGk1OWI1TmdqSlFLU0hjTEd0WktPQUNFclcyQ1Jmd3VMVUdlbnFuWVg1cE44Mk1WRjl2TzZlMTJxbjN5NnVPUExnX3JJUHlSWFBrTDRJRGtUTWR3ZUxMWXpFNkdoSGZKUmczWFk00gG4AkFVX3lxTE84UDVyY2VMTjYzM013LWhHU29CcU1DbS1VNHVNT1JpNWhZRV9qaWh0VW5MR3lfSV9SVGVyUjI0V0VMaFpWWkd2cVc5eF96RUctTjE0S1J2aElsazFSbk1rUXhXakg5Y3VnZmNxUGxweV9uczhpUkRuRWZvUC1JMmpDMFpueHpHTHhySFhJbUNTNG9XS19JU2M2R2tta0V0dG8xWTVYSTRTeFhrZkJoSHZmbV9oZWhtMlJUbDVaeUZJOHNTemFObnBCNDRJa1kzNFVuaThrUTJwMlEzc2x4NjhyVXlpU0tRZGVfczA2ZVI3U1JsU0FnNGpsaTVrcEMtZ3JlcDZNNUl1aFNnb1kxaERpcF90WkZNek8tUjNOYnRMSDlBYy1vS0M5Vk83OS1Rd1lYRmVMREdPeQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "5ab4428f7e21fb",
-     "date": "2026-12-27T21:39:00+00:00",
-     "titre": "Le projet de loi sur le contrôle des exportations de puces devient loi sans la signature de Trump",
-     "neuf": "Le gouvernement durcit les contrôles d'exportation de puces tandis que Trump refuse initialement de signer le texte connexe.",
-     "fil": "Resserrement des contrôles américains et refus de signature du projet de loi par Trump.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "510f9ca2fe6e23",
-     "date": "2026-12-27T22:02:00+00:00",
-     "titre": "Trump qualifie le projet de loi sur l'exportation de puces IA de « mauvais et dangereux »",
-     "neuf": "Donald Trump qualifie publiquement le projet de loi sur l'exportation de puces IA de « mauvais et dangereux ».",
-     "fil": "Évolution de la position politique et législative sur le contrôle des exportations de puces IA.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHJvbHdnSkVhemRWXzVvb1VNWlNMQWZYc0IwOEJ3REk1cUMzTkFzQXVnUlFYV2JIbjcxTWtsSXVUaVZSc19WbER6N1M0encyNGVRUXl3Qm9peFBxdm8wMmRodDZxTzJOMHBNd3ZCaEl6MnkzbkRnLTZFT0NlZV9hZV9iTXhIVkxabjNiVExiNXFybzRELXd1RDI1aXI?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "9c96e181c4914d",
-     "date": "2026-12-27T22:15:00+00:00",
-     "titre": "Trump avertit les Républicains contre un projet de loi sur les puces",
-     "neuf": "Donald Trump estime que de nouvelles restrictions sur les puces électroniques risquent de provoquer une attaque imminente de Taïwan.",
-     "fil": "Avertissements politiques autour du projet de loi sur le contrôle des puces IA.",
-     "source": "TechCrunch IA",
-     "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "15b7a4e9afcab7",
-     "date": "2026-12-28T15:13:10+00:00",
-     "titre": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-     "neuf": "Donald Trump confirme qu'il refuse de signer le projet de loi sur le contrôle des exportations mais le laisse devenir loi.",
-     "fil": "Loi américaine sur le contrôle des exportations d'IA vers la Chine",
-     "source": "The Verge IA",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "2832eb2c243427",
-     "date": "2026-12-28T15:21:01+00:00",
-     "titre": "Chip stocks fall as Trump lets AI chip export limits on China become law - Yahoo Finance",
-     "neuf": "Les actions des fabricants de puces chutent suite à l'entrée en vigueur de la loi sur les limites d'exportation vers la Chine.",
-     "fil": "Loi américaine sur le contrôle des exportations d'IA vers la Chine",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMndWX3pFMFNyVTFxd0lnc19ocGlZMmxLRmFIc3lScUQ0eGVFNXRtNThfUlpXemcxOWdCckJJVE5MSGIxRU5VcnkxSzdRbFltTUFPOXpaSmlaQ0k2ejJjTWxwOVpwRDZUMFRkdndaR1d3U3daal9pd3UwV1ZoOThkRUVYaV9lZVdaTnFZTG1TYVpDdmxsUzREMjdzVWY1a2ZyanV5MlYxWkxDS054dW5UTE5OVFhiYUFwbzk4MEdBSFEycFhleEkwbUZXeURMMDd0YXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "22702deb450af6",
-     "date": "2026-12-29T03:55:59+00:00",
-     "titre": "Le Congrès américain adopte un projet de loi sur le contrôle des exportations de puces IA",
-     "neuf": "Le Congrès américain adopte un projet de loi de contrôle des exportations de puces IA transmis à Donald Trump pour promulgation.",
-     "fil": "projet de loi sur le contrôle des exportations de puces IA",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZuYTdtQVFrMEF3blpsZzBqSzlNeHhuZXRGZjlFeWRscUtXZUxvQlhCbndCV2ZhdjZfVWxXeFc3VUZiUllGRWI3dnJMMXdjVlVDV1hUTGtja2lYdGFJY1cwbk95WENqeXBmZXdXWk1QazRGc1lhSEE2cUVJRUJVSERuUENvX0Y2ZDlEM1NFeldQb213d0E?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "bffa8495ce94dd",
-     "date": "2026-12-30T09:43:00+00:00",
-     "titre": "Une entreprise chinoise lance une puce d'IA avant de nouvelles sanctions américaines",
-     "neuf": "Un concurrent chinois de Nvidia présente une nouvelle puce d'entraînement juste avant l'entrée en vigueur de l'interdiction américaine.",
-     "fil": "Lancement de puces chinoises juste avant les restrictions américaines",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "79c80d86e7dde4",
-     "date": "2026-12-30T21:40:00+00:00",
-     "titre": "Interdiction des ventes de puces IA avancées à la Chine",
-     "neuf": "La nouvelle loi interdisant la vente de puces d'IA avancées à la Chine entre formellement en vigueur dès le 1er janvier.",
-     "fil": "Application et entrée en vigueur des lois sur le contrôle des exportations de puces IA vers la Chine.",
-     "source": "Contrôles à l'export IA",
-     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "nvidia",
-    "usgov",
-    "ue"
-   ],
-   "audit": {
-    "le": "2026-12-26",
-    "n": 11
-   }
-  },
-  {
-   "id": "h_7364c62ef1",
-   "titre": "Mises à jour du SDK OpenAI",
-   "resume": "Le SDK OpenAI progresse avec la version 3.77.0, qui intègre le modèle gpt-6.2-cyber, optimise la pagination et renforce les outils de gestion des agents et webhooks.",
-   "creee": "2026-11-17T23:30:11.822089+00:00",
-   "maj": "2026-12-30T20:52:45+00:00",
-   "episodes": [
-    {
-     "id": "3eb5940aa6de39",
-     "date": "2026-11-17T22:42:56+00:00",
-     "titre": "SDK OpenAI v3.54.0",
-     "neuf": "Publication de la version 3.54.0 du SDK OpenAI intégrant les événements de budget pour Managed Agents.",
-     "fil": "Notes de version du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.54.0",
+     "id": "52ff6254bd0323",
+     "date": "2026-10-26T14:47:35+00:00",
+     "titre": "Unsloth v0.1-beta : tâches planifiées et support de MiniMax-M3.1-Flash",
+     "neuf": "Unsloth intègre le support du modèle MiniMax M3.1 Flash en version GGUF.",
+     "fil": "Même modèle MiniMax M3.1 Flash",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.911-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "203a00f51b6711",
-     "date": "2026-11-18T05:21:54+00:00",
-     "titre": "Mise à jour du SDK OpenAI v3.55.0 avec support MCP",
-     "neuf": "Le SDK OpenAI est mis à jour en version v3.55.0 avec l'ajout de la configuration de serveurs Live MCP.",
-     "fil": "même SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
+     "id": "6a9fc2bc9168ec",
+     "date": "2026-10-26T15:04:30+00:00",
+     "titre": "Unsloth v0.1.911-beta : Tâches planifiées et gains de performance",
+     "neuf": "La mise à jour d'Unsloth apporte de nouvelles optimisations pour l'écosystème de modèles pris en charge.",
+     "fil": "Même modèle MiniMax M3.1 Flash",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.911-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "a856e30c624783",
-     "date": "2026-11-19T20:56:27+00:00",
-     "titre": "SDK OpenAI v3.56.0",
-     "neuf": "Publication du SDK OpenAI v3.56.0 intégrant gpt-live-1.1 parmi les choix de modèles Live.",
-     "fil": "Mise à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
+     "id": "4d58ad752849a8",
+     "date": "2026-11-04T18:21:49+00:00",
+     "titre": "Unsloth : nouvelles fonctionnalités, thèmes Glass et agent web intégré",
+     "neuf": "Unsloth met à jour sa plateforme avec des agents web et des performances améliorées.",
+     "fil": "Même plateforme Unsloth",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.915-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "d0d254836794d2",
-     "date": "2026-11-20T01:27:57+00:00",
-     "titre": "Mise à jour du SDK OpenAI avec le support de Live WebRTC",
-     "neuf": "La version 3.57.0 du SDK OpenAI intègre le support du mode Live WebRTC standby.",
-     "fil": "même SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
+     "id": "d20e8cf4c615be",
+     "date": "2026-11-06T15:20:21+00:00",
+     "titre": "Unsloth : correctifs de performance majeurs et optimisation multi-GPU",
+     "neuf": "La mise à jour apporte des gains de vitesse majeurs sur les longs chats, le chargement d'images/vidéos et le support multi-GPU.",
+     "fil": "Mise à jour des performances Unsloth",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.916-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "f72cfee8c62d97",
-     "date": "2026-11-23T19:00:21+00:00",
-     "titre": "SDK OpenAI v3.58.0",
-     "neuf": "Publication de la version v3.58.0 du SDK OpenAI avec la gestion des limites de dépenses des sessions d'agents.",
-     "fil": "Mise à jour du SDK OpenAI v3.58.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+     "id": "ee720d9996ca0d",
+     "date": "2026-11-11T16:03:03+00:00",
+     "titre": "Unsloth v3.1 : GGUFs dynamiques, support de Qwen3.8-27B et gains de performance",
+     "neuf": "Unsloth déploie la version v3.1 intégrant le modèle Qwen3.8-27B en GGUF dynamique et des optimisations de VRAM.",
+     "fil": "Déploiement de la version v3.1 d'Unsloth intégrant Qwen3.8-27B",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.917-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "6a649a7b920d38",
-     "date": "2026-11-24T19:18:59+00:00",
-     "titre": "Sortie du SDK OpenAI v3.59.0 avec support de modèles santé",
-     "neuf": "Le SDK OpenAI passe en version 3.59.0 en introduisant des identifiants pour des modèles de santé et des renforcements de sécurité.",
-     "fil": "mises à jour successives du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
+     "id": "0a99fcfe854d80",
+     "date": "2026-11-30T15:33:56+00:00",
+     "titre": "Unsloth déploie Memory et des optimisations de performance majeures",
+     "neuf": "Unsloth intègre des capacités de mémoire et des gains de performance majeurs pour l'ensemble des modalités.",
+     "fil": "Déploiement de fonctionnalités de mémoire et d'optimisations par Unsloth",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "677adf806e7711",
-     "date": "2026-11-26T07:09:55+00:00",
-     "titre": "Sortie du SDK OpenAI v3.60.0 avec alertes de dépenses",
-     "neuf": "Sortie de la version 3.60.0 du SDK OpenAI intégrant des alertes de dépenses et la compaction des réponses.",
-     "fil": "même version du SDK OpenAI avec l'arrivée de la mise à jour v3.60.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+     "id": "b6f98120135838",
+     "date": "2026-12-17T13:49:13+00:00",
+     "titre": "Unsloth met à jour son application avec 26 intégrations et des optimisations",
+     "neuf": "Unsloth intègre 26 applications connectées, améliore ses performances sur Qwen4 et ajoute des outils de personnalisation.",
+     "fil": "Mises à jour logicielles et intégrations d'Unsloth",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "09055831d39ae8",
-     "date": "2026-11-30T21:21:41+00:00",
-     "titre": "Sortie de la version 3.61.0 du SDK OpenAI",
-     "neuf": "Sortie du SDK OpenAI v3.61.0 qui déprécie Evals et les références de prompts tout en corrigeant des bugs.",
-     "fil": "nouvelle version du SDK OpenAI v3.61.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+     "id": "c93a88b13d6c67",
+     "date": "2026-12-19T11:16:05+00:00",
+     "titre": "Unsloth intègre Meta Muse Glimmer 1.5 et Mistral NemoChonk Nano",
+     "neuf": "Unsloth ajoute le support pour faire tourner localement Muse Glimmer 1.5 et NemoChonk Nano.",
+     "fil": "même application Unsloth",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "e2f557dbb8265c",
-     "date": "2026-12-01T22:57:00+00:00",
-     "titre": "SDK OpenAI v3.62.0",
-     "neuf": "Le SDK OpenAI passe à la version 3.62.0 en introduisant des alertes de santé et la récupération de notifications.",
-     "fil": "Mise à jour suivante du SDK OpenAI avec la version 3.62.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
-     "nb_sources": 2,
-     "primaire": true
-    },
-    {
-     "id": "e969c32fe92ecc",
-     "date": "2026-12-03T05:40:40+00:00",
-     "titre": "SDK OpenAI v3.63.0",
-     "neuf": "Sortie de la version v3.63.0 du SDK OpenAI introduisant des limites de dépenses mensuelles par clé de projet.",
-     "fil": "Même suite des versions du SDK OpenAI avec la sortie de la v3.63.0.",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+     "id": "6d3ae49c9e85dd",
+     "date": "2026-12-28T16:59:27+00:00",
+     "titre": "Sortie d'Unsloth Dynamic v3.5 avec gestion multimédia et Qwen4",
+     "neuf": "Unsloth v3.5 intègre des studios créatifs multimédias et les formats Qwen4.",
+     "fil": "Développement et mises à jour d'Unsloth",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
      "nb_sources": 1,
      "primaire": true
     },
     {
-     "id": "eaf2b11d7b24a7",
-     "date": "2026-12-05T04:19:10+00:00",
-     "titre": "Sortie du SDK OpenAI v3.65.0 avec suivi des coûts par fenêtre",
-     "neuf": "Sortie du SDK OpenAI v3.65.0 introduisant le suivi et le regroupement des coûts par fenêtre de complétion.",
-     "fil": "Même évolution du SDK OpenAI.",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "dcbacd390201f8",
-     "date": "2026-12-07T20:09:43+00:00",
-     "titre": "Sortie du SDK OpenAI v3.66.0 avec options de modération et suivi des sous-agents",
-     "neuf": "Sortie de la version v3.66.0 du SDK OpenAI intégrant le suivi des sous-agents et de nouvelles options de modération.",
-     "fil": "Mises à jour successives du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "10efd8d8dc7922",
-     "date": "2026-12-12T04:27:21+00:00",
-     "titre": "Mise à jour SDK OpenAI v3.68.0 : support des sessions d'agents",
-     "neuf": "Le SDK OpenAI passe à la version 3.68.0 avec l'introduction officielle du support de l'expiration des sessions d'agents.",
-     "fil": "Mises à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "01647c946a7561",
-     "date": "2026-12-14T22:08:00+00:00",
-     "titre": "Mise à jour du SDK OpenAI v3.69.1",
-     "neuf": "Sortie de la version 3.69.1 apportant des corrections de bugs mineurs et des améliorations internes.",
-     "fil": "Mise à jour v3.69.1 du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "d3844b1a2df36b",
-     "date": "2026-12-16T01:52:35+00:00",
-     "titre": "Sortie du SDK OpenAI v3.70.0 avec support du modèle gpt-6.3-astra-law",
-     "neuf": "Le SDK OpenAI passe à la version 3.70.0 en ajoutant le support du modèle gpt-6.3-astra-law et la gestion des budgets de session.",
-     "fil": "Sortie du SDK OpenAI v3.70.0",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "3c4a2caad9baf0",
-     "date": "2026-12-16T06:52:09+00:00",
-     "titre": "SDK OpenAI v3.71.0",
-     "neuf": "Le SDK OpenAI passe à la version 3.71.0 avec la gestion des webhooks d'organisation et des corrections de documentation.",
-     "fil": "Mises à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "77b8591c3e5ef6",
-     "date": "2026-12-16T22:29:46+00:00",
-     "titre": "SDK OpenAI v3.72.0",
-     "neuf": "Sortie du SDK OpenAI v3.72.0 avec l'exposition des statuts et commandes de sessions d'agents.",
-     "fil": "Mêmes mises à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "f5557264d614d0",
-     "date": "2026-12-18T03:37:56+00:00",
-     "titre": "Sortie du SDK OpenAI v3.73.0 : support audio et correctifs",
-     "neuf": "Sortie du SDK OpenAI v3.73.0 avec support audio dans l'API Responses.",
-     "fil": "Mêmes mises à jour du SDK OpenAI.",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "571869532e5e81",
-     "date": "2026-12-18T17:09:18+00:00",
-     "titre": "Mise à jour SDK OpenAI v3.74.0 : ajouts vocaux et vidéo en temps réel",
-     "neuf": "Le SDK OpenAI v3.74.0 intègre la voix en direct, la délégation audio et la vidéo WebRTC.",
-     "fil": "Sortie de la mise à jour v3.74.0 du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "5391167043a774",
-     "date": "2026-12-18T21:48:54+00:00",
-     "titre": "Mise à jour v3.74.1 du SDK OpenAI : optimisations de performance",
-     "neuf": "Publication de la version 3.74.1 du SDK OpenAI axée sur les optimisations de performance et la gestion de mémoire.",
-     "fil": "Mise à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "236310c5d99ab5",
-     "date": "2026-12-22T19:29:29+00:00",
-     "titre": "Sortie du SDK OpenAI v3.75.0 : nouvelles fonctionnalités et correctifs",
-     "neuf": "Sortie de la version 3.75.0 intégrant des filtres de coûts et la gestion des éditions d'images.",
-     "fil": "Mises à jour du SDK OpenAI",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "574c055fa24c3e",
-     "date": "2026-12-30T20:52:45+00:00",
-     "titre": "Mise à jour du SDK OpenAI v3.77.0 : nouveautés et compatibilité",
-     "neuf": "La version 3.77.0 du SDK OpenAI intègre le modèle gpt-6.2-cyber et améliore la gestion de la pagination et des agents.",
-     "fil": "Publication d'une nouvelle version majeure du SDK OpenAI.",
-     "source": "SDK OpenAI",
-     "lien": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+     "id": "d627480aab8541",
+     "date": "2026-12-31T14:18:44+00:00",
+     "titre": "Unsloth Creative Studio : correctifs et accélération de Qwen4",
+     "neuf": "Unsloth déploie plus de 350 améliorations, des démarrages plus rapides et une optimisation pour Qwen4.",
+     "fil": "Unsloth : correctifs et accélération de Qwen4",
+     "source": "Unsloth",
+     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta",
      "nb_sources": 1,
      "primaire": true
     }
    ],
    "statut": "active",
    "societes": [
-    "openai"
+    "ollama",
+    "meta",
+    "alibaba"
    ],
    "audit": {
     "le": "2026-12-04",
-    "n": 9
-   }
-  },
-  {
-   "id": "h_5f1f722546",
-   "titre": "Rétention des chiffres de croissance de Copilot par Microsoft",
-   "resume": "Microsoft gère les défis d'adoption de Copilot, dont la version Microsoft 365 franchit le cap des 30 millions d'utilisateurs payants, tout en capitalisant sur des stratégies de monétisation qui séduisent les investisseurs.",
-   "creee": "2026-12-17T20:33:59.911436+00:00",
-   "maj": "2026-12-30T20:22:11+00:00",
-   "episodes": [
-    {
-     "id": "9fc87277425074",
-     "date": "2026-12-17T17:19:00+00:00",
-     "titre": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information",
-     "neuf": "Microsoft aurait masqué des données de croissance de Copilot suite à un net ralentissement des abonnements.",
-     "fil": "Rapport sur la rétention de chiffres de croissance de Copilot par Microsoft",
-     "source": "Microsoft Copilot (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjlIamhUWlNkdjh0bFluSW1iWU8wT3lzUlA0cHdUSnZjYk1hQ0VFdEw4WTFIeDBHQmJJdUtwbjZyOXlwLW5WYV9LbTgyMlpzZmUwVmcyOHNUR0QwSzUwR1BEZkpPbXpsZmZWRC0xbVVacGxtRVdobUI2dXA2aWJLdkliazRqRUhxdmpVNGlNYnZUUGRPaDZRUTBtMEZrR1U0U3c?oc=5",
-     "nb_sources": 4,
-     "primaire": false
-    },
-    {
-     "id": "2b9c3b68de51b0",
-     "date": "2026-12-18T21:52:12+00:00",
-     "titre": "Ralentissement record de la croissance des abonnements payants de Microsoft Copilot",
-     "neuf": "La croissance des sièges payants de Microsoft Copilot atteint un plus bas historique.",
-     "fil": "Ralentissement de la croissance des abonnements Copilot",
-     "source": "Microsoft Copilot (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2IzMWMwRGhDM3FNX2dUd255UHAtQlh3U3pfWmhfLWJucEFEMHVaNnZLbjYxUUU3UU12VVd4RlBXVnp5dDhRY3ZxeG1DNXZhal8weFQ4TTYtY0JhNFVoNllhWHJuYmo5WU84ZW5UMU1TNEVFb252WTZDbGhKZGxiOUVaZlBSUHljOE5BR29sQVRLT3pEY2hBYXZOQ083ZUtiR1JQWmNsWmZRc2hT?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "babd0f1fbc950e",
-     "date": "2026-12-22T09:52:18+00:00",
-     "titre": "Échéance du 31 décembre pour le transfert de contenu Microsoft Copilot",
-     "neuf": "Une date limite de transfert de contenu est fixée au 31 décembre 2026 pour les utilisateurs de Microsoft Copilot.",
-     "fil": "mêmes échéances et données relatives à Microsoft Copilot",
-     "source": "Microsoft Copilot (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdzNkWDI3UnNwWHpZRkwxZWZRNGFzcVN5WWF1emNiZTNENlBmc1pfTGpsUjFXLWQtYU5IeTBLcFk4UjBvWkt2bUVnMERsa2o0VmFZREVZVWNFb0pfTXBKaWdWSXJFcjcxVmFSckt6VHVOeU5LZmI0QjVVbllHRXZxMllrbWJiV2t6ZndLSnIwVkVkOGVFa0ZPanNidFF0bVB4ZVcyMHZpbEJPR1NoU2N3THdnX2hvRW13SmEw?oc=5",
-     "nb_sources": 3,
-     "primaire": false
-    },
-    {
-     "id": "17b49de01bbb9c",
-     "date": "2026-12-28T20:25:00+00:00",
-     "titre": "Défis d'adoption de l'IA en entreprise pour le modèle de revenus de Microsoft Copilot",
-     "neuf": "Les écarts d'adoption de l'IA en entreprise menacent directement le modèle de revenus de Microsoft Copilot à l'approche de la saison budgétaire.",
-     "fil": "défis d'adoption et revenus de Copilot",
-     "source": "Microsoft Copilot (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0NRb2JiSV8yWHUxam9HUFBpWlUtdy1iMnRtMEpqLVpvSFpleDJKbkZYdWZ5ZVZ4ekhPLUdmVEc4QmRuZ0YtQWR0RGhPNnJXQXZTRnFyZ2VRZHBZMUdJbG0ydnhfWDAzc1dmdzNsX3Y5QUdWMkhROXh2OE1TeEdaenZBTmlTd3VsX1o1U1l6TklQTVc2UjBFV0ZlUjhUN1RNQTVhajlodFc5ZWNqWk1ubHB5SWVmMHY0RTVhUjF4ak1mSHZSMkM5YmpwckNsMDFzSUNNRV94UDBxT2pPcmkwbWE4X3lJMGxz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "904b689e2eb370",
-     "date": "2026-12-29T08:00:00+00:00",
-     "titre": "Microsoft 365 Copilot dépasse les 30 millions de licences payantes",
-     "neuf": "Microsoft 365 Copilot franchit le cap des 30 millions d'utilisateurs payants.",
-     "fil": "chiffres d'utilisateurs de Microsoft 365 Copilot",
-     "source": "Microsoft Copilot (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT3gxbGo2a1hBSjQyYUF3Q095cWxEU1JXcGtXSTBKMXhJUW41c19WeW1fdnpTRHotRmFQNDRUS2psOVh0SW5OTk5lc0FMZ1ZYeW9BVVlvNE9sVGtUYXZrSG9GM1BOZ1lfVFdlT3hBU1JoYzRjOFNRM1BMQTFrUE1MNDdDN3NPTFkwLWthYWc4UGZLak93cndkV21vN2padDBDMnk2REpqZTZULWNWd05CZ3NFSnBTdkczbEtYaFM4aTF2S0IxT0MxMXFLdzFhV1ZFTlgyT0tZMkZmM3dmMERXaWptTXZIendIZkE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "dc6635addce571",
-     "date": "2026-12-30T20:22:11+00:00",
-     "titre": "La stratégie de monétisation de l'IA de Microsoft séduit les hedge funds",
-     "neuf": "Les efforts de Microsoft pour monétiser son IA attirent l'attention et les investissements des hedge funds.",
-     "fil": "Stratégie de monétisation et investissements financiers autour des outils d'IA de Microsoft.",
-     "source": "Microsoft Copilot (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzFUdF9YX0RQQWVidVJpaG55dmt4R2c2Z3NmM3RfdWtqc0VQdnlWYlFRMlo5NDFJOVZZVThpcXMzQURncFZWSlBlQTF1MzVrd1NWQ21pZE83ZWZDQlBzdUZZa2NKckhGRWJrNVkxbFdnSnNMODdHczJkaXRfQXNKQ2FwMU8ySXZQa0F4OVZMbFZ5d3JOa0RPampfSi1ONmJYY1QtVQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "microsoft"
-   ],
-   "audit": {
-    "le": "2026-12-31",
-    "n": 6
+    "n": 8,
+    "echec": true
    }
   },
   {
    "id": "h_5febc86840",
    "titre": "L'introduction en Bourse d'Anthropic",
-   "resume": "Anthropic prépare son entrée en bourse, portée par l'enthousiasme de Wall Street et ses nouveaux modèles Claude 5.6, malgré un fossé persistant entre la volonté de prudence réglementaire de l'entreprise et la pression des marchés pour une accélération financière.",
+   "resume": "Anthropic prépare activement son introduction en bourse, soutenue par de bonnes performances financières et boursières et une position stratégique renforcée face à ses rivaux, tout en naviguant entre pressions de marché et exigences réglementaires.",
    "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-30T20:00:02+00:00",
+   "maj": "2026-12-31T14:11:00+00:00",
    "episodes": [
     {
      "id": "6702d1aaf0afce",
@@ -2423,17 +1537,6 @@
      "primaire": false
     },
     {
-     "id": "7b5af45ec08908",
-     "date": "2026-12-24T16:24:41+00:00",
-     "titre": "Claude Opus 5.6 d'Anthropic devance Gemini sur un benchmark comptable",
-     "neuf": "Claude Opus 5.6 surpasse Gemini, propulsant l'action ANT à un record.",
-     "fil": "même introduction en Bourse et action d'Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTThpOUpkY0J3ZzZheHdiaHRQMlg3T1J2VEp0UFlXYm94R0w3MmdrTFNmUHdvUEVMS0szSUJEZ3JuazFjazRSdHpRLTY5S0t4Z1dwcENkVjZuRjFjNENQYXZ0c2k3cjZsVEE5Si0zUTkxZGRnNGZRSHQ1Q3ZqSjJVcmlZTHJ0TFhsaUpfZGxWVHRFNGc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
      "id": "b6ce266e974c2a",
      "date": "2026-12-24T17:50:58+00:00",
      "titre": "Anthropic Stock Soars To New All-Time High - Forbes",
@@ -2463,18 +1566,7 @@
      "fil": "Analyse prospective sur l'introduction en Bourse d'Anthropic",
      "source": "Anthropic (actus)",
      "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtaUmZhVDRFY1hsb0w5RFJneG9yblVfeEc3dWNoUnRVY3YzRUticUJxb0pfSEdJelY1bTVCdlFDSEI2OXdNZVpfS2RBX21oYUdadmhpb01yT3FfbDNvcjZFTWhhV1l6TW5vMDdBLVJ4YXJGblY3UWFPZG9BVGJETnYySmlkXzZGQXRz?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d5904632956c0b",
-     "date": "2026-12-27T02:00:00+00:00",
-     "titre": "Analyse financière et perspectives d'investissement pour Anthropic d'ici 2027",
-     "neuf": "Un article de presse analyse la valeur potentielle d'un investissement dans Anthropic à l'horizon fin 2027.",
-     "fil": "Perspectives financières et d'investissement pour l'introduction en Bourse d'Anthropic",
-     "source": "Anthropic (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "primaire": false
     },
     {
@@ -2586,6 +1678,28 @@
      "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcmgtWTQ3MXRaVERZNURkS3RkODNxWDR6MmlhVWZrSzc2TmxPRHBndlpESjFSMmJ1ZllJaXpDcmNlSmpnYjVrVThYMktOSTcyNktSOHdwY2l2WmZOeDJnamhSM3NDNm16WW9ZREpHczFXSUVuRGZfS3JXeG9Fdm85cWtLaTlPVFNjNENqYk5kaUUyRnVXdDNod3Y1MTh1U2I0VERCWjh2TmdFQ2ZucEZsdnhhdUJQODU5YjFyVENuM1F2RUEzVFFjR0xMNmxTWEpZd1dxU252dC1QaEpFRldCcnNQeGV0dkpLRF9ITmFWOFc4MkJxXzZB?oc=5",
      "nb_sources": 1,
      "primaire": false
+    },
+    {
+     "id": "c52cae4f09b275",
+     "date": "2026-12-31T06:48:45+00:00",
+     "titre": "Anthropic dépasse OpenAI avant d'affronter les marchés publics en 2026",
+     "neuf": "Un article rétrospectif souligne qu'Anthropic a devancé OpenAI avant d'affronter les marchés publics.",
+     "fil": "Entrée en Bourse d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX1RWSmw3ZHlQc0FWWllGbkFJMVhzZEV1Y2lob2FoeUxvVnZxQXhyLWp0U0tic1pjUlBRUVpkTEVNbHYzNFp5YnhsNnFtd3lDb2FraHp5OXp5UzUyMi1tNDBnVjBzSlVrUmN4MWpWcFZwMmVSRUhhSnB5bV9PVkNLdUhySzFKZk1YenFPaUFrSS1DU1ZsRXIwYnRGSXdycWMyVHloWTFEQzZaMmlkWjA5a1lHUVNDLUY5UVFLR3N0UERkMDBKWXBzNHpvUHJqSWw5WW8wcDFsMjVJd2Q2OVo3dkRpTXN0WlNxTjdQYXhR0gHzAUFVX3lxTE5OQUNqVFY3WFcxaTlDYURlUEdaTW1Kc3pjZU5CdHBvUTg1WG1jN1V1S2pTNGZvSlZHaDhyTGoyeldGTFlQZ2pMRGxvWVBteXd4by15WUJmdjcxTWRrX0FPRDV1M2lnUW9sc1ltQW45Y3AtWlVqRjVtd2pYZjFYSVh0YXBpTzRONk5zb2VORy1QVGpQbVF5Mm0yblh4TWxMdV8yS2ZwT05RSUdvbDFicV9ENV9sLXJqNlo5V2lOTkowdUtZMFItM05kVGxyNXBIWllNTGthTUZKR09LZlUyWlE2N3BuNkpTLVRrdkFxS2pLQ3k3TQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "98174b662dc7f0",
+     "date": "2026-12-31T14:11:00+00:00",
+     "titre": "Hausse de l'action Anthropic et réactions d'Elon Musk",
+     "neuf": "L'action Anthropic enregistre une forte hausse sur un mois.",
+     "fil": "Action et valorisation d'Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdlFydXNoTV9UbkJ5U1kzNS1uSU1wcFRkU0RlTFdDXzNlWHJLc2hTS2VfWXh6MTZIQkVVYzZob0h6RDJnYUw4R1NlbS1hN1pZMHhJb0hGYkYwR3VHNDZvRm9OX2xSZkhxNVV5VVNZdXk2bjRRLV9Ta1lqR2VNYWFrNW8ycW1BZXY2dmtEcmVGdkJWTnZNVUZPbTdFaGg4bTYwbVAxZ3gzN1U5YkxXMDFSQnNtSFI2QTdycV9QNW1CalM4MGxqeUlpV2x1eURDV2VXdjdYQTBtcjZQM3hIZzA2aXBVNmpwSnE5aVhObG9xYmY5Ql9mdFpHNjVfSjN5RjN4UXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
     }
    ],
    "statut": "active",
@@ -2594,8 +1708,1310 @@
     "openai"
    ],
    "audit": {
-    "le": "2026-12-24",
-    "n": 125
+    "le": "2026-12-31",
+    "n": 138
+   }
+  },
+  {
+   "id": "h_a4bcde0b6a",
+   "titre": "Grok 5 : annonce et phase bêta",
+   "resume": "xAI initie le développement et le déploiement de Grok 5, avec l'ouverture d'une version bêta pour un groupe restreint d'utilisateurs et des annonces promettant des performances de pointe en ingénierie.",
+   "creee": "2026-12-31T16:25:13.083439+00:00",
+   "maj": "2026-12-31T12:28:43+00:00",
+   "episodes": [
+    {
+     "id": "76df0298f8eb67",
+     "date": "2026-12-31T11:40:00+00:00",
+     "titre": "Elon Musk affirme que Grok 5 surpasse les autres IA en ingénierie",
+     "neuf": "Annonce de Grok 5 et ouverture d'une version bêta restreinte.",
+     "fil": "Grok 5 : annonce et phase bêta",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjl0TF95eHJCN2dvUHZxVzFPek15NXFDT0tqUVpVeHFoc2EzNHBQaUMzVHNZTzhoWnhLV3hEblZNd1hqY196UTgzVHh2WDRDUU1WcVRUbjFydXhfSjJPOHdRb3FpWklEc3VYZ0QyOGVzdDNxdDhSNnVNSzNDMnVxajZMUG9BNlo0NER6Rkx3UGtRQlo5R0E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "80116d967c1919",
+     "date": "2026-12-31T12:28:43+00:00",
+     "titre": "Lancement de la bêta de Grok 5 pour un groupe restreint",
+     "neuf": "Lancement de la bêta de Grok 5 pour un groupe restreint par Elon Musk.",
+     "fil": "Grok 5 : annonce et phase bêta",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMmJNdl95MUplR0FrLWJraFBBb1FJc1hlZTJ3RTByRWluTUNtaGxXSnhyR2ZQb2oxcVF0UmpRd1VyZ2tEcExmSUp4ZklFYWtZWHFYWDZwa2p0TGdCOFFicHJ1cEVqM1BPTEpVcTluRE9LTUNtR0dwZzZFalFFakpjU25wai1wbmxsUF9hU1dLWi1FVkN4?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai"
+   ]
+  },
+  {
+   "id": "h_706c77ae76",
+   "titre": "Le projet de loi d'Anthropic sur la sécurité de l'IA",
+   "resume": "Anthropic fait face à de nouvelles contestations juridiques, notamment une action collective en justice concernant la confidentialité sur Claude Desktop, venant s'ajouter aux débats et controverses sur sa gestion de la sécurité et ses outils.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-31T08:50:46+00:00",
+   "episodes": [
+    {
+     "id": "4a721a6610aa2c",
+     "date": "2026-10-16T21:45:00+00:00",
+     "titre": "Anthropic propose discrètement son propre projet de loi sur la sécurité de l'IA",
+     "neuf": "Anthropic soumet discrètement son propre texte législatif sur la sécurité aux législateurs.",
+     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ydWVrbHdHeGNraEdTSHQ5eExwZ2lLRUU1U1BoVFJUTWNLenpWTXJOMHNnWnhaa0thQXlRbk1KdEliVVVGUEJXZWwtcWtUZE9Ielo2X05DaHJKSmJpd05rRl9vMWdQQUE4ZnVRRFBLQ3hlcm9FNG12bg?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "c9634539a3ae68",
+     "date": "2026-10-17T02:44:47+00:00",
+     "titre": "Anthropic pousserait un projet de loi limitant le pouvoir de l'État",
+     "neuf": "Des analyses juridiques révèlent que le texte d'Anthropic viserait aussi à restreindre les blocages gouvernementaux de modèles.",
+     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUpETGxDdXo5QzRMMEdKUko5cWxsQzJSeDhRUUVZYV94Q2RKc1FjV2JaT1hmTUxBanF2WGN5bGFObkdXVTExVV80WFVpY2NfenEzOWFOUnFGbDRkbHBPcjRvcmJkbk5TYVRTV1U5NXNZajRlYVE5TTRKak1zYXNQNjlIUzNmVEw3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a07459ee24b06f",
+     "date": "2026-10-18T11:25:00+00:00",
+     "titre": "Le projet de loi sur la sécurité de l'IA d'Anthropic",
+     "neuf": "Précisions sur le périmètre du texte d'Anthropic, qui ne s'appliquerait qu'en présence de dommages massifs.",
+     "fil": "Projet de loi d'Anthropic sur la sécurité de l'IA",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZzBaVmx3ZGk3YlBaUW1pR0FwLVdwWFlwaVlUeVFVdHY4dVhqRExLeV91blg0ZmNyRERfMFpQNmY5NlZtaW8xUDVwbEVlVWFMLUNkUnFiRk9KMEtsNThBR2loVXRxWkZiekxNYllWaEZpTzZBNUMtNndZUnVvTzQzZFJWS2d4NTE2eldDUzR0R2RDNHhuZ3p0cW9ib2puME5nQ2xpR2RRQkRkMmxjTmw2NV9Jck1tZjVCUDZwYjlYb0NyMS1MbWV0cE00SzlBbzZWcFB6M1FnRkFveFQxV0o2QS11MWtzOEUtQkx2NG40S3RJM0lOMUNBZjkzelBLdk94QzA3LUl6cDlPMFF3ZUM2MDYzSDRtQVlWR0pEeTVoY0JDdEN0WUxiUDl1eFpGTDBObUtZRHVlb0pyYzdMOFdTVUIxTXRQNnV5eGFlMWJIbEJhQWpKUDZEX1psZWxNakkzdWp2ekE3V3VFNWNXT21oYnA4c0w5bHZCTHNVUGNkLXRJU3pwMlV6V1p2aw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "764ec59d5ad90e",
+     "date": "2026-10-18T23:10:26+00:00",
+     "titre": "Controverse autour d'une mesure de sécurité à un milliard de dollars d'Anthropic",
+     "neuf": "Des résistances et critiques émergent autour des initiatives et seuils de sécurité d'Anthropic.",
+     "fil": "même projet de loi / mesures de sécurité d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93SF8yZ0JVZjB5UWlKSklpRTRrVU5TaWlqTC1Mb2duVWlMQVVtRTJuZ1V2cnlsek5mTUxtVHdJQTR3RmZpRzViQTBkUTRyallVY3YzRjdqYlE4S2NCNnk3Z2JUcFhnM0xaOVdMNEpUMHppeFQ5?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "caf615d2c5f937",
+     "date": "2026-10-19T02:46:30+00:00",
+     "titre": "Le PDG d'Anthropic appelle à une réglementation renforcée de l'IA",
+     "neuf": "Le PDG d'Anthropic plaide publiquement sur ABC News pour une réglementation renforcée.",
+     "fil": "même initiative réglementaire d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bcf713c50f3a36",
+     "date": "2026-10-20T00:29:45+00:00",
+     "titre": "Fuite d'un projet de loi lié à Anthropic dans The Washington Post",
+     "neuf": "Un projet de loi lié à Anthropic fait l'objet d'une fuite médiatique rapportée par le Washington Post.",
+     "fil": "même projet de loi ou texte législatif concernant Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3ZSeFlQcXJNaWYwT0RBeGN4WVhTWjRma2FRdHhzSlFRNmFZRnNOYzBSbDd3eE95ZFNqTkx1OEV0dkFXTXJCWFZsSEV4NHlLTjE4eU5rVDdzN0pfMnNWcFNmWk5jb0xnWHFyRUFZc1lsUFVUa2x6LVFjb214Ul9zU0dvQkh5emJZRWozVVFqNXU5SWN4dzBuZWc5Rm9JYURtMEV2ZE5qTzhDQ1Jlemc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c21f3eee513ab7",
+     "date": "2026-10-21T09:00:00+00:00",
+     "titre": "Pourquoi le projet de loi d'Anthropic fixe un seuil de risque à un milliard de dollars",
+     "neuf": "Des détails émergent sur le projet de loi d'Anthropic, révélant qu'il fixe un seuil de risque spécifique fixé à un milliard de dollars.",
+     "fil": "même projet de loi sur la sécurité de l'IA rédigé par Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWhaN0lXMkdTcldqYTBoVktsbUx1QzI3emNYTmZ2Q2ZENEp0NFh2My1VeGZLbnlYbS1SMFNkak1FLXk1eGtaMUMtME9EOFpCV3N4TG45ZEUyNHRiVFNZcHFSTURZel9kSzNKRU8ySHBNZmtrcEg0VkNrdHhjUF8yWFVjMEFlYzhpcVE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f34bda1d353d9b",
+     "date": "2026-10-21T09:58:26+00:00",
+     "titre": "Un projet de loi d'Anthropic permettrait à un juge de bloquer le lancement d'un modèle d'IA",
+     "neuf": "Le projet de loi soutenu par Anthropic prévoirait spécifiquement la possibilité pour un juge d'interdire la sortie d'un modèle jugé risqué.",
+     "fil": "même projet de loi d'Anthropic sur la sécurité",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVSGJfdmJHZU05d0ZGQWFTbzhRZlFhMDV5S2xSNWV6OXo2VmZFRTRRcE0xLWd4RkVacXNiYWRvVkE3OVBqbEVqcXFkbnpScHl4ZVJuLVg1V3YtWmc?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "fae5020dcddb5e",
+     "date": "2026-10-27T23:27:13+00:00",
+     "titre": "Anthropic demande à Gavin Newsom un pouvoir judiciaire de blocage pour l'IA risquée",
+     "neuf": "Anthropic demande formellement au gouverneur californien Gavin Newsom d'accorder aux tribunaux le pouvoir de bloquer les IA risquées.",
+     "fil": "Même projet de loi et pouvoirs judiciaires de blocage pour l'IA d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2xTVFlZTlJXd0o3TldUMTlEbnF2VFhPOXdNaGprUFBYM1lUTnNSZ0ZvY0ZxbWJ0dlBLRFBGQkVWVUJYU1VIRDdpdHBxanNpYUxrQTFyYVBEeHYzYnFhc29Od2RNakpDTGtKOHBBZk1nRmZHTFpsMVdKNGtTYy1mbTJROFJ5cS1ZTF9GT1lLMmwwcEJSQXE2RkNjWQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0992131bdda5c4",
+     "date": "2026-10-28T03:58:26+00:00",
+     "titre": "Senate draft: AI duty of care and a model block power - OrcaRouter",
+     "neuf": "Un projet de loi sénatorial reprend le devoir de diligence et le pouvoir de blocage des modèles.",
+     "fil": "même projet de loi sur la sécurité et le pouvoir de blocage",
+     "source": "Grandes annonces IA",
+     "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vN1o2MDlwOHp2RWRGRHdlVU9UMm0xZ2F6X1RFa2dGb0NVMENZSGRVRUhFV2hueE1JNm9nWVQ5Nnp0MFRfTmtpenZzM0dha0l2RmVKeUl5NFlrVHhxNWRZMmh0cGtHVEVCQlEzcEd5bw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2462ecdf444b53",
+     "date": "2026-11-18T18:41:35+00:00",
+     "titre": "Le gouverneur de Californie Gavin Newsom souhaite un pouvoir d'arrêt d'urgence pour l'IA",
+     "neuf": "Le gouverneur Gavin Newsom formalise sa proposition d'interrupteur d'urgence et de signalement obligatoire des incidents en 48 heures.",
+     "fil": "même projet de loi et propositions du gouverneur de Californie sur l'interrupteur d'urgence",
+     "source": "Sécurité des modèles",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0t3eG1jMWl0Nm84MVNHb0I2b0pyTlBmblJ3Y3cyeXBHTkt0WDgta0lLTEUwN015cFBoTEZxY212Z0pKTzFUOFp3aWU1TDJtdmVkVWotdnBiSnN3VDFtTFVnNU1sZ040WGw3M210S0NXaWVwRUZkZ19YM0xHQmVfYWV5WmNGczE0OWRIbEhacGM?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "4c17912b4b658a",
+     "date": "2026-12-17T11:00:00+00:00",
+     "titre": "Le programme réglementaire d'Anthropic menace-t-il la concurrence et la liberté d'expression ?",
+     "neuf": "Un article analyse l'impact négatif potentiel du programme réglementaire d'Anthropic sur la concurrence et la liberté d'expression.",
+     "fil": "Même débat sur l'agenda et le programme réglementaire d'Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "258956c81345f7",
+     "date": "2026-12-27T18:48:38+00:00",
+     "titre": "Débat éthique chez Anthropic : les limites de l'IA selon un employé",
+     "neuf": "Une déclaration publique d'un employé relance le débat sur l'éthique et les limites de l'IA au sein de l'entreprise.",
+     "fil": "Débats éthiques internes et controverses chez Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblFmLTRyd3RpbUlYb1AycjNFV0V4TV9paGVLVmk0S01fcGtOeFo0d3pjemE1dXREZDhsSTBvT1NCOEprLUZ6VFZaY2RRek9RYkdXRkxlUkduVDRUN3FzYVZtbWNiVDEtTXJsc0VKUlBuN0tvN3ljcVJZaDRmWHlkcXpwaEZpNzZ3REFiaWROZm5LX2hFa20tbmF1d1BYZUpuaTBGTjFLVnA4OXN1cXpka0x1Zw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "5046e879267453",
+     "date": "2026-12-29T02:47:00+00:00",
+     "titre": "Anthropic détaille la collecte de données lors d'un test controversé",
+     "neuf": "Anthropic publie des précisions chiffrées sur le volume de données d'appareils collectées lors de son test récent.",
+     "fil": "précisions sur la collecte de données lors d'un test d'Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTENIOVVCTWc0Qmg5ZUV1eURFMGhJc09MX0o5aW95bU1NdVJmZ3FYbFhpaGlpSWFVR0VVNVF5OWFiLUhWcHhVVkNheTlILW9saGY2YnRzV3JTeDJkX3RNRkx1amlBWk5TbW8wTlg4dE9ETW5FNlhfdFI4S1lKVEV2MTN1Y3BiRDRZRnBhNlBkbFg1UmhQZmQ2cnUyMVdlWXY3Y3piS1dOdlNpb2JH?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6c384f7d82f8b7",
+     "date": "2026-12-29T17:37:29+00:00",
+     "titre": "Anthropic supprime une fonction de fingerprinting après des critiques",
+     "neuf": "Anthropic retire une fonction de 'fingerprinting' chiffré suite aux protestations des utilisateurs.",
+     "fil": "Suppression d'une fonction de traçage/fingerprinting après des critiques sur la vie privée",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXdPTUxFdG5sRHNnX0czNm9xRjBXendYWlJrc0YySjJNNkstMnRoWWRCZ0ZnUkdMWFZiWTJ3eDYxOS1jWUVQWW43YzJRaVNuODBfM3R6MWp1NktzVkVQVW1NS0g4bE80MDFKODc4bHM3V0tscVk5ZXAtS1NobnMtdDJEVlR1MkVOWkFrV05ob2ZPRWc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "ef66efe2cc6d52",
+     "date": "2026-12-29T20:46:58+00:00",
+     "titre": "La confiance des utilisateurs envers l'assistant Claude d'Anthropic s'érode",
+     "neuf": "La dégradation de la confiance des utilisateurs envers l'assistant Claude est relayée par les communautés tech.",
+     "fil": "Érosion de la confiance des utilisateurs envers Claude suite aux controverses sur les données",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2474ccf9c10305",
+     "date": "2026-12-29T22:48:00+00:00",
+     "titre": "Anthropic’s New Data Policy for Opus Model Sparks Backlash - The Information",
+     "neuf": "Une nouvelle politique de gestion des données pour le modèle Opus suscite de vives critiques et réactions négatives.",
+     "fil": "Nouvelle politique de données d'Anthropic pour son modèle Opus",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "09b2f33b2bd28b",
+     "date": "2026-12-30T02:36:55+00:00",
+     "titre": "Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios",
+     "neuf": "Des utilisateurs annulent massivement leur abonnement à Claude pour protester contre un outil de suivi caché.",
+     "fil": "Colère des utilisateurs face aux outils de suivi cachés d'Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "05de27b2f0e60a",
+     "date": "2026-12-30T03:26:00+00:00",
+     "titre": "Controverse sur la confidentialité de Claude Desktop et impact sur Anthropic",
+     "neuf": "La gestion des données personnelles par Claude Desktop est critiquée, mettant à l'épreuve l'image de sécurité d'Anthropic.",
+     "fil": "Controverse sur la confidentialité de Claude Desktop",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "cdb2efc28f944a",
+     "date": "2026-12-30T05:08:38+00:00",
+     "titre": "Critiques sur les pratiques de suivi d'Anthropic par Patrick Moorhead",
+     "neuf": "L'analyste Patrick Moorhead critique publiquement les pratiques de suivi de l'assistant Claude d'Anthropic.",
+     "fil": "Critiques des pratiques de suivi de Claude par Patrick Moorhead",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "513e75eb2b4dc8",
+     "date": "2026-12-30T11:21:33+00:00",
+     "titre": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 - The Decoder",
+     "neuf": "Anthropic limite l'option Zero Data Retention pour les entreprises utilisant Claude Opus 5.6.",
+     "fil": "Restrictions sur la conservation des données pour Claude Opus 5.6",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHpJRE9Qck1rdHdZcXB1N3NmSV9Mam1nWXRiMkgxRUN1cFB2NDB0Ql9CUzZhbjZ0QkpsZDROcVU2Tm1wVkF2RHNHMjlPNzA0dFNMZ014cFhCYkNOOHM5RE4xOW41ZUNZUnFGdFVGWDdYWDJpSkk3T3NITVloejNyMkRZWGQydi11elpaTHg1Z3lpaEhaLUhuSUhKdnRWMEk?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "623d8b8ad1a60a",
+     "date": "2026-12-30T16:47:15+00:00",
+     "titre": "La licence 'No Claude' atteint 25 000 étoiles sur GitHub",
+     "neuf": "La licence restrictive anti-Claude gagne en popularité sur GitHub avant d'ajuster ses termes.",
+     "fil": "Mesures restrictives et licence anti-Claude",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ydjQ0TXRMd1B0MjB2NkZmRUs2ZEsyekc4bmF5VjFwYlQ1SzFoUFhVVUd5T0tfYkFVMVRSalFVVVFkMTE3Q3lhQmM3Z3gzME1KUXFWMWx4M3pKbjQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "0202f72958779e",
+     "date": "2026-12-30T19:13:52+00:00",
+     "titre": "Claude 5.6 bloque désormais les recherches généalogiques",
+     "neuf": "Les filtres de sécurité de Claude bloquent désormais les recherches portant sur la généalogie et la lignée familiale.",
+     "fil": "Nouvelles restrictions et filtres de sécurité intégrés aux modèles Claude d'Anthropic.",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://imgur.com/a/3YQon9a",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "390e8a7e6904dd",
+     "date": "2026-12-31T04:22:03+00:00",
+     "titre": "Demandez et récupérez vos données Claude",
+     "neuf": "Un service tiers émerge pour faciliter l'exportation et la récupération des données personnelles des utilisateurs de Claude.",
+     "fil": "Outils tiers et gestion des données Claude",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://declauding.org/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "489bf7d77d5f21",
+     "date": "2026-12-31T05:56:02+00:00",
+     "titre": "Action collective en justice contre la confidentialité de Claude Desktop",
+     "neuf": "Une plainte en recours collectif (class action) est déposée contre Anthropic concernant la confidentialité sur Claude Desktop.",
+     "fil": "Claude Desktop / politiques de sécurité et vie privée d'Anthropic",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://www.hallattorneys.com/dockets/anthropic",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "30ad3e9051d106",
+     "date": "2026-12-31T08:50:46+00:00",
+     "titre": "Analyse d'un dépôt GitHub sur Claude Sift Beacon Evidence",
+     "neuf": "Un dépôt GitHub lié à Claude Sift Beacon Evidence suscite de fortes discussions techniques.",
+     "fil": "Outils et projets open-source autour de Claude",
+     "source": "Hacker News (IA, 100+ pts)",
+     "lien": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-29",
+    "n": 12
+   }
+  },
+  {
+   "id": "h_27b5489481",
+   "titre": "Rupture entre le gouvernement américain et Anthropic",
+   "resume": "Les tensions entre Anthropic et les partisans de xAI connaissent des rebondissements après la publication d'enquêtes par la presse confirmant des accusations d'entraînement de Grok sur des données de Claude, dans un contexte de relations tendues.",
+   "creee": "2026-10-20T09:56:16.457937+00:00",
+   "maj": "2026-12-31T07:30:55+00:00",
+   "episodes": [
+    {
+     "id": "a5d5379bc0d458",
+     "date": "2026-10-05T07:00:00+00:00",
+     "titre": "Le Pentagone cesse d'utiliser les outils d'Anthropic après une mise sur liste noire",
+     "neuf": "Le Pentagone cesse officiellement d'utiliser les outils d'Anthropic après sa mise sur liste noire.",
+     "fil": "même rupture des relations entre le Pentagone et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ILU5UbWc0NDdJSEowdm9PaE14Nkl1MjlpSEJ4djdRQUlhVWNocFAyMXpxN0pXOUZNQk1YQ3JiZnd5MVpGckNkLU5NU1FXTjZzS2EyWDU0RnB3N1U?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6369451ad30efe",
+     "date": "2026-10-14T00:50:00+00:00",
+     "titre": "Anthropic demande un réexamen de son classement comme risque de sécurité par le Pentagone",
+     "neuf": "Anthropic demande un réexamen judiciaire de sa désignation comme risque de sécurité nationale par le Pentagone.",
+     "fil": "même conflit juridique entre Anthropic et le Pentagone",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlUyMjJEVkZpNDJXTXQtc09tN1BTTFl5T2JoUjBpa29Ud0dCQUk5am9ndUxQbElNdjBSTHJMNExaaDRCa2hkdThOOE9aTGVpNmt3WEJmbU93dEIwSmlSMlNXRVBvME1rcDNKZ3lGYWpJY1VOVFVYeEItdXNDeFlMQzIyTGIzUG9ITmFtVUNBcnZhVVdMX0pfVS1wVEZfU3lqZ0ZrNHJZQ1RESVRfSHN6QjYyNkh2dVJ5elhwRkp3?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "77a430eb2248cd",
+     "date": "2026-10-17T19:57:28+00:00",
+     "titre": "Donald Trump ordonne au gouvernement américain de rompre avec Anthropic",
+     "neuf": "Donald Trump ordonne de rompre les liens entre l'État et Anthropic, qualifié de risque pour la chaîne d'approvisionnement.",
+     "fil": "Rupture entre le gouvernement américain et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazMyTEtZY2RWSjJJaC05T0Y2NDE4bG9NeF9od29uVmtubVYxQnVNOGFuY0hrNjM1bW0xRFVGUkJHbEJNSjJWVGc0YzA0TFZKcl9fRlM0YnVjcU55aXhDcTk1Nl9PYkhXWWZYUnVpMUx5XzNIVTBwR0VPUkxfMnltUEExbGE0alRYZXQtUzhJWDZrTTFqbm1EMW5LbTd1UGx0Z1JCejgxVU1BOWs30gGyAUFVX3lxTE45MVA4TGJmSW1LU1BrdW5MOFhVb1UwU0FDdTZwcnhiNUN5NlhHaW4wTjc5ZDFya2NRUEE0TjEtU21INHhORE5LRUxoeEhNYmo5YXBVcEtjWm1JOGdUaFVYMHV4RndneXVIZ2EwWEN0QjVzOHBRVFVJODR3MzJGSVlPM0RfZTJQWENuaGZHck1zMmZUd0tsOFc0bUpRRmdjUzFTYUFtZHJGUmoxel9oV2t2MXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9f283278fce48b",
+     "date": "2026-10-20T07:12:24+00:00",
+     "titre": "Ultimatum du Pentagone adressé à Anthropic concernant sa technologie d'IA",
+     "neuf": "Le Pentagone aurait adressé un ultimatum à Anthropic dans le cadre des tensions géopolitiques et sécuritaires en cours.",
+     "fil": "même conflit entre le gouvernement américain / Pentagone et Anthropic",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmk1c3RRZUVnenpEV3lQRUtudTdTV05mVXo4MWxRVW91UkJCVTB0dmo1dDRfQy13Z2hRSkJ5UXN4NlRscjhaTk5uOEhLcElBckVjd0F4Z0hkUHFYejYwWi1tUjM0Vm9DeE9JdjYxWldSbGVOWjhzcEFTNzMxUDNKNG1ic2VhM2ZDVDVsZE15M0JzNzByUTUzZU1yMEppbWvSAaQBQVVfeXFMUFp0N0lQZWF3MHlhZUlzQXl0Wnp1VWxkMnlHZnh1dUM2RENlSll1QU5MVE9keFNUbzJoczlLT1Z3Z09tdHRyT044MVNwTF90YlNXYkNlVGFsWHdNMmdjSkMxOVNpQ3ZZSTBIWU5KUk5YOXBmcElYdmVHWUhqQXlSX0RWaWdrUV82NmRDN1pYU19GckhjOERTb1FHWkJJalk3ODRDM08?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d417c130eeded4",
+     "date": "2026-10-20T23:12:13+00:00",
+     "titre": "Le département américain de la Santé s'apprête à attribuer un contrat direct à Anthropic",
+     "neuf": "Malgré les tensions, le département de la Santé s'apprête à attribuer un contrat direct à Anthropic avant une compétition plus large.",
+     "fil": "même relation gouvernement américain et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUW41dkF1aFFTbHotcmJualhBVnlNWmhfY2oxMnpVNFYwTFlXa2MtWmp5N3BydWVDb2owRmliTVpSU3hiYVhVdF96TWtZSm1KQkUtWnlhRUVPWnhmWUlUSlpKYUtsUy1TZ3JHYXF3czc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d76be378318ff3",
+     "date": "2026-10-21T22:28:48+00:00",
+     "titre": "D'anciens responsables américains demandent au tribunal de réexaminer le litige entre Anthropic et le Pentagone",
+     "neuf": "D'anciens responsables demandent à la cour d'appel fédérale de réexaminer le dossier.",
+     "fil": "le litige entre Anthropic et le Pentagone",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazV1Y2dCb0s2SlJQSnh2TUdlcE1NQ01hSXVqWTVuSVNxc2lSY1c0eW1fSmZpYXM0MjNZWEFFZUUtYW4tSUNSLU8xOGxNbUNwcnVZOXl5bWc1VjlHeFFOX05aLVdZQTBwSGR6MjZSdU4zUVEzWU45YmhKQ3FOclNNRGt1VUpCc2s0?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "8b92c82988b602",
+     "date": "2026-10-26T16:30:52+00:00",
+     "titre": "Appel du DOJ pour lever l'interdiction d'utilisation d'Anthropic",
+     "neuf": "Le Département de la justice fait appel pour contester l'interdiction d'utilisation d'Anthropic par les agences fédérales.",
+     "fil": "Même litige entre le gouvernement américain et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkNjb2FLcGRnbnJTd0l6VjNEbmQ3c2Fyd0pwR0xSUTRSQnJ6b3kzckJqSDBtdXNNUlhPWlVhMFFVbjVBMW9CWjlhbVBnekxiY3M4NW9DaGZ5VDdCWk9aWWQxSGg5Q2E1QjV0WFhKZVBOUDFlQ092R25nUFh2UnlRYVdjb2UyTndZVzNOLXk5cURWeWE3MnJxckVwc0dSNjRoR1FKMV8xRzRSdkdkS0ctZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e4f2c5fb50a524",
+     "date": "2026-10-28T02:14:04+00:00",
+     "titre": "Anthropic élargit son contrat gouvernemental américain malgré un différend avec le Pentagone",
+     "neuf": "Anthropic étend son contrat gouvernemental avec une réduction de 40 % malgré le différend avec le Pentagone.",
+     "fil": "même relation tendue entre le gouvernement américain et Anthropic",
+     "source": "Anthropic et gouvernement",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2ZVOHlybkQ3YkRVTGtfTEVMTVB2YVRyTWUzeXZfd2lGbE1TZ0EtMzZndnVUclhoT0NGMHJXNndSWWJtUkprdHdjV3N5Wi1UYzFnUnJvWnN3aGpPYXcxYko1a1p4VkUwMlFfakRaR1ZPSFY1Q2hQYVNaX0JSd0h1cEVDTktNd3QwX2V2cnp3NHdybnVTaXA5XzNWUWMzaFJuUlY5Z3pITUZRMzlCQnJyWEs0VGJqc3V4U3V0TGx0ZWNVM2pF0gHKAUFVX3lxTE5WMVk0THVNdk85OUt3WVJnaUpqRERZS1JpY2JUdC1UcjRwdXVwQ3MzZllOeGI5XzdLMDVXSnh5ak1XQzBvQjJheUh0MXdRdUZYb0NUcjhONDFBdDBfUmI4dHBOeXp6a2paaDZ0OHFpdDBJQWNMN3RyNkhlSGFRdHZnVHRINDBYM19JTVdTVU9vMWxyeXJzMDNTOXFvbDRmamdhbGk2aXgxUHk2SWstclV1TGtVRmZqS3RlZDVocVU2TEtJVUxYU1VzVEE?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "ba1f2b6dece7d9",
+     "date": "2026-12-31T00:05:00+00:00",
+     "titre": "Résolution du différend entre SpaceX et Anthropic selon Elon Musk",
+     "neuf": "Elon Musk annonce la résolution de la crise et du différend opposant SpaceX à Anthropic.",
+     "fil": "Résolution du différend entre SpaceX et Anthropic",
+     "source": "Anthropic (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3gtN1hIQXlRVkx2WnZEa0U2RnNJNVpSQ1ROVzN3ZnhuQk5VUnFLbnpvb3poT0s0OXl4cnR4S3l3MVRhdVdITk9JVVIxQlpvblRDSUZjQWVkbVZnSEJFUlFlVVNXOXB1U3NNZDRMNWVGNG12Q1Q4akJVeXpBNlJITC1wZFdNd0JCMFN0UHZVM0lFd2ItTmx6U09OONIBoAFBVV95cUxOZ2ZpR0JhTVJVa3lDTGI1Yk5NU0p3S1M4V0FoRGFOZlc4XzB0eWNINDdmRk1lcGlWblJNdUFsRFVTOG1iT09zcWVqQWxCVXEyajBwRTJoc24yX1dUVXNJRUdBZHl6MXlkNkFuREZvcnpkWmxlM2k1dGxDVTM4UzcxR2d2OGx1dWxFUTdrUHA2WjZibDVMWmNUeDBkNUMyY1c2?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "128b6a188c5fcf",
+     "date": "2026-12-31T07:30:55+00:00",
+     "titre": "Accusations d'entraînement de Grok sur les données de Claude",
+     "neuf": "Le New York Times confirme publiquement les accusations selon lesquelles Grok a été entraîné sur les données de Claude.",
+     "fil": "Accusations d'entraînement de Grok sur les données de Claude",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2VDNEd5UjZLNXc4a25ma21zMTlUYUh1ampUbmZKM045LVg1RWdKUnFsenY0cHJrMzlURFlIekRaZkdSNGJFZHlpc1hfQmdPeXhJTkxMRTIxOHRmRnlPdzBFanhSbXZia3d5R0NpX1FZVWprNk1Scnd3YUU2eXN4LXFXWWJYVE1mUmpVdnZTTktHQVhzZUoxTUtUaXBDYmpFdmMtY0J5c2dzSnNCUWpFOVA1U1ZWNl9rYTNwbmxacTN6dTRmaEJhal9RWUhxNmUwTlJ1S2s4SnpUdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "anthropic",
+    "usgov",
+    "openai",
+    "google",
+    "spacexai"
+   ],
+   "audit": {
+    "le": "2026-12-31",
+    "n": 8
+   }
+  },
+  {
+   "id": "h_cdfce65b0d",
+   "titre": "Loi américaine sur le contrôle des exportations de puces IA",
+   "resume": "La législation américaine sur le contrôle des exportations de puces d'IA franchit une étape décisive avec l'entrée en vigueur du texte sans la signature directe du président. Ces mesures renforcent l'interdiction de ces ventes, provoquant des tensions géopolitiques et des menaces de représailles de la part de la Chine.",
+   "creee": "2026-12-25T21:19:12.323765+00:00",
+   "maj": "2026-12-30T21:40:00+00:00",
+   "episodes": [
+    {
+     "id": "47070425ba005f",
+     "date": "2026-12-09T00:12:00+00:00",
+     "titre": "De nouvelles restrictions américaines sur les puces Nvidia en route vers le Congrès",
+     "neuf": "Le Congrès américain s'apprête à voter de nouvelles restrictions ciblant les puces Nvidia et le matériel d'ASML.",
+     "fil": "préparation des nouvelles restrictions à l'exportation de puces au Congrès",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "96f3c576972e67",
+     "date": "2026-12-20T16:22:20+00:00",
+     "titre": "Le Sénat américain adopte de nouveaux contrôles sur l'exportation de puces IA",
+     "neuf": "Le Sénat américain adopte à l'unanimité des projets de loi durcissant le contrôle des exportations de puces IA.",
+     "fil": "adoption des projets de loi de contrôle des exportations de puces IA par le Sénat",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "08eec2af02bfad",
+     "date": "2026-12-20T19:53:00+00:00",
+     "titre": "Le Congrès américain veut durcir les contrôles à l'exportation après des enquêtes sur Nvidia",
+     "neuf": "La Chambre des représentants adopte les lois de contrôle des exportations d'IA et les transmet au président Donald Trump suite au scandale Nvidia.",
+     "fil": "adoption par la Chambre et transmission à Donald Trump",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bd9a1a0ff129c8",
+     "date": "2026-12-21T13:02:00+00:00",
+     "titre": "Le Congrès américain durcit les contrôles sur l'exportation des puces IA après un scandale Nvidia",
+     "neuf": "Le Congrès américain approuve de nouvelles restrictions suite à un scandale lié à Nvidia.",
+     "fil": "Le Congrès américain durcit les contrôles à l'exportation des puces IA.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvSDZpVWNmRUhCUG1ka0duV0dnZFV2VmZSdGhkbmtuVkppcWF3ZXR6SjNMaHpsV0FZVGtDVFdiTEp1V2QyaVZ2ZFA3TmVVaUtVazlVZWR3Ymh5cEt4eGxoeXFfcGN5RC1velYxdlN1MndrUQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "c4368bc84e24bc",
+     "date": "2026-12-21T22:58:00+00:00",
+     "titre": "La Chambre américaine adopte un projet de loi durcissant les contrôles à l'exportation d'IA",
+     "neuf": "La Chambre des représentants américaine a voté un projet de loi visant à renforcer les contrôles sur l'exportation des technologies d'IA.",
+     "fil": "projet de loi sur le contrôle des exportations d'IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9de92ff4087411",
+     "date": "2026-12-22T22:15:00+00:00",
+     "titre": "Incertitude autour de la signature par Trump du projet de loi sur le contrôle des puces IA",
+     "neuf": "Des incertitudes subsistent quant à la promulgation par Donald Trump du projet de loi sur le contrôle des puces.",
+     "fil": "projet de loi sur le contrôle des puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ea43c511ded2b3",
+     "date": "2026-12-23T05:27:41+00:00",
+     "titre": "Risque de veto de Donald Trump sur une loi de contrôle des puces IA",
+     "neuf": "Donald Trump menace d'opposer son veto au projet de loi de contrôle des puces.",
+     "fil": "Le projet de loi sur le contrôle des exportations de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWHp0LUVTaVkyemhlM3VCV1FlYlV2c1VuYTRRc1dUMTRsaUNyM3FqNnhYRjBlYkxiM3pHeVhhRkJwX2hqbm81UkRlaU9NclJDbnJpY2JWeThKM3U5REJ6dVRtdlJOVmExcmw4Vkl2OFdncXJJSEpFb2d2UVNILUk2SE1DWXVDSzhZS1p6N0lxZURCZU1KQzVuWkxGMk92M2N2RkszZ1lKemFCM0hrdGwyU2g4MXBlNlRjdVRZV3RTUnA3cy1vZGR3Z0hERGZQZ0hWWUZnSWNsRDY?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "ef67c774c0176c",
+     "date": "2026-12-23T10:28:57+00:00",
+     "titre": "L'UE s'oppose aux nouveaux contrôles américains sur l'exportation des puces IA",
+     "neuf": "L'Union européenne s'oppose officiellement aux nouvelles mesures de contrôle américaines.",
+     "fil": "contrôles américains sur l'exportation des puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "64bd9eb5b35331",
+     "date": "2026-12-23T22:03:28+00:00",
+     "titre": "Trump pourrait lever les restrictions sur l'exportation de puces IA vers la Chine",
+     "neuf": "Des rumeurs indiquent que Trump pourrait finalement opposer son veto aux restrictions d'exportation vers la Chine.",
+     "fil": "contrôles à l'exportation de puces IA vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2c5173add5737b",
+     "date": "2026-12-24T11:40:07+00:00",
+     "titre": "Adoption de la loi sur la modernisation des contrôles à l'exportation par le Congrès américain",
+     "neuf": "Le Congrès américain adopte l'Export Controls Modernization Act sur les puces et semi-conducteurs.",
+     "fil": "loi sur la modernisation des contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "04c28daf9ea7c0",
+     "date": "2026-12-24T17:38:00+00:00",
+     "titre": "Trump signera un vaste projet de loi sur les contrôles à l'exportation",
+     "neuf": "NBC News confirme que Donald Trump va signer le vaste projet de loi sur les contrôles à l'exportation.",
+     "fil": "projet de loi sur les contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "f1312c4eff30ba",
+     "date": "2026-12-24T17:45:35+00:00",
+     "titre": "Restrictions sur l'exportation de puces IA face au choix de Donald Trump",
+     "neuf": "Le président Donald Trump doit trancher sur de nouvelles restrictions d'exportation de puces suite à un scandale impliquant Nvidia.",
+     "fil": "Décision de Donald Trump sur les nouvelles restrictions d'exportation de puces IA face aux scandales",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "09cad9710d22fc",
+     "date": "2026-12-24T18:23:41+00:00",
+     "titre": "Restrictions sur les puces IA : Donald Trump promet une loi",
+     "neuf": "Donald Trump confirme publiquement qu'il signera la loi restreignant l'accès de la Chine aux puces IA.",
+     "fil": "loi de restriction des puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "3f3868e347fb4a",
+     "date": "2026-12-25T17:18:26+00:00",
+     "titre": "La Chine promet des représailles face au projet de loi américain sur les puces IA",
+     "neuf": "La Chine officialise ses promesses de représailles face au texte du gouvernement Trump.",
+     "fil": "Même projet de loi américain sur le contrôle des exportations de puces et réponses chinoises",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa182RDhkaUtpN1BRN2VxOXZnNk54MDJPcnR4eXd4cnZsWnVOU19ibHM5Y2otNEJ2bHNTc0VEend0ejJfVWd6REpoeGptWDFPdXdRREsyN2wtRXVuM1RYb0JJWk55Z0JYc1ZqODFnTld6QUtsQTAxMGhwSzNtZkZCbDNFYkVCeTZSZFZNQzh5RnFrLURQNklSclJZMTBTN2d4QS1v?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "714b0806bb813c",
+     "date": "2026-12-25T20:18:50+00:00",
+     "titre": "Impact des contrôles américains sur les puces IA face à la Chine",
+     "neuf": "Analyse de l'impact des contrôles américains sur le ralentissement de la Chine dans la course à l'IA.",
+     "fil": "Les restrictions américaines sur l'exportation de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "901fb8edc62dda",
+     "date": "2026-12-26T18:40:00+00:00",
+     "titre": "Restrictions américaines sur l'accès de la Chine aux puces IA et pressions du Pentagone",
+     "neuf": "L'administration américaine sous Trump formalise ses projets pour limiter l'accès de la Chine aux puces pour l'intelligence artificielle.",
+     "fil": "Nouvelles restrictions de l'administration américaine sur l'accès de la Chine aux puces IA",
+     "source": "IA militaire",
+     "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fbF9oSXFfdnpPbWNuaG5FTUEzT2JWRGM4UEtGRDhUXzdIUHo5TFAzc3pvaW4xYmdvWE1Ydl9CWUttZ2dadDJ1d25RNUFpRll5dngxU09CYjFfNHdlbmEw0gFcQVVfeXFMTzVIRWNuNjV5UHdDNVRTajBJVWNDVzdsYXA2ZmlyV1J6TzhWWTBqcGgtUTB0R3RtQVJtZUMzdjVBYUxiamJSbC1lcGp1Qzk1S1dFQUNzUENUNUVLWHM?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "84a2047b9cf7b2",
+     "date": "2026-12-27T08:50:00+00:00",
+     "titre": "Nouvelles règles chinoises sur les terres rares et durcissement des contrôles américains sur les puces IA",
+     "neuf": "La Chine introduit de nouvelles restrictions sur les terres rares en parallèle du durcissement américain.",
+     "fil": "Même conflit géopolitique sur les puces IA et les restrictions commerciales croisées",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZUF4WnNDakl3SmNrUThoQUcwNFJKWk5ndjZGb3BRMXNJU3A4VFRkaVVfZkp3UmpNWEE3VzVGZGJQM2FTaDNKX3FISkJsV0RSWUp2dDNPUlNPYVg0YXRDSURzWXpJbVRXT3Z2QW91bWFHdy1FMjNyUkNCQ0hlNk9NR3V6bzZrXzhEN2RYWkNBS1M1c05HOVhvcVZQWmFsc3luQW5yS2x2SFZFQlY3bVFsZzF4cFliRjlEYm5zeWpKMm5KeDBaOFJKbTFZa0sxUGk1OWI1TmdqSlFLU0hjTEd0WktPQUNFclcyQ1Jmd3VMVUdlbnFuWVg1cE44Mk1WRjl2TzZlMTJxbjN5NnVPUExnX3JJUHlSWFBrTDRJRGtUTWR3ZUxMWXpFNkdoSGZKUmczWFk00gG4AkFVX3lxTE84UDVyY2VMTjYzM013LWhHU29CcU1DbS1VNHVNT1JpNWhZRV9qaWh0VW5MR3lfSV9SVGVyUjI0V0VMaFpWWkd2cVc5eF96RUctTjE0S1J2aElsazFSbk1rUXhXakg5Y3VnZmNxUGxweV9uczhpUkRuRWZvUC1JMmpDMFpueHpHTHhySFhJbUNTNG9XS19JU2M2R2tta0V0dG8xWTVYSTRTeFhrZkJoSHZmbV9oZWhtMlJUbDVaeUZJOHNTemFObnBCNDRJa1kzNFVuaThrUTJwMlEzc2x4NjhyVXlpU0tRZGVfczA2ZVI3U1JsU0FnNGpsaTVrcEMtZ3JlcDZNNUl1aFNnb1kxaERpcF90WkZNek8tUjNOYnRMSDlBYy1vS0M5Vk83OS1Rd1lYRmVMREdPeQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "5ab4428f7e21fb",
+     "date": "2026-12-27T21:39:00+00:00",
+     "titre": "Le projet de loi sur le contrôle des exportations de puces devient loi sans la signature de Trump",
+     "neuf": "Le gouvernement durcit les contrôles d'exportation de puces tandis que Trump refuse initialement de signer le texte connexe.",
+     "fil": "Resserrement des contrôles américains et refus de signature du projet de loi par Trump.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "510f9ca2fe6e23",
+     "date": "2026-12-27T22:02:00+00:00",
+     "titre": "Trump qualifie le projet de loi sur l'exportation de puces IA de « mauvais et dangereux »",
+     "neuf": "Donald Trump qualifie publiquement le projet de loi sur l'exportation de puces IA de « mauvais et dangereux ».",
+     "fil": "Évolution de la position politique et législative sur le contrôle des exportations de puces IA.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHJvbHdnSkVhemRWXzVvb1VNWlNMQWZYc0IwOEJ3REk1cUMzTkFzQXVnUlFYV2JIbjcxTWtsSXVUaVZSc19WbER6N1M0encyNGVRUXl3Qm9peFBxdm8wMmRodDZxTzJOMHBNd3ZCaEl6MnkzbkRnLTZFT0NlZV9hZV9iTXhIVkxabjNiVExiNXFybzRELXd1RDI1aXI?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "82091e4b113a94",
+     "date": "2026-12-27T22:03:34+00:00",
+     "titre": "Le président Trump laisse passer un projet de loi sur les contrôles à l'exportation sans le signer",
+     "neuf": "Le président Trump choisit de ne pas signer formellement le projet de loi tout en le laissant entrer en vigueur.",
+     "fil": "Le projet de loi sur les contrôles à l'exportation",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2JSOS1sOFlmMDJwaG80cmtZWWJueHZZc3BDX3Z0VS1VQjQ4WTQ2Wm1Pdjd1ZGJodGQ2QXl4aUpEcWpJZkNTYmZ4STJPQVpYd1d6S3RrTzRXdlRxRFkzQktncjdRemxfWkdESXBJQ0xEWHEta2p0Y1IzYWtnYjJLYlViWVlmVExMUEtJTlpaUElpYjQ2ZDVvVm11RmM1Skl5SVZuVWMtb2FmZDdqQlRfZXlnMU1Wdw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "9c96e181c4914d",
+     "date": "2026-12-27T22:15:00+00:00",
+     "titre": "Trump avertit les Républicains contre un projet de loi sur les puces",
+     "neuf": "Donald Trump estime que de nouvelles restrictions sur les puces électroniques risquent de provoquer une attaque imminente de Taïwan.",
+     "fil": "Avertissements politiques autour du projet de loi sur le contrôle des puces IA.",
+     "source": "TechCrunch IA",
+     "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "15b7a4e9afcab7",
+     "date": "2026-12-28T15:13:10+00:00",
+     "titre": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "neuf": "Donald Trump confirme qu'il refuse de signer le projet de loi sur le contrôle des exportations mais le laisse devenir loi.",
+     "fil": "Loi américaine sur le contrôle des exportations d'IA vers la Chine",
+     "source": "The Verge IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "2832eb2c243427",
+     "date": "2026-12-28T15:21:01+00:00",
+     "titre": "Chip stocks fall as Trump lets AI chip export limits on China become law - Yahoo Finance",
+     "neuf": "Les actions des fabricants de puces chutent suite à l'entrée en vigueur de la loi sur les limites d'exportation vers la Chine.",
+     "fil": "Loi américaine sur le contrôle des exportations d'IA vers la Chine",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMndWX3pFMFNyVTFxd0lnc19ocGlZMmxLRmFIc3lScUQ0eGVFNXRtNThfUlpXemcxOWdCckJJVE5MSGIxRU5VcnkxSzdRbFltTUFPOXpaSmlaQ0k2ejJjTWxwOVpwRDZUMFRkdndaR1d3U3daal9pd3UwV1ZoOThkRUVYaV9lZVdaTnFZTG1TYVpDdmxsUzREMjdzVWY1a2ZyanV5MlYxWkxDS054dW5UTE5OVFhiYUFwbzk4MEdBSFEycFhleEkwbUZXeURMMDd0YXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "22702deb450af6",
+     "date": "2026-12-29T03:55:59+00:00",
+     "titre": "Le Congrès américain adopte un projet de loi sur le contrôle des exportations de puces IA",
+     "neuf": "Le Congrès américain adopte un projet de loi de contrôle des exportations de puces IA transmis à Donald Trump pour promulgation.",
+     "fil": "projet de loi sur le contrôle des exportations de puces IA",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZuYTdtQVFrMEF3blpsZzBqSzlNeHhuZXRGZjlFeWRscUtXZUxvQlhCbndCV2ZhdjZfVWxXeFc3VUZiUllGRWI3dnJMMXdjVlVDV1hUTGtja2lYdGFJY1cwbk95WENqeXBmZXdXWk1QazRGc1lhSEE2cUVJRUJVSERuUENvX0Y2ZDlEM1NFeldQb213d0E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "bffa8495ce94dd",
+     "date": "2026-12-30T09:43:00+00:00",
+     "titre": "Une entreprise chinoise lance une puce d'IA avant de nouvelles sanctions américaines",
+     "neuf": "Un concurrent chinois de Nvidia présente une nouvelle puce d'entraînement juste avant l'entrée en vigueur de l'interdiction américaine.",
+     "fil": "Lancement de puces chinoises juste avant les restrictions américaines",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "79c80d86e7dde4",
+     "date": "2026-12-30T21:40:00+00:00",
+     "titre": "Interdiction des ventes de puces IA avancées à la Chine",
+     "neuf": "La nouvelle loi interdisant la vente de puces d'IA avancées à la Chine entre formellement en vigueur dès le 1er janvier.",
+     "fil": "Application et entrée en vigueur des lois sur le contrôle des exportations de puces IA vers la Chine.",
+     "source": "Contrôles à l'export IA",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "nvidia",
+    "usgov",
+    "ue"
+   ],
+   "audit": {
+    "le": "2026-12-26",
+    "n": 11
+   }
+  },
+  {
+   "id": "h_275c3cff48",
+   "titre": "Grok 4.8 : annonce et sortie imminente",
+   "resume": "Grok 4.8 est en phase de test bêta et surpasse le modèle Neon d'Alphabet sur plusieurs benchmarks selon Elon Musk, tandis que xAI continue d'ajuster ses outils de développement face à la concurrence.",
+   "creee": "2026-12-06T13:29:26.496047+00:00",
+   "maj": "2026-12-30T21:36:30+00:00",
+   "episodes": [
+    {
+     "id": "fd0c5e09278de3",
+     "date": "2026-12-06T09:55:40+00:00",
+     "titre": "Teaser de Grok 4.8 : sortie estimée le 9 décembre",
+     "neuf": "Un teaser annonce la sortie officielle de Grok 4.8 pour le 9 décembre.",
+     "fil": "Teaser de la sortie de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "6343ac9370183b",
+     "date": "2026-12-25T11:51:50+00:00",
+     "titre": "Elon Musk révise les plans de Grok 4.8 et annonce une version bêta",
+     "neuf": "Elon Musk révise la feuille de route du modèle et annonce sa version bêta.",
+     "fil": "Même modèle Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94M2IteVk0OW9IYTNTc2pOeExweDJ3d2xVRWVocHFUTlY0TE1IMXBPejVqOGpETkRrQWNFdU00Um1PZnp0X3V2b04wbFBsNEJ1UXQ1UjZNdW1tR2VqR3FFYkhJMXNtSDBnTloweDZYckk5MnUwZ09MVDdQRThHMEE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "85bc9c87a7c441",
+     "date": "2026-12-25T14:00:00+00:00",
+     "titre": "Annonce de la version bêta de Grok 4.8 par SpaceXAI",
+     "neuf": "SpaceXAI prépare officiellement le lancement de la version bêta de Grok 4.8.",
+     "fil": "Même modèle Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdCUVZOemhCdF9KZlg3Tmo0cjZ2b0ZXU0tTeTJ1LTJGbm1pM2tpaHh4OFliM202ckhIRDdpY2lfSG8yZE1yZHlBeDNtN056ZnpXUlM0RmpWbFhKcjJpQklmSFN5LTNtS0ZzSm9KSm80UTczcmFGZjdldUFtUUUxcENjZlgxQlNU?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "cf85d9552d44c8",
+     "date": "2026-12-26T13:57:16+00:00",
+     "titre": "Évolution surprise du modèle Grok 4.8 avant Noël",
+     "neuf": "Le modèle Grok 4.8 subit une modification ou un comportement inattendu juste avant le réveillon de Noël.",
+     "fil": "Évolution et comportement du modèle Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFZtY2l5NnRxVzlkRFVYRDNYbVVCVmY2bW5mRUR4REtJd0poMW1JQnJpalB4TFBkLWs5bTItYlA1UXNXQTV1ZDVvdzNPZEU0YUl0NmY1VF9HSGFOc08tUnBNS0I5NExyTG1xUXBMbkg4Vmc3RTdUcW1YbDhRVE0xc2RfR2FjZWdWNTg1a2VfSS1MMFlyMF9ja253SkFfR21a?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "7ec5d2512b8481",
+     "date": "2026-12-26T18:18:09+00:00",
+     "titre": "Elon Musk annonce le modèle 1.8T bouclé pour Grok 4.8",
+     "neuf": "Elon Musk annonce un modèle 'bouclé' de 1 800 milliards de paramètres pour Grok 4.8.",
+     "fil": "Évolution et annonces sur Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVAybmludS1WR0F5V2FqbFV4N3Vkdk5EenJYVVh1WHlMLWswME5rcnpxak92blZRVmE2YmJhdUpYaDVSU3A4SExtZlN4U2g2WlpjU19NVmRJZnNPMnJoZG15ZkQxV0t5M0IzLVZaZW92UWYwT2l4alFrTnpETmlJS3YyZnZRSERrMXN1bzlhZjN1cGh2eEljS2ZQZFVUYXVrX1NpTnZhNGVMNmVxeTBVcXl3WXVtYzdCb1l2dHZKTXBoRUpxNU5SY3ljTmVDZlpVcXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "e63faec82d9561",
+     "date": "2026-12-27T08:25:00+00:00",
+     "titre": "Elon Musk publie les scores de Grok 4.8 face à Gemini",
+     "neuf": "Elon Musk publie les scores d'une version de Grok 4.8 à 1,8 000 milliards de paramètres qui dépasse Gemini 4 Neon sur plusieurs benchmarks.",
+     "fil": "Publication des scores et benchmarks de Grok 4.8 face à la concurrence.",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RM2pmemhPcENGUDVjcUdXY3lVeDBxSTJ1eFRxdTloVXRGVVZBVGhmYXphMlRyNUNZN01YS0VtQXo3cFhaeUh0VmktUE1QOWxZajZhRUo5UnZ4SkUxSDFHQ3JRZlBDbFVfakhvdWlzUHFULXdJQ1E?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "238f313b0c2478",
+     "date": "2026-12-27T08:34:27+00:00",
+     "titre": "Scores de Grok 4.8 révélés par Artificial Analysis",
+     "neuf": "Artificial Analysis divulgue les scores de performance de Grok 4.8 avant son lancement officiel.",
+     "fil": "Scores de performance de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL?oc=5",
+     "nb_sources": 2,
+     "primaire": false
+    },
+    {
+     "id": "20a25228e58ee6",
+     "date": "2026-12-28T02:11:48+00:00",
+     "titre": "Grok 4.8 Internal Benchmark Scores Exposed: Outperforms GPT-6.2 as Elon Musk Makes a Strong AI Comeback - eu.36kr.com",
+     "neuf": "De nouveaux scores de benchmarks internes de Grok 4.8 sont exposés, indiquant qu'il surpasse GPT-6.2.",
+     "fil": "Publication et fuite des scores de performance internes de Grok 4.8.",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FR05CdGpHanlFc1Y5VEtaeXlhUGRmeE9nY1lVWmcxTUFvcXA5T2R0aGdkZ0x6Yk1EOGdHSlhBWjN4OVZXM25UN0pOTkdIWEpiSlVN?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d255ad48b1fea8",
+     "date": "2026-12-28T18:57:38+00:00",
+     "titre": "Odds of Elon Musk Launching Grok 4.8 Tuesday Surge From 5% to 81% After ‘Leak’ on X - Benzinga",
+     "neuf": "Les probabilités d'un lancement de Grok 4.8 par Elon Musk montent en flèche suite à une fuite sur X.",
+     "fil": "lancement imminent de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0lGZjBPTUkxUEFJS3B5ajRsdkVTeXZFRFpDWEpETW5TUVp4aGNFeWE1SjNkMkdBWmpUdE9MWU5mVWF4VkdoaHhFOWdDWU5ISmVRR1Jsc3RVX2N2Zm9RejRzN2g1dVNhZk1Bc1VzVHh5dERZR0oxcm8zeUcyV1pQZHJydnF3QVJiZl9OcW1oRGdGVm1QeUE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "81db227feb00f3",
+     "date": "2026-12-29T01:43:02+00:00",
+     "titre": "Lancement de la version beta de Grok 4.8 par SpaceXAI",
+     "neuf": "SpaceAI lance officiellement la phase de test beta de Grok 4.8 pour les premiers utilisateurs.",
+     "fil": "déploiement de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGx6bi01OVVzN0Zlaks1YkROQl9SNXVkTHpwbEFGWWFMOTdqX0tOck9OeGFMMXJyOWUtcG9xWnRLcUQ0b0dvTlpCNnBldGRyOVV6X3JQV0JlS3V5aDN1R0xpSzdzVnZ3SUVzTWhNWlliSzByWHlmUnF1NVlPclhsNGdOSkRwVnV5eXQ4?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "d73a2526c546d9",
+     "date": "2026-12-29T02:09:57+00:00",
+     "titre": "xAI lance Codebench v5 après que Grok 4.8 a trouvé la v4 trop facile",
+     "neuf": "xAI est contraint de concevoir un nouveau benchmark de codage, Codebench v5, car Grok 4.8 trouvait la version 4 trop facile.",
+     "fil": "performances et benchmarks de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWE3cHZ2RUZoNWNHRXpURjg0eFYxeXgwLW1JeFR6Qmo5RW95OGFNXzlEVFZfTUdLODZGOGFNbV8zUXo5OEJDelo1bUdFQ2lOQ0V6b2NRVlBlbXVBbVA0QVdQbWNWemlidlJtYzFuaGpmSVFSd2g1Z3VtTGVnTEJubzlXMTVObFVxTEFybTlpYUJraFBE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "f3692b109069f2",
+     "date": "2026-12-29T04:45:18+00:00",
+     "titre": "Lancement de Grok 4.8 : un bond de 22,4 points selon un graphique de Musk",
+     "neuf": "Elon Musk partage un graphique montrant une progression de 22,4 points pour le nouveau modèle Grok 4.8.",
+     "fil": "progression de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWTkpUdms4Z2Z3YlhoWVAzbndCRWRvcU4tMWlnZ0I5WTh5ZmNoM2ZWNUp2ZzNtY3VaVzRRMkpNTUw5QkVZdXc?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "66225b61c85632",
+     "date": "2026-12-29T16:27:17+00:00",
+     "titre": "Elon Musk Confirms Grok 4.8 Testing at Tesla and SpaceX as AI Agent Push Gathers Steam - Benzinga",
+     "neuf": "Elon Musk confirme officiellement le déploiement des tests de Grok 4.8 au sein de Tesla et SpaceX.",
+     "fil": "Tests de Grok 4.8 chez Tesla et SpaceX",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmNlN0pmdGFBZVRZTWF5SkJPS1BQSGJCWU92N1Q5WURwY1I2U0RxaVZxV3E0SmdnamJlN0lNLWZRMmxSa0ZYWGkxcV9ZTmJyVXR0U3c4WjN2dF9FcjBCcUMyMmFLcWNxbS1IX3MyS3NfckVCM3RLbmxpVThxR0JwdnlIU2tLN2VVcWNGLUJJSmRfSXpSNVE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "a2773802d9b5ca",
+     "date": "2026-12-29T20:51:29+00:00",
+     "titre": "Grok 4.8 en phase de test bêta interne chez xAI",
+     "neuf": "Grok 4.8 entre en phase de test bêta restreint auprès de partenaires et en interne chez xAI, SpaceX et Tesla.",
+     "fil": "Phase de test bêta interne de Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWDBXZmFIQVFSVXlrWC1NdWtNYk1HTk9tSjE0U1dzZFEtSldyMWFheVUzOG9VVzBpdk9EZHBCRThxOUNQVDlGOHBnZVdkVjQzMzBOTlduZkdLY19kLTk1QmZEUy1sN3BjdlE3LU5lZ0s2R0ZZMWZseUpUSDh0SkRzQU5SS3BxdnVKSERDbFFOUzEweWltMlhXbS1Vc3h0R3pnRTlqb1kyaDhhNDdOZkRwRURnSWxWbFFrRmdMdHdPZjhtU1Y1NkFHeEpLQjh3QW5xNWVRQXdYenNqVlBSbjExWWxad19pUDdldm8zU29YZUc2V1pKd2tJcld0ZGVlSUU0S2xneHZrcw?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "1e7e4086e4888f",
+     "date": "2026-12-30T21:36:30+00:00",
+     "titre": "Elon Musk affirme que Grok 4.8 surpasse Neon sur plusieurs benchmarks",
+     "neuf": "Elon Musk affirme que Grok 4.8 surpasse le modèle Neon d'Alphabet sur plusieurs benchmarks.",
+     "fil": "Grok 4.8",
+     "source": "Grok et SpaceXAI (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1FuMlMzVE9UNjdsT2p0dGFhWm9oVWxaLVotUEdOOUoyaGZ1LTJNdWNQOW92U2FoZW54Y0gxandjelI5eGNwc2xva3hoR2czTlNYQnJod21YdlphZm5iNTdGOU5pZGZDMHRRdmdkb0FIS0o5U1N1Vk00SnBNdUFibFV1VlIxMzVjYkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "spacexai",
+    "anthropic",
+    "google",
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-28",
+    "n": 8
+   }
+  },
+  {
+   "id": "h_7364c62ef1",
+   "titre": "Mises à jour du SDK OpenAI",
+   "resume": "Le SDK OpenAI progresse avec la version 3.77.0, qui intègre le modèle gpt-6.2-cyber, optimise la pagination et renforce les outils de gestion des agents et webhooks.",
+   "creee": "2026-11-17T23:30:11.822089+00:00",
+   "maj": "2026-12-30T20:52:45+00:00",
+   "episodes": [
+    {
+     "id": "3eb5940aa6de39",
+     "date": "2026-11-17T22:42:56+00:00",
+     "titre": "SDK OpenAI v3.54.0",
+     "neuf": "Publication de la version 3.54.0 du SDK OpenAI intégrant les événements de budget pour Managed Agents.",
+     "fil": "Notes de version du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.54.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "203a00f51b6711",
+     "date": "2026-11-18T05:21:54+00:00",
+     "titre": "Mise à jour du SDK OpenAI v3.55.0 avec support MCP",
+     "neuf": "Le SDK OpenAI est mis à jour en version v3.55.0 avec l'ajout de la configuration de serveurs Live MCP.",
+     "fil": "même SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "a856e30c624783",
+     "date": "2026-11-19T20:56:27+00:00",
+     "titre": "SDK OpenAI v3.56.0",
+     "neuf": "Publication du SDK OpenAI v3.56.0 intégrant gpt-live-1.1 parmi les choix de modèles Live.",
+     "fil": "Mise à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "d0d254836794d2",
+     "date": "2026-11-20T01:27:57+00:00",
+     "titre": "Mise à jour du SDK OpenAI avec le support de Live WebRTC",
+     "neuf": "La version 3.57.0 du SDK OpenAI intègre le support du mode Live WebRTC standby.",
+     "fil": "même SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "f72cfee8c62d97",
+     "date": "2026-11-23T19:00:21+00:00",
+     "titre": "SDK OpenAI v3.58.0",
+     "neuf": "Publication de la version v3.58.0 du SDK OpenAI avec la gestion des limites de dépenses des sessions d'agents.",
+     "fil": "Mise à jour du SDK OpenAI v3.58.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "6a649a7b920d38",
+     "date": "2026-11-24T19:18:59+00:00",
+     "titre": "Sortie du SDK OpenAI v3.59.0 avec support de modèles santé",
+     "neuf": "Le SDK OpenAI passe en version 3.59.0 en introduisant des identifiants pour des modèles de santé et des renforcements de sécurité.",
+     "fil": "mises à jour successives du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "677adf806e7711",
+     "date": "2026-11-26T07:09:55+00:00",
+     "titre": "Sortie du SDK OpenAI v3.60.0 avec alertes de dépenses",
+     "neuf": "Sortie de la version 3.60.0 du SDK OpenAI intégrant des alertes de dépenses et la compaction des réponses.",
+     "fil": "même version du SDK OpenAI avec l'arrivée de la mise à jour v3.60.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "09055831d39ae8",
+     "date": "2026-11-30T21:21:41+00:00",
+     "titre": "Sortie de la version 3.61.0 du SDK OpenAI",
+     "neuf": "Sortie du SDK OpenAI v3.61.0 qui déprécie Evals et les références de prompts tout en corrigeant des bugs.",
+     "fil": "nouvelle version du SDK OpenAI v3.61.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "e2f557dbb8265c",
+     "date": "2026-12-01T22:57:00+00:00",
+     "titre": "SDK OpenAI v3.62.0",
+     "neuf": "Le SDK OpenAI passe à la version 3.62.0 en introduisant des alertes de santé et la récupération de notifications.",
+     "fil": "Mise à jour suivante du SDK OpenAI avec la version 3.62.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+     "nb_sources": 2,
+     "primaire": true
+    },
+    {
+     "id": "e969c32fe92ecc",
+     "date": "2026-12-03T05:40:40+00:00",
+     "titre": "SDK OpenAI v3.63.0",
+     "neuf": "Sortie de la version v3.63.0 du SDK OpenAI introduisant des limites de dépenses mensuelles par clé de projet.",
+     "fil": "Même suite des versions du SDK OpenAI avec la sortie de la v3.63.0.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "eaf2b11d7b24a7",
+     "date": "2026-12-05T04:19:10+00:00",
+     "titre": "Sortie du SDK OpenAI v3.65.0 avec suivi des coûts par fenêtre",
+     "neuf": "Sortie du SDK OpenAI v3.65.0 introduisant le suivi et le regroupement des coûts par fenêtre de complétion.",
+     "fil": "Même évolution du SDK OpenAI.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "dcbacd390201f8",
+     "date": "2026-12-07T20:09:43+00:00",
+     "titre": "Sortie du SDK OpenAI v3.66.0 avec options de modération et suivi des sous-agents",
+     "neuf": "Sortie de la version v3.66.0 du SDK OpenAI intégrant le suivi des sous-agents et de nouvelles options de modération.",
+     "fil": "Mises à jour successives du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "10efd8d8dc7922",
+     "date": "2026-12-12T04:27:21+00:00",
+     "titre": "Mise à jour SDK OpenAI v3.68.0 : support des sessions d'agents",
+     "neuf": "Le SDK OpenAI passe à la version 3.68.0 avec l'introduction officielle du support de l'expiration des sessions d'agents.",
+     "fil": "Mises à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "01647c946a7561",
+     "date": "2026-12-14T22:08:00+00:00",
+     "titre": "Mise à jour du SDK OpenAI v3.69.1",
+     "neuf": "Sortie de la version 3.69.1 apportant des corrections de bugs mineurs et des améliorations internes.",
+     "fil": "Mise à jour v3.69.1 du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "d3844b1a2df36b",
+     "date": "2026-12-16T01:52:35+00:00",
+     "titre": "Sortie du SDK OpenAI v3.70.0 avec support du modèle gpt-6.3-astra-law",
+     "neuf": "Le SDK OpenAI passe à la version 3.70.0 en ajoutant le support du modèle gpt-6.3-astra-law et la gestion des budgets de session.",
+     "fil": "Sortie du SDK OpenAI v3.70.0",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "3c4a2caad9baf0",
+     "date": "2026-12-16T06:52:09+00:00",
+     "titre": "SDK OpenAI v3.71.0",
+     "neuf": "Le SDK OpenAI passe à la version 3.71.0 avec la gestion des webhooks d'organisation et des corrections de documentation.",
+     "fil": "Mises à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "77b8591c3e5ef6",
+     "date": "2026-12-16T22:29:46+00:00",
+     "titre": "SDK OpenAI v3.72.0",
+     "neuf": "Sortie du SDK OpenAI v3.72.0 avec l'exposition des statuts et commandes de sessions d'agents.",
+     "fil": "Mêmes mises à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "f5557264d614d0",
+     "date": "2026-12-18T03:37:56+00:00",
+     "titre": "Sortie du SDK OpenAI v3.73.0 : support audio et correctifs",
+     "neuf": "Sortie du SDK OpenAI v3.73.0 avec support audio dans l'API Responses.",
+     "fil": "Mêmes mises à jour du SDK OpenAI.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "571869532e5e81",
+     "date": "2026-12-18T17:09:18+00:00",
+     "titre": "Mise à jour SDK OpenAI v3.74.0 : ajouts vocaux et vidéo en temps réel",
+     "neuf": "Le SDK OpenAI v3.74.0 intègre la voix en direct, la délégation audio et la vidéo WebRTC.",
+     "fil": "Sortie de la mise à jour v3.74.0 du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "5391167043a774",
+     "date": "2026-12-18T21:48:54+00:00",
+     "titre": "Mise à jour v3.74.1 du SDK OpenAI : optimisations de performance",
+     "neuf": "Publication de la version 3.74.1 du SDK OpenAI axée sur les optimisations de performance et la gestion de mémoire.",
+     "fil": "Mise à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "236310c5d99ab5",
+     "date": "2026-12-22T19:29:29+00:00",
+     "titre": "Sortie du SDK OpenAI v3.75.0 : nouvelles fonctionnalités et correctifs",
+     "neuf": "Sortie de la version 3.75.0 intégrant des filtres de coûts et la gestion des éditions d'images.",
+     "fil": "Mises à jour du SDK OpenAI",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+     "nb_sources": 1,
+     "primaire": true
+    },
+    {
+     "id": "574c055fa24c3e",
+     "date": "2026-12-30T20:52:45+00:00",
+     "titre": "Mise à jour du SDK OpenAI v3.77.0 : nouveautés et compatibilité",
+     "neuf": "La version 3.77.0 du SDK OpenAI intègre le modèle gpt-6.2-cyber et améliore la gestion de la pagination et des agents.",
+     "fil": "Publication d'une nouvelle version majeure du SDK OpenAI.",
+     "source": "SDK OpenAI",
+     "lien": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+     "nb_sources": 1,
+     "primaire": true
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "openai"
+   ],
+   "audit": {
+    "le": "2026-12-04",
+    "n": 9
+   }
+  },
+  {
+   "id": "h_5f1f722546",
+   "titre": "Rétention des chiffres de croissance de Copilot par Microsoft",
+   "resume": "Microsoft gère les défis d'adoption de Copilot, dont la version Microsoft 365 franchit le cap des 30 millions d'utilisateurs payants, tout en capitalisant sur des stratégies de monétisation qui séduisent les investisseurs.",
+   "creee": "2026-12-17T20:33:59.911436+00:00",
+   "maj": "2026-12-30T20:22:11+00:00",
+   "episodes": [
+    {
+     "id": "9fc87277425074",
+     "date": "2026-12-17T17:19:00+00:00",
+     "titre": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information",
+     "neuf": "Microsoft aurait masqué des données de croissance de Copilot suite à un net ralentissement des abonnements.",
+     "fil": "Rapport sur la rétention de chiffres de croissance de Copilot par Microsoft",
+     "source": "Microsoft Copilot (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjlIamhUWlNkdjh0bFluSW1iWU8wT3lzUlA0cHdUSnZjYk1hQ0VFdEw4WTFIeDBHQmJJdUtwbjZyOXlwLW5WYV9LbTgyMlpzZmUwVmcyOHNUR0QwSzUwR1BEZkpPbXpsZmZWRC0xbVVacGxtRVdobUI2dXA2aWJLdkliazRqRUhxdmpVNGlNYnZUUGRPaDZRUTBtMEZrR1U0U3c?oc=5",
+     "nb_sources": 4,
+     "primaire": false
+    },
+    {
+     "id": "2b9c3b68de51b0",
+     "date": "2026-12-18T21:52:12+00:00",
+     "titre": "Ralentissement record de la croissance des abonnements payants de Microsoft Copilot",
+     "neuf": "La croissance des sièges payants de Microsoft Copilot atteint un plus bas historique.",
+     "fil": "Ralentissement de la croissance des abonnements Copilot",
+     "source": "Microsoft Copilot (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2IzMWMwRGhDM3FNX2dUd255UHAtQlh3U3pfWmhfLWJucEFEMHVaNnZLbjYxUUU3UU12VVd4RlBXVnp5dDhRY3ZxeG1DNXZhal8weFQ4TTYtY0JhNFVoNllhWHJuYmo5WU84ZW5UMU1TNEVFb252WTZDbGhKZGxiOUVaZlBSUHljOE5BR29sQVRLT3pEY2hBYXZOQ083ZUtiR1JQWmNsWmZRc2hT?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "babd0f1fbc950e",
+     "date": "2026-12-22T09:52:18+00:00",
+     "titre": "Échéance du 31 décembre pour le transfert de contenu Microsoft Copilot",
+     "neuf": "Une date limite de transfert de contenu est fixée au 31 décembre 2026 pour les utilisateurs de Microsoft Copilot.",
+     "fil": "mêmes échéances et données relatives à Microsoft Copilot",
+     "source": "Microsoft Copilot (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdzNkWDI3UnNwWHpZRkwxZWZRNGFzcVN5WWF1emNiZTNENlBmc1pfTGpsUjFXLWQtYU5IeTBLcFk4UjBvWkt2bUVnMERsa2o0VmFZREVZVWNFb0pfTXBKaWdWSXJFcjcxVmFSckt6VHVOeU5LZmI0QjVVbllHRXZxMllrbWJiV2t6ZndLSnIwVkVkOGVFa0ZPanNidFF0bVB4ZVcyMHZpbEJPR1NoU2N3THdnX2hvRW13SmEw?oc=5",
+     "nb_sources": 3,
+     "primaire": false
+    },
+    {
+     "id": "17b49de01bbb9c",
+     "date": "2026-12-28T20:25:00+00:00",
+     "titre": "Défis d'adoption de l'IA en entreprise pour le modèle de revenus de Microsoft Copilot",
+     "neuf": "Les écarts d'adoption de l'IA en entreprise menacent directement le modèle de revenus de Microsoft Copilot à l'approche de la saison budgétaire.",
+     "fil": "défis d'adoption et revenus de Copilot",
+     "source": "Microsoft Copilot (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0NRb2JiSV8yWHUxam9HUFBpWlUtdy1iMnRtMEpqLVpvSFpleDJKbkZYdWZ5ZVZ4ekhPLUdmVEc4QmRuZ0YtQWR0RGhPNnJXQXZTRnFyZ2VRZHBZMUdJbG0ydnhfWDAzc1dmdzNsX3Y5QUdWMkhROXh2OE1TeEdaenZBTmlTd3VsX1o1U1l6TklQTVc2UjBFV0ZlUjhUN1RNQTVhajlodFc5ZWNqWk1ubHB5SWVmMHY0RTVhUjF4ak1mSHZSMkM5YmpwckNsMDFzSUNNRV94UDBxT2pPcmkwbWE4X3lJMGxz?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "904b689e2eb370",
+     "date": "2026-12-29T08:00:00+00:00",
+     "titre": "Microsoft 365 Copilot dépasse les 30 millions de licences payantes",
+     "neuf": "Microsoft 365 Copilot franchit le cap des 30 millions d'utilisateurs payants.",
+     "fil": "chiffres d'utilisateurs de Microsoft 365 Copilot",
+     "source": "Microsoft Copilot (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT3gxbGo2a1hBSjQyYUF3Q095cWxEU1JXcGtXSTBKMXhJUW41c19WeW1fdnpTRHotRmFQNDRUS2psOVh0SW5OTk5lc0FMZ1ZYeW9BVVlvNE9sVGtUYXZrSG9GM1BOZ1lfVFdlT3hBU1JoYzRjOFNRM1BMQTFrUE1MNDdDN3NPTFkwLWthYWc4UGZLak93cndkV21vN2padDBDMnk2REpqZTZULWNWd05CZ3NFSnBTdkczbEtYaFM4aTF2S0IxT0MxMXFLdzFhV1ZFTlgyT0tZMkZmM3dmMERXaWptTXZIendIZkE?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    },
+    {
+     "id": "dc6635addce571",
+     "date": "2026-12-30T20:22:11+00:00",
+     "titre": "La stratégie de monétisation de l'IA de Microsoft séduit les hedge funds",
+     "neuf": "Les efforts de Microsoft pour monétiser son IA attirent l'attention et les investissements des hedge funds.",
+     "fil": "Stratégie de monétisation et investissements financiers autour des outils d'IA de Microsoft.",
+     "source": "Microsoft Copilot (actus)",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzFUdF9YX0RQQWVidVJpaG55dmt4R2c2Z3NmM3RfdWtqc0VQdnlWYlFRMlo5NDFJOVZZVThpcXMzQURncFZWSlBlQTF1MzVrd1NWQ21pZE83ZWZDQlBzdUZZa2NKckhGRWJrNVkxbFdnSnNMODdHczJkaXRfQXNKQ2FwMU8ySXZQa0F4OVZMbFZ5d3JOa0RPampfSi1ONmJYY1QtVQ?oc=5",
+     "nb_sources": 1,
+     "primaire": false
+    }
+   ],
+   "statut": "active",
+   "societes": [
+    "microsoft"
+   ],
+   "audit": {
+    "le": "2026-12-31",
+    "n": 6
    }
   },
   {
@@ -3866,180 +4282,6 @@
    }
   },
   {
-   "id": "h_275c3cff48",
-   "titre": "Grok 4.8 : annonce et sortie imminente",
-   "resume": "Grok 4.8 fait l'objet d'un lancement en beta et de fuites sur X, xAI ayant dû créer Codebench v5 face aux performances élevées du modèle. Elon Musk a également partagé des graphiques illustrant une forte progression de performance de 22,4 points pour cette version.",
-   "creee": "2026-12-06T13:29:26.496047+00:00",
-   "maj": "2026-12-29T20:51:29+00:00",
-   "episodes": [
-    {
-     "id": "fd0c5e09278de3",
-     "date": "2026-12-06T09:55:40+00:00",
-     "titre": "Teaser de Grok 4.8 : sortie estimée le 9 décembre",
-     "neuf": "Un teaser annonce la sortie officielle de Grok 4.8 pour le 9 décembre.",
-     "fil": "Teaser de la sortie de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "6343ac9370183b",
-     "date": "2026-12-25T11:51:50+00:00",
-     "titre": "Elon Musk révise les plans de Grok 4.8 et annonce une version bêta",
-     "neuf": "Elon Musk révise la feuille de route du modèle et annonce sa version bêta.",
-     "fil": "Même modèle Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94M2IteVk0OW9IYTNTc2pOeExweDJ3d2xVRWVocHFUTlY0TE1IMXBPejVqOGpETkRrQWNFdU00Um1PZnp0X3V2b04wbFBsNEJ1UXQ1UjZNdW1tR2VqR3FFYkhJMXNtSDBnTloweDZYckk5MnUwZ09MVDdQRThHMEE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "85bc9c87a7c441",
-     "date": "2026-12-25T14:00:00+00:00",
-     "titre": "Annonce de la version bêta de Grok 4.8 par SpaceXAI",
-     "neuf": "SpaceXAI prépare officiellement le lancement de la version bêta de Grok 4.8.",
-     "fil": "Même modèle Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUdCUVZOemhCdF9KZlg3Tmo0cjZ2b0ZXU0tTeTJ1LTJGbm1pM2tpaHh4OFliM202ckhIRDdpY2lfSG8yZE1yZHlBeDNtN056ZnpXUlM0RmpWbFhKcjJpQklmSFN5LTNtS0ZzSm9KSm80UTczcmFGZjdldUFtUUUxcENjZlgxQlNU?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "cf85d9552d44c8",
-     "date": "2026-12-26T13:57:16+00:00",
-     "titre": "Évolution surprise du modèle Grok 4.8 avant Noël",
-     "neuf": "Le modèle Grok 4.8 subit une modification ou un comportement inattendu juste avant le réveillon de Noël.",
-     "fil": "Évolution et comportement du modèle Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFZtY2l5NnRxVzlkRFVYRDNYbVVCVmY2bW5mRUR4REtJd0poMW1JQnJpalB4TFBkLWs5bTItYlA1UXNXQTV1ZDVvdzNPZEU0YUl0NmY1VF9HSGFOc08tUnBNS0I5NExyTG1xUXBMbkg4Vmc3RTdUcW1YbDhRVE0xc2RfR2FjZWdWNTg1a2VfSS1MMFlyMF9ja253SkFfR21a?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "7ec5d2512b8481",
-     "date": "2026-12-26T18:18:09+00:00",
-     "titre": "Elon Musk annonce le modèle 1.8T bouclé pour Grok 4.8",
-     "neuf": "Elon Musk annonce un modèle 'bouclé' de 1 800 milliards de paramètres pour Grok 4.8.",
-     "fil": "Évolution et annonces sur Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVAybmludS1WR0F5V2FqbFV4N3Vkdk5EenJYVVh1WHlMLWswME5rcnpxak92blZRVmE2YmJhdUpYaDVSU3A4SExtZlN4U2g2WlpjU19NVmRJZnNPMnJoZG15ZkQxV0t5M0IzLVZaZW92UWYwT2l4alFrTnpETmlJS3YyZnZRSERrMXN1bzlhZjN1cGh2eEljS2ZQZFVUYXVrX1NpTnZhNGVMNmVxeTBVcXl3WXVtYzdCb1l2dHZKTXBoRUpxNU5SY3ljTmVDZlpVcXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "e63faec82d9561",
-     "date": "2026-12-27T08:25:00+00:00",
-     "titre": "Elon Musk publie les scores de Grok 4.8 face à Gemini",
-     "neuf": "Elon Musk publie les scores d'une version de Grok 4.8 à 1,8 000 milliards de paramètres qui dépasse Gemini 4 Neon sur plusieurs benchmarks.",
-     "fil": "Publication des scores et benchmarks de Grok 4.8 face à la concurrence.",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RM2pmemhPcENGUDVjcUdXY3lVeDBxSTJ1eFRxdTloVXRGVVZBVGhmYXphMlRyNUNZN01YS0VtQXo3cFhaeUh0VmktUE1QOWxZajZhRUo5UnZ4SkUxSDFHQ3JRZlBDbFVfakhvdWlzUHFULXdJQ1E?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "238f313b0c2478",
-     "date": "2026-12-27T08:34:27+00:00",
-     "titre": "Scores de Grok 4.8 révélés par Artificial Analysis",
-     "neuf": "Artificial Analysis divulgue les scores de performance de Grok 4.8 avant son lancement officiel.",
-     "fil": "Scores de performance de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL?oc=5",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "20a25228e58ee6",
-     "date": "2026-12-28T02:11:48+00:00",
-     "titre": "Grok 4.8 Internal Benchmark Scores Exposed: Outperforms GPT-6.2 as Elon Musk Makes a Strong AI Comeback - eu.36kr.com",
-     "neuf": "De nouveaux scores de benchmarks internes de Grok 4.8 sont exposés, indiquant qu'il surpasse GPT-6.2.",
-     "fil": "Publication et fuite des scores de performance internes de Grok 4.8.",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FR05CdGpHanlFc1Y5VEtaeXlhUGRmeE9nY1lVWmcxTUFvcXA5T2R0aGdkZ0x6Yk1EOGdHSlhBWjN4OVZXM25UN0pOTkdIWEpiSlVN?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d255ad48b1fea8",
-     "date": "2026-12-28T18:57:38+00:00",
-     "titre": "Odds of Elon Musk Launching Grok 4.8 Tuesday Surge From 5% to 81% After ‘Leak’ on X - Benzinga",
-     "neuf": "Les probabilités d'un lancement de Grok 4.8 par Elon Musk montent en flèche suite à une fuite sur X.",
-     "fil": "lancement imminent de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0lGZjBPTUkxUEFJS3B5ajRsdkVTeXZFRFpDWEpETW5TUVp4aGNFeWE1SjNkMkdBWmpUdE9MWU5mVWF4VkdoaHhFOWdDWU5ISmVRR1Jsc3RVX2N2Zm9RejRzN2g1dVNhZk1Bc1VzVHh5dERZR0oxcm8zeUcyV1pQZHJydnF3QVJiZl9OcW1oRGdGVm1QeUE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "81db227feb00f3",
-     "date": "2026-12-29T01:43:02+00:00",
-     "titre": "Lancement de la version beta de Grok 4.8 par SpaceXAI",
-     "neuf": "SpaceAI lance officiellement la phase de test beta de Grok 4.8 pour les premiers utilisateurs.",
-     "fil": "déploiement de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGx6bi01OVVzN0Zlaks1YkROQl9SNXVkTHpwbEFGWWFMOTdqX0tOck9OeGFMMXJyOWUtcG9xWnRLcUQ0b0dvTlpCNnBldGRyOVV6X3JQV0JlS3V5aDN1R0xpSzdzVnZ3SUVzTWhNWlliSzByWHlmUnF1NVlPclhsNGdOSkRwVnV5eXQ4?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "d73a2526c546d9",
-     "date": "2026-12-29T02:09:57+00:00",
-     "titre": "xAI lance Codebench v5 après que Grok 4.8 a trouvé la v4 trop facile",
-     "neuf": "xAI est contraint de concevoir un nouveau benchmark de codage, Codebench v5, car Grok 4.8 trouvait la version 4 trop facile.",
-     "fil": "performances et benchmarks de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWE3cHZ2RUZoNWNHRXpURjg0eFYxeXgwLW1JeFR6Qmo5RW95OGFNXzlEVFZfTUdLODZGOGFNbV8zUXo5OEJDelo1bUdFQ2lOQ0V6b2NRVlBlbXVBbVA0QVdQbWNWemlidlJtYzFuaGpmSVFSd2g1Z3VtTGVnTEJubzlXMTVObFVxTEFybTlpYUJraFBE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "f3692b109069f2",
-     "date": "2026-12-29T04:45:18+00:00",
-     "titre": "Lancement de Grok 4.8 : un bond de 22,4 points selon un graphique de Musk",
-     "neuf": "Elon Musk partage un graphique montrant une progression de 22,4 points pour le nouveau modèle Grok 4.8.",
-     "fil": "progression de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWTkpUdms4Z2Z3YlhoWVAzbndCRWRvcU4tMWlnZ0I5WTh5ZmNoM2ZWNUp2ZzNtY3VaVzRRMkpNTUw5QkVZdXc?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "66225b61c85632",
-     "date": "2026-12-29T16:27:17+00:00",
-     "titre": "Elon Musk Confirms Grok 4.8 Testing at Tesla and SpaceX as AI Agent Push Gathers Steam - Benzinga",
-     "neuf": "Elon Musk confirme officiellement le déploiement des tests de Grok 4.8 au sein de Tesla et SpaceX.",
-     "fil": "Tests de Grok 4.8 chez Tesla et SpaceX",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmNlN0pmdGFBZVRZTWF5SkJPS1BQSGJCWU92N1Q5WURwY1I2U0RxaVZxV3E0SmdnamJlN0lNLWZRMmxSa0ZYWGkxcV9ZTmJyVXR0U3c4WjN2dF9FcjBCcUMyMmFLcWNxbS1IX3MyS3NfckVCM3RLbmxpVThxR0JwdnlIU2tLN2VVcWNGLUJJSmRfSXpSNVE?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "a2773802d9b5ca",
-     "date": "2026-12-29T20:51:29+00:00",
-     "titre": "Grok 4.8 en phase de test bêta interne chez xAI",
-     "neuf": "Grok 4.8 entre en phase de test bêta restreint auprès de partenaires et en interne chez xAI, SpaceX et Tesla.",
-     "fil": "Phase de test bêta interne de Grok 4.8",
-     "source": "Grok et SpaceXAI (actus)",
-     "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWDBXZmFIQVFSVXlrWC1NdWtNYk1HTk9tSjE0U1dzZFEtSldyMWFheVUzOG9VVzBpdk9EZHBCRThxOUNQVDlGOHBnZVdkVjQzMzBOTlduZkdLY19kLTk1QmZEUy1sN3BjdlE3LU5lZ0s2R0ZZMWZseUpUSDh0SkRzQU5SS3BxdnVKSERDbFFOUzEweWltMlhXbS1Vc3h0R3pnRTlqb1kyaDhhNDdOZkRwRURnSWxWbFFrRmdMdHdPZjhtU1Y1NkFHeEpLQjh3QW5xNWVRQXdYenNqVlBSbjExWWxad19pUDdldm8zU29YZUc2V1pKd2tJcld0ZGVlSUU0S2xneHZrcw?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "spacexai",
-    "anthropic",
-    "google",
-    "openai"
-   ],
-   "audit": {
-    "le": "2026-12-28",
-    "n": 8
-   }
-  },
-  {
    "id": "h_a651d2330d",
    "titre": "Anthropic dévoile des cibles et découvertes biologiques par IA",
    "resume": "Anthropic intensifie ses recherches en biologie avec l'annonce d'une découverte potentielle d'un 23e acide aminé par Claude et la publication publique de centaines d'hypothèses. Des chercheurs signalent toutefois des erreurs de contraintes physiques et chimiques dans ces travaux, poussant l'entreprise à créer un fonds de 100 millions de dollars pour faire tester ces découvertes par des scientifiques.",
@@ -4495,146 +4737,6 @@
    "societes": [
     "mistral"
    ]
-  },
-  {
-   "id": "h_67e5d1cbff",
-   "titre": "MiniMax M3.1 Flash : annonce et publication des poids",
-   "resume": "L'écosystème Unsloth continue de s'élargir avec l'introduction de l'interface unifiée Unsloth Creative Studio, facilitant la génération et l'édition de contenus multimédias.",
-   "creee": "2026-10-20T09:56:16.457937+00:00",
-   "maj": "2026-12-28T16:59:27+00:00",
-   "episodes": [
-    {
-     "id": "e9dbb9f1437361",
-     "date": "2026-10-19T10:05:08+00:00",
-     "titre": "Sortie de MiniMax M3.1 Flash avec poids prévus le 23 octobre",
-     "neuf": "Annonce de la sortie de MiniMax M3.1 Flash avec une publication des poids prévue pour le 23 octobre.",
-     "fil": "même modèle MiniMax M3.1 Flash",
-     "source": "r/LocalLLaMA",
-     "lien": "https://www.reddit.com/r/LocalLLaMA/comments/1x9suvs/minimaxm31flash_is_coming/",
-     "nb_sources": 2,
-     "primaire": false
-    },
-    {
-     "id": "96564b8d90d1a2",
-     "date": "2026-10-19T18:09:15+00:00",
-     "titre": "MiniMax M3.1 Flash : 3 fois plus rapide et 70 % moins cher",
-     "neuf": "Le modèle MiniMax M3.1 Flash confirme ses gains de performance avec une exécution trois fois plus rapide et moins coûteuse.",
-     "fil": "Même modèle MiniMax M3.1 Flash",
-     "source": "Grandes annonces IA",
-     "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VUnVhRFpRZlQyLXJoRnAyUkpYM3BTU1QzZDVQd0h0eW5JWUtEYm5tZFJSYUt3YzFDZm5qX0V2UGg3bl95MXl3YnM2SHhfbHhDb0hFZ04tVlZIS190U01uZlZHazNVQjQ?oc=5",
-     "nb_sources": 1,
-     "primaire": false
-    },
-    {
-     "id": "52ff6254bd0323",
-     "date": "2026-10-26T14:47:35+00:00",
-     "titre": "Unsloth v0.1-beta : tâches planifiées et support de MiniMax-M3.1-Flash",
-     "neuf": "Unsloth intègre le support du modèle MiniMax M3.1 Flash en version GGUF.",
-     "fil": "Même modèle MiniMax M3.1 Flash",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.911-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "6a9fc2bc9168ec",
-     "date": "2026-10-26T15:04:30+00:00",
-     "titre": "Unsloth v0.1.911-beta : Tâches planifiées et gains de performance",
-     "neuf": "La mise à jour d'Unsloth apporte de nouvelles optimisations pour l'écosystème de modèles pris en charge.",
-     "fil": "Même modèle MiniMax M3.1 Flash",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.911-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "4d58ad752849a8",
-     "date": "2026-11-04T18:21:49+00:00",
-     "titre": "Unsloth : nouvelles fonctionnalités, thèmes Glass et agent web intégré",
-     "neuf": "Unsloth met à jour sa plateforme avec des agents web et des performances améliorées.",
-     "fil": "Même plateforme Unsloth",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.915-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "d20e8cf4c615be",
-     "date": "2026-11-06T15:20:21+00:00",
-     "titre": "Unsloth : correctifs de performance majeurs et optimisation multi-GPU",
-     "neuf": "La mise à jour apporte des gains de vitesse majeurs sur les longs chats, le chargement d'images/vidéos et le support multi-GPU.",
-     "fil": "Mise à jour des performances Unsloth",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.916-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "ee720d9996ca0d",
-     "date": "2026-11-11T16:03:03+00:00",
-     "titre": "Unsloth v3.1 : GGUFs dynamiques, support de Qwen3.8-27B et gains de performance",
-     "neuf": "Unsloth déploie la version v3.1 intégrant le modèle Qwen3.8-27B en GGUF dynamique et des optimisations de VRAM.",
-     "fil": "Déploiement de la version v3.1 d'Unsloth intégrant Qwen3.8-27B",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.917-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "0a99fcfe854d80",
-     "date": "2026-11-30T15:33:56+00:00",
-     "titre": "Unsloth déploie Memory et des optimisations de performance majeures",
-     "neuf": "Unsloth intègre des capacités de mémoire et des gains de performance majeurs pour l'ensemble des modalités.",
-     "fil": "Déploiement de fonctionnalités de mémoire et d'optimisations par Unsloth",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "b6f98120135838",
-     "date": "2026-12-17T13:49:13+00:00",
-     "titre": "Unsloth met à jour son application avec 26 intégrations et des optimisations",
-     "neuf": "Unsloth intègre 26 applications connectées, améliore ses performances sur Qwen4 et ajoute des outils de personnalisation.",
-     "fil": "Mises à jour logicielles et intégrations d'Unsloth",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "c93a88b13d6c67",
-     "date": "2026-12-19T11:16:05+00:00",
-     "titre": "Unsloth intègre Meta Muse Glimmer 1.5 et Mistral NemoChonk Nano",
-     "neuf": "Unsloth ajoute le support pour faire tourner localement Muse Glimmer 1.5 et NemoChonk Nano.",
-     "fil": "même application Unsloth",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta",
-     "nb_sources": 1,
-     "primaire": true
-    },
-    {
-     "id": "6d3ae49c9e85dd",
-     "date": "2026-12-28T16:59:27+00:00",
-     "titre": "Sortie d'Unsloth Dynamic v3.5 avec gestion multimédia et Qwen4",
-     "neuf": "Unsloth v3.5 intègre des studios créatifs multimédias et les formats Qwen4.",
-     "fil": "Développement et mises à jour d'Unsloth",
-     "source": "Unsloth",
-     "lien": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
-     "nb_sources": 1,
-     "primaire": true
-    }
-   ],
-   "statut": "active",
-   "societes": [
-    "ollama",
-    "meta"
-   ],
-   "audit": {
-    "le": "2026-12-04",
-    "n": 8,
-    "echec": true
-   }
   },
   {
    "id": "h_5e0762833f",
@@ -9264,7 +9366,7 @@
      "primaire": false
     }
    ],
-   "statut": "active",
+   "statut": "en sommeil",
    "societes": [
     "usgov"
    ]
