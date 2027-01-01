@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T01:23:51.211468+00:00",
+ "maj": "2027-01-01T12:49:11.276761+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1828,
+ "total": 1816,
  "analyses": 1175,
  "brief": {
-  "titre": "Grok 5, IPO historique d'Anthropic et nouveaux modèles open source",
-  "texte": "L'actualité de l'IA est marquée par l'arrivée de la version bêta de Grok 5, accompagnée de révélations sur son entraînement. Côté marchés, Anthropic signe le meilleur démarrage boursier pour une IPO américaine depuis 1999. L'écosystème open source progresse fortement avec le lancement du modèle Marlin-4B et l'arrivée d'Agnes 3.1 Flash doté d'un million de tokens de contexte. Enfin, OpenAI simplifie le développement mobile en permettant de créer et prévisualiser des applications iPhone directement depuis ChatGPT, sans nécessiter de Mac.",
+  "titre": "Grok 5 débarque, Mistral frappe fort et Anthropic chavire",
+  "texte": "L'actualité de l'IA est marquée par l'offensive de SpaceXAI qui lance la version bêta de Grok 5, entraîné à une vitesse record grâce à 220 000 puces GB300. Côté open source, Mistral impressionne avec Marlin-4B, un modèle compact qui surpasse des géants, tandis que Hugging Face plébiscite Agnes 3.1 Flash et son contexte géant d'un million de tokens. OpenAI simplifie les usages en permettant de créer des apps iPhone directement depuis ChatGPT. Enfin, Anthropic secoue la bourse avec une IPO historique malgré un lourd scandale de fuite de données utilisateurs.",
   "a_tester": [
-   "Tester la création d'applications iPhone sans Mac directement depuis ChatGPT",
-   "Explorer le modèle open source Marlin-4B pour vos projets",
-   "Vérifier les autorisations SharePoint avant tout déploiement de Microsoft 365 Copilot"
+   "Tester la création d'une application iPhone directement depuis l'interface de ChatGPT.",
+   "Explorer les performances du nouveau modèle open source Marlin-4B de Mistral.",
+   "Évaluer les capacités multimodales du modèle Agnes 3.1 Flash sur Hugging Face."
   ]
  },
  "top5": {
-  "maj": "2026-12-31T16:25:13.083622+00:00",
+  "maj": "2027-01-01T12:49:11.276761+00:00",
   "par_ia": true,
   "items": [
    {
+    "id": "e97b724221880c",
+    "pourquoi": "La chute boursière massive d'Anthropic suite à un scandale de confidentialité est un signal d'alarme critique sur les risques liés aux données utilisateurs pour toute l'industrie.",
+    "a_faire": "Auditer immédiatement les politiques de confidentialité et de gestion des données de vos propres outils IA."
+   },
+   {
     "id": "4f247f60b4241d",
-    "pourquoi": "Cette fonctionnalité démocratise le prototypage d'applications mobiles en permettant de créer et prévisualiser des apps iPhone directement depuis ChatGPT, sans nécessiter de Mac.",
-    "a_faire": "Tester la création et la prévisualisation d'une application iPhone simple dans ChatGPT."
+    "pourquoi": "OpenAI démocratise le prototypage d'applications mobiles en permettant de créer et prévisualiser des apps iPhone sans Mac directement via ChatGPT.",
+    "a_faire": "Tester cette fonctionnalité pour prototyper rapidement une idée d'application mobile sans équipement spécifique."
    },
    {
-    "id": "ea73886baf065a",
-    "pourquoi": "Le modèle open source Marlin-4B offre des performances de pointe avec seulement 2,6 Go de poids, surpassant des modèles nettement plus grands.",
-    "a_faire": "Télécharger et tester les performances du modèle Marlin-4B sur votre propre matériel."
+    "id": "5ad9c8e16bd3f6",
+    "pourquoi": "Hugging Face lance des outils clés (Agentic Resource Discovery et Banyan) pour structurer l'accès des agents IA aux ressources externes.",
+    "a_faire": "Explorer la documentation de ces nouveaux outils pour préparer l'intégration d'agents autonomes dans vos workflows."
    },
    {
-    "id": "cfad39926dc272",
-    "pourquoi": "Unsloth lance Creative Studio, regroupant génération d'images, vidéos, audio et l'intégration de nouveaux modèles, facilitant les workflows multimodaux.",
-    "a_faire": "Explorer les fonctionnalités de Unsloth Creative Studio pour vos projets de génération multimédia."
+    "id": "aa980f56da10c5",
+    "pourquoi": "La sortie d'Agnes 3.1 Flash apporte un contexte d'un million de tokens et un raisonnement à effort sélectionnable dans un modèle multimodal accessible.",
+    "a_faire": "Tester les capacités de ce nouveau modèle sur des tâches complexes de code et d'analyse multimodale."
    },
    {
-    "id": "decc452f50336d",
-    "pourquoi": "MiniCPM-o 5.5 s'impose comme un agent multimodal open source majeur gérant l'interaction full-duplex audio et vidéo en temps réel.",
-    "a_faire": "Surveiller les benchmarks et tester les capacités de cet agent multimodal open source."
-   },
-   {
-    "id": "38d406f0353fb2",
-    "pourquoi": "L'annonce par Nvidia d'un modèle de 2 000 milliards de paramètres pour fin 2027 marque l'entrée directe du fabricant de puces sur le marché des modèles frontières.",
-    "a_faire": "Suivre l'évolution de la feuille de route de Nvidia et la compatibilité avec leur future plateforme matérielle."
+    "id": "c2a86e319eaa3d",
+    "pourquoi": "La demande d'interdiction des agents IA autonomes par le PDG de Microsoft AI souligne un tournant réglementaire et sécuritaire majeur.",
+    "a_faire": "Surveiller l'évolution des régulations et limiter l'autonomie totale de vos déploiements actuels par mesure de précaution."
    }
   ]
  }
