@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T22:15:11.495674+00:00",
+ "maj": "2027-01-02T06:13:36.724346+00:00",
  "sources_ok": [
   "Notes de version Claude (API)",
   "Notes de version OpenAI (API)",
@@ -63,45 +63,45 @@
    "erreur": "404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   }
  ],
- "total": 1802,
- "analyses": 1182,
+ "total": 1807,
+ "analyses": 1192,
  "brief": {
-  "titre": "Entre innovations majeures et failles de sécurité, l'IA accélère.",
-  "texte": "SpaceXAI bouscule le marché en lançant la bêta de Grok 5, entraîné en un temps record grâce à 220 000 puces GB300, tout en dévoilant sa vision de la superintelligence. Du côté d'OpenAI, de nouvelles fonctionnalités permettent de créer des applications iPhone sans Mac, malgré des controverses persistantes sur la fuite de données de code Git. Enfin, Anthropic vit une séquence contrastée, partagée entre un démarrage boursier historique digne de 1999, une lourde sanction financière suite à un scandale de confidentialité et le renforcement du cadre réglementaire via le RAISE Act à New York.",
+  "titre": "Grok 5 propulsé et séismes de confidentialité chez Anthropic",
+  "texte": "SpaceXAI frappe un grand coup avec le lancement de la bêta de Grok 5, entraîné en un temps record sur 220 000 GPU NVIDIA et tourné vers la superintelligence. Pendant ce temps, le secteur fait face à de lourdes turbulences sur la gestion des données sensibles. Anthropic essuie des pertes colossales et un scandale après avoir envoyé par inadvertance deux ans de données et des titres de chats à des tiers. OpenAI n'est pas épargné, pointé du doigt pour l'envoi de code Git en clair malgré les désactivations. Enfin, l'écosystème s'adapte aux nouveaux cadres réglementaires, à l'image du RAISE Act à New York.",
   "a_tester": [
-   "Tester la création et la prévisualisation d'applications iPhone sans Mac via ChatGPT",
-   "Mettre en place un audit strict des données partagées pour éviter les failles de type Anthropic",
-   "Explorer les nouvelles capacités de la version bêta de Grok 5 et son abonnement Ultra"
+   "Vérifiez vos paramètres de partage de code et de données sur ChatGPT et Claude pour éviter les fuites involontaires.",
+   "Testez les capacités de recherche de la nouvelle version bêta de Grok 5.",
+   "Analysez l'impact de l'explosion des agents autonomes et anticipez les nouvelles régulations comme le RAISE Act."
   ]
  },
  "top5": {
-  "maj": "2027-01-01T12:49:11.276761+00:00",
+  "maj": "2027-01-02T06:13:36.724346+00:00",
   "par_ia": true,
   "items": [
    {
-    "id": "e97b724221880c",
-    "pourquoi": "La chute boursière massive d'Anthropic suite à un scandale de confidentialité est un signal d'alarme critique sur les risques liés aux données utilisateurs pour toute l'industrie.",
-    "a_faire": "Auditer immédiatement les politiques de confidentialité et de gestion des données de vos propres outils IA."
+    "id": "b17822f40a40a1",
+    "pourquoi": "Anthropic a involontairement exposé deux ans de données utilisateurs, entraînant une chute boursière historique de 144 milliards de dollars. C'est un séisme majeur pour la conformité et la confiance dans les outils d'IA en entreprise.",
+    "a_faire": "Auditer immédiatement les politiques de rétention des données et les usages de vos équipes sur les LLM."
    },
    {
-    "id": "4f247f60b4241d",
-    "pourquoi": "OpenAI démocratise le prototypage d'applications mobiles en permettant de créer et prévisualiser des apps iPhone sans Mac directement via ChatGPT.",
-    "a_faire": "Tester cette fonctionnalité pour prototyper rapidement une idée d'application mobile sans équipement spécifique."
+    "id": "c29f1d39e79afd",
+    "pourquoi": "L'entraînement de Grok 5.0 sur 220 000 GPU NVIDIA en seulement 11 jours démontre une accélération industrielle fulgurante des capacités de calcul à grande échelle.",
+    "a_faire": "Surveiller les benchmarks de performances de Grok 5 dès sa sortie publique pour évaluer son positionnement face à la concurrence."
+   },
+   {
+    "id": "7b3adc135874e7",
+    "pourquoi": "L'application de bureau ChatGPT envoie du code Git sensible en clair malgré les désactivations, posant un risque critique de fuite de propriété intellectuelle pour les développeurs.",
+    "a_faire": "Vérifier et restreindre l'utilisation de l'application de bureau ChatGPT sur les postes de développement."
    },
    {
     "id": "5ad9c8e16bd3f6",
-    "pourquoi": "Hugging Face lance des outils clés (Agentic Resource Discovery et Banyan) pour structurer l'accès des agents IA aux ressources externes.",
-    "a_faire": "Explorer la documentation de ces nouveaux outils pour préparer l'intégration d'agents autonomes dans vos workflows."
+    "pourquoi": "Hugging Face lance des outils clés (Agentic Resource Discovery et Banyan) pour structurer l'utilisation de ressources externes par les agents IA.",
+    "a_faire": "Explorer la documentation de ces nouveaux outils pour préparer le déploiement d'agents IA autonomes dans votre stack."
    },
    {
-    "id": "aa980f56da10c5",
-    "pourquoi": "La sortie d'Agnes 3.1 Flash apporte un contexte d'un million de tokens et un raisonnement à effort sélectionnable dans un modèle multimodal accessible.",
-    "a_faire": "Tester les capacités de ce nouveau modèle sur des tâches complexes de code et d'analyse multimodale."
-   },
-   {
-    "id": "c2a86e319eaa3d",
-    "pourquoi": "La demande d'interdiction des agents IA autonomes par le PDG de Microsoft AI souligne un tournant réglementaire et sécuritaire majeur.",
-    "a_faire": "Surveiller l'évolution des régulations et limiter l'autonomie totale de vos déploiements actuels par mesure de précaution."
+    "id": "ea73886baf065a",
+    "pourquoi": "Le modèle open source Marlin-4B (2,6 Go) surpasse des modèles plus grands grâce à des performances de 115 téraflops par seconde, illustrant l'efficacité croissante des petits modèles locaux.",
+    "a_faire": "Tester Marlin-4B pour vos cas d'usage locaux nécessitant peu de ressources matérielles."
    }
   ]
  }
